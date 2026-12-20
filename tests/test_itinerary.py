@@ -2,7 +2,10 @@
 import unittest
 
 from commitment import Promise
+from agents import Decision, Observation, asserted_spans
 from direction import Action
+from dialogue import verbatim_echo
+from interactions import live_request_text
 from experiments.live_audit import plan_sources
 from grounding import trace_issue
 from inquiry import Question
@@ -65,6 +68,21 @@ class PlanTest(unittest.TestCase):
         self.assertEqual(p.commit(Action("say", "say", ""), g.place(), 15), "replaced")
         self.assertNotIn("desk", p.tried)
         self.assertIsNone(p.active)
+
+    def test_revisit_recalls_only_the_answer_heard_from_that_person(self):
+        g, plan = self.game, self.plan
+        opt = next(a for a in record(g, "first") if a.key == "practice")
+        records = [Observation("r1", "19", "吉尔克里斯特", "低语", "明天再来吧。"),
+                   Observation("r2", "19", "华生", "原话", "他有顾虑。"),
+                   Observation("r3", "19", "吉尔克里斯特", "推测", "是双旧鞋。")]
+        plan.remember_exchange(opt, g.place(), "吉尔克里斯特", records, 12)
+        def candidates(step):
+            return [q.text for q in plan.catalogue(g.detective.inquiry, g.place(), [], step)
+                    if q.key == "practice"]
+        self.assertEqual(candidates(13), [])
+        self.assertIn("明天再来", candidates(16)[0])
+        self.assertNotRegex(candidates(16)[0], "顾虑|旧鞋")
+        self.assertFalse(g.known())
         self.assertFalse(g.known())
 
     def test_exit_not_imagined_when_witness_is_absent(self):
@@ -100,6 +118,73 @@ class PlanTest(unittest.TestCase):
 
 
 class PerceptionTest(unittest.TestCase):
+    def test_latest_complete_request_not_a_negated_past_mention(self):
+        g = LiveGame("league", ask=silent)
+        for text in ("您以前让谁看过地库？", "能否带我下地库？且慢，先不用了。",
+                     "不要领我去地库，麻烦您说说营业时间。", "能否说一下地库的作息？"):
+            self.assertFalse(g.request_matches("slabs", live_request_text(text)))
+        line = "您不必告诉我方位——只请赏脸引我下去走一趟，让我亲眼瞧瞧地库的石板。"
+        self.assertTrue(g.request_matches("slabs", live_request_text(line)))
+        self.assertTrue(g.request_matches("proofs", live_request_text("谁看过校样？现在能拿校样给我看吗？")))
+
+    def test_echoing_a_whole_reply_is_different_from_confirming_a_word(self):
+        quote = "泥浆下沉或水位上涨都会发出闷响，更有那罕见的麻鳽。"
+        self.assertTrue(verbatim_echo("向我解释道，" + quote, quote))
+        self.assertFalse(verbatim_echo(quote, "闷响？"))
+        self.assertFalse(verbatim_echo(quote, "那您夜里总得有个认路的法子。"))
+
+    def test_consent_leaves_physical_details_to_the_operation(self):
+        requests = []
+        def ask(prompt, packet, tag, **kwargs):
+            requests.append((prompt, packet))
+            return {"原话": "那就劳您看一眼吧。"}
+        g = LiveGame("students", ask=ask)
+        p = g.people["gilchrist"]
+        before = g.objects["spiked_shoes"].copy()
+        for verb, consent in (("reply", True), ("decline", False)):
+            p.speak(g.scene(p.who), Decision(verb, consent=consent), "请看鞋底。", "")
+        self.assertIn("只表达现在的意愿", requests[0][0])
+        self.assertNotIn("只表达现在的意愿", requests[1][0])
+        self.assertEqual(g.objects["spiked_shoes"], before)
+        self.assertNotIn("practice.shown_spikes", g.known())
+
+    def test_mention_of_neighboring_business_needs_a_source(self):
+        g = LiveGame("league", ask=silent)
+        query = "若是通向隔壁银行的墙根，岂不费事？"
+        self.assertTrue(trace_issue(g.case, g.h, query))
+        self.assertTrue(trace_issue(g.case, g.h, "您那位伙计罗斯平日爱做什么？"))
+        self.assertFalse(trace_issue(g.case, g.h, "您那位伙计平日爱做什么？"))
+        g.h.loc = "street"
+        g.examine(g.book.parts("row", "observe"))
+        self.assertFalse(trace_issue(g.case, g.h, query))
+        self.assertTrue(trace_issue(g.case, g.people["watson"], query))
+
+    def test_distance_is_not_reworded_as_contact(self):
+        g = LiveGame("hound", ask=silent)
+        doctor = g.people["mortimer"]
+        self.assertTrue(trace_issue(g.case, doctor, "具体尺数我记不清，但离尸身极近。"))
+        self.assertFalse(trace_issue(g.case, doctor, "犬印离尸体约二十码。"))
+
+    def test_private_recipient_has_a_local_receipt(self):
+        g = LiveGame("students", ask=silent)
+        g.player_turn = True
+        e = g.speak("holmes", "请明天来。", target="watson", private=True)
+        watson = g.people["watson"]
+        row = watson.retrieve("")[-1]
+        self.assertIn("私下对我说", row["传递关系"])
+        self.assertEqual(watson.hearing[row["id"]][0], e["id"])
+        self.assertNotIn("请明天来", str(g.people["soames"].view(g.scene("soames"))))
+        self.assertNotIn(e["id"], str(row))
+        self.assertIn("说给华生", g.h.retrieve("")[-1]["传递关系"])
+
+    def test_rhetorical_tail_does_not_erase_a_separate_assertion(self):
+        claim = "中途哪怕因病离开一回，这份差事也就永远丢了"
+        spans = [("m2", claim)]
+        self.assertEqual(asserted_spans(claim + "，我哪敢擅动？", spans), spans)
+        self.assertEqual(asserted_spans("您认为" + claim + "，我哪敢擅动？", spans), [])
+        self.assertEqual(asserted_spans("如果" + claim + "，您问这个做什么？", spans), [])
+        self.assertEqual(asserted_spans(claim + "，对吗？", spans), [])
+
     def test_an_embedded_assumption_is_not_a_medical_observation(self):
         g = LiveGame("hound", ask=silent)
         for who in ("holmes", "mortimer"):

@@ -36,7 +36,8 @@ def dialogue(rows, names, arm):
             elif kind not in {"action", "dialogue", "temp_speech"} or "：“" not in text:
                 continue
             if not name:
-                name = next((n for n in names.values() if text.startswith(n)), "")
+                # 斯台普顿小姐 and 斯台普顿 are distinct speakers.
+                name = max((n for n in names.values() if text.startswith(n)), key=len, default="")
             line = " ".join(p.strip() for p in re.findall(r"“([^”]+)”", text) if p.strip())
         if name and line:
             out.append(name + "：“" + line + "”")

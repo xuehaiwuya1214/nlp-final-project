@@ -28,15 +28,18 @@ def load_arm(arm, source=None, online=False):
     return ew_setup(source or BASE / "runs" / "EvolvingWorld")
 
 
-def execute(arm, up, case, caller, batch, seed, steps, long_run, tries):
+def execute(arm, up, case, caller, batch, seed, steps, long_run, tries, strategy="react"):
     data = sample(case)
     tag = f"{batch}/{arm}/{case}"
     folder = ROOT / tag
     trace = folder / "trace.json"
     base = dict(case=case, arm=arm, batch=batch, seed=seed, kernel=code_identity(arm), model=ACTOR,
                 input=digest(data), thinking=caller.thinking if caller else True)
+    if strategy == "plan":
+        base["strategy"] = strategy
     if trace.exists() and caller:
         existing = read(trace)
+        require(existing.get("strategy", "react") == strategy, "controller changed")
         require({k:existing[k] for k in base} == base, "refuse to mix protocols")
         if existing.get("complete") and not (long_run and existing["units"] < steps
                                               and not existing["progress"][-1]["concluded"]):
@@ -62,7 +65,7 @@ def execute(arm, up, case, caller, batch, seed, steps, long_run, tries):
         try:
             if arm in ("prior", "live", "final"):
                 from .native import native_run
-                native_run(up, arm, data, caller, folder, tag, record, steps, long_run)
+                native_run(up, arm, data, caller, folder, tag, record, steps, long_run, strategy)
             elif arm == "bookworld":
                 from .external import bookworld_run
                 bookworld_run(up, data, caller, folder, tag, seed, record)
@@ -102,12 +105,17 @@ def main():
     p.add_argument("--steps", type=int, default=40)
     p.add_argument("--long", action="store_true", help="Continue native trajectories beyond the scoring window")
     p.add_argument("--live-policy", action="store_true", help="Use the demo's hybrid thinking policy for diagnosis")
+    p.add_argument("--plan", action="store_true", help="Supplementary planning controller, separate from series1-3")
     p.add_argument("--online", action="store_true")
     p.add_argument("--cap", type=float, default=CAP)
     p.add_argument("--repeat", type=int, default=1, help="Consecutive runs under distinct batch IDs")
     p.add_argument("--jobs", type=int, default=3)
     args = p.parse_args()
     checked_name(args.batch)
+    if args.plan and (args.arm != "final" or args.batch != "planning" or args.repeat != 1):
+        p.error("Use --arm final --batch planning --plan for the supplementary runs")
+    if not args.plan and args.batch == "planning":
+        p.error("The planning batch requires --plan")
     if args.arm in ("evolving", "bookworld") and (args.long or args.live_policy):
         p.error("Only native arms support long runs and the hybrid runtime")
     if not (1 <= args.jobs <= 3 and 1 <= args.steps <= 60 and 1 <= args.repeat <= 5):
@@ -123,7 +131,8 @@ def main():
         for i in range(args.repeat):
             batch = args.batch + (str(i + 1) if args.repeat > 1 else "")
             futures = {c:pool.submit(execute, args.arm, up, c, caller, batch, args.seed + i, args.steps,
-                                     args.long, 3 if caller else 1) for c in dict.fromkeys(args.cases)}
+                                     args.long, 3 if caller else 1, "plan" if args.plan else "react")
+                       for c in dict.fromkeys(args.cases)}
             for c, future in futures.items():
                 try:
                     future.result()

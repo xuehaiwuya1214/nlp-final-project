@@ -165,7 +165,7 @@ class World:
             if self.broker.unified and k != who:
                 self.people[who].said_to.setdefault(k, []).append(
                     {"时间": self.clock(), "方式": "私下" if private else "当众", "原话": line})
-            p.see(self.clock(), self.name(who), "低语" if private else "原话", line)
+            p.hear(e["id"], self.clock(), self.name(who), self.name(target), private, line)
             p.ledger.speech(e["id"], who, heard, line, tuple(spans))
         name = self.name(who)
         intro = f"{name}向{self.name(target)}低声道" if private else name

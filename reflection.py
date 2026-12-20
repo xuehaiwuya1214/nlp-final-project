@@ -44,6 +44,11 @@ def consider(game):
                                    "最多引用四条记录。优先能互相解释的异地实物和独立证词。挑最关键的，不要串讲全案。"
                                    "哪怕你有把握，也不能替嫌疑人编造每个动作。未知的过程只作为假设。"
                                    "暂不决断时陈述填空，复查只填一项问题的编号。")
+        packet["决断标准"] = ("重读最初的委托，提出一项此刻可以采取的处置。"
+                            "若独立见闻已能解释主要反常之处、指向具体的人或地点并支持行动，就可作决定。"
+                            "采取防范、请某人解释物证无需先取得供认。证据相冲突或仍停留于猜测则继续调查。"
+                            "陈述只用短句，证据严格按原话，推论用‘我疑心’之类的语气。"
+                            "未亲见的经过不必复原，别因一个次要细节不明就搁置有依据的处置。")
     if game.broker.schema >= 12:
         conversions = clock_equivalents(game.h.ledger.entries)
         if conversions:
@@ -51,7 +56,12 @@ def consider(game):
         packet["陈述分寸"] = ("用当事人能听明白的话解释证据，别报材料编号。区分亲见的痕迹和据此作出的假设，"
                          "推测须有保留，不补写进出路径或作案细节。数字沿用原话。待核问题的编号单独填复查字段。")
     if game.broker.reflective:
-        possible = inquiry.alternatives(game.place())
+        if game.broker.unified:
+            # Deliberate over the same personal opportunities that the actor
+            # could pursue. No hidden availability or answer predicates.
+            possible = detective.field.catalogue(inquiry, game.place(), game.h.ledger.entries, step)
+        else:
+            possible = inquiry.alternatives(game.place())
         packet["过去有机会核实的问题（情况会变）"] = {
             str(i): [q.place, q.text] for i, q in enumerate(possible)}
         packet["独立复查"] = ("不论作不作决断，另填“复查”字段，用上列问题编号选一项最能推翻自己猜想的检验。"
@@ -85,11 +95,23 @@ def consider(game):
         if safe_thought(game.case, gap, context):
             game.h.see(game.clock(), "本人", "推测", gap)
         return
-    if len(cited) < 2 or not claim or draft_issue(game.case, claim, context):
+    if len(cited) < 2 or not claim:
+        return
+    if game.broker.unified:
+        # Let the actor retract an unsupported detail *before* the first
+        # reader with access to disposition categories sees any text.
+        checked = check_account(game.broker, game.case, claim, packet["开场亲历"], notes, conversions)
+        if not checked:
+            game.log("defer", "holmes", "陈述未通过事实复核。", {"holmes"})
+            return
+        if checked != claim:
+            game.log("retract", "holmes", "更正原陈述，重新提交。", {"holmes"})
+        claim = checked
+    if draft_issue(game.case, claim, context):
         return
     index = classify(game, claim, cited, notes, conversions)
     if index and game.supported(game.outcomes[int(index)]):
-        if game.broker.schema >= 13:
+        if game.broker.schema >= 13 and not game.broker.unified:
             original = claim
             claim = check_account(game.broker, game.case, claim, packet["开场亲历"], notes, conversions)
             # An edit can remove the person or action that justified this choice.

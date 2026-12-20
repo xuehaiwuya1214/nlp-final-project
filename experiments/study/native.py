@@ -50,10 +50,10 @@ def prior_start(game, data):
     require(not game.stage and not game.known(), "unexpected initial material")
 
 
-def make_game(cls, arm, data, client, tag):
+def make_game(cls, arm, data, client, tag, strategy="react"):
     def offline(*args, **kw):
         raise RuntimeError("This command is offline")
-    game = cls(data["case"], ask=client or offline, strategy="react", tag=tag, strict=True)
+    game = cls(data["case"], ask=client or offline, strategy=strategy, tag=tag, strict=True)
     if arm == "prior":
         prior_start(game, data)
     else:
@@ -67,8 +67,8 @@ def marker(g):
             "concluded": g.done, "correct": g.solved is True, "outcome": g.outcome}
 
 
-def native_run(cls, arm, data, client, folder, tag, record, max_steps, long_run):
-    game = make_game(cls, arm, data, client, tag)
+def native_run(cls, arm, data, client, folder, tag, record, max_steps, long_run, strategy="react"):
+    game = make_game(cls, arm, data, client, tag, strategy)
     if client is None:
         return
     tape = folder / "tape.json"

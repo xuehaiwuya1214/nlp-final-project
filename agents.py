@@ -271,6 +271,7 @@ class Character:
         self.opening = book.cold_start(who)
         self.personal = {r["token"]: r for mode in ("memory", "cover") for r in self.card[mode]}
         self.obs: list[Observation] = []
+        self.hearing = {}
         self.beliefs: list[Belief] = []
         self.relations: dict[str, list[tuple[str, str]]] = {}
         self.plan = Plan()
@@ -310,6 +311,21 @@ class Character:
         self.obs.append(Observation(ref, time, source, channel, text))
         return ref
 
+    def hear(self, event, time, speaker, target, private, text):
+        ref = self.see(time, speaker, "低语" if private else "原话", text)
+        if self.broker.unified:
+            if speaker == self.name:
+                relation = ("我私下说给" if private else "我当众说给") + (target or "在场的人") + "听"
+            elif private:
+                relation = speaker + "私下对我说，我是收话人，已亲耳听见"
+            elif target == self.name:
+                relation = speaker + "当众对我说"
+            else:
+                relation = "我在场，听见" + speaker + "对" + (target or "众人") + "说"
+            # Global event IDs stay in the audit log. Giving them to an
+            # actor would indirectly expose the presence of other events.
+            self.hearing[ref] = (event, relation)
+
     def retrieve(self, query, limit=12):
         """Keep recent events. Retrieve relevant older observations and grounds for disagreements."""
         terms = words(query)
@@ -319,7 +335,8 @@ class Character:
                          (2 * len(terms & words(old[i].text)) + (old[i].id in pinned), i),
                          reverse=True)
         result = [old[i] for i in sorted(ordered[:max(0, limit-6)])] + self.obs[-6:]
-        return [asdict(r) for r in result]
+        return [{**asdict(r), **({"传递关系": self.hearing[r.id][1]} if r.id in self.hearing else {})}
+                for r in result]
 
     def view(self, scene, query=""):
         card = copy.deepcopy(self.card)
@@ -544,7 +561,7 @@ class Character:
                              "别替别人总结推理。上一句问得很窄时几字也够。"
                              "遇到误解，先从你知道的那件事说起。没有新理由，不把短答扩成质问或教训。"
                              "少用破折号、排比和故作机智的反讽。神态以留空为宜，只有口气忽变时才写。")
-        raw = self.broker.call(self.who + ".speak",
+        style = (
             "你刚获得发言机会。用有生活气息的中文写你此刻会说的一两句话，像柯南·道尔笔下的英国人。"
             "带着自己的目的开口，主动补充、质疑、辩解或讨个说法。能用一件具体经历带出态度就不列举资料。"
             "用措辞让人听出语气，神态通常留空。别写微微、语气里、似乎、像是、目光、点头摇头。"
@@ -553,7 +570,21 @@ class Character:
             "只用眼前情况和选定材料给出新事实。不知道的事不杜撰。拒绝时不假装已经交出东西。"
             "对方若张冠李戴，你可以纠正。切勿擅自认领别人的言行，或替物件添加新的来历。"
             "神态只写脸部和语气，不要提及物品或操作，交接物品与演示另由现场处理。"
-            '返回 {"原话":"自然简练的直接引语，通常15至65字，不含说话人和引号","动作":"可省略的极短神态，不引入物品和新事实"}。',
+            '返回 {"原话":"自然简练的直接引语，通常15至65字，不含说话人和引号","动作":"可省略的极短神态，不引入物品和新事实"}。')
+        if self.broker.unified and decision.consent and decision.verb == "reply":
+            # Consent is a speech act. The pending operation owns every
+            # physical detail, including whether the object is retrievable.
+            for key in ("写法", "语境", "说话分寸", "贴合回忆", "分寸"):
+                packet.pop(key, None)
+            style = (
+                "你已自行决定答应眼前的请求。用这个人的口气向请求者说一句简短的准许、邀约或承诺。"
+                "让人听清你愿意配合，几字也可以。只表达现在的意愿，勿讲物品在哪、怎么拿到、"
+                "有什么印记、能查出什么。动作尚未发生。对方同时问及以往经历时，"
+                "可带一句选定的亲历。不要附加条件或反问。"
+                '返回 {"原话":"直接引语，不含说话人和引号","动作":""}。')
+            if revision:
+                style += "此前的细节都放弃。这一句只许表达许可，不陈述任何事实。"
+        raw = self.broker.call(self.who + ".speak", style,
             packet, accept=lambda x: 0 < len(short(x.get("原话"), 155)) < 155)
         if raw is None:
             return default, ""
@@ -690,7 +721,18 @@ def asserted_spans(quote, spans):
     Require an affirmative occurrence in one or more complete, non-interrogative
     clauses. Keep an independent statement even if followed by a question.
     """
-    sentences = list(re.finditer(r"[^。！？?!；]+[。！？?!；]*", quote))
+    # An independently audited assertion may be followed by "您问这个做什么？"
+    # after a comma. Split only a speaker's own rhetorical coda, never a
+    # request for confirmation, reported accusation or hypothetical premise.
+    tail = re.compile(r"[，,](?=(?:我哪敢|我又何必|您问这|你问这|您打听这|您又何必|您为何问|您怎么问)[^。！？?!；]*[？?])")
+    guarded = re.compile(r"难道|莫非|凭什么|你说|您说|认定|听说|据说|假如|倘若|如果|要是|是否|未必|也许|可能|"
+                         r"有人说|有人以为|你以为|您以为|您认为|你认为|假定|猜想|假设|不知")
+    def boundary(match):
+        prefix = re.split(r"[。！？?!；]", quote[:match.start()])[-1]
+        return match[0] if guarded.search(prefix) else "。"
+
+    clauses = tail.sub(boundary, quote)
+    sentences = list(re.finditer(r"[^。！？?!；]+[。！？?!；]*", clauses))
     kept = []
     for token, span in spans:
         for hit in re.finditer(re.escape(span), quote):

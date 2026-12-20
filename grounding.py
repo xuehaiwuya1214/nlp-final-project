@@ -121,6 +121,21 @@ def trace_issue(case, actor, line):
     new sound as an observation, for example, needs an actual measurement.
     """
     seen = {e.material for e in actor.ledger.entries if e.channel == "亲历"}
+    # R-036/063 distinguish the assistant and the man at the League.
+    # R-151 places the bank on the block only after a walk around it.
+    if case == "league":
+        if re.search(r"(?:伙计|店员|学徒)(?:叫|是|名叫|姓|那位|名唤|的)?(?:邓肯·?)?罗斯|"
+                     r"罗斯(?:先生)?(?:是|就是|这个|那位)?(?:您|你|我)?(?:家|当铺|店里)?的?(?:伙计|店员|学徒)", line):
+            return "两位不同人物的身份混在了一起。只问在这件事上担任相应职务的人，不要猜他的姓名。"
+        if re.search(r"银行|分行|金库|地库|银库", line):
+            sources = actor.grounded({"足迹": actor.route})
+            if not re.search(r"银行|分行|金库|地库|银库", sources):
+                return "这里尚未获知这处场所。说出亲眼见过的地点就够了，不能预告相邻建筑。"
+    # H03-007 records an approximate distance. Never replace it with
+    # physical contact or imply that the prints were beside the body.
+    if case == "hound" and actor.who == "mortimer" and re.search(
+            r"(?:尸身|尸体|遗体).{0,5}(?:极近|很近|紧挨|紧靠|脚边|旁边)|紧挨着?(?:尸身|尸体|遗体)", line):
+        return "距离与本人记录不合。照亲历的约数说，拿不准就保留，别改成近在咫尺。"
     # The embedded claim in "apart from X, what other ...?" survives a
     # question mark. Check it against personal evidence, ignoring a new
     # leading question or the actor's own supposition.
@@ -221,7 +236,7 @@ def repair_action(game, action: Action) -> Action | None:
     last = next((o.text for o in reversed(game.h.obs)
                  if o.channel in ("原话", "低语") and o.source == addressee), "")
     line = grounded_clauses(action.text, context)
-    if draft_issue(game.case, line, context):
+    if draft_issue(game.case, line, context) or game.broker.unified and trace_issue(game.case, game.h, line):
         line = ""
     if not line and game.broker.live:
         # Do not prompt with the unsupported draft, its label, or private
@@ -237,7 +252,8 @@ def repair_action(game, action: Action) -> Action | None:
         line = raw["原话"].strip().strip("“”\"") if raw else ""
         if len(line) > 80:
             return None
-    if not line or novel_terms(line, context) or draft_issue(game.case, line, context):
+    if (not line or novel_terms(line, context) or draft_issue(game.case, line, context)
+            or game.broker.unified and trace_issue(game.case, game.h, line)):
         return None
     reason, _ = game.h.check_speech(scene, last, line, "", list(game.h.personal))
     if reason:

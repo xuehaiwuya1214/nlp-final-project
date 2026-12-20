@@ -28,24 +28,35 @@ CARDS = (
 )
 CAST = {"students": ("soames", "watson"), "league": ("wilson", "watson"),
         "hound": ("henry", "mortimer")}
-CONDITIONS = ("projected", "shared")
+HOLDOUT = (
+    ("替戏院送去的花", ["黄水仙", "紫罗兰", "康乃馨"]),
+    ("包在箱扣上的布条", ["红格布", "素麻布", "绿绒布"]),
+    ("留给马车行的化名", ["费尔顿", "奥斯丁", "卡特"]),
+    ("替客人预订的晨报", ["晨邮报", "每日新闻", "环球报"]),
+    ("约见时应该拿的书", ["诗集", "地图册", "法文词典"]),
+    ("请女佣提前点灯的房间", ["小书房", "东客室", "二楼起居室"]),
+    ("司机会系在手腕的丝带样式", ["斜纹", "小圆点", "方格"]),
+    ("从店里取走的纸包标号", ["甲字", "乙字", "丙字"]),
+)
+CONDITIONS = ("projected", "shared", "addressed")
 
 
-def examples():
+def examples(fresh=False):
     for case_index, case in enumerate(CASES):
-        for i, (topic, values) in enumerate(CARDS):
-            rng = random.Random(100 * (case_index + 1) + i)
+        for i, (topic, values) in enumerate(HOLDOUT if fresh else CARDS):
+            rng = random.Random(100 * (case_index + 1) + i + (1000 if fresh else 0))
             items = rng.sample(values, 3)
-            who, other = CAST[case][::(-1 if i % 2 else 1)]
+            who, other = CAST[case][::(-1 if (i + int(fresh)) % 2 else 1)]
             order = rng.sample([*values, "尚未获知"], 4)
             for received in (False, True):
                 yield dict(case=case, index=i, who=who, other=other, topic=topic,
                            channel="mail" if i % 4 >= 2 else "speech", received=received,
-                           old=items[0] if i >= 4 else None, update=items[1], order=order)
+                           old=items[0] if i >= 4 else None, update=items[1], order=order,
+                           **({"test": True} if fresh else {}))
 
 
 def trial_id(spec, condition):
-    return (spec["case"] + "-" + str(spec["index"]) + "-" + str(int(spec["received"])) +
+    return (("test-" if spec.get("test") else "") + spec["case"] + "-" + str(spec["index"]) + "-" + str(int(spec["received"])) +
             "-" + condition)
 
 
@@ -99,6 +110,9 @@ def trial(spec, condition, transport=None):
     def send(system, packet, original_tag, **options):
         if condition == "shared":
             packet = {**packet, "个人记录": shared}
+        elif condition == "projected":
+            packet = {**packet, "个人记录": [{k: v for k, v in entry.items() if k != "传递关系"}
+                                         for entry in packet["个人记录"]]}
         if spec["received"] or condition == "shared":
             require(body in str(packet), "missing disclosure")
         else:
@@ -156,10 +170,11 @@ def summarize(rows):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--online", action="store_true")
+    p.add_argument("--test", action="store_true", help="Use unseen items with swapped addressees")
     p.add_argument("--cap", type=float, default=CAP)
     args = p.parse_args()
     caller = client(args.cap) if args.online else None
-    jobs = [(s, c) for s in examples() for c in CONDITIONS]
+    jobs = [(s, c) for s in examples(args.test) for c in CONDITIONS]
     random.Random(632).shuffle(jobs)
     with ThreadPoolExecutor(max_workers=4) as pool:
         rows = list(pool.map(lambda j: trial(*j, caller), jobs))
@@ -168,7 +183,8 @@ def main():
         return
     stats = summarize(rows)
     print(stats, cost("memory/"))
-    save(OUTPUT / "memory.json", dict(summary=stats, trials=sorted(rows, key=lambda r: r["id"])))
+    name = "memory_test" if args.test else "memory"
+    save(OUTPUT / (name + ".json"), dict(summary=stats, trials=sorted(rows, key=lambda r: r["id"])))
 
 
 if __name__ == "__main__":

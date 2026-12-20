@@ -228,6 +228,13 @@ class Game(SceneConversation):
                      not (x.kind in ("ask", "other") and recent.count(x.key) >= 2)]
         options = shortlist or options
         scene = self.scene()
+        journey = self.detective.field
+        if isinstance(journey, Itinerary) and journey.here_since == 1 and history:
+            scene["到达后的打算"] = ("刚来到这里，若有直接相关的痕迹，先亲眼看一看。"
+                                "受人照看的物品须问本人。没有值得核实的事也可离开。")
+            if journey.last_visit and journey.last_visit.place == self.place():
+                scene["刚才想核实的事"] = journey.last_visit.text
+            journey.last_visit = None
         scene["现场还能核对"] = [x["object"] for x in self.local_checks()
                                   if not self.attempts["field." + x["object"]]]
         scene["可操作的环境"] = list(self.verbs().values())
@@ -308,6 +315,10 @@ class Game(SceneConversation):
             if self.detective.inquiry.current:
                 scene.pop("可考虑的下一步（可另选）", None)
         allow_open = not self.broker.paced or pacing.open_slot(state, pending)
+        if (isinstance(self.detective.field, Itinerary) and not pending and
+                self.detective.field.here_since == 1 and any(
+                    a.kind in ("inspect", "ask", "read") and not self.attempts[a.key] for a in options)):
+            allow_open = False
         a = planned or self.detective.act(scene, self.data["brief"], self.notes, self.deadline - self.tick, options,
                                           allow_open=allow_open)
         if a.kind == "say" and not a.text:
@@ -610,9 +621,13 @@ class Game(SceneConversation):
             enacted["controller"] = "player" if self.player_turn else "agent"
         self.detective.commit(a, self.tick)
         self.attempts[a.key] += 1
+        seen_before = len(self.h.obs)
         duration = self.execute(a)
-        self.advance(duration)
         route = self.detective.field
+        if isinstance(route, Itinerary) and a.kind == "ask" and a.target:
+            route.remember_exchange(a, self.place(enacted["at"]), self.name(a.target),
+                                    self.h.obs[seen_before:], self.broker.tick)
+        self.advance(duration)
         if isinstance(route, Itinerary) and route.active:
             origin = route.started
             goal = route.active.question.key

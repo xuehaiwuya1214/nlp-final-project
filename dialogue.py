@@ -52,6 +52,16 @@ PHYSICAL = {"proofs": "取出校样演示后上锁", "borrow": "借出笔和刀"
             "show_notice": "将刚才提起的告示给福尔摩斯过目"}
 
 
+def verbatim_echo(trigger, line):
+    """A long copied answer with no added speech act merits rephrasing."""
+    if line.endswith(("?", "？")):
+        return False
+    def normalize(text):
+        return re.sub(r"[^\w]", "", text)
+    words = normalize(line)
+    return len(words) >= 14 and words in normalize(trigger)
+
+
 class Conversation(Timeline):
     @staticmethod
     def request_matches(topic, line):
@@ -163,6 +173,10 @@ class Conversation(Timeline):
             line, gesture = p.speak(scene, intent, question, default, revision=reason, **recipient)
             if self.broker.interactive:
                 line = fresh_line(p, line)
+                if self.broker.unified and verbatim_echo(question, line):
+                    reason = "刚才几乎只复述了对方。用你自己的话回应其中一点顾虑，或只问尚未答到的那一点。"
+                    self.log("rewrite", p.who, reason)
+                    continue
                 permitted = str([p.opening, p.card["background"], [p.personal[k]["text"] for k in intent.tokens],
                                  [o.text for o in p.obs if o.channel not in {"推测", "推断", "行动未执行"}]])
                 if self.broker.responsive:

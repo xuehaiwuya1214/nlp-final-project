@@ -27,6 +27,26 @@ def unconditional_permission(line):
     return False
 
 
+def live_request_text(line):
+    """Limit an operation to the current request, not an earlier mention.
+
+    An unrelated refusal can precede a new explicit request. A later
+    cancellation has precedence. Recheck the object on the surviving text.
+    """
+    clauses = re.split(r"[。？；！?!;，,]|[—]{1,2}", line)
+    cancelled = -1
+    for i, clause in enumerate(clauses):
+        if re.search(r"别(?:拿|给|带|取|领|走|开|让|动|翻|去|下)|不要|不必|不用|无需|不劳|且慢|暂缓|"
+                     r"看过|见过|最后一次|曾经|出示过|拿出过|给过|以前|假如|假设|如果|倘若|当时有谁", clause):
+            cancelled = i
+    if cancelled < 0:
+        return line.replace("一下", "")
+    for i in range(cancelled + 1, len(clauses)):
+        if re.search(r"请|劳驾|劳烦|麻烦|能否|可否|能不能|可不可以|现在能|眼下能|这就", clauses[i]):
+            return "，".join(clauses[i:]).replace("一下", "")
+    return ""
+
+
 @dataclass
 class Exchange:
     loc: str
@@ -141,7 +161,7 @@ class SceneConversation(Conversation):
             elif who == "watson" and self.window_request(line):
                 topic = "window_test"
             elif topic in PHYSICAL and (self.book.tools.get(topic, {}).get("ask") != who or
-                    re.search(r"别拿|不要|不必|不用|看过|最后一次|看见过|曾经|出示过", line)):
+                    not (current := live_request_text(line)) or not self.request_matches(topic, current)):
                 # A question about who saw something in the past is not a
                 # request to hand it over now.
                 topic = "say"
