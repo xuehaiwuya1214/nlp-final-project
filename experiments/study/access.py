@@ -99,12 +99,12 @@ def stimulus(spec, callback):
     return g, actor, shared, body
 
 
-def trial(spec, condition, transport=None):
+def trial(spec, condition, transport=None, *, published=None):
     require(condition in CONDITIONS, "unknown condition")
     name = trial_id(spec, condition)
     tag = "memory/" + name + "/"
     path = ROOT / "memory" / (name + ".json")
-    prior = read(path) if path.exists() else None
+    prior = published if published is not None else (read(path) if path.exists() else None)
     captured = {}
 
     def send(system, packet, original_tag, **options):

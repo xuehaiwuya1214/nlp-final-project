@@ -1,0 +1,8173 @@
+[
+  {
+    "case": "students",
+    "batch": "series1",
+    "trace": "69f19201017cfb4bdc35d7380ff87d9856b82c65f245dd770940680ecf028abe",
+    "views": 102,
+    "cast": [
+      "bannister",
+      "gilchrist",
+      "holmes",
+      "mclaren",
+      "ras",
+      "soames",
+      "watson"
+    ],
+    "events": [
+      {
+        "event": "E4",
+        "step": 1,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "soames",
+            10
+          ]
+        ]
+      },
+      {
+        "event": "E5",
+        "step": 1,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E26",
+        "step": 4,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            16
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "soames",
+            9
+          ]
+        ]
+      },
+      {
+        "event": "E27",
+        "step": 4,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E29",
+        "step": 4,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E31",
+        "step": 4,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            13
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E117",
+        "step": 14,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E118",
+        "step": 14,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "bannister",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E120",
+        "step": 14,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E122",
+        "step": 14,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E159",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "gilchrist",
+            9
+          ]
+        ]
+      },
+      {
+        "event": "E160",
+        "step": 18,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "gilchrist",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E170",
+        "step": 19,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "gilchrist",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E171",
+        "step": 19,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            12
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "gilchrist",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E173",
+        "step": 19,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "gilchrist",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E175",
+        "step": 19,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "gilchrist",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E187",
+        "step": 20,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E188",
+        "step": 20,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "gilchrist",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E218",
+        "step": 23,
+        "speaker": "holmes",
+        "target": "ras",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "ras",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E219",
+        "step": 23,
+        "speaker": "ras",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E264",
+        "step": 28,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E265",
+        "step": 28,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E285",
+        "step": 30,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E291",
+        "step": 30,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E333",
+        "step": 35,
+        "speaker": "holmes",
+        "target": "mclaren",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "mclaren",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E334",
+        "step": 35,
+        "speaker": "mclaren",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "mclaren",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E336",
+        "step": 35,
+        "speaker": "holmes",
+        "target": "mclaren",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            3
+          ],
+          [
+            "mclaren",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E338",
+        "step": 35,
+        "speaker": "mclaren",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "case": "students",
+    "batch": "series2",
+    "trace": "1eece41cec69a5abba4ffe9ff512244dffff5832db2488497d542eea7c335832",
+    "views": 128,
+    "cast": [
+      "bannister",
+      "gilchrist",
+      "holmes",
+      "mclaren",
+      "ras",
+      "soames",
+      "watson"
+    ],
+    "events": [
+      {
+        "event": "E8",
+        "step": 1,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            11
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E11",
+        "step": 2,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            20
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "soames",
+            10
+          ]
+        ]
+      },
+      {
+        "event": "E12",
+        "step": 2,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E18",
+        "step": 3,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E19",
+        "step": 3,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            26
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E21",
+        "step": 3,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E23",
+        "step": 3,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            25
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E35",
+        "step": 5,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E36",
+        "step": 5,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            25
+          ],
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E51",
+        "step": 7,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E52",
+        "step": 7,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "bannister",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E54",
+        "step": 7,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "bannister",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E56",
+        "step": 7,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            20
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E61",
+        "step": 8,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E62",
+        "step": 8,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E142",
+        "step": 17,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E143",
+        "step": 17,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E153",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "soames",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E154",
+        "step": 18,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E207",
+        "step": 23,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "gilchrist",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E208",
+        "step": 23,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "gilchrist",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E212",
+        "step": 23,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E214",
+        "step": 23,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E232",
+        "step": 25,
+        "speaker": "holmes",
+        "target": "ras",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "ras",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E233",
+        "step": 25,
+        "speaker": "ras",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "ras",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E237",
+        "step": 25,
+        "speaker": "holmes",
+        "target": "ras",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "ras",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E239",
+        "step": 25,
+        "speaker": "ras",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "ras",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E256",
+        "step": 27,
+        "speaker": "holmes",
+        "target": "mclaren",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "mclaren",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E257",
+        "step": 27,
+        "speaker": "mclaren",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "mclaren",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E259",
+        "step": 27,
+        "speaker": "holmes",
+        "target": "mclaren",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "mclaren",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E261",
+        "step": 27,
+        "speaker": "mclaren",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "mclaren",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "mclaren"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E281",
+        "step": 29,
+        "speaker": "holmes",
+        "target": "ras",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "ras",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E282",
+        "step": 29,
+        "speaker": "ras",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "ras",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E284",
+        "step": 29,
+        "speaker": "holmes",
+        "target": "ras",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "ras",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E286",
+        "step": 29,
+        "speaker": "ras",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E304",
+        "step": 31,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "gilchrist",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E305",
+        "step": 31,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "gilchrist",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E341",
+        "step": 35,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E342",
+        "step": 35,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E344",
+        "step": 35,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E346",
+        "step": 35,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E376",
+        "step": 38,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E377",
+        "step": 38,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "case": "students",
+    "batch": "series3",
+    "trace": "ea6d9e64c30134fe6eba3248550523ad3cdb01932ad58eb04fe4eba25641b89b",
+    "views": 122,
+    "cast": [
+      "bannister",
+      "gilchrist",
+      "holmes",
+      "mclaren",
+      "ras",
+      "soames",
+      "watson"
+    ],
+    "events": [
+      {
+        "event": "E17",
+        "step": 3,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "soames",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E18",
+        "step": 3,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E85",
+        "step": 11,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "watson",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E86",
+        "step": 11,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            18
+          ],
+          [
+            "watson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E88",
+        "step": 11,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            15
+          ],
+          [
+            "watson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E90",
+        "step": 11,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E103",
+        "step": 13,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            9
+          ]
+        ]
+      },
+      {
+        "event": "E104",
+        "step": 13,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            16
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "soames",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E106",
+        "step": 13,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "soames",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E109",
+        "step": 13,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E130",
+        "step": 15,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "bannister",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E131",
+        "step": 15,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "bannister",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E137",
+        "step": 16,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "bannister",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E138",
+        "step": 16,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "bannister",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E140",
+        "step": 16,
+        "speaker": "holmes",
+        "target": "bannister",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "bannister",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E142",
+        "step": 16,
+        "speaker": "bannister",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "bannister",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "bannister"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "bannister",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E178",
+        "step": 20,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "watson",
+            6
+          ],
+          [
+            "gilchrist",
+            11
+          ]
+        ]
+      },
+      {
+        "event": "E179",
+        "step": 20,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E183",
+        "step": 20,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E189",
+        "step": 20,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E233",
+        "step": 24,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "watson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E234",
+        "step": 24,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E236",
+        "step": 24,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E238",
+        "step": 24,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E248",
+        "step": 25,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "watson",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E249",
+        "step": 25,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E251",
+        "step": 25,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E254",
+        "step": 25,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E280",
+        "step": 28,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E281",
+        "step": 28,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "gilchrist",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E313",
+        "step": 31,
+        "speaker": "holmes",
+        "target": "ras",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "ras",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E314",
+        "step": 31,
+        "speaker": "ras",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "ras",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "ras"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E341",
+        "step": 34,
+        "speaker": "holmes",
+        "target": "gilchrist",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "gilchrist",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E342",
+        "step": 34,
+        "speaker": "gilchrist",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "gilchrist",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "gilchrist"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E381",
+        "step": 38,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "soames",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E384",
+        "step": 38,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E386",
+        "step": 38,
+        "speaker": "holmes",
+        "target": "soames",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "soames",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E388",
+        "step": 38,
+        "speaker": "soames",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "soames",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "soames"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "case": "league",
+    "batch": "series1",
+    "trace": "f476eec686a2ffa5ea08d24047dca307110bb622d21fb38fb7c5abf1169e2e0a",
+    "views": 107,
+    "cast": [
+      "clerk",
+      "holmes",
+      "landlord",
+      "merryweather",
+      "ross",
+      "watson",
+      "wilson"
+    ],
+    "events": [
+      {
+        "event": "E6",
+        "step": 1,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "wilson",
+            10
+          ]
+        ]
+      },
+      {
+        "event": "E7",
+        "step": 1,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            28
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "wilson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E17",
+        "step": 2,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "wilson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E25",
+        "step": 4,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "wilson",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E26",
+        "step": 4,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            27
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "wilson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E56",
+        "step": 8,
+        "speaker": "holmes",
+        "target": "clerk",
+        "private": false,
+        "heard": [
+          "clerk",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "clerk"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "clerk",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E57",
+        "step": 8,
+        "speaker": "clerk",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "clerk",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "clerk"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "clerk",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E139",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            11
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            10
+          ]
+        ]
+      },
+      {
+        "event": "E140",
+        "step": 18,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            12
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E142",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            12
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            10
+          ]
+        ]
+      },
+      {
+        "event": "E154",
+        "step": 19,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            9
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            10
+          ]
+        ]
+      },
+      {
+        "event": "E155",
+        "step": 19,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            9
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E158",
+        "step": 19,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E164",
+        "step": 19,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "merryweather",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E179",
+        "step": 21,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E180",
+        "step": 21,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E207",
+        "step": 24,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E208",
+        "step": 24,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E228",
+        "step": 26,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E229",
+        "step": 26,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E231",
+        "step": 26,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E233",
+        "step": 26,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E297",
+        "step": 32,
+        "speaker": "holmes",
+        "target": "landlord",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "landlord",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E298",
+        "step": 32,
+        "speaker": "landlord",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "landlord",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E300",
+        "step": 32,
+        "speaker": "holmes",
+        "target": "landlord",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "landlord",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E302",
+        "step": 32,
+        "speaker": "landlord",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E335",
+        "step": 35,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "wilson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E336",
+        "step": 35,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "wilson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E348",
+        "step": 36,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "wilson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E349",
+        "step": 36,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E352",
+        "step": 36,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": []
+      }
+    ]
+  },
+  {
+    "case": "league",
+    "batch": "series2",
+    "trace": "552e88751b01c63aa9b5823668a1a2977fd5a391cefa3e62f00467aa38edcf1b",
+    "views": 122,
+    "cast": [
+      "clerk",
+      "holmes",
+      "landlord",
+      "merryweather",
+      "ross",
+      "watson",
+      "wilson"
+    ],
+    "events": [
+      {
+        "event": "E6",
+        "step": 1,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "wilson",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E19",
+        "step": 2,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            25
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "wilson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E20",
+        "step": 2,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            12
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "wilson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E22",
+        "step": 2,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            28
+          ],
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E24",
+        "step": 2,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            23
+          ],
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E29",
+        "step": 3,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "watson",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E57",
+        "step": 7,
+        "speaker": "holmes",
+        "target": "clerk",
+        "private": false,
+        "heard": [
+          "clerk",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "clerk"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "clerk",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E58",
+        "step": 7,
+        "speaker": "clerk",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "clerk",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "clerk"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "clerk",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E139",
+        "step": 17,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E140",
+        "step": 17,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            22
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E151",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            18
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            9
+          ]
+        ]
+      },
+      {
+        "event": "E152",
+        "step": 18,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E155",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E157",
+        "step": 18,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E203",
+        "step": 23,
+        "speaker": "holmes",
+        "target": "landlord",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            18
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "landlord",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E204",
+        "step": 23,
+        "speaker": "landlord",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            17
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "landlord",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E206",
+        "step": 23,
+        "speaker": "holmes",
+        "target": "landlord",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            16
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "landlord",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E208",
+        "step": 23,
+        "speaker": "landlord",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E270",
+        "step": 29,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            11
+          ]
+        ]
+      },
+      {
+        "event": "E272",
+        "step": 29,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E275",
+        "step": 29,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E277",
+        "step": 29,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            12
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E283",
+        "step": 30,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E322",
+        "step": 35,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E323",
+        "step": 35,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "merryweather",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E325",
+        "step": 35,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E327",
+        "step": 35,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E338",
+        "step": 36,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E339",
+        "step": 36,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E341",
+        "step": 36,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E343",
+        "step": 36,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "merryweather",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E382",
+        "step": 40,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E383",
+        "step": 40,
+        "speaker": "watson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": []
+      }
+    ]
+  },
+  {
+    "case": "league",
+    "batch": "series3",
+    "trace": "a3adff0bd1602d487b50c030d7728bb16393aef8ede3b0d63234757184e1ff98",
+    "views": 92,
+    "cast": [
+      "clerk",
+      "holmes",
+      "landlord",
+      "merryweather",
+      "ross",
+      "watson",
+      "wilson"
+    ],
+    "events": [
+      {
+        "event": "E6",
+        "step": 1,
+        "speaker": "holmes",
+        "target": "wilson",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "wilson",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E7",
+        "step": 1,
+        "speaker": "wilson",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "wilson"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            27
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "wilson",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E125",
+        "step": 17,
+        "speaker": "holmes",
+        "target": "landlord",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "landlord",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E126",
+        "step": 17,
+        "speaker": "landlord",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "landlord",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E128",
+        "step": 17,
+        "speaker": "holmes",
+        "target": "landlord",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "landlord",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E130",
+        "step": 17,
+        "speaker": "landlord",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "landlord",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "landlord"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E195",
+        "step": 24,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            9
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "merryweather",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E196",
+        "step": 24,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            10
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E199",
+        "step": 24,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            9
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E201",
+        "step": 24,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            13
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E211",
+        "step": 25,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E212",
+        "step": 25,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E214",
+        "step": 25,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "merryweather",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E251",
+        "step": 30,
+        "speaker": "holmes",
+        "target": "clerk",
+        "private": false,
+        "heard": [
+          "clerk",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "clerk"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "clerk",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E252",
+        "step": 30,
+        "speaker": "clerk",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "clerk",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "clerk"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            3
+          ],
+          [
+            "clerk",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E278",
+        "step": 32,
+        "speaker": "holmes",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "clerk",
+          "holmes",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "clerk"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            4
+          ],
+          [
+            "clerk",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E309",
+        "step": 36,
+        "speaker": "holmes",
+        "target": "merryweather",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            5
+          ],
+          [
+            "merryweather",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E310",
+        "step": 36,
+        "speaker": "merryweather",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "merryweather",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "merryweather"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "watson",
+            5
+          ],
+          [
+            "merryweather",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "case": "hound",
+    "batch": "series1",
+    "trace": "37c985b2ad2c8821bf38bd87e79be1122b58c70f710e9c492393146384abb13e",
+    "views": 79,
+    "cast": [
+      "barrymore",
+      "beryl",
+      "henry",
+      "holmes",
+      "laura",
+      "mortimer",
+      "stapleton",
+      "watson"
+    ],
+    "events": [
+      {
+        "event": "E8",
+        "step": 1,
+        "speaker": "watson",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            4
+          ],
+          [
+            "henry",
+            9
+          ],
+          [
+            "mortimer",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E9",
+        "step": 1,
+        "speaker": "henry",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            4
+          ],
+          [
+            "henry",
+            7
+          ],
+          [
+            "mortimer",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E63",
+        "step": 8,
+        "speaker": "watson",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            7
+          ],
+          [
+            "mortimer",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E64",
+        "step": 8,
+        "speaker": "henry",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            5
+          ],
+          [
+            "mortimer",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E86",
+        "step": 8,
+        "speaker": "henry",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            11
+          ],
+          [
+            "henry",
+            2
+          ],
+          [
+            "mortimer",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E89",
+        "step": 9,
+        "speaker": "holmes",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "henry",
+            2
+          ],
+          [
+            "mortimer",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E90",
+        "step": 9,
+        "speaker": "henry",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "mortimer",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E98",
+        "step": 10,
+        "speaker": "holmes",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "mortimer",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E99",
+        "step": 10,
+        "speaker": "mortimer",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            13
+          ],
+          [
+            "mortimer",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E101",
+        "step": 10,
+        "speaker": "holmes",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "mortimer",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E103",
+        "step": 10,
+        "speaker": "mortimer",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E121",
+        "step": 12,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "beryl",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E123",
+        "step": 12,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            15
+          ],
+          [
+            "beryl",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E125",
+        "step": 12,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "beryl",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E127",
+        "step": 12,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            16
+          ],
+          [
+            "beryl",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E133",
+        "step": 13,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            12
+          ],
+          [
+            "beryl",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E149",
+        "step": 15,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "beryl",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E150",
+        "step": 15,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            13
+          ],
+          [
+            "beryl",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E171",
+        "step": 17,
+        "speaker": "holmes",
+        "target": "stapleton",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "stapleton",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E249",
+        "step": 27,
+        "speaker": "holmes",
+        "target": "barrymore",
+        "private": false,
+        "heard": [
+          "barrymore",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "barrymore"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "barrymore",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E250",
+        "step": 27,
+        "speaker": "barrymore",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "barrymore",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "barrymore"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "barrymore",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E252",
+        "step": 27,
+        "speaker": "holmes",
+        "target": "barrymore",
+        "private": false,
+        "heard": [
+          "barrymore",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "barrymore"
+        ],
+        "retrieved": [
+          [
+            "barrymore",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E254",
+        "step": 27,
+        "speaker": "barrymore",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "barrymore",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "barrymore"
+        ],
+        "retrieved": []
+      },
+      {
+        "event": "E315",
+        "step": 34,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            8
+          ],
+          [
+            "beryl",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E316",
+        "step": 34,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "beryl",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E318",
+        "step": 34,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E321",
+        "step": 34,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "case": "hound",
+    "batch": "series2",
+    "trace": "d80f4ba15eee5f51996bd2fc3f47432968f36166b28bc63fb4abf0480851f498",
+    "views": 89,
+    "cast": [
+      "barrymore",
+      "beryl",
+      "henry",
+      "holmes",
+      "laura",
+      "mortimer",
+      "stapleton",
+      "watson"
+    ],
+    "events": [
+      {
+        "event": "E9",
+        "step": 1,
+        "speaker": "watson",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            4
+          ],
+          [
+            "henry",
+            7
+          ],
+          [
+            "mortimer",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E10",
+        "step": 1,
+        "speaker": "henry",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            4
+          ],
+          [
+            "henry",
+            5
+          ],
+          [
+            "mortimer",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E85",
+        "step": 11,
+        "speaker": "watson",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            7
+          ],
+          [
+            "mortimer",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E86",
+        "step": 11,
+        "speaker": "mortimer",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            1
+          ],
+          [
+            "henry",
+            7
+          ],
+          [
+            "mortimer",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E108",
+        "step": 11,
+        "speaker": "henry",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "henry",
+            6
+          ],
+          [
+            "mortimer",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E111",
+        "step": 12,
+        "speaker": "holmes",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "henry",
+            6
+          ],
+          [
+            "mortimer",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E112",
+        "step": 12,
+        "speaker": "henry",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "henry",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E119",
+        "step": 13,
+        "speaker": "holmes",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            1
+          ],
+          [
+            "henry",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E126",
+        "step": 13,
+        "speaker": "henry",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "henry",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E170",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            7
+          ],
+          [
+            "beryl",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E171",
+        "step": 18,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            15
+          ],
+          [
+            "beryl",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E173",
+        "step": 18,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "beryl",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E175",
+        "step": 18,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "beryl",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E211",
+        "step": 22,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "beryl",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E212",
+        "step": 22,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "beryl",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E222",
+        "step": 23,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            11
+          ],
+          [
+            "beryl",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E237",
+        "step": 25,
+        "speaker": "holmes",
+        "target": "stapleton",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "stapleton",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E256",
+        "step": 27,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "beryl",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E258",
+        "step": 27,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            11
+          ],
+          [
+            "beryl",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E260",
+        "step": 27,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "beryl",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E263",
+        "step": 27,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            9
+          ],
+          [
+            "beryl",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E351",
+        "step": 36,
+        "speaker": "holmes",
+        "target": "stapleton",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "stapleton",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E352",
+        "step": 36,
+        "speaker": "stapleton",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "stapleton",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E355",
+        "step": 36,
+        "speaker": "holmes",
+        "target": "stapleton",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "stapleton",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E357",
+        "step": 36,
+        "speaker": "stapleton",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": []
+      }
+    ]
+  },
+  {
+    "case": "hound",
+    "batch": "series3",
+    "trace": "927b5c93cb3e59ed0871dc97c6addc188e53eaede74af11538876fac0258aca9",
+    "views": 97,
+    "cast": [
+      "barrymore",
+      "beryl",
+      "henry",
+      "holmes",
+      "laura",
+      "mortimer",
+      "stapleton",
+      "watson"
+    ],
+    "events": [
+      {
+        "event": "E8",
+        "step": 1,
+        "speaker": "watson",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            6
+          ],
+          [
+            "henry",
+            9
+          ],
+          [
+            "mortimer",
+            9
+          ]
+        ]
+      },
+      {
+        "event": "E10",
+        "step": 1,
+        "speaker": "henry",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            4
+          ],
+          [
+            "henry",
+            2
+          ],
+          [
+            "mortimer",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E43",
+        "step": 5,
+        "speaker": "watson",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            4
+          ],
+          [
+            "henry",
+            4
+          ],
+          [
+            "mortimer",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E44",
+        "step": 5,
+        "speaker": "mortimer",
+        "target": "watson",
+        "private": false,
+        "heard": [
+          "henry",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            3
+          ],
+          [
+            "mortimer",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E94",
+        "step": 10,
+        "speaker": "holmes",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            2
+          ],
+          [
+            "mortimer",
+            6
+          ]
+        ]
+      },
+      {
+        "event": "E95",
+        "step": 10,
+        "speaker": "mortimer",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            13
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            1
+          ],
+          [
+            "mortimer",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E101",
+        "step": 11,
+        "speaker": "holmes",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            1
+          ],
+          [
+            "mortimer",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E107",
+        "step": 11,
+        "speaker": "mortimer",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            1
+          ],
+          [
+            "mortimer",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E118",
+        "step": 13,
+        "speaker": "holmes",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            3
+          ],
+          [
+            "mortimer",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E119",
+        "step": 13,
+        "speaker": "mortimer",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ],
+          [
+            "watson",
+            2
+          ],
+          [
+            "henry",
+            3
+          ],
+          [
+            "mortimer",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E121",
+        "step": 13,
+        "speaker": "watson",
+        "target": "mortimer",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "henry",
+            4
+          ],
+          [
+            "mortimer",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E137",
+        "step": 15,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "beryl",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E138",
+        "step": 15,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            16
+          ],
+          [
+            "beryl",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E140",
+        "step": 15,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "beryl",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E142",
+        "step": 15,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            21
+          ],
+          [
+            "beryl",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E196",
+        "step": 20,
+        "speaker": "holmes",
+        "target": "stapleton",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            12
+          ],
+          [
+            "stapleton",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E197",
+        "step": 20,
+        "speaker": "stapleton",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "stapleton",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E200",
+        "step": 20,
+        "speaker": "holmes",
+        "target": "stapleton",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "stapleton",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E202",
+        "step": 20,
+        "speaker": "stapleton",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E207",
+        "step": 21,
+        "speaker": "holmes",
+        "target": "stapleton",
+        "private": false,
+        "heard": [
+          "holmes",
+          "stapleton"
+        ],
+        "written": [
+          "holmes",
+          "stapleton"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E230",
+        "step": 24,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "beryl",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E231",
+        "step": 24,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            9
+          ],
+          [
+            "beryl",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E233",
+        "step": 24,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "beryl",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E235",
+        "step": 24,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": true,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "beryl",
+            3
+          ]
+        ]
+      },
+      {
+        "event": "E252",
+        "step": 26,
+        "speaker": "holmes",
+        "target": "henry",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "henry",
+            4
+          ],
+          [
+            "mortimer",
+            1
+          ]
+        ]
+      },
+      {
+        "event": "E253",
+        "step": 26,
+        "speaker": "henry",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "henry",
+          "holmes",
+          "mortimer",
+          "watson"
+        ],
+        "written": [
+          "holmes",
+          "watson",
+          "henry",
+          "mortimer"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "henry",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E294",
+        "step": 30,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            2
+          ],
+          [
+            "beryl",
+            8
+          ]
+        ]
+      },
+      {
+        "event": "E296",
+        "step": 30,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ],
+          [
+            "beryl",
+            5
+          ]
+        ]
+      },
+      {
+        "event": "E298",
+        "step": 30,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            1
+          ],
+          [
+            "beryl",
+            7
+          ]
+        ]
+      },
+      {
+        "event": "E301",
+        "step": 30,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "beryl",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E344",
+        "step": 34,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            5
+          ],
+          [
+            "beryl",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E345",
+        "step": 34,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            6
+          ],
+          [
+            "beryl",
+            2
+          ]
+        ]
+      },
+      {
+        "event": "E347",
+        "step": 34,
+        "speaker": "beryl",
+        "target": "holmes",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            4
+          ]
+        ]
+      },
+      {
+        "event": "E349",
+        "step": 34,
+        "speaker": "holmes",
+        "target": "beryl",
+        "private": false,
+        "heard": [
+          "beryl",
+          "holmes"
+        ],
+        "written": [
+          "holmes",
+          "beryl"
+        ],
+        "retrieved": [
+          [
+            "holmes",
+            3
+          ]
+        ]
+      }
+    ]
+  }
+]

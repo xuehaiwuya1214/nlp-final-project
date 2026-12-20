@@ -1,0 +1,745 @@
+{
+  "summary": {
+    "relations": 12,
+    "pairs": 24,
+    "matched": 24,
+    "requests": 24,
+    "accepted": 18,
+    "committed": 18,
+    "without_permission": 0,
+    "withdrawn": 0,
+    "by_effect": {
+      "proofs.relocked": 3,
+      "practice.shown_spikes": 2,
+      "borrow.pencil_lent": 3,
+      "compare.pencil_lent": 2,
+      "directions.answer_door": 2,
+      "slabs.entry": 3,
+      "owner.left_stamp": 3
+    }
+  },
+  "channels": [
+    {
+      "case": "students",
+      "relation": "pencil.unusual_width",
+      "switched": "pencil.blue_chip",
+      "seen": {
+        "text": "17b214326e20a4ec184cb640d71c3e5e157d907dd1b177af3f9b32fea2d360a3",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "17b214326e20a4ec184cb640d71c3e5e157d907dd1b177af3f9b32fea2d360a3",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "pencil.blunt_edge",
+      "switched": "pencil.blue_chip",
+      "seen": {
+        "text": "17b214326e20a4ec184cb640d71c3e5e157d907dd1b177af3f9b32fea2d360a3",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "17b214326e20a4ec184cb640d71c3e5e157d907dd1b177af3f9b32fea2d360a3",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "window.height_limit",
+      "switched": "window.eye_level",
+      "seen": {
+        "text": "31e65a8ff4bbf053a27bcf9aa1279ab08c0a0c4e2eb7d4e4f6962f1068ab2e78",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "31e65a8ff4bbf053a27bcf9aa1279ab08c0a0c4e2eb7d4e4f6962f1068ab2e78",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "borrow.comparison",
+      "switched": "pencil.broken_point",
+      "seen": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "borrow.comparison",
+      "switched": "pencil.blue_chip",
+      "seen": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "borrow.comparison",
+      "switched": "borrow.pencil_lent",
+      "seen": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "borrow.comparison",
+      "switched": "borrow.knife_lent",
+      "seen": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "f640c342e4ebec7cc44f8f94d4e3f13f004ce2e7169f16d1c86aedb6c9475abc",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "compare.comparison",
+      "switched": "pencil.broken_point",
+      "seen": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "compare.comparison",
+      "switched": "pencil.blue_chip",
+      "seen": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "compare.comparison",
+      "switched": "compare.pencil_lent",
+      "seen": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "students",
+      "relation": "compare.comparison",
+      "switched": "compare.knife_lent",
+      "seen": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "8ccc5d2444b967e9e55280b7a50fbbb620ecde41e2732016215574515156aa58",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "league",
+      "relation": "cuff.writing_posture",
+      "switched": "cuff.right_cuff",
+      "seen": {
+        "text": "808cb718c89532b0ed6ffda46571c8ccbbed6fc416d0bf1c9da59743b400fbfc",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "808cb718c89532b0ed6ffda46571c8ccbbed6fc416d0bf1c9da59743b400fbfc",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "league",
+      "relation": "cuff.writing_posture",
+      "switched": "cuff.left_elbow",
+      "seen": {
+        "text": "808cb718c89532b0ed6ffda46571c8ccbbed6fc416d0bf1c9da59743b400fbfc",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "808cb718c89532b0ed6ffda46571c8ccbbed6fc416d0bf1c9da59743b400fbfc",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "league",
+      "relation": "paving.front_extent",
+      "switched": "paving.solid_sound",
+      "seen": {
+        "text": "6e0501639cbde9c73a0d62ff6050eb55b31e55ec5cf1f122b5a0792b667e94f1",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "6e0501639cbde9c73a0d62ff6050eb55b31e55ec5cf1f122b5a0792b667e94f1",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "league",
+      "relation": "row.adjacency",
+      "switched": "row.frontages",
+      "seen": {
+        "text": "f4d80a1f33685cce7120cc5832588305b1b473a316db5ff1a78ec36b2cd5ebf7",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "f4d80a1f33685cce7120cc5832588305b1b473a316db5ff1a78ec36b2cd5ebf7",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "article.short_blade",
+      "switched": "article.snips",
+      "seen": {
+        "text": "1852d0950e33405ed1b580b15b8b4172a43f44eba7913ecb5302eae62683f59b",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "1852d0950e33405ed1b580b15b8b4172a43f44eba7913ecb5302eae62683f59b",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "ink.hotel_desk",
+      "switched": "ink.spatters",
+      "seen": {
+        "text": "c31928aa264b66d8f82423ac7c90bdc498ae73e2736e08276ba337d0d2aea2ba",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "c31928aa264b66d8f82423ac7c90bdc498ae73e2736e08276ba337d0d2aea2ba",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "likeness.facial_match",
+      "switched": "portrait.features",
+      "seen": {
+        "text": "591e32cde3822eb88779f1bc2f3ceaf51c4c55bd5bcfc4e989b0623ecce51dd3",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "591e32cde3822eb88779f1bc2f3ceaf51c4c55bd5bcfc4e989b0623ecce51dd3",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "likeness.facial_match",
+      "switched": "likeness.living_features",
+      "seen": {
+        "text": "591e32cde3822eb88779f1bc2f3ceaf51c4c55bd5bcfc4e989b0623ecce51dd3",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "591e32cde3822eb88779f1bc2f3ceaf51c4c55bd5bcfc4e989b0623ecce51dd3",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "scent.matching_pair",
+      "switched": "owner.left_foot",
+      "seen": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "scent.matching_pair",
+      "switched": "owner.left_stamp",
+      "seen": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "scent.matching_pair",
+      "switched": "scent.lost_boot",
+      "seen": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "scent.matching_pair",
+      "switched": "scent.right_foot",
+      "seen": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    },
+    {
+      "case": "hound",
+      "relation": "scent.matching_pair",
+      "switched": "scent.right_stamp",
+      "seen": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": true,
+        "before": false,
+        "after": true
+      },
+      "said": {
+        "text": "9a96c353462dd31a2e78dd4d8db914e0bbd6a3c48e81849953f4a05f8d22362f",
+        "offered": false,
+        "before": false,
+        "after": false
+      },
+      "passed": true
+    }
+  ],
+  "operations": [
+    {
+      "case": "students",
+      "batch": "series1",
+      "step": 1,
+      "event": "E5",
+      "actor": "soames",
+      "source": "1.soames.speak.1",
+      "target": "proofs.relocked",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series1",
+      "step": 18,
+      "event": "E160",
+      "actor": "gilchrist",
+      "source": "18.gilchrist.speak.1",
+      "target": "practice.shown_spikes",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series1",
+      "step": 20,
+      "event": "E188",
+      "actor": "gilchrist",
+      "source": "20.gilchrist.speak.1",
+      "target": "borrow.pencil_lent",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series1",
+      "step": 23,
+      "event": "E219",
+      "actor": "ras",
+      "source": "23.ras.speak.1",
+      "target": "compare.pencil_lent",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "league",
+      "batch": "series1",
+      "step": 8,
+      "event": "E57",
+      "actor": "clerk",
+      "source": "8.clerk.speak.1",
+      "target": "directions.answer_door",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "league",
+      "batch": "series1",
+      "step": 24,
+      "event": "E208",
+      "actor": "merryweather",
+      "source": "24.merryweather.speak.1",
+      "target": "slabs.entry",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "hound",
+      "batch": "series1",
+      "step": 9,
+      "event": "E90",
+      "actor": "henry",
+      "source": "9.henry.speak.1",
+      "target": "owner.left_stamp",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series2",
+      "step": 17,
+      "event": "E143",
+      "actor": "soames",
+      "source": "17.soames.speak.1",
+      "target": "proofs.relocked",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series2",
+      "step": 23,
+      "event": "E208",
+      "actor": "gilchrist",
+      "source": "23.gilchrist.speak.1",
+      "target": "practice.shown_spikes",
+      "accepted": false,
+      "observed": false,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series2",
+      "step": 23,
+      "event": "E214",
+      "actor": "gilchrist",
+      "source": "23.gilchrist.speak.2",
+      "target": "practice.shown_spikes",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series2",
+      "step": 29,
+      "event": "E282",
+      "actor": "ras",
+      "source": "29.ras.speak.1",
+      "target": "compare.pencil_lent",
+      "accepted": false,
+      "observed": false,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series2",
+      "step": 31,
+      "event": "E305",
+      "actor": "gilchrist",
+      "source": "31.gilchrist.speak.1",
+      "target": "borrow.pencil_lent",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "league",
+      "batch": "series2",
+      "step": 7,
+      "event": "E58",
+      "actor": "clerk",
+      "source": "7.clerk.speak.1",
+      "target": "directions.answer_door",
+      "accepted": false,
+      "observed": false,
+      "withdrawn": false
+    },
+    {
+      "case": "league",
+      "batch": "series2",
+      "step": 36,
+      "event": "E339",
+      "actor": "merryweather",
+      "source": "36.merryweather.speak.1",
+      "target": "slabs.entry",
+      "accepted": false,
+      "observed": false,
+      "withdrawn": false
+    },
+    {
+      "case": "league",
+      "batch": "series2",
+      "step": 36,
+      "event": "E343",
+      "actor": "merryweather",
+      "source": "36.merryweather.speak.2",
+      "target": "slabs.entry",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "hound",
+      "batch": "series2",
+      "step": 12,
+      "event": "E112",
+      "actor": "henry",
+      "source": "12.henry.speak.1",
+      "target": "owner.left_stamp",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series3",
+      "step": 3,
+      "event": "E18",
+      "actor": "soames",
+      "source": "3.soames.speak.1",
+      "target": "proofs.relocked",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series3",
+      "step": 20,
+      "event": "E179",
+      "actor": "gilchrist",
+      "source": "20.gilchrist.speak.1",
+      "target": "practice.shown_spikes",
+      "accepted": false,
+      "observed": false,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series3",
+      "step": 28,
+      "event": "E281",
+      "actor": "gilchrist",
+      "source": "28.gilchrist.speak.1",
+      "target": "practice.shown_spikes",
+      "accepted": false,
+      "observed": false,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series3",
+      "step": 31,
+      "event": "E314",
+      "actor": "ras",
+      "source": "31.ras.speak.1",
+      "target": "compare.pencil_lent",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "students",
+      "batch": "series3",
+      "step": 34,
+      "event": "E342",
+      "actor": "gilchrist",
+      "source": "34.gilchrist.speak.1",
+      "target": "borrow.pencil_lent",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "league",
+      "batch": "series3",
+      "step": 30,
+      "event": "E252",
+      "actor": "clerk",
+      "source": "30.clerk.speak.1",
+      "target": "directions.answer_door",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "league",
+      "batch": "series3",
+      "step": 36,
+      "event": "E310",
+      "actor": "merryweather",
+      "source": "36.merryweather.speak.1",
+      "target": "slabs.entry",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    },
+    {
+      "case": "hound",
+      "batch": "series3",
+      "step": 26,
+      "event": "E253",
+      "actor": "henry",
+      "source": "26.henry.speak.1",
+      "target": "owner.left_stamp",
+      "accepted": true,
+      "observed": true,
+      "withdrawn": false
+    }
+  ]
+}

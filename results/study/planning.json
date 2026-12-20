@@ -1,0 +1,6451 @@
+[
+  {
+    "case": "students",
+    "arm": "final",
+    "batch": "planning",
+    "kernel": "09f0aeb70b0c29102e213e22622a3813e212915094fb1fe5525d318ed7a8da06",
+    "model": "qwen3.8-flash",
+    "input": "d83c8a150c9ac459e2f94e82d678e30540836cd2a9dbd5eaf63d8b5c4d27a0a3",
+    "thinking": true,
+    "seed": 19,
+    "characters": 2597,
+    "units": 29,
+    "usage": {
+      "calls": 176,
+      "ok": 176,
+      "models": [
+        "qwen3.8-flash"
+      ],
+      "estimated_cny": 0.525908,
+      "reserved_cny": 0,
+      "input": 364344,
+      "output": 86827,
+      "thinking": 74391,
+      "ms": 1112170
+    },
+    "recoveries": 0,
+    "rows": [
+      {
+        "step": 1,
+        "time": "18:00",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯让灯光斜照写字台的红皮面。"
+      },
+      {
+        "step": 1,
+        "time": "18:00",
+        "place": "学院书房",
+        "kind": "scene",
+        "text": "灯影掠过红皮面，照出一道约三英寸长的割痕。起初只是一线，越往卧室门的方向越深，尽头的皮子竟豁了个洞。旁边有一小团黑泥，底宽顶尖。福尔摩斯把它翻过来，里面是空的，泥里嵌着些锯末似的细屑。"
+      },
+      {
+        "step": 1,
+        "time": "18:09",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "苏姆斯：“您照这桌面，是要看校样罢？我锁在抽屉里，钥匙在这儿，您尽管取去瞧。”"
+      },
+      {
+        "step": 2,
+        "time": "18:10",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“好，您把三张校样取出来，按回来时看见的样子搁在桌上——哪张压着哪张，离桌沿多远，尽管摆，我不动手。”"
+      },
+      {
+        "step": 2,
+        "time": "18:11",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "苏姆斯：“好，我照回来时看见的样子摆给您看。”"
+      },
+      {
+        "step": 2,
+        "time": "18:11",
+        "place": "学院书房",
+        "kind": "scene",
+        "text": "苏姆斯打开锁，取出三张校样给众人过目。"
+      },
+      {
+        "step": 2,
+        "time": "18:11",
+        "place": "学院书房",
+        "kind": "scene",
+        "text": "苏姆斯把出示过的三条校样重新锁好。"
+      },
+      {
+        "step": 3,
+        "time": "18:16",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“苏姆斯先生，您回来时门上插着的那把钥匙——您认得是谁的？”"
+      },
+      {
+        "step": 3,
+        "time": "18:17",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "苏姆斯：“据我所知外门只配了一把钥匙，门上插着的正是班尼斯特那一把。”"
+      },
+      {
+        "step": 3,
+        "time": "18:17",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“您说'据我所知'——那班尼斯特今晚在哪儿？”"
+      },
+      {
+        "step": 3,
+        "time": "18:18",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "苏姆斯：“我离开书房时他还坐在窗边那把椅子上，此后的事我便无从说起了。”"
+      },
+      {
+        "step": 4,
+        "time": "18:23",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往苏姆斯的卧室。"
+      },
+      {
+        "step": 4,
+        "time": "18:27",
+        "place": "苏姆斯的卧室",
+        "kind": "scene",
+        "text": "卧室里，长帘子垂到地板边。床和衣柜分列两侧，铅条嵌成的窗格外露出石院的一角。"
+      },
+      {
+        "step": 5,
+        "time": "18:27",
+        "place": "苏姆斯的卧室",
+        "kind": "action",
+        "text": "福尔摩斯撩开衣帘，细查脚下的地板。"
+      },
+      {
+        "step": 5,
+        "time": "18:27",
+        "place": "苏姆斯的卧室",
+        "kind": "scene",
+        "text": "帘子一掀，几件衣服跟着晃了晃，后面并没有人。福尔摩斯蹲下身去。帘脚边的地板上，粘着一小团塔尖似的黑泥。"
+      },
+      {
+        "step": 6,
+        "time": "18:36",
+        "place": "苏姆斯的卧室",
+        "kind": "action",
+        "text": "福尔摩斯查看床底和衣柜能否藏人。"
+      },
+      {
+        "step": 6,
+        "time": "18:36",
+        "place": "苏姆斯的卧室",
+        "kind": "scene",
+        "text": "床架离地很低，衣柜里的挂钩几乎挨着背板。两处都容不下一个成年人。"
+      },
+      {
+        "step": 7,
+        "time": "18:45",
+        "place": "苏姆斯的卧室",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往学院书房。"
+      },
+      {
+        "step": 8,
+        "time": "18:49",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯俯身查看门口的地毯。"
+      },
+      {
+        "step": 8,
+        "time": "18:49",
+        "place": "学院书房",
+        "kind": "scene",
+        "text": "这一天的天气一直很干燥。入口的地毯上辨不出清晰的鞋印。"
+      },
+      {
+        "step": 9,
+        "time": "18:58",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯俯身细看窗下小桌的边缝。"
+      },
+      {
+        "step": 9,
+        "time": "18:58",
+        "place": "学院书房",
+        "kind": "scene",
+        "text": "窗边小桌上留着一截断掉的软铅笔尖。深蓝漆的笔屑上留着银字 NN，字母后面是一段空白。"
+      },
+      {
+        "step": 9,
+        "time": "19:07",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "华生：“我看不出这桌缝跟校样散开有什么关系，您是想验证什么？”"
+      },
+      {
+        "step": 9,
+        "time": "19:08",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“桌缝本身没什么要紧，你过来看这截笔尖上的漆——银字刻着NN，后头就空了。”"
+      },
+      {
+        "step": 9,
+        "time": "19:08",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "华生：“您什么时候摸到这东西的？方才查桌缝那阵子我可没见您手里有。”"
+      },
+      {
+        "step": 9,
+        "time": "19:09",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“查桌缝时俯身看见的，就在边缝上搁着，不是从别处拿来的。”"
+      },
+      {
+        "step": 10,
+        "time": "19:09",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯看看笔屑的削面，判断刀口是否锋利。"
+      },
+      {
+        "step": 10,
+        "time": "19:09",
+        "place": "学院书房",
+        "kind": "scene",
+        "text": "削这支笔时用的刀刃可能很钝。"
+      },
+      {
+        "step": 11,
+        "time": "19:18",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往学院石院。"
+      },
+      {
+        "step": 11,
+        "time": "19:20",
+        "place": "楼上第一间",
+        "kind": "send",
+        "text": "吉尔克里斯特封好一封信，交人带走。"
+      },
+      {
+        "step": 11,
+        "time": "19:22",
+        "place": "学院石院",
+        "kind": "scene",
+        "text": "石院四周的墙上爬着地衣。拱门下的石阶已经磨得凹了下去，书房上方三层楼各有一扇亮着灯的窗。院门另一头，一条小路通向运动场。"
+      },
+      {
+        "step": 11,
+        "time": "19:22",
+        "place": "学院石院",
+        "kind": "scene",
+        "text": "守门人沿石墙逐一锁侧门。"
+      },
+      {
+        "step": 12,
+        "time": "19:22",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯：“班尼斯特，外门那把钥匙——是您自己的？它怎么会在门上插着？”"
+      },
+      {
+        "step": 12,
+        "time": "19:23",
+        "place": "学院石院",
+        "kind": "dialogue",
+        "text": "班尼斯特：“是我的，先生。那天我端着茶盘进去，原想着出来再拔，结果忘了。”"
+      },
+      {
+        "step": 12,
+        "time": "19:23",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯：“您端着茶盘进去，门当时是开着的？”"
+      },
+      {
+        "step": 12,
+        "time": "19:24",
+        "place": "学院石院",
+        "kind": "dialogue",
+        "text": "班尼斯特：“开着的，先生。我平日锁这道门，它合上时不会自己落锁，钥匙若没拔，门就关不严。”"
+      },
+      {
+        "step": 13,
+        "time": "19:29",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯：“班尼斯特，您放下茶盘出来之后，到苏姆斯先生回来之前，有没有人从这道门进出过？”"
+      },
+      {
+        "step": 13,
+        "time": "19:30",
+        "place": "学院石院",
+        "kind": "dialogue",
+        "text": "班尼斯特：“没有，先生。我出来以后就把门带上了，到苏姆斯先生回来之前，再没人从这道门进出过。”"
+      },
+      {
+        "step": 13,
+        "time": "19:30",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯：“您把门带上之后，人还在能看见这道门的地方？”"
+      },
+      {
+        "step": 13,
+        "time": "19:31",
+        "place": "学院石院",
+        "kind": "dialogue",
+        "text": "班尼斯特：“锁上了，先生。之后我回厨房去了，没一直盯着那道门。”"
+      },
+      {
+        "step": 14,
+        "time": "19:35",
+        "place": "学院石院",
+        "kind": "scene",
+        "text": "一个念头忽然闪过福尔摩斯的脑海。窗格真只能开一小缝，还是从外头能望见桌面？"
+      },
+      {
+        "step": 14,
+        "time": "19:35",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯从院子里试看格窗内的桌面。"
+      },
+      {
+        "step": 14,
+        "time": "19:35",
+        "place": "学院石院",
+        "kind": "scene",
+        "text": "身高六英尺的福尔摩斯也得踮脚伸颈，才勉强看清写字台面。"
+      },
+      {
+        "step": 14,
+        "time": "19:44",
+        "place": "学院石院",
+        "kind": "scene",
+        "text": "福尔摩斯脚跟落地，颈子缩回。"
+      },
+      {
+        "step": 15,
+        "time": "19:44",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯估一估，多高的人才能从窗外看清桌面。"
+      },
+      {
+        "step": 15,
+        "time": "19:44",
+        "place": "学院石院",
+        "kind": "scene",
+        "text": "身量普通的人从窗前走过，很难认清桌上摊着什么。"
+      },
+      {
+        "step": 16,
+        "time": "19:53",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯：“您说头晕——当时是站在厨房里，还是正从书房往外走？”"
+      },
+      {
+        "step": 16,
+        "time": "19:54",
+        "place": "学院石院",
+        "kind": "dialogue",
+        "text": "班尼斯特：“头晕得厉害，先生，当时在哪儿站着的，实在记不清了。”"
+      },
+      {
+        "step": 17,
+        "time": "19:59",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往学院书房。"
+      },
+      {
+        "step": 17,
+        "time": "20:00",
+        "place": "学院石院",
+        "kind": "deliver",
+        "text": "一封署着吉尔克里斯特名字的信送到班尼斯特手中。"
+      },
+      {
+        "step": 17,
+        "time": "20:00",
+        "place": "学院石院",
+        "kind": "read",
+        "text": "班尼斯特拆开吉尔克里斯特的来信。信上写道：“昨日所言属实，我确从窗中瞧见校样后进屋抄了题。明日之试，我当如何是好？盼先生指点补救之法。”"
+      },
+      {
+        "step": 18,
+        "time": "20:03",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“苏姆斯先生，楼上那三位应考的人，您说说各自的身量如何？”"
+      },
+      {
+        "step": 18,
+        "time": "20:04",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "苏姆斯：“吉尔克里斯特最高，麦克拉伦居中，约摸五英尺六英寸，拉斯最矮——身量我只敢说个大概，谁够得着那扇窗，您比我清楚。”"
+      },
+      {
+        "step": 18,
+        "time": "20:04",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“您说最高——那超过六英尺没有？”"
+      },
+      {
+        "step": 18,
+        "time": "20:05",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "苏姆斯：“这个我当真说不准，只晓得他是跳远好手，腿脚利索得很，您若觉得这能帮上忙，尽管拿去用。”"
+      },
+      {
+        "step": 19,
+        "time": "20:10",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯：“苏姆斯先生，您说吉尔克里斯特是跳远好手——他住楼上哪一间？我去看看他的身量，顺便瞧瞧他用什么笔。”"
+      },
+      {
+        "step": 19,
+        "time": "20:11",
+        "place": "学院书房",
+        "kind": "dialogue",
+        "text": "苏姆斯：“楼上第一间。您尽管去看，只是别惊动旁人，明早就开考，我不想让学院里传开。”"
+      },
+      {
+        "step": 20,
+        "time": "20:15",
+        "place": "学院书房",
+        "kind": "scene",
+        "text": "福尔摩斯暗忖，NN笔屑与锯末黑泥，能否在楼上第一间找到同一支笔和同一块泥？"
+      },
+      {
+        "step": 20,
+        "time": "20:15",
+        "place": "学院书房",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往学院石院。"
+      },
+      {
+        "step": 21,
+        "time": "20:19",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往楼上第一间。"
+      },
+      {
+        "step": 21,
+        "time": "20:20",
+        "place": "学院石院",
+        "kind": "depart",
+        "text": "守门人走了。"
+      },
+      {
+        "step": 21,
+        "time": "20:20",
+        "place": "学院石院",
+        "kind": "send",
+        "text": "班尼斯特封好一封信，交人带走。"
+      },
+      {
+        "step": 21,
+        "time": "20:23",
+        "place": "楼上第一间",
+        "kind": "scene",
+        "text": "石阶第一处转弯，吉尔克里斯特的房门嵌在一道低矮的木拱里。门楣上还留着中世纪的雕花，边角已磨得发亮。"
+      },
+      {
+        "step": 22,
+        "time": "20:23",
+        "place": "楼上第一间",
+        "kind": "action",
+        "text": "福尔摩斯从笔屑的弧度估量笔杆有多粗。"
+      },
+      {
+        "step": 22,
+        "time": "20:23",
+        "place": "楼上第一间",
+        "kind": "scene",
+        "text": "留下木屑的铅笔可能比常用的铅笔粗。"
+      },
+      {
+        "step": 23,
+        "time": "20:32",
+        "place": "楼上第一间",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往学院石院。"
+      },
+      {
+        "step": 24,
+        "time": "20:36",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往学院运动场。"
+      },
+      {
+        "step": 24,
+        "time": "20:48",
+        "place": "学院运动场",
+        "kind": "scene",
+        "text": "院墙外是一大片草地。跑道尽头有一方跳远坑，暮色里，坑底的泥土比四围的草皮深了好几分。"
+      },
+      {
+        "step": 24,
+        "time": "20:48",
+        "place": "学院运动场",
+        "kind": "scene",
+        "text": "看场人提灯笼锁上侧门。"
+      },
+      {
+        "step": 25,
+        "time": "20:48",
+        "place": "学院运动场",
+        "kind": "action",
+        "text": "福尔摩斯在跳远坑边取一撮土。"
+      },
+      {
+        "step": 25,
+        "time": "20:48",
+        "place": "学院运动场",
+        "kind": "scene",
+        "text": "跳远坑里铺的是极黏的黑土，上面撒着一层碎树皮似的细屑。福尔摩斯拿一根尖棍往土里一戳。裹上来的泥剥下来一看，尖顶，中空。"
+      },
+      {
+        "step": 25,
+        "time": "21:00",
+        "place": "楼上第一间",
+        "kind": "deliver",
+        "text": "一封署着班尼斯特名字的信送到吉尔克里斯特手中。"
+      },
+      {
+        "step": 25,
+        "time": "21:00",
+        "place": "楼上第一间",
+        "kind": "read",
+        "text": "吉尔克里斯特拆开班尼斯特的来信。信上写道：“少爷，明日之试万万不可再考，我劝过您不能靠这样的便宜去拿奖学金，此刻更要紧的是保住前程。”"
+      },
+      {
+        "step": 26,
+        "time": "21:06",
+        "place": "学院运动场",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往学院石院。"
+      },
+      {
+        "step": 27,
+        "time": "21:18",
+        "place": "学院石院",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往楼上第一间。"
+      },
+      {
+        "step": 27,
+        "time": "21:20",
+        "place": "楼上第一间",
+        "kind": "send",
+        "text": "吉尔克里斯特封好一封信，交人带走。"
+      },
+      {
+        "step": 28,
+        "time": "21:22",
+        "place": "楼上第一间",
+        "kind": "action",
+        "text": "福尔摩斯：“吉尔克里斯特先生，下午您在运动场练的什么项目？方便让我看一眼您当时穿的鞋底吗？”"
+      },
+      {
+        "step": 28,
+        "time": "21:23",
+        "place": "楼上第一间",
+        "kind": "dialogue",
+        "text": "吉尔克里斯特：“下午练的是跳远……您请看鞋底。”"
+      },
+      {
+        "step": 28,
+        "time": "21:23",
+        "place": "楼上第一间",
+        "kind": "scene",
+        "text": "吉尔克里斯特身材高挑。"
+      },
+      {
+        "step": 28,
+        "time": "21:23",
+        "place": "楼上第一间",
+        "kind": "scene",
+        "text": "翻过来的鞋底上能看见一排尖钉。"
+      },
+      {
+        "step": 29,
+        "time": "21:28",
+        "place": "楼上第一间",
+        "kind": "action",
+        "text": "福尔摩斯提出一项处置意见，请吉尔克里斯特解释钉鞋，从书房的切口追到里间。"
+      },
+      {
+        "step": 29,
+        "time": "21:28",
+        "place": "楼上第一间",
+        "kind": "dialogue",
+        "text": "吉尔克里斯特向福尔摩斯低声道：“先生，请随我来。”"
+      },
+      {
+        "step": 29,
+        "time": "21:28",
+        "place": "楼上第一间",
+        "kind": "action",
+        "text": "福尔摩斯在案卷中写道：“吉尔克里斯特房间里翻过来的鞋底有一排尖钉，而写字台上的黑泥团里嵌着细屑，与跳远坑里那层碎屑看着相仿。我怀疑这两处泥屑未必是同一来源，恐怕还需要请他当面解释鞋底钉痕，同时将校样移至他够不到的高处，明早考试照常进行。”"
+      },
+      {
+        "step": 29,
+        "time": "21:28",
+        "place": "楼上第一间",
+        "kind": "scene",
+        "text": "这份解释与案发前留下的痕迹相合。"
+      }
+    ],
+    "window": {
+      "n": 51,
+      "units": 17,
+      "usage": {
+        "calls": 112,
+        "ok": 112,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.331037,
+        "reserved_cny": 0,
+        "input": 224664,
+        "output": 56039,
+        "thinking": 48224,
+        "ms": 719925
+      },
+      "ready": true,
+      "characters": 1569
+    },
+    "progress": [
+      {
+        "step": 1,
+        "verified": 4,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 2,
+        "verified": 6,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 3,
+        "verified": 8,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 4,
+        "verified": 8,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 5,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 6,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 7,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 8,
+        "verified": 12,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 9,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 10,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 11,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 12,
+        "verified": 16,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 13,
+        "verified": 17,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 14,
+        "verified": 18,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 15,
+        "verified": 18,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 16,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 17,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 18,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 19,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 20,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 21,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 22,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 23,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 24,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 25,
+        "verified": 25,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 26,
+        "verified": 25,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 27,
+        "verified": 25,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 28,
+        "verified": 28,
+        "can_solve": true,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 29,
+        "verified": 28,
+        "can_solve": true,
+        "concluded": true,
+        "correct": true,
+        "outcome": "推断成立"
+      }
+    ],
+    "proof": {
+      "steps": [
+        {
+          "step": 1,
+          "event": "E3",
+          "at": "study",
+          "time": "18:00",
+          "tool": "inspect",
+          "action": "desk",
+          "calls": [
+            "1.holmes.plan.1",
+            "1.holmes.detective.1",
+            "1.soames.initiative.1",
+            "1.soames.speak.1",
+            "1.soames.audit.1"
+          ]
+        },
+        {
+          "step": 2,
+          "event": "E12",
+          "at": "study",
+          "time": "18:10",
+          "tool": "ask",
+          "action": "proofs",
+          "calls": [
+            "2.holmes.detective.1",
+            "2.watson.initiative.1",
+            "2.soames.exchange.1",
+            "2.soames.speak.1",
+            "2.soames.audit.1"
+          ]
+        },
+        {
+          "step": 3,
+          "event": "E22",
+          "at": "study",
+          "time": "18:16",
+          "tool": "ask",
+          "action": "local.sparekey",
+          "calls": [
+            "3.holmes.detective.1",
+            "3.soames.exchange.1",
+            "3.soames.speak.1",
+            "3.soames.audit.1",
+            "3.world.floor.1",
+            "3.holmes.exchange.1",
+            "3.holmes.speak.1",
+            "3.holmes.audit.1",
+            "3.soames.exchange.2",
+            "3.soames.speak.2",
+            "3.soames.audit.2"
+          ]
+        },
+        {
+          "step": 4,
+          "event": "E33",
+          "at": "study",
+          "time": "18:23",
+          "tool": "move",
+          "action": "bedroom",
+          "calls": [
+            "4.world.reflect.1",
+            "4.holmes.detective.1",
+            "4.watson.travel.1"
+          ]
+        },
+        {
+          "step": 5,
+          "event": "E40",
+          "at": "bedroom",
+          "time": "18:27",
+          "tool": "inspect",
+          "action": "mud",
+          "calls": [
+            "5.holmes.detective.1",
+            "5.narrator.1"
+          ]
+        },
+        {
+          "step": 6,
+          "event": "E46",
+          "at": "bedroom",
+          "time": "18:36",
+          "tool": "inspect",
+          "action": "local.hiding",
+          "calls": [
+            "6.holmes.plan.1",
+            "6.holmes.detective.1",
+            "6.world.interpret.1",
+            "6.holmes.plan.2",
+            "6.holmes.detective.2"
+          ]
+        },
+        {
+          "step": 7,
+          "event": "E53",
+          "at": "bedroom",
+          "time": "18:45",
+          "tool": "move",
+          "action": "study",
+          "calls": [
+            "7.world.reflect.1",
+            "7.holmes.intention.1",
+            "7.watson.travel.1"
+          ],
+          "plan": {
+            "source": "7.holmes.intention.1",
+            "goal": "carpet",
+            "action": "study"
+          },
+          "intention": {
+            "goal": "carpet",
+            "origin": 7,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 8,
+          "event": "E60",
+          "at": "study",
+          "time": "18:49",
+          "tool": "inspect",
+          "action": "carpet",
+          "calls": [],
+          "plan": {
+            "source": "7.holmes.intention.1",
+            "goal": "carpet",
+            "action": "carpet"
+          },
+          "intention": {
+            "goal": "carpet",
+            "origin": 7,
+            "result": "attempted",
+            "new_information": 2
+          }
+        },
+        {
+          "step": 9,
+          "event": "E66",
+          "at": "study",
+          "time": "18:58",
+          "tool": "inspect",
+          "action": "pencil",
+          "calls": [
+            "9.holmes.detective.1",
+            "9.watson.initiative.1",
+            "9.watson.speak.1",
+            "9.watson.audit.1",
+            "9.soames.initiative.1",
+            "9.holmes.exchange.1",
+            "9.holmes.speak.1",
+            "9.holmes.audit.1",
+            "9.world.floor.1",
+            "9.watson.exchange.1",
+            "9.watson.speak.2",
+            "9.watson.audit.2",
+            "9.watson.speak.3",
+            "9.watson.audit.3",
+            "9.world.floor.2",
+            "9.holmes.exchange.2",
+            "9.holmes.speak.2",
+            "9.holmes.audit.2"
+          ]
+        },
+        {
+          "step": 10,
+          "event": "E88",
+          "at": "study",
+          "time": "19:09",
+          "tool": "inspect",
+          "action": "deduce.pencil.blunt_edge",
+          "calls": [
+            "10.holmes.reflect.1",
+            "10.review.account.1",
+            "10.holmes.revise.1",
+            "10.review.account.2",
+            "10.review.intent.1",
+            "10.world.reflect.1",
+            "10.holmes.intention.1"
+          ],
+          "plan": {
+            "source": "10.holmes.intention.1",
+            "goal": "deduce.pencil.blunt_edge",
+            "action": "deduce.pencil.blunt_edge"
+          },
+          "intention": {
+            "goal": "deduce.pencil.blunt_edge",
+            "origin": 10,
+            "result": "attempted",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 11,
+          "event": "E95",
+          "at": "study",
+          "time": "19:18",
+          "tool": "move",
+          "action": "court",
+          "calls": [
+            "11.world.reflect.1",
+            "11.holmes.plan.1",
+            "11.holmes.detective.1",
+            "11.watson.travel.1",
+            "11.gilchrist.dispatch.1",
+            "11.gilchrist.letter.1",
+            "11.world.offer.1"
+          ]
+        },
+        {
+          "step": 12,
+          "event": "E108",
+          "at": "court",
+          "time": "19:22",
+          "tool": "ask",
+          "action": "key",
+          "calls": [
+            "12.holmes.detective.1",
+            "12.watson.initiative.1",
+            "12.bannister.exchange.1",
+            "12.bannister.speak.1",
+            "12.bannister.audit.1",
+            "12.world.floor.1",
+            "12.holmes.exchange.1",
+            "12.holmes.speak.1",
+            "12.holmes.audit.1",
+            "12.bannister.exchange.2",
+            "12.bannister.speak.2",
+            "12.bannister.audit.2"
+          ]
+        },
+        {
+          "step": 13,
+          "event": "E119",
+          "at": "court",
+          "time": "19:29",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "13.holmes.detective.1",
+            "13.holmes.audit.1",
+            "13.bannister.exchange.1",
+            "13.bannister.speak.1",
+            "13.bannister.audit.1",
+            "13.world.floor.1",
+            "13.holmes.exchange.1",
+            "13.holmes.speak.1",
+            "13.holmes.audit.2",
+            "13.bannister.exchange.2",
+            "13.bannister.speak.2",
+            "13.bannister.audit.2"
+          ]
+        },
+        {
+          "step": 14,
+          "event": "E135",
+          "at": "court",
+          "time": "19:35",
+          "tool": "inspect",
+          "action": "window",
+          "calls": [
+            "14.holmes.reflect.1",
+            "14.world.reflect.1",
+            "14.holmes.intention.1",
+            "14.review.question.1",
+            "14.narrator.1"
+          ],
+          "plan": {
+            "source": "14.holmes.intention.1",
+            "goal": "window",
+            "action": "window"
+          },
+          "intention": {
+            "goal": "window",
+            "origin": 14,
+            "result": "attempted",
+            "new_information": 1
+          }
+        },
+        {
+          "step": 15,
+          "event": "E140",
+          "at": "court",
+          "time": "19:44",
+          "tool": "inspect",
+          "action": "deduce.window.height_limit",
+          "calls": [
+            "15.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 16,
+          "event": "E145",
+          "at": "court",
+          "time": "19:53",
+          "tool": "ask",
+          "action": "evasion",
+          "calls": [
+            "16.world.reflect.1",
+            "16.holmes.plan.1",
+            "16.holmes.detective.1",
+            "16.watson.initiative.1",
+            "16.bannister.exchange.1",
+            "16.bannister.speak.1",
+            "16.bannister.audit.1"
+          ]
+        },
+        {
+          "step": 17,
+          "event": "E157",
+          "at": "court",
+          "time": "19:59",
+          "tool": "move",
+          "action": "study",
+          "calls": [
+            "17.holmes.reflect.1",
+            "17.review.account.1",
+            "17.holmes.revise.1",
+            "17.review.account.2",
+            "17.review.intent.1",
+            "17.holmes.intention.1",
+            "17.watson.travel.1",
+            "17.bannister.dispatch.1",
+            "17.watson.initiative.1"
+          ],
+          "plan": {
+            "source": "17.holmes.intention.1",
+            "goal": "roster",
+            "action": "study"
+          },
+          "intention": {
+            "goal": "roster",
+            "origin": 17,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 18,
+          "event": "E170",
+          "at": "study",
+          "time": "20:03",
+          "tool": "ask",
+          "action": "roster",
+          "calls": [
+            "18.holmes.detective.1",
+            "18.watson.initiative.1",
+            "18.soames.exchange.1",
+            "18.soames.speak.1",
+            "18.soames.audit.1",
+            "18.world.floor.1",
+            "18.holmes.exchange.1",
+            "18.holmes.speak.1",
+            "18.holmes.speak.2",
+            "18.holmes.audit.1",
+            "18.soames.exchange.2",
+            "18.soames.speak.2",
+            "18.soames.audit.2"
+          ],
+          "plan": {
+            "source": "17.holmes.intention.1",
+            "goal": "roster",
+            "action": "roster"
+          },
+          "intention": {
+            "goal": "roster",
+            "origin": 17,
+            "result": "attempted",
+            "new_information": 3
+          }
+        },
+        {
+          "step": 19,
+          "event": "E182",
+          "at": "study",
+          "time": "20:10",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "19.holmes.detective.1",
+            "19.holmes.audit.1",
+            "19.soames.exchange.1",
+            "19.soames.speak.1",
+            "19.soames.audit.1",
+            "19.soames.speak.2",
+            "19.soames.audit.2",
+            "19.world.floor.1",
+            "19.holmes.exchange.1"
+          ]
+        },
+        {
+          "step": 20,
+          "event": "E195",
+          "at": "study",
+          "time": "20:15",
+          "tool": "move",
+          "action": "court",
+          "calls": [
+            "20.holmes.reflect.1",
+            "20.world.reflect.1",
+            "20.holmes.intention.1",
+            "20.review.question.1",
+            "20.watson.travel.1"
+          ],
+          "plan": {
+            "source": "20.holmes.intention.1",
+            "goal": "visit.楼上第一间",
+            "action": "court"
+          },
+          "intention": {
+            "goal": "visit.楼上第一间",
+            "origin": 20,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 21,
+          "event": "E202",
+          "at": "court",
+          "time": "20:19",
+          "tool": "move",
+          "action": "first",
+          "calls": [
+            "21.watson.travel.1",
+            "21.bannister.dispatch.1",
+            "21.bannister.letter.1"
+          ],
+          "plan": {
+            "source": "20.holmes.intention.1",
+            "goal": "visit.楼上第一间",
+            "action": "first"
+          },
+          "intention": {
+            "goal": "visit.楼上第一间",
+            "origin": 20,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 22,
+          "event": "E216",
+          "at": "first",
+          "time": "20:23",
+          "tool": "inspect",
+          "action": "deduce.pencil.unusual_width",
+          "calls": [
+            "22.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 23,
+          "event": "E222",
+          "at": "first",
+          "time": "20:32",
+          "tool": "move",
+          "action": "court",
+          "calls": [
+            "23.holmes.intention.1",
+            "23.watson.travel.1"
+          ],
+          "plan": {
+            "source": "23.holmes.intention.1",
+            "goal": "visit.学院运动场",
+            "action": "court"
+          },
+          "intention": {
+            "goal": "visit.学院运动场",
+            "origin": 23,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 24,
+          "event": "E229",
+          "at": "court",
+          "time": "20:36",
+          "tool": "move",
+          "action": "field",
+          "calls": [
+            "24.watson.travel.1",
+            "24.world.offer.1"
+          ],
+          "plan": {
+            "source": "23.holmes.intention.1",
+            "goal": "visit.学院运动场",
+            "action": "field"
+          },
+          "intention": {
+            "goal": "visit.学院运动场",
+            "origin": 23,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 25,
+          "event": "E241",
+          "at": "field",
+          "time": "20:48",
+          "tool": "inspect",
+          "action": "track",
+          "calls": [
+            "25.holmes.reflect.1",
+            "25.holmes.detective.1",
+            "25.gilchrist.dispatch.1",
+            "25.watson.initiative.1",
+            "25.narrator.1"
+          ]
+        },
+        {
+          "step": 26,
+          "event": "E259",
+          "at": "field",
+          "time": "21:06",
+          "tool": "move",
+          "action": "court",
+          "calls": [
+            "26.holmes.reflect.1",
+            "26.review.account.1",
+            "26.holmes.revise.1",
+            "26.review.account.2",
+            "26.review.intent.1",
+            "26.holmes.intention.1",
+            "26.watson.travel.1"
+          ],
+          "plan": {
+            "source": "26.holmes.intention.1",
+            "goal": "practice",
+            "action": "court"
+          },
+          "intention": {
+            "goal": "practice",
+            "origin": 26,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 27,
+          "event": "E266",
+          "at": "court",
+          "time": "21:18",
+          "tool": "move",
+          "action": "first",
+          "calls": [
+            "27.watson.travel.1",
+            "27.gilchrist.dispatch.1",
+            "27.gilchrist.letter.1"
+          ],
+          "plan": {
+            "source": "26.holmes.intention.1",
+            "goal": "practice",
+            "action": "first"
+          },
+          "intention": {
+            "goal": "practice",
+            "origin": 26,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 28,
+          "event": "E277",
+          "at": "first",
+          "time": "21:22",
+          "tool": "ask",
+          "action": "practice",
+          "calls": [
+            "28.holmes.detective.1",
+            "28.holmes.audit.1",
+            "28.watson.initiative.1",
+            "28.gilchrist.exchange.1",
+            "28.gilchrist.speak.1",
+            "28.gilchrist.audit.1"
+          ],
+          "plan": {
+            "source": "26.holmes.intention.1",
+            "goal": "practice",
+            "action": "practice"
+          },
+          "intention": {
+            "goal": "practice",
+            "origin": 26,
+            "result": "attempted",
+            "new_information": 3
+          }
+        },
+        {
+          "step": 29,
+          "event": "E289",
+          "at": "first",
+          "time": "21:28",
+          "tool": "solve",
+          "action": "1",
+          "calls": [
+            "29.holmes.reflect.1",
+            "29.review.account.1",
+            "29.holmes.revise.1",
+            "29.review.account.2",
+            "29.review.intent.1",
+            "29.gilchrist.exchange.1",
+            "29.gilchrist.speak.1",
+            "29.gilchrist.audit.1"
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "step": 7,
+          "goal": "carpet"
+        },
+        {
+          "step": 10,
+          "goal": "deduce.pencil.blunt_edge"
+        },
+        {
+          "step": 14,
+          "goal": "window"
+        },
+        {
+          "step": 17,
+          "goal": "roster"
+        },
+        {
+          "step": 20,
+          "goal": "visit.楼上第一间"
+        },
+        {
+          "step": 23,
+          "goal": "visit.学院运动场"
+        },
+        {
+          "step": 26,
+          "goal": "practice"
+        }
+      ],
+      "voices": [
+        {
+          "event": "E10",
+          "call": "1.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 1,
+          "digest": "d86936c75965bb9432d2a7b305aef0116ff682d53c3625baa4b99ac000887a1b",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E14",
+          "call": "2.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 2,
+          "digest": "a39960a2d0e1b2c52529e1b55d9c8f5b1fbad87818073737a423a270adbcba3f",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E24",
+          "call": "3.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 3,
+          "digest": "ec4ac8d3451df969fff054c471cafc84cd7aea43d8ade4c3514ae54e4130f922",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E28",
+          "call": "3.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 3,
+          "digest": "76be5345a411c5993c5b0e2dba12892e7f3b87ee85eff0fb5e0fd41c8b4957da",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E71",
+          "call": "9.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 9,
+          "digest": "85b9848fe1949ede82f85c963dd08cb7bea0b642e3579f5a23ffdf2cfbe8c367",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E75",
+          "call": "9.watson.speak.3",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 9,
+          "digest": "26d573d43c13b53bb31c6a776dba39835968c764c654afbb4b142e5f3b13e841",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E101",
+          "call": "11.gilchrist.letter.1",
+          "actor": "gilchrist",
+          "kind": "letter",
+          "private": false,
+          "excerpt": false,
+          "step": 11,
+          "digest": "548fbb4de45cdc87b19be03f824cf9571a4ee66f5686376fb5dc0b7668e255b8",
+          "recipients": [
+            "gilchrist"
+          ]
+        },
+        {
+          "event": "E110",
+          "call": "12.bannister.speak.1",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 12,
+          "digest": "ad70eb4e8aac6db68fe5a9370269dc44327b930542d79d2dea267152ce703933",
+          "recipients": [
+            "bannister",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E114",
+          "call": "12.bannister.speak.2",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 12,
+          "digest": "bf9e7622a227b1737debc40746c324dae7974649b2ca374d046d84f1ecf238a5",
+          "recipients": [
+            "bannister",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E121",
+          "call": "13.bannister.speak.1",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 13,
+          "digest": "1d7a92039bfe78320f8953beed94b34d777e8c31bdb4bee13fe77d8b6564c86e",
+          "recipients": [
+            "bannister",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E125",
+          "call": "13.bannister.speak.2",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 13,
+          "digest": "1801ded6b5b40d499a1c927c1a2e2e9c71bbb860bf6b24db2bfed26773a78613",
+          "recipients": [
+            "bannister",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E147",
+          "call": "16.bannister.speak.1",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 16,
+          "digest": "6f0a6b5945fbf4a67b2133139da306e40b4558e02a6d86b892328f0a15392398",
+          "recipients": [
+            "bannister",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E172",
+          "call": "18.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 18,
+          "digest": "fcb77f150160380f7281e1aa479f0b490fb2e2c850466abdce7e1f2f8c4c552a",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E177",
+          "call": "18.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 18,
+          "digest": "d98f365cc7599ee15159f5441a3f9a9f3922f6f904b45f79b83542cf284d72ee",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E185",
+          "call": "19.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 19,
+          "digest": "dd8e59c400b811dee4f621f9ed495e9894fb047cf920f313fd9fe3629789a0f1",
+          "recipients": [
+            "holmes",
+            "soames",
+            "watson"
+          ]
+        },
+        {
+          "event": "E210",
+          "call": "21.bannister.letter.1",
+          "actor": "bannister",
+          "kind": "letter",
+          "private": false,
+          "excerpt": false,
+          "step": 21,
+          "digest": "9a60b1c71f7e2c584ba146a3c145106af33907003f26cd47f46b5487b4b30614",
+          "recipients": [
+            "bannister"
+          ]
+        },
+        {
+          "event": "E272",
+          "call": "27.gilchrist.letter.1",
+          "actor": "gilchrist",
+          "kind": "letter",
+          "private": false,
+          "excerpt": false,
+          "step": 27,
+          "digest": "2e3fc64421c5f04e4d20e11fe19b9ebeacc2e0dc964d105cf6bfb1cd7c929b08",
+          "recipients": [
+            "gilchrist"
+          ]
+        },
+        {
+          "event": "E279",
+          "call": "28.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 28,
+          "digest": "ce2aed87ec7a55ee0be1ecddfb0313a5e5c331e4337c758c5d1e99e1462a2508",
+          "recipients": [
+            "gilchrist",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E292",
+          "call": "29.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "excerpt": false,
+          "step": 29,
+          "digest": "fb3f7307cadac621d927ec8033cf0db65c4ac61cb09a59eb1cf8c08be16f3600",
+          "recipients": [
+            "gilchrist",
+            "holmes"
+          ]
+        }
+      ],
+      "issues": [
+        [
+          6,
+          "open_action_unresolved"
+        ]
+      ],
+      "counts": {
+        "schedule": 9,
+        "act": 29,
+        "inspect": 10,
+        "observe": 15,
+        "bid": 4,
+        "speech": 30,
+        "scene_progress": 28,
+        "response": 20,
+        "mutate": 2,
+        "display": 1,
+        "event": 2,
+        "exchange_end": 9,
+        "redirect": 7,
+        "decision": 16,
+        "leave": 10,
+        "arrive": 10,
+        "setting": 4,
+        "attention": 16,
+        "clarify": 1,
+        "fieldwork": 1,
+        "commitment": 7,
+        "intention_step": 13,
+        "rewrite": 3,
+        "revisit": 6,
+        "reflect": 7,
+        "retract": 4,
+        "defer": 3,
+        "inference": 3,
+        "testing": 3,
+        "due": 6,
+        "send": 3,
+        "offer": 2,
+        "thought": 2,
+        "deliver": 2,
+        "read": 2,
+        "depart": 1,
+        "conclusion": 1,
+        "memo": 1
+      },
+      "requests": {
+        "ok": 176
+      },
+      "calls": 176,
+      "known": [
+        "carpet.dry_day",
+        "carpet.no_distinct_print",
+        "chair.seat_at_departure",
+        "desk.clay_flecks",
+        "desk.cut_direction",
+        "desk.cut_length",
+        "desk.hollow_clay",
+        "evasion.indifferent_seat",
+        "evasion.locked_up",
+        "key.forgot_key",
+        "key.manual_lock",
+        "mud.behind_curtain",
+        "mud.floor_clay",
+        "pencil.blue_chip",
+        "pencil.broken_point",
+        "practice.shown_spikes",
+        "practice.stature",
+        "practice.training",
+        "proofs.relocked",
+        "roster.height_estimate",
+        "roster.height_order",
+        "roster.long_jumper",
+        "servant.papers",
+        "sparekey.owner",
+        "track.pit_clay",
+        "track.spike_test",
+        "track.surface_dust",
+        "window.eye_level"
+      ]
+    },
+    "strategy": "plan"
+  },
+  {
+    "case": "league",
+    "arm": "final",
+    "batch": "planning",
+    "kernel": "09f0aeb70b0c29102e213e22622a3813e212915094fb1fe5525d318ed7a8da06",
+    "model": "qwen3.8-flash",
+    "input": "0cf8025a11f23e71a21e1be42387ffd7bebfd5ac8ab399c1b73b8151a96412c2",
+    "thinking": true,
+    "seed": 19,
+    "characters": 2863,
+    "units": 40,
+    "usage": {
+      "calls": 224,
+      "ok": 224,
+      "models": [
+        "qwen3.8-flash"
+      ],
+      "estimated_cny": 0.705889,
+      "reserved_cny": 0,
+      "input": 473963,
+      "output": 121007,
+      "thinking": 103551,
+      "ms": 1523457
+    },
+    "recoveries": 0,
+    "rows": [
+      {
+        "step": 1,
+        "time": "11:00",
+        "place": "贝克街起居室",
+        "kind": "action",
+        "text": "福尔摩斯把白硬纸板翻过来读一读。"
+      },
+      {
+        "step": 1,
+        "time": "11:00",
+        "place": "贝克街起居室",
+        "kind": "scene",
+        "text": "白硬纸板上写着红发会解散，落款一八九〇年十月九日。"
+      },
+      {
+        "step": 1,
+        "time": "11:09",
+        "place": "贝克街起居室",
+        "kind": "scene",
+        "text": "福尔摩斯将纸板搁回膝上，拇指按住了那行日期。"
+      },
+      {
+        "step": 2,
+        "time": "11:09",
+        "place": "贝克街起居室",
+        "kind": "action",
+        "text": "福尔摩斯：“威尔逊先生，劳您再赏个脸——您每天到那间办公室去抄书，是几点到几点？中途若店里来了客人，走得开吗？”"
+      },
+      {
+        "step": 2,
+        "time": "11:10",
+        "place": "贝克街起居室",
+        "kind": "dialogue",
+        "text": "杰贝兹·威尔逊：“上午十点到下午两点，八个礼拜没挪过钟点。可规矩是死的，罗斯亲口讲的，中途哪怕病一场走开一回，这份差事就永远没了。”"
+      },
+      {
+        "step": 3,
+        "time": "11:15",
+        "place": "贝克街起居室",
+        "kind": "action",
+        "text": "福尔摩斯端详威尔逊的两只衣袖。"
+      },
+      {
+        "step": 3,
+        "time": "11:15",
+        "place": "贝克街起居室",
+        "kind": "scene",
+        "text": "右袖从袖口往上约五英寸都已磨亮。左袖的光滑斑块紧挨着肘部。"
+      },
+      {
+        "step": 4,
+        "time": "11:24",
+        "place": "贝克街起居室",
+        "kind": "action",
+        "text": "福尔摩斯仔细比对左右袖口的磨痕。"
+      },
+      {
+        "step": 4,
+        "time": "11:24",
+        "place": "贝克街起居室",
+        "kind": "scene",
+        "text": "两处磨光的位置与长时间伏案书写相符。"
+      },
+      {
+        "step": 5,
+        "time": "11:33",
+        "place": "贝克街起居室",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往舰队街教皇巷七号。"
+      },
+      {
+        "step": 5,
+        "time": "11:58",
+        "place": "舰队街教皇巷七号",
+        "kind": "scene",
+        "text": "教皇巷七号的木楼梯直通楼上，四号房的门关得严严实实。楼下是房东做会计生意的地方，窄窗底下摊着一本厚账簿。"
+      },
+      {
+        "step": 5,
+        "time": "11:58",
+        "place": "舰队街教皇巷七号",
+        "kind": "scene",
+        "text": "送件人推车经过巷口，低头理包裹。"
+      },
+      {
+        "step": 6,
+        "time": "11:58",
+        "place": "舰队街教皇巷七号",
+        "kind": "action",
+        "text": "福尔摩斯：“打扰了，您这儿是四号房的房东吧？我路过时瞧见门上挂着块牌子，想跟您确认一下——那间屋子是谁租的，租了多久了？”"
+      },
+      {
+        "step": 6,
+        "time": "11:59",
+        "place": "舰队街教皇巷七号",
+        "kind": "dialogue",
+        "text": "房东：“四号房那个红头发的，自称律师威廉·莫里斯，昨天就搬走了，前后没几天。”"
+      },
+      {
+        "step": 6,
+        "time": "11:59",
+        "place": "舰队街教皇巷七号",
+        "kind": "action",
+        "text": "福尔摩斯：“您说前后没几天——那他头一回搬进来是哪天？我那位委托人可是抄了整整八个礼拜的书。”"
+      },
+      {
+        "step": 6,
+        "time": "12:00",
+        "place": "舰队街教皇巷七号",
+        "kind": "dialogue",
+        "text": "房东：“八个礼拜？这个我没法替他对账，短租合同上的日子我记不清了。他倒留了个新址，爱德华王街十七号，靠近圣保罗教堂。”"
+      },
+      {
+        "step": 7,
+        "time": "12:05",
+        "place": "舰队街教皇巷七号",
+        "kind": "action",
+        "text": "福尔摩斯上楼看看四号房的门和走廊。"
+      },
+      {
+        "step": 7,
+        "time": "12:05",
+        "place": "舰队街教皇巷七号",
+        "kind": "scene",
+        "text": "试拧四号房门把，门没有打开。门板正中有个小钉眼，边缘翘着浅色的木刺。这层走廊里看不见红发会的招牌。"
+      },
+      {
+        "step": 8,
+        "time": "12:14",
+        "place": "舰队街教皇巷七号",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+      },
+      {
+        "step": 8,
+        "time": "12:39",
+        "place": "萨克斯·科堡广场",
+        "kind": "scene",
+        "text": "广场四周是两层高的旧砖房。铁栏杆围着一小片荒草和几丛褪了色的月桂。街角的褐色招牌上，杰贝兹·威尔逊的名字漆成白字，下面垂着三只金球。"
+      },
+      {
+        "step": 8,
+        "time": "12:39",
+        "place": "萨克斯·科堡广场",
+        "kind": "scene",
+        "text": "车夫坐在车座上打盹，鞭子搁在膝头。"
+      },
+      {
+        "step": 9,
+        "time": "12:39",
+        "place": "萨克斯·科堡广场",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往当铺门前。"
+      },
+      {
+        "step": 9,
+        "time": "12:40",
+        "place": "舰队街教皇巷七号",
+        "kind": "depart",
+        "text": "送件人走了。"
+      },
+      {
+        "step": 9,
+        "time": "12:43",
+        "place": "当铺门前",
+        "kind": "scene",
+        "text": "三只金球底下，一级石阶的边缘磨得发白。隔着店门的玻璃，只看得见柜台的一角，再往里便是一片昏暗。"
+      },
+      {
+        "step": 10,
+        "time": "12:43",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯侧过身子，隔着门上的玻璃往铺里看。"
+      },
+      {
+        "step": 10,
+        "time": "12:43",
+        "place": "当铺门前",
+        "kind": "scene",
+        "text": "玻璃后面露出半截柜台。再往里就黑了，站在这级台阶上看不清后头的情形。"
+      },
+      {
+        "step": 11,
+        "time": "12:52",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+      },
+      {
+        "step": 12,
+        "time": "12:56",
+        "place": "萨克斯·科堡广场",
+        "kind": "action",
+        "text": "福尔摩斯用手杖敲敲当铺前的人行道。"
+      },
+      {
+        "step": 12,
+        "time": "12:56",
+        "place": "萨克斯·科堡广场",
+        "kind": "scene",
+        "text": "杖头敲在当铺正面的石板上，几处回声都短而实。"
+      },
+      {
+        "step": 13,
+        "time": "13:05",
+        "place": "萨克斯·科堡广场",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往广场背街。"
+      },
+      {
+        "step": 13,
+        "time": "13:09",
+        "place": "广场背街",
+        "kind": "scene",
+        "text": "绕过街角，马车的辘辘声盖过了人声。车轮一排挨着一排，行人贴着店窗穿行。高大的商号把方才那几排旧砖屋挡在了背后。"
+      },
+      {
+        "step": 13,
+        "time": "13:09",
+        "place": "广场背街",
+        "kind": "scene",
+        "text": "送件人仰头核对门牌号码。"
+      },
+      {
+        "step": 14,
+        "time": "13:09",
+        "place": "广场背街",
+        "kind": "action",
+        "text": "福尔摩斯沿街逐一认清店家的招牌。"
+      },
+      {
+        "step": 14,
+        "time": "13:09",
+        "place": "广场背街",
+        "kind": "scene",
+        "text": "从街角依次是莫蒂默烟草店、小报摊、都市郊区银行科堡分行、素食馆和麦克法兰马车厂。"
+      },
+      {
+        "step": 15,
+        "time": "13:18",
+        "place": "广场背街",
+        "kind": "action",
+        "text": "福尔摩斯比照两条街上各家铺面的位置。"
+      },
+      {
+        "step": 15,
+        "time": "13:18",
+        "place": "广场背街",
+        "kind": "scene",
+        "text": "科堡分行背后紧挨着威尔逊的当铺。"
+      },
+      {
+        "step": 16,
+        "time": "13:27",
+        "place": "广场背街",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往都市郊区银行科堡分行。"
+      },
+      {
+        "step": 16,
+        "time": "13:31",
+        "place": "都市郊区银行科堡分行",
+        "kind": "scene",
+        "text": "厚门一合，街上的喧声就远了。靠墙一条窄廊，尽头是一扇沉重的铁门。梅里韦瑟的办公桌上搁着一串长钥匙。"
+      },
+      {
+        "step": 17,
+        "time": "13:31",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯在窄廊口停步，打量那扇铁门。"
+      },
+      {
+        "step": 17,
+        "time": "13:31",
+        "place": "都市郊区银行科堡分行",
+        "kind": "scene",
+        "text": "一条窄廊直通尽头，厚重的铁门挡住了视线。门那边虽有脚步声，却听不出是谁。"
+      },
+      {
+        "step": 18,
+        "time": "13:40",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“门后那串脚步声，是值班的人在走动，还是别的什么动静？”"
+      },
+      {
+        "step": 18,
+        "time": "13:41",
+        "place": "都市郊区银行科堡分行",
+        "kind": "dialogue",
+        "text": "梅里韦瑟：“照例星期六收库歇到星期一早上，门后不该有脚步声。您是什么人？”"
+      },
+      {
+        "step": 18,
+        "time": "13:41",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“福尔摩斯，贝克街的。您自己说了不该有脚步声——那门后走的是什么人？”"
+      },
+      {
+        "step": 18,
+        "time": "13:42",
+        "place": "都市郊区银行科堡分行",
+        "kind": "dialogue",
+        "text": "梅里韦瑟：“门后是谁我说不清。董事会已经收到过几次警告，有人惦记那批法国金币。”"
+      },
+      {
+        "step": 19,
+        "time": "13:46",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“梅里韦瑟先生，您桌上那串钥匙里，哪一把开的是走廊尽头那扇铁门？劳您赏脸递给我——您自己说了，门后不该有人。”"
+      },
+      {
+        "step": 19,
+        "time": "13:47",
+        "place": "都市郊区银行科堡分行",
+        "kind": "dialogue",
+        "text": "梅里韦瑟：“门后不该有人这话我认。可当着人把钥匙递出去，出了岔子我拿什么跟董事会交代。”"
+      },
+      {
+        "step": 20,
+        "time": "13:51",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯回想杖头敲在石板上的声音。"
+      },
+      {
+        "step": 20,
+        "time": "13:51",
+        "place": "都市郊区银行科堡分行",
+        "kind": "scene",
+        "text": "地窖不大像是伸到了当铺正面的人行道下。"
+      },
+      {
+        "step": 20,
+        "time": "14:00",
+        "place": "都市郊区银行科堡分行",
+        "kind": "scene",
+        "text": "福尔摩斯将杖尖抵住石板，没有再敲下去。"
+      },
+      {
+        "step": 21,
+        "time": "14:00",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“梅里韦瑟先生，您方才认了门后不该有人——那便劳您亲自带我们下去，地库的石板我须亲眼瞧一瞧。”"
+      },
+      {
+        "step": 21,
+        "time": "14:01",
+        "place": "都市郊区银行科堡分行",
+        "kind": "dialogue",
+        "text": "梅里韦瑟：“带路不是不行，但愿别是白跑一趟。不过得趁旁人不在跟前，有些话我只跟您一个人讲。”"
+      },
+      {
+        "step": 21,
+        "time": "14:01",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“白跑不白跑，下去看一眼便见分晓。您要单谈，我奉陪——不过谈完，地库的石板您得带我去瞧。”"
+      },
+      {
+        "step": 21,
+        "time": "14:02",
+        "place": "都市郊区银行科堡分行",
+        "kind": "dialogue",
+        "text": "梅里韦瑟：“那便到我办公室去谈，谈完我带您下去。不过您得先让我知道，您凭什么断定门后有人。”"
+      },
+      {
+        "step": 22,
+        "time": "14:07",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往广场背街。"
+      },
+      {
+        "step": 23,
+        "time": "14:11",
+        "place": "广场背街",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+      },
+      {
+        "step": 24,
+        "time": "14:15",
+        "place": "萨克斯·科堡广场",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往当铺门前。"
+      },
+      {
+        "step": 25,
+        "time": "14:19",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯：“斯波尔丁先生，劳驾指个路——从这儿往河岸街走，是出后门还是绕广场那头？我急着赶去办一桩事。”"
+      },
+      {
+        "step": 25,
+        "time": "14:20",
+        "place": "当铺门前",
+        "kind": "dialogue",
+        "text": "文森特·斯波尔丁：“往河岸街走，第三个路口向右，第四个向左，绕不到广场那头。”"
+      },
+      {
+        "step": 26,
+        "time": "14:25",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯仔细看看当铺伙计的穿戴。"
+      },
+      {
+        "step": 26,
+        "time": "14:25",
+        "place": "当铺门前",
+        "kind": "scene",
+        "text": "那年轻人的裤子一到膝头便皱成一团。两膝的布都磨得很薄，上头沾满了污渍。"
+      },
+      {
+        "step": 27,
+        "time": "14:34",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯：“斯波尔丁先生，您这裤子的膝头倒有意思——我替一位朋友打听，当铺地窖里堆的货多不多？他正寻思租间类似的铺面，想瞧瞧人家怎么收拾地下。”"
+      },
+      {
+        "step": 27,
+        "time": "14:35",
+        "place": "当铺门前",
+        "kind": "dialogue",
+        "text": "文森特·斯波尔丁：“货不多，我下去是洗刚拍的相片，膝头就是这么磨的。”"
+      },
+      {
+        "step": 27,
+        "time": "14:35",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯：“洗相片的药水溅在膝头上该是匀净的一片，您这污渍倒像是蹭的。斯波尔丁先生，您那暗房在楼上还是地下？”"
+      },
+      {
+        "step": 27,
+        "time": "14:36",
+        "place": "当铺门前",
+        "kind": "dialogue",
+        "text": "文森特·斯波尔丁：“地下。蹲着洗的，膝盖蹭的。”"
+      },
+      {
+        "step": 28,
+        "time": "14:40",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+      },
+      {
+        "step": 29,
+        "time": "14:44",
+        "place": "萨克斯·科堡广场",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往广场背街。"
+      },
+      {
+        "step": 30,
+        "time": "14:48",
+        "place": "广场背街",
+        "kind": "action",
+        "text": "福尔摩斯和华生动身前往都市郊区银行科堡分行。"
+      },
+      {
+        "step": 31,
+        "time": "14:52",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“您自己说了，照例星期六收库歇到星期一早上，门后不该有人。可我站在那道铁门外头，清清楚楚听见里头有脚步在走。您还要我凭什么？凭您亲口认下的规矩，和我自己的耳朵。”"
+      },
+      {
+        "step": 31,
+        "time": "14:53",
+        "place": "都市郊区银行科堡分行",
+        "kind": "dialogue",
+        "text": "梅里韦瑟起身引路：“但愿别是竹篮打水。您跟我来，华生先生留在这儿等我们。”"
+      },
+      {
+        "step": 31,
+        "time": "14:53",
+        "place": "分行地库",
+        "kind": "scene",
+        "text": "梅里韦瑟引路，接连开门，沿盘旋的石阶下到地库。"
+      },
+      {
+        "step": 31,
+        "time": "14:53",
+        "place": "分行地库",
+        "kind": "scene",
+        "text": "地库四周堆着许多大木箱。"
+      },
+      {
+        "step": 31,
+        "time": "14:53",
+        "place": "分行地库",
+        "kind": "scene",
+        "text": "木箱旁的石板受杖尖一击，底下传来一声空响。"
+      },
+      {
+        "step": 32,
+        "time": "14:58",
+        "place": "分行地库",
+        "kind": "action",
+        "text": "福尔摩斯和梅里韦瑟动身前往都市郊区银行科堡分行。"
+      },
+      {
+        "step": 33,
+        "time": "15:02",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“梅里韦瑟先生，周一早上几点开库？我须知道留给他们的工夫有多宽裕。”"
+      },
+      {
+        "step": 33,
+        "time": "15:03",
+        "place": "都市郊区银行科堡分行",
+        "kind": "dialogue",
+        "text": "梅里韦瑟：“周一早上，照例的规矩，时辰还没敲定。”"
+      },
+      {
+        "step": 33,
+        "time": "15:03",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯：“没敲定不等于没有惯例。最迟不会晚于几点？”"
+      },
+      {
+        "step": 33,
+        "time": "15:04",
+        "place": "都市郊区银行科堡分行",
+        "kind": "scene",
+        "text": "梅里韦瑟没有答话。"
+      },
+      {
+        "step": 34,
+        "time": "15:09",
+        "place": "都市郊区银行科堡分行",
+        "kind": "action",
+        "text": "福尔摩斯动身前往广场背街。"
+      },
+      {
+        "step": 35,
+        "time": "15:13",
+        "place": "广场背街",
+        "kind": "action",
+        "text": "福尔摩斯动身前往萨克斯·科堡广场。"
+      },
+      {
+        "step": 36,
+        "time": "15:17",
+        "place": "萨克斯·科堡广场",
+        "kind": "action",
+        "text": "福尔摩斯动身前往当铺门前。"
+      },
+      {
+        "step": 37,
+        "time": "15:21",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯：“斯波尔丁先生，您说在地下蹲着洗相片——我好奇得很，您那暗房是怎么布置的？领我瞧瞧可好？”"
+      },
+      {
+        "step": 37,
+        "time": "15:22",
+        "place": "当铺门前",
+        "kind": "dialogue",
+        "text": "文森特·斯波尔丁：“底片晾着呢，进去碰翻了白洗。改日再来。”"
+      },
+      {
+        "step": 37,
+        "time": "15:26",
+        "place": "当铺门前",
+        "kind": "scene",
+        "text": "文森特·斯波尔丁封好一封信，交人带走。"
+      },
+      {
+        "step": 38,
+        "time": "15:26",
+        "place": "当铺门前",
+        "kind": "action",
+        "text": "福尔摩斯动身前往萨克斯·科堡广场。"
+      },
+      {
+        "step": 39,
+        "time": "15:30",
+        "place": "萨克斯·科堡广场",
+        "kind": "action",
+        "text": "福尔摩斯动身前往贝克街起居室。"
+      },
+      {
+        "step": 40,
+        "time": "15:55",
+        "place": "贝克街起居室",
+        "kind": "action",
+        "text": "福尔摩斯：“威尔逊先生，您这位伙计斯波尔丁，工钱给多少？他闲下来爱往哪儿去？”"
+      },
+      {
+        "step": 40,
+        "time": "15:56",
+        "place": "贝克街起居室",
+        "kind": "dialogue",
+        "text": "杰贝兹·威尔逊：“半份工钱，十二个人里我挑他图的就是这个。闲下来摆弄他那台相机，摆弄完了就往地窖里钻。”"
+      },
+      {
+        "step": 40,
+        "time": "15:56",
+        "place": "贝克街起居室",
+        "kind": "action",
+        "text": "福尔摩斯：“十二个人里挑的——那是多久以前的事了？”"
+      },
+      {
+        "step": 40,
+        "time": "15:57",
+        "place": "贝克街起居室",
+        "kind": "dialogue",
+        "text": "杰贝兹·威尔逊：“满打满算一个月。他来了才一个月，就把那份登着广告的报纸拿给我看。”"
+      },
+      {
+        "step": 40,
+        "time": "16:00",
+        "place": "当铺地窖",
+        "kind": "deliver",
+        "text": "一封署着文森特·斯波尔丁名字的信送到邓肯·罗斯手中。"
+      },
+      {
+        "step": 40,
+        "time": "16:00",
+        "place": "当铺地窖",
+        "kind": "read",
+        "text": "邓肯·罗斯拆开文森特·斯波尔丁的来信。信上写道：“福尔摩斯盯上地窖了，刚才要进去看暗房，我推说明日再来。”"
+      }
+    ],
+    "window": {
+      "n": 49,
+      "units": 20,
+      "usage": {
+        "calls": 94,
+        "ok": 94,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.280892,
+        "reserved_cny": 0,
+        "input": 180266,
+        "output": 50622,
+        "thinking": 43181,
+        "ms": 647245
+      },
+      "ready": true,
+      "characters": 1516
+    },
+    "progress": [
+      {
+        "step": 1,
+        "verified": 1,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 2,
+        "verified": 3,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 3,
+        "verified": 5,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 4,
+        "verified": 5,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 5,
+        "verified": 5,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 6,
+        "verified": 8,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 7,
+        "verified": 11,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 8,
+        "verified": 11,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 9,
+        "verified": 11,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 10,
+        "verified": 11,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 11,
+        "verified": 11,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 12,
+        "verified": 12,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 13,
+        "verified": 12,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 14,
+        "verified": 13,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 15,
+        "verified": 13,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 16,
+        "verified": 13,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 17,
+        "verified": 13,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 18,
+        "verified": 15,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 19,
+        "verified": 15,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 20,
+        "verified": 15,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 21,
+        "verified": 15,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 22,
+        "verified": 15,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 23,
+        "verified": 15,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 24,
+        "verified": 15,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 25,
+        "verified": 16,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 26,
+        "verified": 18,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 27,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 28,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 29,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 30,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 31,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 32,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 33,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 34,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 35,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 36,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 37,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 38,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 39,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 40,
+        "verified": 25,
+        "can_solve": true,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      }
+    ],
+    "proof": {
+      "steps": [
+        {
+          "step": 1,
+          "event": "E5",
+          "at": "baker",
+          "time": "11:00",
+          "tool": "inspect",
+          "action": "notice",
+          "calls": [
+            "1.holmes.plan.1",
+            "1.holmes.detective.1",
+            "1.wilson.initiative.1",
+            "1.narrator.1"
+          ]
+        },
+        {
+          "step": 2,
+          "event": "E11",
+          "at": "baker",
+          "time": "11:09",
+          "tool": "ask",
+          "action": "hours",
+          "calls": [
+            "2.holmes.detective.1",
+            "2.watson.initiative.1",
+            "2.wilson.exchange.1",
+            "2.wilson.speak.1",
+            "2.wilson.audit.1",
+            "2.world.floor.1"
+          ]
+        },
+        {
+          "step": 3,
+          "event": "E17",
+          "at": "baker",
+          "time": "11:15",
+          "tool": "inspect",
+          "action": "cuff",
+          "calls": [
+            "3.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 4,
+          "event": "E23",
+          "at": "baker",
+          "time": "11:24",
+          "tool": "inspect",
+          "action": "deduce.cuff.writing_posture",
+          "calls": [
+            "4.world.reflect.1",
+            "4.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 5,
+          "event": "E31",
+          "at": "baker",
+          "time": "11:33",
+          "tool": "move",
+          "action": "office",
+          "calls": [
+            "5.world.reflect.1",
+            "5.holmes.intention.1",
+            "5.holmes.detective.1",
+            "5.holmes.detective.2",
+            "5.watson.travel.1",
+            "5.world.offer.1"
+          ],
+          "intention": {
+            "goal": "cellar",
+            "origin": 5,
+            "result": "replaced",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 6,
+          "event": "E41",
+          "at": "office",
+          "time": "11:58",
+          "tool": "ask",
+          "action": "tenant",
+          "calls": [
+            "6.holmes.plan.1",
+            "6.holmes.detective.1",
+            "6.watson.initiative.1",
+            "6.landlord.exchange.1",
+            "6.landlord.speak.1",
+            "6.landlord.audit.1",
+            "6.world.floor.1",
+            "6.holmes.exchange.1",
+            "6.holmes.speak.1",
+            "6.holmes.audit.1",
+            "6.landlord.exchange.2",
+            "6.landlord.speak.2",
+            "6.landlord.audit.2"
+          ]
+        },
+        {
+          "step": 7,
+          "event": "E51",
+          "at": "office",
+          "time": "12:05",
+          "tool": "inspect",
+          "action": "office_door",
+          "calls": [
+            "7.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 8,
+          "event": "E60",
+          "at": "office",
+          "time": "12:14",
+          "tool": "move",
+          "action": "square",
+          "calls": [
+            "8.world.reflect.1",
+            "8.holmes.intention.1",
+            "8.watson.travel.1",
+            "8.world.offer.1",
+            "8.watson.initiative.1"
+          ],
+          "plan": {
+            "source": "8.holmes.intention.1",
+            "goal": "visit.萨克斯·科堡广场",
+            "action": "square"
+          },
+          "intention": {
+            "goal": "visit.萨克斯·科堡广场",
+            "origin": 8,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 9,
+          "event": "E70",
+          "at": "square",
+          "time": "12:39",
+          "tool": "move",
+          "action": "shop",
+          "calls": [
+            "9.holmes.detective.1",
+            "9.watson.travel.1"
+          ]
+        },
+        {
+          "step": 10,
+          "event": "E79",
+          "at": "shop",
+          "time": "12:43",
+          "tool": "inspect",
+          "action": "probe.shopfront",
+          "calls": [
+            "10.holmes.detective.1",
+            "10.narrator.1"
+          ]
+        },
+        {
+          "step": 11,
+          "event": "E85",
+          "at": "shop",
+          "time": "12:52",
+          "tool": "move",
+          "action": "square",
+          "calls": [
+            "11.holmes.intention.1",
+            "11.watson.travel.1"
+          ],
+          "plan": {
+            "source": "11.holmes.intention.1",
+            "goal": "paving",
+            "action": "square"
+          },
+          "intention": {
+            "goal": "paving",
+            "origin": 11,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 12,
+          "event": "E92",
+          "at": "square",
+          "time": "12:56",
+          "tool": "inspect",
+          "action": "paving",
+          "calls": [],
+          "plan": {
+            "source": "11.holmes.intention.1",
+            "goal": "paving",
+            "action": "paving"
+          },
+          "intention": {
+            "goal": "paving",
+            "origin": 11,
+            "result": "attempted",
+            "new_information": 1
+          }
+        },
+        {
+          "step": 13,
+          "event": "E98",
+          "at": "square",
+          "time": "13:05",
+          "tool": "move",
+          "action": "street",
+          "calls": [
+            "13.holmes.detective.1",
+            "13.holmes.detective.2",
+            "13.watson.travel.1",
+            "13.world.offer.1"
+          ]
+        },
+        {
+          "step": 14,
+          "event": "E110",
+          "at": "street",
+          "time": "13:09",
+          "tool": "inspect",
+          "action": "row",
+          "calls": [
+            "14.holmes.reflect.1",
+            "14.review.account.1",
+            "14.holmes.revise.1",
+            "14.review.account.2",
+            "14.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 15,
+          "event": "E114",
+          "at": "street",
+          "time": "13:18",
+          "tool": "inspect",
+          "action": "deduce.row.adjacency",
+          "calls": [
+            "15.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 16,
+          "event": "E121",
+          "at": "street",
+          "time": "13:27",
+          "tool": "move",
+          "action": "bank",
+          "calls": [
+            "16.world.reflect.1",
+            "16.holmes.intention.1",
+            "16.watson.travel.1",
+            "16.clerk.dispatch.1",
+            "16.world.offer.1",
+            "16.watson.initiative.1"
+          ],
+          "plan": {
+            "source": "16.holmes.intention.1",
+            "goal": "visit.都市郊区银行科堡分行",
+            "action": "bank"
+          },
+          "intention": {
+            "goal": "visit.都市郊区银行科堡分行",
+            "origin": 16,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 17,
+          "event": "E138",
+          "at": "bank",
+          "time": "13:31",
+          "tool": "inspect",
+          "action": "probe.corridor",
+          "calls": [
+            "17.holmes.reflect.1",
+            "17.review.account.1",
+            "17.holmes.revise.1",
+            "17.review.account.2",
+            "17.review.intent.1",
+            "17.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 18,
+          "event": "E146",
+          "at": "bank",
+          "time": "13:40",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "18.holmes.intention.1",
+            "18.holmes.detective.1",
+            "18.holmes.detective.2",
+            "18.holmes.repair.1",
+            "18.holmes.audit.1",
+            "18.watson.initiative.1",
+            "18.merryweather.exchange.1",
+            "18.merryweather.speak.1",
+            "18.merryweather.audit.1",
+            "18.holmes.exchange.1",
+            "18.holmes.speak.1",
+            "18.holmes.audit.2",
+            "18.merryweather.exchange.2",
+            "18.merryweather.speak.2",
+            "18.merryweather.audit.2"
+          ]
+        },
+        {
+          "step": 19,
+          "event": "E157",
+          "at": "bank",
+          "time": "13:46",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "19.world.reflect.1",
+            "19.holmes.detective.1",
+            "19.holmes.audit.1",
+            "19.merryweather.exchange.1",
+            "19.merryweather.speak.1",
+            "19.merryweather.audit.1"
+          ]
+        },
+        {
+          "step": 20,
+          "event": "E167",
+          "at": "bank",
+          "time": "13:51",
+          "tool": "inspect",
+          "action": "deduce.paving.front_extent",
+          "calls": [
+            "20.holmes.reflect.1",
+            "20.review.account.1",
+            "20.holmes.revise.1",
+            "20.review.account.2",
+            "20.world.reflect.1",
+            "20.holmes.detective.1",
+            "20.narrator.1"
+          ]
+        },
+        {
+          "step": 21,
+          "event": "E173",
+          "at": "bank",
+          "time": "14:00",
+          "tool": "ask",
+          "action": "slabs",
+          "calls": [
+            "21.holmes.intention.1",
+            "21.holmes.detective.1",
+            "21.holmes.audit.1",
+            "21.watson.initiative.1",
+            "21.merryweather.exchange.1",
+            "21.merryweather.speak.1",
+            "21.merryweather.audit.1",
+            "21.world.floor.1",
+            "21.holmes.exchange.1",
+            "21.holmes.speak.1",
+            "21.holmes.audit.2",
+            "21.world.floor.2",
+            "21.merryweather.exchange.2",
+            "21.merryweather.speak.2",
+            "21.merryweather.audit.2"
+          ],
+          "plan": {
+            "source": "21.holmes.intention.1",
+            "goal": "slabs",
+            "action": "slabs"
+          },
+          "intention": {
+            "goal": "slabs",
+            "origin": 21,
+            "result": "attempted",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 22,
+          "event": "E186",
+          "at": "bank",
+          "time": "14:07",
+          "tool": "move",
+          "action": "street",
+          "calls": [
+            "22.holmes.detective.1",
+            "22.holmes.detective.2",
+            "22.watson.travel.1"
+          ]
+        },
+        {
+          "step": 23,
+          "event": "E193",
+          "at": "street",
+          "time": "14:11",
+          "tool": "move",
+          "action": "square",
+          "calls": [
+            "23.holmes.intention.1",
+            "23.watson.travel.1"
+          ],
+          "plan": {
+            "source": "23.holmes.intention.1",
+            "goal": "directions",
+            "action": "square"
+          },
+          "intention": {
+            "goal": "directions",
+            "origin": 23,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 24,
+          "event": "E200",
+          "at": "square",
+          "time": "14:15",
+          "tool": "move",
+          "action": "shop",
+          "calls": [
+            "24.watson.travel.1"
+          ],
+          "plan": {
+            "source": "23.holmes.intention.1",
+            "goal": "directions",
+            "action": "shop"
+          },
+          "intention": {
+            "goal": "directions",
+            "origin": 23,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 25,
+          "event": "E211",
+          "at": "shop",
+          "time": "14:19",
+          "tool": "ask",
+          "action": "directions",
+          "calls": [
+            "25.holmes.reflect.1",
+            "25.review.account.1",
+            "25.holmes.revise.1",
+            "25.review.account.2",
+            "25.review.intent.1",
+            "25.holmes.detective.1",
+            "25.watson.initiative.1",
+            "25.clerk.dispatch.1",
+            "25.clerk.exchange.1",
+            "25.clerk.speak.1",
+            "25.clerk.audit.1",
+            "25.world.floor.1"
+          ],
+          "plan": {
+            "source": "23.holmes.intention.1",
+            "goal": "directions",
+            "action": "directions"
+          },
+          "intention": {
+            "goal": "directions",
+            "origin": 23,
+            "result": "attempted",
+            "new_information": 1
+          }
+        },
+        {
+          "step": 26,
+          "event": "E227",
+          "at": "shop",
+          "time": "14:25",
+          "tool": "inspect",
+          "action": "knees",
+          "calls": [
+            "26.holmes.reflect.1",
+            "26.review.account.1",
+            "26.holmes.revise.1",
+            "26.review.account.2",
+            "26.review.intent.1",
+            "26.holmes.intention.1"
+          ],
+          "plan": {
+            "source": "26.holmes.intention.1",
+            "goal": "knees",
+            "action": "knees"
+          },
+          "intention": {
+            "goal": "knees",
+            "origin": 26,
+            "result": "attempted",
+            "new_information": 2
+          }
+        },
+        {
+          "step": 27,
+          "event": "E238",
+          "at": "shop",
+          "time": "14:34",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "27.holmes.reflect.1",
+            "27.review.account.1",
+            "27.holmes.revise.1",
+            "27.world.reflect.1",
+            "27.holmes.detective.1",
+            "27.holmes.audit.1",
+            "27.clerk.exchange.1",
+            "27.clerk.speak.1",
+            "27.clerk.audit.1",
+            "27.world.floor.1",
+            "27.holmes.exchange.1",
+            "27.holmes.speak.1",
+            "27.holmes.audit.2",
+            "27.holmes.speak.2",
+            "27.holmes.audit.3",
+            "27.clerk.exchange.2",
+            "27.clerk.speak.2",
+            "27.clerk.audit.2",
+            "27.clerk.speak.3",
+            "27.clerk.audit.3",
+            "27.clerk.dispatch.1"
+          ]
+        },
+        {
+          "step": 28,
+          "event": "E257",
+          "at": "shop",
+          "time": "14:40",
+          "tool": "move",
+          "action": "square",
+          "calls": [
+            "28.holmes.reflect.1",
+            "28.review.account.1",
+            "28.holmes.revise.1",
+            "28.review.account.2",
+            "28.review.intent.1",
+            "28.holmes.detective.1",
+            "28.world.interpret.1",
+            "28.holmes.detective.2",
+            "28.watson.travel.1"
+          ]
+        },
+        {
+          "step": 29,
+          "event": "E264",
+          "at": "square",
+          "time": "14:44",
+          "tool": "move",
+          "action": "street",
+          "calls": [
+            "29.holmes.intention.1",
+            "29.watson.travel.1",
+            "29.watson.initiative.1"
+          ],
+          "plan": {
+            "source": "29.holmes.intention.1",
+            "goal": "gold",
+            "action": "street"
+          },
+          "intention": {
+            "goal": "gold",
+            "origin": 29,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 30,
+          "event": "E272",
+          "at": "street",
+          "time": "14:48",
+          "tool": "move",
+          "action": "bank",
+          "calls": [
+            "30.watson.travel.1"
+          ],
+          "plan": {
+            "source": "29.holmes.intention.1",
+            "goal": "gold",
+            "action": "bank"
+          },
+          "intention": {
+            "goal": "gold",
+            "origin": 29,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 31,
+          "event": "E279",
+          "at": "bank",
+          "time": "14:52",
+          "tool": "ask",
+          "action": "slabs",
+          "calls": [
+            "31.holmes.detective.1",
+            "31.holmes.plan.1",
+            "31.holmes.detective.2",
+            "31.watson.initiative.1",
+            "31.merryweather.exchange.1",
+            "31.merryweather.speak.1",
+            "31.merryweather.audit.1",
+            "31.watson.travel.1"
+          ]
+        },
+        {
+          "step": 32,
+          "event": "E295",
+          "at": "vault",
+          "time": "14:58",
+          "tool": "move",
+          "action": "bank",
+          "calls": [
+            "32.holmes.reflect.1",
+            "32.review.account.1",
+            "32.holmes.revise.1",
+            "32.review.account.2",
+            "32.review.intent.1",
+            "32.holmes.intention.1",
+            "32.merryweather.travel.1"
+          ],
+          "plan": {
+            "source": "32.holmes.intention.1",
+            "goal": "weekend",
+            "action": "bank"
+          },
+          "intention": {
+            "goal": "weekend",
+            "origin": 32,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 33,
+          "event": "E302",
+          "at": "bank",
+          "time": "15:02",
+          "tool": "ask",
+          "action": "weekend",
+          "calls": [
+            "33.holmes.detective.1",
+            "33.merryweather.exchange.1",
+            "33.merryweather.speak.1",
+            "33.merryweather.audit.1",
+            "33.world.floor.1",
+            "33.holmes.exchange.1",
+            "33.holmes.speak.1",
+            "33.holmes.audit.1",
+            "33.merryweather.exchange.2",
+            "33.merryweather.speak.2",
+            "33.merryweather.speak.3",
+            "33.merryweather.audit.2"
+          ],
+          "plan": {
+            "source": "32.holmes.intention.1",
+            "goal": "weekend",
+            "action": "weekend"
+          },
+          "withheld": [
+            {
+              "actor": "merryweather",
+              "event": "E310",
+              "attempts": [
+                "E308",
+                "E309"
+              ]
+            }
+          ],
+          "intention": {
+            "goal": "weekend",
+            "origin": 32,
+            "result": "attempted",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 34,
+          "event": "E318",
+          "at": "bank",
+          "time": "15:09",
+          "tool": "move",
+          "action": "street",
+          "calls": [
+            "34.holmes.intention.1",
+            "34.watson.travel.1"
+          ],
+          "plan": {
+            "source": "34.holmes.intention.1",
+            "goal": "directions",
+            "action": "street"
+          },
+          "intention": {
+            "goal": "directions",
+            "origin": 34,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 35,
+          "event": "E325",
+          "at": "street",
+          "time": "15:13",
+          "tool": "move",
+          "action": "square",
+          "calls": [],
+          "plan": {
+            "source": "34.holmes.intention.1",
+            "goal": "directions",
+            "action": "square"
+          },
+          "intention": {
+            "goal": "directions",
+            "origin": 34,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 36,
+          "event": "E331",
+          "at": "square",
+          "time": "15:17",
+          "tool": "move",
+          "action": "shop",
+          "calls": [],
+          "plan": {
+            "source": "34.holmes.intention.1",
+            "goal": "directions",
+            "action": "shop"
+          },
+          "intention": {
+            "goal": "directions",
+            "origin": 34,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 37,
+          "event": "E339",
+          "at": "shop",
+          "time": "15:21",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "37.holmes.reflect.1",
+            "37.review.account.1",
+            "37.holmes.revise.1",
+            "37.review.account.2",
+            "37.holmes.detective.1",
+            "37.holmes.detective.2",
+            "37.holmes.audit.1",
+            "37.clerk.exchange.1",
+            "37.clerk.speak.1",
+            "37.clerk.audit.1",
+            "37.clerk.dispatch.1",
+            "37.clerk.letter.1"
+          ]
+        },
+        {
+          "step": 38,
+          "event": "E350",
+          "at": "shop",
+          "time": "15:26",
+          "tool": "move",
+          "action": "square",
+          "calls": [
+            "38.holmes.intention.1"
+          ],
+          "plan": {
+            "source": "38.holmes.intention.1",
+            "goal": "cellar",
+            "action": "square"
+          },
+          "intention": {
+            "goal": "cellar",
+            "origin": 38,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 39,
+          "event": "E356",
+          "at": "square",
+          "time": "15:30",
+          "tool": "move",
+          "action": "baker",
+          "calls": [],
+          "plan": {
+            "source": "38.holmes.intention.1",
+            "goal": "cellar",
+            "action": "baker"
+          },
+          "intention": {
+            "goal": "cellar",
+            "origin": 38,
+            "result": "arrived",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 40,
+          "event": "E362",
+          "at": "baker",
+          "time": "15:55",
+          "tool": "ask",
+          "action": "cellar",
+          "calls": [
+            "40.holmes.detective.1",
+            "40.wilson.exchange.1",
+            "40.wilson.speak.1",
+            "40.wilson.audit.1",
+            "40.world.floor.1",
+            "40.holmes.exchange.1",
+            "40.holmes.speak.1",
+            "40.holmes.audit.1",
+            "40.wilson.exchange.2",
+            "40.wilson.speak.2",
+            "40.wilson.audit.2",
+            "40.wilson.speak.3",
+            "40.wilson.audit.3",
+            "40.ross.dispatch.1"
+          ],
+          "plan": {
+            "source": "38.holmes.intention.1",
+            "goal": "cellar",
+            "action": "cellar"
+          },
+          "intention": {
+            "goal": "cellar",
+            "origin": 38,
+            "result": "attempted",
+            "new_information": 3
+          }
+        }
+      ],
+      "choices": [
+        {
+          "step": 5,
+          "goal": "cellar"
+        },
+        {
+          "step": 8,
+          "goal": "visit.萨克斯·科堡广场"
+        },
+        {
+          "step": 11,
+          "goal": "paving"
+        },
+        {
+          "step": 16,
+          "goal": "visit.都市郊区银行科堡分行"
+        },
+        {
+          "step": 18,
+          "goal": "weekend"
+        },
+        {
+          "step": 21,
+          "goal": "slabs"
+        },
+        {
+          "step": 23,
+          "goal": "directions"
+        },
+        {
+          "step": 26,
+          "goal": "knees"
+        },
+        {
+          "step": 29,
+          "goal": "gold"
+        },
+        {
+          "step": 32,
+          "goal": "weekend"
+        },
+        {
+          "step": 34,
+          "goal": "directions"
+        },
+        {
+          "step": 38,
+          "goal": "cellar"
+        }
+      ],
+      "voices": [
+        {
+          "event": "E13",
+          "call": "2.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 2,
+          "digest": "6aeaeb2a6e6a8ab503006992cfcf14efa1f175ed720da294cdb8aa123c364065",
+          "recipients": [
+            "holmes",
+            "watson",
+            "wilson"
+          ]
+        },
+        {
+          "event": "E43",
+          "call": "6.landlord.speak.1",
+          "actor": "landlord",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 6,
+          "digest": "49bc5e87f4e1af4887d9c7c6e41e3f62ba2c7572b28dd3239aeb5452f426f874",
+          "recipients": [
+            "holmes",
+            "landlord",
+            "watson"
+          ]
+        },
+        {
+          "event": "E47",
+          "call": "6.landlord.speak.2",
+          "actor": "landlord",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 6,
+          "digest": "d83c34f456ae6320a8e03f5b00419466b99a7494e2681713ce770e0fb9ba0ab4",
+          "recipients": [
+            "holmes",
+            "landlord",
+            "watson"
+          ]
+        },
+        {
+          "event": "E148",
+          "call": "18.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 18,
+          "digest": "c81d49714792cb4e481c4489a5e3d800634cbd0b35f4df4758fe0c52ffa61815",
+          "recipients": [
+            "holmes",
+            "merryweather",
+            "watson"
+          ]
+        },
+        {
+          "event": "E152",
+          "call": "18.merryweather.speak.2",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 18,
+          "digest": "aec17fb26213bce9d328b758a4ea225503f87a338369f59b009a60e8f0f41413",
+          "recipients": [
+            "holmes",
+            "merryweather",
+            "watson"
+          ]
+        },
+        {
+          "event": "E159",
+          "call": "19.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 19,
+          "digest": "96d264ffbe66a75e4ac0d991e2cb4e69fd91cbf436f3c5724e3d4eb464daedce",
+          "recipients": [
+            "holmes",
+            "merryweather",
+            "watson"
+          ]
+        },
+        {
+          "event": "E175",
+          "call": "21.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 21,
+          "digest": "4267e9f174176b70ae24bb83356e7b06cc0a145f1bbf0ab9acc66176f2244b63",
+          "recipients": [
+            "holmes",
+            "merryweather",
+            "watson"
+          ]
+        },
+        {
+          "event": "E179",
+          "call": "21.merryweather.speak.2",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 21,
+          "digest": "6d76e517c2f8ea6e83ea1ad7df0ecbd5a46d898974da79411a0e7779ed66ecfd",
+          "recipients": [
+            "holmes",
+            "merryweather",
+            "watson"
+          ]
+        },
+        {
+          "event": "E216",
+          "call": "25.clerk.speak.1",
+          "actor": "clerk",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 25,
+          "digest": "61286209a14c008834ae3c508c574887caead14e9c8a247f8709d8da56ca491e",
+          "recipients": [
+            "clerk",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E240",
+          "call": "27.clerk.speak.1",
+          "actor": "clerk",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 27,
+          "digest": "08c1c7972938beb3ca4a0f754a94e6516dd42d74cfc3cf04cbc8f38b43108b93",
+          "recipients": [
+            "clerk",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E246",
+          "call": "27.clerk.speak.3",
+          "actor": "clerk",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 27,
+          "digest": "e6ec0e79217aa6f2a07e9e3c480e9332852e37fbb8af816dc6354ab86a3b53ca",
+          "recipients": [
+            "clerk",
+            "holmes",
+            "watson"
+          ]
+        },
+        {
+          "event": "E281",
+          "call": "31.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 31,
+          "digest": "31178b9ed00cc0c82a75faeda2684637faef553cc777e96aeff92579a0fca0be",
+          "recipients": [
+            "holmes",
+            "merryweather",
+            "watson"
+          ]
+        },
+        {
+          "event": "E304",
+          "call": "33.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 33,
+          "digest": "0ec3c4613cf03e39ed0756933ca1cc528f8e624fe736ccdec51d0cc22dd1d329",
+          "recipients": [
+            "holmes",
+            "merryweather",
+            "watson"
+          ]
+        },
+        {
+          "event": "E341",
+          "call": "37.clerk.speak.1",
+          "actor": "clerk",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 37,
+          "digest": "a87578bb322eea23d8a13b03c115b986e8eeb40a97632409fd105baaffcff27c",
+          "recipients": [
+            "clerk",
+            "holmes"
+          ]
+        },
+        {
+          "event": "E346",
+          "call": "37.clerk.letter.1",
+          "actor": "clerk",
+          "kind": "letter",
+          "private": false,
+          "excerpt": false,
+          "step": 37,
+          "digest": "f1faf49176205b38269c2587e3b3d006d62edb9c073543a76d631be65ba79c5d",
+          "recipients": [
+            "clerk",
+            "holmes"
+          ]
+        },
+        {
+          "event": "E364",
+          "call": "40.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 40,
+          "digest": "f8b2780f3caf0d6f73be684f27b02b3a1df43f52c9bbf5887e5c939b1961fe3c",
+          "recipients": [
+            "holmes",
+            "wilson"
+          ]
+        },
+        {
+          "event": "E369",
+          "call": "40.wilson.speak.3",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 40,
+          "digest": "25150f816aa461d411c910148e5b7936554c3904a58bee0751c8dee738792366",
+          "recipients": [
+            "holmes",
+            "wilson"
+          ]
+        }
+      ],
+      "issues": [
+        [
+          5,
+          "guard_failed"
+        ],
+        [
+          22,
+          "guard_failed"
+        ],
+        [
+          28,
+          "open_action_unresolved"
+        ]
+      ],
+      "counts": {
+        "schedule": 9,
+        "act": 40,
+        "inspect": 11,
+        "observe": 9,
+        "bid": 4,
+        "scene_progress": 40,
+        "attention": 25,
+        "speech": 33,
+        "response": 23,
+        "exchange_end": 11,
+        "redirect": 7,
+        "inference": 3,
+        "commitment": 12,
+        "guard": 3,
+        "decision": 20,
+        "leave": 18,
+        "arrive": 18,
+        "setting": 5,
+        "offer": 3,
+        "intention_step": 20,
+        "event": 4,
+        "due": 5,
+        "depart": 3,
+        "probe": 2,
+        "departure": 1,
+        "revisit": 9,
+        "reflect": 9,
+        "defer": 9,
+        "retract": 5,
+        "testing": 5,
+        "repair": 1,
+        "rewrite": 5,
+        "clarify": 1,
+        "withheld": 1,
+        "silence": 1,
+        "send": 1,
+        "deliver": 1,
+        "read": 1
+      },
+      "requests": {
+        "ok": 224
+      },
+      "calls": 223,
+      "known": [
+        "cellar.camera",
+        "cellar.developing",
+        "cellar.half_wages",
+        "cuff.left_elbow",
+        "cuff.right_cuff",
+        "directions.route",
+        "gold.warnings",
+        "hours.no_leave",
+        "hours.shift",
+        "knees.stains",
+        "knees.trouser_wear",
+        "notice.dissolution",
+        "office_door.lock",
+        "office_door.sign",
+        "office_door.tack_hole",
+        "paving.solid_sound",
+        "row.frontages",
+        "slabs.crates",
+        "slabs.entry",
+        "slabs.hollow_sound",
+        "sponsor.brought_paper",
+        "tenant.moved_out",
+        "tenant.reported_address",
+        "tenant.tenant_name",
+        "weekend.opening_rule"
+      ]
+    },
+    "strategy": "plan"
+  },
+  {
+    "case": "hound",
+    "arm": "final",
+    "batch": "planning",
+    "kernel": "09f0aeb70b0c29102e213e22622a3813e212915094fb1fe5525d318ed7a8da06",
+    "model": "qwen3.8-flash",
+    "input": "83f6e7e1438e2e6777af99827de289fd5e51b890cc6a84fb4ebfb80093419ab2",
+    "thinking": true,
+    "seed": 19,
+    "characters": 4075,
+    "units": 40,
+    "usage": {
+      "calls": 231,
+      "ok": 231,
+      "models": [
+        "qwen3.8-flash"
+      ],
+      "estimated_cny": 0.768619,
+      "reserved_cny": 0,
+      "input": 535861,
+      "output": 125900,
+      "thinking": 110105,
+      "ms": 1579276
+    },
+    "recoveries": 0,
+    "rows": [
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "开往德文郡的列车上",
+        "kind": "scene",
+        "text": "开往德文郡的列车上，14:00。"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "开往德文郡的列车上",
+        "kind": "dialogue",
+        "text": "华生：“您说永远也找不着，可福尔摩斯在站台上偏偏只问了这只。它是在庄园里丢的，还是您带出去过？”"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "开往德文郡的列车上",
+        "kind": "dialogue",
+        "text": "亨利爵士：“说不准了，先生。隔天早上就少了一只，在哪儿丢的我真记不清。”"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "帕丁顿站台",
+        "kind": "action",
+        "text": "福尔摩斯动身前往伦敦贝克街。"
+      },
+      {
+        "step": 1,
+        "time": "14:20",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "贝克街的起居室里还散着烟草味。壁炉旁的桌上摊着一幅军用地形图，一角垂在扶手椅上。"
+      },
+      {
+        "step": 2,
+        "time": "14:20",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯摊开军用地形图，核对庄园四周的地势。"
+      },
+      {
+        "step": 2,
+        "time": "14:20",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "巴斯克维尔庄园落在图幅正中，周围是树林。林缘一线右手就是荒原。五英里内仅散着几处人家，格林彭村在一旁，图上没有标出紫杉夹道的名字。"
+      },
+      {
+        "step": 2,
+        "time": "14:29",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "指尖从荒原边缘缩回，停在格林彭村旁。"
+      },
+      {
+        "step": 3,
+        "time": "14:29",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯顺着图上的村庄，找出附近几处人家。"
+      },
+      {
+        "step": 3,
+        "time": "14:29",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "图上一小簇屋舍标着格林彭村，莫蒂默医生住在那里。四周零星散着几所农宅，其中一所可能是斯台普顿的住所。按比例尺量去，普林斯敦监狱在十四英里以外。"
+      },
+      {
+        "step": 4,
+        "time": "14:38",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯核对出发前寄往格林彭的电报和回电。"
+      },
+      {
+        "step": 4,
+        "time": "14:38",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "去帕丁顿站之前，格林彭邮局接到过一份特别嘱托，须将电报交到管家本人手里。亨利的回电只说听闻巴里摩尔在庄园，没有说明是谁接下了电报。"
+      },
+      {
+        "step": 5,
+        "time": "14:47",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯取出亨利收到的剪字信，看看信封和正文。"
+      },
+      {
+        "step": 5,
+        "time": "14:47",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。信上写着“若还珍惜自己的性命和神志，就离荒原远些。”拼贴的印刷字中，只有“荒原”一词用墨水写成。"
+      },
+      {
+        "step": 6,
+        "time": "14:56",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯从旧报里找出信上剪下的字句。"
+      },
+      {
+        "step": 6,
+        "time": "14:56",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "信上的印刷词都能在那期《泰晤士报》的保护关税社论中找到。“keep away”和“from the”各剪成一整块，在报上也各自相连。“keep away”这块纸的切边留下两次落剪的接痕。"
+      },
+      {
+        "step": 7,
+        "time": "15:05",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯拿放大镜细看信封上的笔迹。"
+      },
+      {
+        "step": 7,
+        "time": "15:05",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "地址的笔画断墨三次，同一个词里还有两处溅点。贴着剪字的信纸有一丝白茉莉香。"
+      },
+      {
+        "step": 8,
+        "time": "15:14",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯从纸片上的接痕估量剪刀的刃口。"
+      },
+      {
+        "step": 8,
+        "time": "15:14",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "剪刀的刃口可能很短。"
+      },
+      {
+        "step": 9,
+        "time": "15:23",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯回想旅馆里两次丢靴的先后。"
+      },
+      {
+        "step": 9,
+        "time": "15:23",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "手记上写着，“我在旅馆见亨利从柜子底下找回了先丢的棕靴。”"
+      },
+      {
+        "step": 9,
+        "time": "15:23",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "手记上写着，“发车前我问过亨利，他说另一只旧黑靴仍未找回。”"
+      },
+      {
+        "step": 10,
+        "time": "15:32",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯查验警告信的用字。"
+      },
+      {
+        "step": 10,
+        "time": "15:32",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "警告信把印刷字和单独手写的地名拼在一起。可以把印刷字与报纸逐词比照，也可以另查地址的笔迹。"
+      },
+      {
+        "step": 11,
+        "time": "15:41",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯动身前往帕丁顿站台。"
+      },
+      {
+        "step": 11,
+        "time": "16:00",
+        "place": "巴斯克维尔庄园",
+        "kind": "scene",
+        "text": "巴斯克维尔庄园，16:00。"
+      },
+      {
+        "step": 11,
+        "time": "16:00",
+        "place": "巴斯克维尔庄园",
+        "kind": "dialogue",
+        "text": "华生：“莫蒂默医生，您在贝克街说那些足印大得惊人——比寻常猎犬的脚印大出多少？我想在信里写个准数，福尔摩斯要的是细节。”"
+      },
+      {
+        "step": 11,
+        "time": "16:00",
+        "place": "巴斯克维尔庄园",
+        "kind": "dialogue",
+        "text": "莫蒂默医生：“大多少我说不准，当时只记得比寻常猎犬的脚印宽出一截。这件事我没在验尸庭上讲过，华生医生，您方便的话咱们私下细谈。”"
+      },
+      {
+        "step": 12,
+        "time": "16:01",
+        "place": "帕丁顿站台",
+        "kind": "action",
+        "text": "福尔摩斯动身前往巴斯克维尔庄园。"
+      },
+      {
+        "step": 12,
+        "time": "18:00",
+        "place": "庄园西回廊",
+        "kind": "scene",
+        "text": "巴里摩尔把燃着的蜡烛举到了西窗玻璃边。"
+      },
+      {
+        "step": 12,
+        "time": "19:00",
+        "place": "庄园西回廊",
+        "kind": "scene",
+        "text": "树隙外的荒原上亮起一点黄光。"
+      },
+      {
+        "step": 12,
+        "time": "19:00",
+        "place": "庄园西回廊",
+        "kind": "scene",
+        "text": "窗边烛光横移后，远处的光点也向一旁移动。"
+      },
+      {
+        "step": 12,
+        "time": "19:01",
+        "place": "巴斯克维尔庄园",
+        "kind": "scene",
+        "text": "巴斯克维尔家的野猪头纹章刻在门柱顶上。橡树夹道尽头，常春藤爬满了正门。大厅里，几根熏黑的橡木大梁高悬在壁炉上方。"
+      },
+      {
+        "step": 12,
+        "time": "19:01",
+        "place": "巴斯克维尔庄园",
+        "kind": "scene",
+        "text": "听差端银盘添烛台，未抬头。"
+      },
+      {
+        "step": 12,
+        "time": "19:01",
+        "place": "巴斯克维尔庄园",
+        "kind": "dialogue",
+        "text": "亨利爵士：“您站台上问的那只靴子，没丢的那只还在我手边。要不要看看？”"
+      },
+      {
+        "step": 13,
+        "time": "19:02",
+        "place": "巴斯克维尔庄园",
+        "kind": "action",
+        "text": "福尔摩斯：“爵士，您说的是找回来的那只棕靴吧？我倒是想看看它靴筒里头有没有什么标记——顺便，那只黑靴您最后一次见着它，是在柜子里还是别处？”"
+      },
+      {
+        "step": 13,
+        "time": "19:03",
+        "place": "巴斯克维尔庄园",
+        "kind": "dialogue",
+        "text": "亨利爵士：“您弄错了，先生，我说的就是黑靴里没丢的那只，一直在我手边。丢的那只在哪儿见着最后一眼，我当真说不准。”"
+      },
+      {
+        "step": 14,
+        "time": "19:08",
+        "place": "巴斯克维尔庄园",
+        "kind": "action",
+        "text": "福尔摩斯：“爵士，您方才说没丢的那只黑靴一直在手边——可否劳您取来让我瞧一眼靴筒里头？”"
+      },
+      {
+        "step": 14,
+        "time": "19:09",
+        "place": "巴斯克维尔庄园",
+        "kind": "dialogue",
+        "text": "亨利爵士：“拿去瞧吧。”"
+      },
+      {
+        "step": 14,
+        "time": "19:09",
+        "place": "巴斯克维尔庄园",
+        "kind": "scene",
+        "text": "亨利从行李中取出一只旧黑靴，左脚的。福尔摩斯把靴筒翻向灯光，里面烫着一行小字，“迈耶斯，多伦多”。"
+      },
+      {
+        "step": 15,
+        "time": "19:13",
+        "place": "巴斯克维尔庄园",
+        "kind": "action",
+        "text": "福尔摩斯动身前往紫杉夹道外的荒原。"
+      },
+      {
+        "step": 15,
+        "time": "19:38",
+        "place": "紫杉夹道外的荒原",
+        "kind": "scene",
+        "text": "两堵修剪齐整的紫杉篱夹着一道沙砾路，尽头是座倾颓的凉亭。半途有一扇白木小门，门外的荒原一直铺到山脊下。"
+      },
+      {
+        "step": 16,
+        "time": "19:38",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯对照医生的记述，重走查尔斯最后走过的路。"
+      },
+      {
+        "step": 16,
+        "time": "19:38",
+        "place": "紫杉夹道外的荒原",
+        "kind": "scene",
+        "text": "白木门在紫杉夹道的半途，推门出去便是荒原。照医生的记录，查尔斯手里那支雪茄在这里落了两次灰。过了小门，足迹只剩前掌的印子，一直通向远离宅子的夹道尽头。"
+      },
+      {
+        "step": 17,
+        "time": "19:56",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯从小门走到凉亭，回头辨一辨方向。"
+      },
+      {
+        "step": 17,
+        "time": "19:56",
+        "place": "紫杉夹道外的荒原",
+        "kind": "scene",
+        "text": "凉亭的木头已经朽了。从这里回望，白木小门在夹道半途，庄园正屋在更远的另一头。"
+      },
+      {
+        "step": 17,
+        "time": "20:00",
+        "place": "庄园西回廊",
+        "kind": "lamp_out",
+        "text": "西窗的烛光熄了。"
+      },
+      {
+        "step": 18,
+        "time": "20:05",
+        "place": "紫杉夹道外的荒原",
+        "kind": "scene",
+        "text": "一个念头忽然闪过福尔摩斯的脑海。查尔斯在小门边停了两次，是等人还是等狗？"
+      },
+      {
+        "step": 18,
+        "time": "20:05",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯在风口停一停，听听荒原上的动静。"
+      },
+      {
+        "step": 18,
+        "time": "20:05",
+        "place": "紫杉夹道外的荒原",
+        "kind": "scene",
+        "text": "一声低吟在荒原上渐渐涨成深沉的怒吼，又低回成断续的呜咽。声音仿佛从四下传来，单凭这一次听不出确切方位。"
+      },
+      {
+        "step": 19,
+        "time": "20:14",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯：“您在这片荒原上住得久了，可曾听过方才那种声音——像是什么东西在叫，又像是风灌进石缝？”"
+      },
+      {
+        "step": 19,
+        "time": "20:15",
+        "place": "紫杉夹道外的荒原",
+        "kind": "dialogue",
+        "text": "斯台普顿小姐：“没听过，没听过。天快黑了，您还是早些离开这片荒原吧，过了看兰花的时节，这里没什么值得留的。”"
+      },
+      {
+        "step": 19,
+        "time": "20:15",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯：“兰花时节——您把这片荒原的时令摸得透。可摸得这么透的人，方才那阵声音竟说没听过？”"
+      },
+      {
+        "step": 19,
+        "time": "20:16",
+        "place": "紫杉夹道外的荒原",
+        "kind": "dialogue",
+        "text": "斯台普顿小姐：“熟悉时令和熟悉每一种声音不是一回事。格林彭泥沼的小路靠细杆做记号，浓雾一来连路都认不清，声音更分不清从哪边来。天黑了，您该走了。”"
+      },
+      {
+        "step": 20,
+        "time": "20:21",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯向斯台普顿小姐低声道：“您提到浓雾里分不清声音来处——那么，有没有一位从伦敦来的先生，在雾里找过您？”"
+      },
+      {
+        "step": 20,
+        "time": "20:22",
+        "place": "紫杉夹道外的荒原",
+        "kind": "dialogue",
+        "text": "斯台普顿小姐向福尔摩斯低声道：“没有这样的事。我住在梅里琵，这些天没在泥沼那边碰见过生人。”"
+      },
+      {
+        "step": 21,
+        "time": "20:27",
+        "place": "紫杉夹道外的荒原",
+        "kind": "scene",
+        "text": "福尔摩斯暗忖，她说住在梅里琵，可那宅子真有人住过？"
+      },
+      {
+        "step": 21,
+        "time": "20:27",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯动身前往梅里琵宅邸。"
+      },
+      {
+        "step": 21,
+        "time": "20:52",
+        "place": "梅里琵宅邸",
+        "kind": "scene",
+        "text": "梅里琵原是间旧农舍，果园里的树让风压弯了腰。屋内几间宽敞的客厅陈设雅致，窗外，灰白的花岗石散布在荒原上。"
+      },
+      {
+        "step": 22,
+        "time": "20:52",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯比一比地址上几处断墨和溅点。"
+      },
+      {
+        "step": 22,
+        "time": "20:52",
+        "place": "梅里琵宅邸",
+        "kind": "scene",
+        "text": "这行字可能出自旅馆公用写字台上缺墨的旧笔。"
+      },
+      {
+        "step": 23,
+        "time": "21:01",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“斯台普顿先生，方才在夹道外听见一声低吟，涨起来像远处的吼叫，又落回去变成呜咽——这动静，您在这儿住得久了，可知道是从哪边来的？”"
+      },
+      {
+        "step": 23,
+        "time": "21:02",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“泥浆下沉或水位上涨，泥沼里常发出这种动静。不过您形容得倒细，涨起来像吼叫，落回去变呜咽。您从前也听过？”"
+      },
+      {
+        "step": 23,
+        "time": "21:02",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“今晚头一回。不过您说泥沼下沉，那动静该是闷的，不该有拖长的尾音。”"
+      },
+      {
+        "step": 23,
+        "time": "21:03",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“您驳得对，泥水不该有那种尾音。我方才想起麻鳽，那鸟叫起来声势不小，隔着泥沼传过来容易听岔。可您说的拖长尾音，我一时对不上它是不是也这样。”"
+      },
+      {
+        "step": 24,
+        "time": "21:08",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“麻鳽倒也算个说法——不过您既在这儿做采集，沼地里那些动静想必比旁人熟得多。您平日给标本写标签，用的也是这种笔么？”"
+      },
+      {
+        "step": 24,
+        "time": "21:09",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“这种笔我用了多年，写标签倒趁手。我往岛上跑，图的无非是那些稀罕的草木和蝴蝶，笔迹好不好看没人管。”"
+      },
+      {
+        "step": 25,
+        "time": "21:14",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯动身前往格林彭泥沼。"
+      },
+      {
+        "step": 25,
+        "time": "21:54",
+        "place": "格林彭泥沼",
+        "kind": "scene",
+        "text": "脚下的硬地越往前越窄，伸到草甸里便断了。风过处，远近的草尖一齐倒伏。有一小片草皮，在风住了以后还一起一落。"
+      },
+      {
+        "step": 26,
+        "time": "21:54",
+        "place": "格林彭泥沼",
+        "kind": "action",
+        "text": "福尔摩斯沿草间的细杆寻找废矿。"
+      },
+      {
+        "step": 26,
+        "time": "21:54",
+        "place": "格林彭泥沼",
+        "kind": "scene",
+        "text": "福尔摩斯提灯照向脚边。细杆在泥沼草丛间断续排开，标出一条曲折的路径。岛上留有一座大转轮和一口被碎石填去一半的矿井。一间矿工旧屋的铁环上还挂着沉重的链子。铁链旁的地上散着许多啃过的骨头。"
+      },
+      {
+        "step": 26,
+        "time": "22:00",
+        "place": "巴斯克维尔庄园",
+        "kind": "depart",
+        "text": "听差走了。"
+      },
+      {
+        "step": 27,
+        "time": "22:12",
+        "place": "格林彭泥沼",
+        "kind": "action",
+        "text": "福尔摩斯拨开路标旁的棉花草，看看下面有什么。"
+      },
+      {
+        "step": 27,
+        "time": "22:12",
+        "place": "格林彭泥沼",
+        "kind": "scene",
+        "text": "一根路标底下，棉花草里卡着一只沾满泥浆的旧黑靴。福尔摩斯提起来看了看，是右脚的。擦去里面的湿泥，一行字露了出来，“迈耶斯，多伦多”。"
+      },
+      {
+        "step": 28,
+        "time": "22:21",
+        "place": "格林彭泥沼",
+        "kind": "scene",
+        "text": "福尔摩斯转念一想，左脚被偷，右脚却搁在沼地——这两只靴子究竟是谁的？"
+      },
+      {
+        "step": 28,
+        "time": "22:21",
+        "place": "格林彭泥沼",
+        "kind": "action",
+        "text": "福尔摩斯把刚找到的靴子和亨利那只逐项比对。"
+      },
+      {
+        "step": 28,
+        "time": "22:21",
+        "place": "格林彭泥沼",
+        "kind": "scene",
+        "text": "两只旧黑靴的厂记相同、左右相配，很可能原是一双。"
+      },
+      {
+        "step": 29,
+        "time": "22:30",
+        "place": "格林彭泥沼",
+        "kind": "action",
+        "text": "福尔摩斯动身前往梅里琵宅邸。"
+      },
+      {
+        "step": 30,
+        "time": "23:10",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“斯台普顿先生，您往岛上跑时，细杆一路插到废矿小径那根路标附近吗？我好奇您走的那条路，尽头是不是还经过别处。”"
+      },
+      {
+        "step": 30,
+        "time": "23:11",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“我认路靠一串地标，走错一步就陷进去，没插过什么细杆。您倒说说，废矿小径那根路标，您是从哪儿听来的？”"
+      },
+      {
+        "step": 30,
+        "time": "23:11",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“我自己去看的，没听谁讲。不过那根路标旁的棉花草里卡着一只旧黑靴，右脚，内侧印着迈耶斯，多伦多——跟亨利爵士那只配成一双。您认得它吗？”"
+      },
+      {
+        "step": 30,
+        "time": "23:12",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“您说内侧印着迈耶斯——那得把靴子翻过来才看得见。您一个人走那条路，蹲在棉花草里翻一只旧靴子？”"
+      },
+      {
+        "step": 31,
+        "time": "23:17",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“是我亲手翻的。亨利爵士说黑靴找不回来了——找不回来的靴子，倒卡在棉花草里。”"
+      },
+      {
+        "step": 32,
+        "time": "23:22",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“是我亲手翻的，这点不必再辩。倒有一桩事想请教——您说靠地标认路，那细杆一路往深处排下去，尽头那间矿工旧屋的铁链上，您近来看过还挂着东西没有？”"
+      },
+      {
+        "step": 32,
+        "time": "23:23",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“我认得那间屋，链子多半早锈断了。您既然走到了尽头，链上挂着什么，您亲眼瞧见了没有？”"
+      },
+      {
+        "step": 32,
+        "time": "23:23",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“锈断了？链子还挂在铁环上，沉得很。”"
+      },
+      {
+        "step": 32,
+        "time": "23:24",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“链子挂着不稀奇，废矿里铁器哪有不挂着的。你说沉，是链子自己坠得沉，还是底下有东西在动？”"
+      },
+      {
+        "step": 33,
+        "time": "23:28",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“链子本身坠得沉，铁环吃得住，底下没有活物在扯。——倒有一桩事搁在心里，查尔斯爵士生前，可有什么怕的东西？”"
+      },
+      {
+        "step": 33,
+        "time": "23:29",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“那便好。查尔斯亲口给我讲过那则猎犬的传说，他是当真了——您问这个，是觉得老爵士的死跟那故事有关？”"
+      },
+      {
+        "step": 33,
+        "time": "23:29",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“传说的事我不碰。我只管把能验证的次序排出来，一件一件排。”"
+      },
+      {
+        "step": 33,
+        "time": "23:30",
+        "place": "梅里琵宅邸",
+        "kind": "dialogue",
+        "text": "斯台普顿：“一件一件排也好。不过您方才说链子沉、铁环吃得住——那间屋里的铁器您都验过了，还是只看了链子？”"
+      },
+      {
+        "step": 34,
+        "time": "23:35",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯：“链子我验了，其余的铁器没有碰。”"
+      },
+      {
+        "step": 35,
+        "time": "23:40",
+        "place": "梅里琵宅邸",
+        "kind": "scene",
+        "text": "一个念头忽然闪过福尔摩斯的脑海。斯台普顿说靠地标认路，可那细杆是谁插的、插了多久？"
+      },
+      {
+        "step": 35,
+        "time": "23:40",
+        "place": "梅里琵宅邸",
+        "kind": "action",
+        "text": "福尔摩斯动身前往紫杉夹道外的荒原。"
+      },
+      {
+        "step": 36,
+        "time": "翌日 00:05",
+        "place": "紫杉夹道外的荒原",
+        "kind": "action",
+        "text": "福尔摩斯动身前往科姆特雷西镇。"
+      },
+      {
+        "step": 36,
+        "time": "翌日 00:50",
+        "place": "科姆特雷西镇",
+        "kind": "scene",
+        "text": "马车穿过镇中心，在一幢楼前停下。楼上一间小客厅兼作打字行，临窗的桌上摆着一台打字机。"
+      },
+      {
+        "step": 37,
+        "time": "翌日 00:50",
+        "place": "科姆特雷西镇",
+        "kind": "action",
+        "text": "福尔摩斯端详临窗桌上的打字机。"
+      },
+      {
+        "step": 37,
+        "time": "翌日 00:50",
+        "place": "科姆特雷西镇",
+        "kind": "scene",
+        "text": "打字机上刻着雷明顿的厂名，机子就摆在客厅里。"
+      },
+      {
+        "step": 38,
+        "time": "翌日 00:59",
+        "place": "科姆特雷西镇",
+        "kind": "action",
+        "text": "福尔摩斯：“莱昂斯太太，这台雷明顿您近来还动过吗？——我想知道，查尔斯爵士出事那晚前后，有没有人来这里打过字。”"
+      },
+      {
+        "step": 38,
+        "time": "翌日 01:00",
+        "place": "科姆特雷西镇",
+        "kind": "dialogue",
+        "text": "劳拉·莱昂斯：“这台机器一直是我自己用。您特意问这个，是已经看到了什么，还是只凭猜测？”"
+      },
+      {
+        "step": 38,
+        "time": "翌日 01:00",
+        "place": "科姆特雷西镇",
+        "kind": "action",
+        "text": "福尔摩斯：“都不是。我只是注意到，那封剪字信上的地址是手写的，不是从这台机器上打出来的。”"
+      },
+      {
+        "step": 38,
+        "time": "翌日 01:01",
+        "place": "科姆特雷西镇",
+        "kind": "dialogue",
+        "text": "劳拉·莱昂斯：“地址确实是手写的。我写过一两封信给查尔斯爵士，感谢他的慷慨。您下一步想查哪一封？”"
+      },
+      {
+        "step": 39,
+        "time": "翌日 01:06",
+        "place": "科姆特雷西镇",
+        "kind": "action",
+        "text": "福尔摩斯：“您说写过一两封，那便劳您取来。我暂且只看日期和信封，不急着读内容。”"
+      },
+      {
+        "step": 40,
+        "time": "翌日 01:11",
+        "place": "科姆特雷西镇",
+        "kind": "scene",
+        "text": "福尔摩斯暗忖，那打字机上的铅字，与剪贴信里的印刷体是否同一副？"
+      },
+      {
+        "step": 40,
+        "time": "翌日 01:11",
+        "place": "科姆特雷西镇",
+        "kind": "action",
+        "text": "福尔摩斯动身前往紫杉夹道外的荒原。"
+      }
+    ],
+    "window": {
+      "n": 45,
+      "units": 16,
+      "usage": {
+        "calls": 64,
+        "ok": 64,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.185516,
+        "reserved_cny": 0,
+        "input": 117459,
+        "output": 33907,
+        "thinking": 29449,
+        "ms": 424243
+      },
+      "ready": true,
+      "characters": 1585
+    },
+    "progress": [
+      {
+        "step": 1,
+        "verified": 0,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 2,
+        "verified": 0,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 3,
+        "verified": 0,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 4,
+        "verified": 0,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 5,
+        "verified": 3,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 6,
+        "verified": 6,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 7,
+        "verified": 8,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 8,
+        "verified": 8,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 9,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 10,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 11,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 12,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 13,
+        "verified": 12,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 14,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 15,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 16,
+        "verified": 17,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 17,
+        "verified": 17,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 18,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 19,
+        "verified": 21,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 20,
+        "verified": 21,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 21,
+        "verified": 21,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 22,
+        "verified": 21,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 23,
+        "verified": 23,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 24,
+        "verified": 24,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 25,
+        "verified": 24,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 26,
+        "verified": 28,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 27,
+        "verified": 31,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 28,
+        "verified": 31,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 29,
+        "verified": 31,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 30,
+        "verified": 32,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 31,
+        "verified": 32,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 32,
+        "verified": 32,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 33,
+        "verified": 32,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 34,
+        "verified": 32,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 35,
+        "verified": 32,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 36,
+        "verified": 32,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 37,
+        "verified": 33,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 38,
+        "verified": 34,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 39,
+        "verified": 34,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 40,
+        "verified": 34,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      }
+    ],
+    "proof": {
+      "steps": [
+        {
+          "step": 1,
+          "event": "E8",
+          "at": "station",
+          "time": "14:00",
+          "tool": "move",
+          "action": "london",
+          "calls": [
+            "1.holmes.plan.1",
+            "1.holmes.detective.1",
+            "1.holmes.detective.2",
+            "1.watson.initiative.1",
+            "1.watson.speak.1",
+            "1.watson.audit.1",
+            "1.henry.exchange.1",
+            "1.henry.speak.1",
+            "1.henry.audit.1",
+            "1.henry.speak.2",
+            "1.henry.audit.2"
+          ]
+        },
+        {
+          "step": 2,
+          "event": "E19",
+          "at": "london",
+          "time": "14:20",
+          "tool": "inspect",
+          "action": "field.军用地形图",
+          "calls": [
+            "2.holmes.detective.1",
+            "2.narrator.1"
+          ]
+        },
+        {
+          "step": 3,
+          "event": "E23",
+          "at": "london",
+          "time": "14:29",
+          "tool": "inspect",
+          "action": "local.mapedge",
+          "calls": [
+            "3.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 4,
+          "event": "E28",
+          "at": "london",
+          "time": "14:38",
+          "tool": "inspect",
+          "action": "local.telegrams",
+          "calls": [
+            "4.world.reflect.1",
+            "4.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 5,
+          "event": "E35",
+          "at": "london",
+          "time": "14:47",
+          "tool": "inspect",
+          "action": "warning",
+          "calls": [
+            "5.world.reflect.1",
+            "5.holmes.intention.1"
+          ],
+          "plan": {
+            "source": "5.holmes.intention.1",
+            "goal": "warning",
+            "action": "warning"
+          },
+          "intention": {
+            "goal": "warning",
+            "origin": 5,
+            "result": "attempted",
+            "new_information": 3
+          }
+        },
+        {
+          "step": 6,
+          "event": "E43",
+          "at": "london",
+          "time": "14:56",
+          "tool": "inspect",
+          "action": "article",
+          "calls": [
+            "6.world.reflect.1",
+            "6.holmes.plan.1",
+            "6.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 7,
+          "event": "E50",
+          "at": "london",
+          "time": "15:05",
+          "tool": "inspect",
+          "action": "ink",
+          "calls": [
+            "7.world.reflect.1",
+            "7.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 8,
+          "event": "E58",
+          "at": "london",
+          "time": "15:14",
+          "tool": "inspect",
+          "action": "deduce.article.short_blade",
+          "calls": [
+            "8.world.reflect.1",
+            "8.holmes.intention.1"
+          ],
+          "plan": {
+            "source": "8.holmes.intention.1",
+            "goal": "deduce.article.short_blade",
+            "action": "deduce.article.short_blade"
+          },
+          "intention": {
+            "goal": "deduce.article.short_blade",
+            "origin": 8,
+            "result": "attempted",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 9,
+          "event": "E64",
+          "at": "london",
+          "time": "15:23",
+          "tool": "inspect",
+          "action": "boots",
+          "calls": [
+            "9.world.reflect.1",
+            "9.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 10,
+          "event": "E70",
+          "at": "london",
+          "time": "15:32",
+          "tool": "inspect",
+          "action": "field.警告信的用字",
+          "calls": [
+            "10.world.reflect.1",
+            "10.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 11,
+          "event": "E80",
+          "at": "london",
+          "time": "15:41",
+          "tool": "move",
+          "action": "station",
+          "calls": [
+            "11.holmes.reflect.1",
+            "11.review.account.1",
+            "11.holmes.revise.1",
+            "11.review.account.2",
+            "11.world.reflect.1",
+            "11.holmes.intention.1",
+            "11.watson.initiative.1",
+            "11.watson.speak.1",
+            "11.watson.audit.1",
+            "11.mortimer.exchange.1",
+            "11.mortimer.speak.1",
+            "11.mortimer.audit.1",
+            "11.watson.dispatch.1",
+            "11.henry.dispatch.1"
+          ],
+          "plan": {
+            "source": "11.holmes.intention.1",
+            "goal": "visit.巴斯克维尔庄园",
+            "action": "station"
+          },
+          "intention": {
+            "goal": "visit.巴斯克维尔庄园",
+            "origin": 11,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 12,
+          "event": "E97",
+          "at": "station",
+          "time": "16:01",
+          "tool": "move",
+          "action": "hall",
+          "calls": [
+            "12.barrymore.dispatch.1",
+            "12.world.offer.1",
+            "12.henry.initiative.1",
+            "12.henry.speak.1",
+            "12.henry.audit.1"
+          ],
+          "plan": {
+            "source": "11.holmes.intention.1",
+            "goal": "visit.巴斯克维尔庄园",
+            "action": "hall"
+          },
+          "intention": {
+            "goal": "visit.巴斯克维尔庄园",
+            "origin": 11,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 13,
+          "event": "E117",
+          "at": "hall",
+          "time": "19:02",
+          "tool": "ask",
+          "action": "owner",
+          "calls": [
+            "13.holmes.detective.1",
+            "13.mortimer.initiative.1",
+            "13.henry.exchange.1",
+            "13.henry.speak.1",
+            "13.henry.audit.1"
+          ]
+        },
+        {
+          "step": 14,
+          "event": "E126",
+          "at": "hall",
+          "time": "19:08",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "14.holmes.reflect.1",
+            "14.holmes.detective.1",
+            "14.holmes.audit.1",
+            "14.henry.exchange.1",
+            "14.henry.speak.1",
+            "14.henry.audit.1"
+          ]
+        },
+        {
+          "step": 15,
+          "event": "E136",
+          "at": "hall",
+          "time": "19:13",
+          "tool": "move",
+          "action": "moor",
+          "calls": [
+            "15.world.reflect.1",
+            "15.holmes.intention.1"
+          ],
+          "plan": {
+            "source": "15.holmes.intention.1",
+            "goal": "visit.紫杉夹道外的荒原",
+            "action": "moor"
+          },
+          "intention": {
+            "goal": "visit.紫杉夹道外的荒原",
+            "origin": 15,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 16,
+          "event": "E142",
+          "at": "moor",
+          "time": "19:38",
+          "tool": "inspect",
+          "action": "prints",
+          "calls": [
+            "16.holmes.plan.1",
+            "16.holmes.detective.1",
+            "16.narrator.1"
+          ]
+        },
+        {
+          "step": 17,
+          "event": "E152",
+          "at": "moor",
+          "time": "19:56",
+          "tool": "inspect",
+          "action": "local.summerhouse",
+          "calls": [
+            "17.holmes.reflect.1",
+            "17.review.account.1",
+            "17.holmes.revise.1",
+            "17.review.account.2",
+            "17.review.intent.1",
+            "17.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 18,
+          "event": "E163",
+          "at": "moor",
+          "time": "20:05",
+          "tool": "inspect",
+          "action": "howl",
+          "calls": [
+            "18.world.reflect.1",
+            "18.holmes.intention.1",
+            "18.review.question.1"
+          ],
+          "plan": {
+            "source": "18.holmes.intention.1",
+            "goal": "howl",
+            "action": "howl"
+          },
+          "intention": {
+            "goal": "howl",
+            "origin": 18,
+            "result": "attempted",
+            "new_information": 2
+          }
+        },
+        {
+          "step": 19,
+          "event": "E170",
+          "at": "moor",
+          "time": "20:14",
+          "tool": "ask",
+          "action": "warning_outside",
+          "calls": [
+            "19.world.reflect.1",
+            "19.holmes.detective.1",
+            "19.beryl.exchange.1",
+            "19.beryl.speak.1",
+            "19.beryl.audit.1",
+            "19.world.floor.1",
+            "19.holmes.exchange.1",
+            "19.holmes.speak.1",
+            "19.holmes.audit.1",
+            "19.beryl.exchange.2",
+            "19.beryl.speak.2",
+            "19.beryl.audit.2"
+          ]
+        },
+        {
+          "step": 20,
+          "event": "E184",
+          "at": "moor",
+          "time": "20:21",
+          "tool": "ask",
+          "action": "clipping",
+          "calls": [
+            "20.holmes.reflect.1",
+            "20.review.account.1",
+            "20.holmes.revise.1",
+            "20.review.account.2",
+            "20.review.intent.1",
+            "20.holmes.detective.1",
+            "20.beryl.exchange.1",
+            "20.beryl.speak.1",
+            "20.beryl.audit.1",
+            "20.world.floor.1",
+            "20.holmes.exchange.1"
+          ]
+        },
+        {
+          "step": 21,
+          "event": "E195",
+          "at": "moor",
+          "time": "20:27",
+          "tool": "move",
+          "action": "merripit",
+          "calls": [
+            "21.world.reflect.1",
+            "21.holmes.intention.1",
+            "21.review.question.1"
+          ],
+          "plan": {
+            "source": "21.holmes.intention.1",
+            "goal": "visit.梅里琵宅邸",
+            "action": "merripit"
+          },
+          "intention": {
+            "goal": "visit.梅里琵宅邸",
+            "origin": 21,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 22,
+          "event": "E202",
+          "at": "merripit",
+          "time": "20:52",
+          "tool": "inspect",
+          "action": "deduce.ink.hotel_desk",
+          "calls": [
+            "22.holmes.detective.1",
+            "22.stapleton.dispatch.1"
+          ]
+        },
+        {
+          "step": 23,
+          "event": "E210",
+          "at": "merripit",
+          "time": "21:01",
+          "tool": "ask",
+          "action": "explanation",
+          "calls": [
+            "23.holmes.intention.1",
+            "23.holmes.detective.1",
+            "23.stapleton.exchange.1",
+            "23.stapleton.speak.1",
+            "23.stapleton.audit.1",
+            "23.holmes.exchange.1",
+            "23.holmes.speak.1",
+            "23.holmes.audit.1",
+            "23.world.floor.1",
+            "23.stapleton.exchange.2",
+            "23.stapleton.speak.2",
+            "23.stapleton.audit.2",
+            "23.stapleton.speak.3",
+            "23.stapleton.audit.3"
+          ],
+          "plan": {
+            "source": "23.holmes.intention.1",
+            "goal": "explanation",
+            "action": "explanation"
+          },
+          "intention": {
+            "goal": "explanation",
+            "origin": 23,
+            "result": "attempted",
+            "new_information": 2
+          }
+        },
+        {
+          "step": 24,
+          "event": "E228",
+          "at": "merripit",
+          "time": "21:08",
+          "tool": "ask",
+          "action": "path",
+          "calls": [
+            "24.holmes.reflect.1",
+            "24.review.account.1",
+            "24.holmes.revise.1",
+            "24.review.account.2",
+            "24.review.intent.1",
+            "24.world.reflect.1",
+            "24.holmes.detective.1",
+            "24.stapleton.exchange.1",
+            "24.stapleton.speak.1",
+            "24.stapleton.audit.1",
+            "24.world.floor.1"
+          ]
+        },
+        {
+          "step": 25,
+          "event": "E236",
+          "at": "merripit",
+          "time": "21:14",
+          "tool": "move",
+          "action": "mire",
+          "calls": [
+            "25.holmes.reflect.1",
+            "25.world.reflect.1",
+            "25.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 26,
+          "event": "E241",
+          "at": "mire",
+          "time": "21:54",
+          "tool": "inspect",
+          "action": "kennel",
+          "calls": [
+            "26.holmes.plan.1",
+            "26.holmes.detective.1",
+            "26.narrator.1"
+          ]
+        },
+        {
+          "step": 27,
+          "event": "E254",
+          "at": "mire",
+          "time": "22:12",
+          "tool": "inspect",
+          "action": "scent",
+          "calls": [
+            "27.holmes.reflect.1",
+            "27.review.account.1",
+            "27.holmes.revise.1",
+            "27.review.account.2",
+            "27.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 28,
+          "event": "E268",
+          "at": "mire",
+          "time": "22:21",
+          "tool": "inspect",
+          "action": "deduce.scent.matching_pair",
+          "calls": [
+            "28.holmes.reflect.1",
+            "28.review.account.1",
+            "28.holmes.revise.1",
+            "28.review.account.2",
+            "28.world.reflect.1",
+            "28.holmes.intention.1",
+            "28.review.question.1"
+          ],
+          "plan": {
+            "source": "28.holmes.intention.1",
+            "goal": "deduce.scent.matching_pair",
+            "action": "deduce.scent.matching_pair"
+          },
+          "intention": {
+            "goal": "deduce.scent.matching_pair",
+            "origin": 28,
+            "result": "attempted",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 29,
+          "event": "E274",
+          "at": "mire",
+          "time": "22:30",
+          "tool": "move",
+          "action": "merripit",
+          "calls": [
+            "29.world.reflect.1",
+            "29.holmes.detective.1",
+            "29.stapleton.initiative.1"
+          ]
+        },
+        {
+          "step": 30,
+          "event": "E280",
+          "at": "merripit",
+          "time": "23:10",
+          "tool": "ask",
+          "action": "path",
+          "calls": [
+            "30.holmes.detective.1",
+            "30.stapleton.exchange.1",
+            "30.stapleton.speak.1",
+            "30.stapleton.audit.1",
+            "30.stapleton.speak.2",
+            "30.stapleton.audit.2",
+            "30.holmes.exchange.1",
+            "30.holmes.speak.1",
+            "30.holmes.audit.1",
+            "30.stapleton.exchange.2",
+            "30.stapleton.speak.3",
+            "30.stapleton.audit.3"
+          ]
+        },
+        {
+          "step": 31,
+          "event": "E291",
+          "at": "merripit",
+          "time": "23:17",
+          "tool": "say",
+          "action": "closing",
+          "calls": [
+            "31.holmes.exchange.1",
+            "31.holmes.speak.1",
+            "31.holmes.audit.1",
+            "31.holmes.alignment.1"
+          ]
+        },
+        {
+          "step": 32,
+          "event": "E295",
+          "at": "merripit",
+          "time": "23:22",
+          "tool": "say",
+          "action": "say",
+          "calls": [
+            "32.world.reflect.1",
+            "32.holmes.detective.1",
+            "32.holmes.audit.1",
+            "32.stapleton.exchange.1",
+            "32.stapleton.speak.1",
+            "32.stapleton.audit.1",
+            "32.holmes.exchange.1",
+            "32.holmes.speak.1",
+            "32.holmes.audit.2",
+            "32.world.floor.1",
+            "32.stapleton.exchange.2",
+            "32.stapleton.speak.2",
+            "32.stapleton.audit.2"
+          ]
+        },
+        {
+          "step": 33,
+          "event": "E311",
+          "at": "merripit",
+          "time": "23:28",
+          "tool": "ask",
+          "action": "weakness",
+          "calls": [
+            "33.holmes.exchange.1",
+            "33.holmes.speak.1",
+            "33.holmes.speak.2",
+            "33.world.reflect.1",
+            "33.holmes.intention.1",
+            "33.holmes.detective.1",
+            "33.review.question.1",
+            "33.stapleton.exchange.1",
+            "33.stapleton.speak.1",
+            "33.stapleton.audit.1",
+            "33.holmes.exchange.2",
+            "33.holmes.speak.3",
+            "33.holmes.audit.1",
+            "33.world.floor.1",
+            "33.stapleton.exchange.2",
+            "33.stapleton.speak.2",
+            "33.stapleton.audit.2"
+          ],
+          "plan": {
+            "source": "33.holmes.intention.1",
+            "goal": "weakness",
+            "action": "weakness"
+          },
+          "withheld": [
+            {
+              "actor": "holmes",
+              "event": "E308",
+              "attempts": [
+                "E306",
+                "E307"
+              ]
+            }
+          ],
+          "intention": {
+            "goal": "weakness",
+            "origin": 33,
+            "result": "attempted",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 34,
+          "event": "E322",
+          "at": "merripit",
+          "time": "23:35",
+          "tool": "say",
+          "action": "closing",
+          "calls": [
+            "34.holmes.exchange.1",
+            "34.holmes.speak.1",
+            "34.holmes.audit.1"
+          ]
+        },
+        {
+          "step": 35,
+          "event": "E330",
+          "at": "merripit",
+          "time": "23:40",
+          "tool": "move",
+          "action": "moor",
+          "calls": [
+            "35.holmes.reflect.1",
+            "35.world.reflect.1",
+            "35.holmes.intention.1",
+            "35.review.question.1"
+          ],
+          "plan": {
+            "source": "35.holmes.intention.1",
+            "goal": "visit.科姆特雷西镇",
+            "action": "moor"
+          },
+          "intention": {
+            "goal": "visit.科姆特雷西镇",
+            "origin": 35,
+            "result": "travelling",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 36,
+          "event": "E336",
+          "at": "moor",
+          "time": "翌日 00:05",
+          "tool": "move",
+          "action": "coombe",
+          "calls": [],
+          "plan": {
+            "source": "35.holmes.intention.1",
+            "goal": "visit.科姆特雷西镇",
+            "action": "coombe"
+          },
+          "intention": {
+            "goal": "visit.科姆特雷西镇",
+            "origin": 35,
+            "result": "visited",
+            "new_information": 0
+          }
+        },
+        {
+          "step": 37,
+          "event": "E343",
+          "at": "coombe",
+          "time": "翌日 00:50",
+          "tool": "inspect",
+          "action": "typewriter",
+          "calls": [
+            "37.holmes.detective.1"
+          ]
+        },
+        {
+          "step": 38,
+          "event": "E352",
+          "at": "coombe",
+          "time": "翌日 00:59",
+          "tool": "ask",
+          "action": "correspondence",
+          "calls": [
+            "38.holmes.reflect.1",
+            "38.review.account.1",
+            "38.holmes.revise.1",
+            "38.review.account.2",
+            "38.holmes.detective.1",
+            "38.world.interpret.1",
+            "38.holmes.detective.2",
+            "38.laura.exchange.1",
+            "38.laura.speak.1",
+            "38.laura.audit.1",
+            "38.holmes.exchange.1",
+            "38.holmes.speak.1",
+            "38.holmes.audit.1",
+            "38.holmes.speak.2",
+            "38.holmes.audit.2",
+            "38.world.floor.1",
+            "38.laura.exchange.2",
+            "38.laura.speak.2",
+            "38.laura.audit.2",
+            "38.laura.speak.3",
+            "38.laura.audit.3"
+          ]
+        },
+        {
+          "step": 39,
+          "event": "E365",
+          "at": "coombe",
+          "time": "翌日 01:06",
+          "tool": "say",
+          "action": "closing",
+          "calls": [
+            "39.holmes.exchange.1",
+            "39.holmes.speak.1",
+            "39.holmes.audit.1",
+            "39.holmes.speak.2",
+            "39.holmes.audit.2"
+          ]
+        },
+        {
+          "step": 40,
+          "event": "E371",
+          "at": "coombe",
+          "time": "翌日 01:11",
+          "tool": "move",
+          "action": "moor",
+          "calls": [
+            "40.world.reflect.1",
+            "40.holmes.intention.1",
+            "40.review.question.1"
+          ],
+          "plan": {
+            "source": "40.holmes.intention.1",
+            "goal": "paste",
+            "action": "moor"
+          },
+          "intention": {
+            "goal": "paste",
+            "origin": 40,
+            "result": "travelling",
+            "new_information": 0
+          }
+        }
+      ],
+      "choices": [
+        {
+          "step": 5,
+          "goal": "warning"
+        },
+        {
+          "step": 8,
+          "goal": "deduce.article.short_blade"
+        },
+        {
+          "step": 11,
+          "goal": "visit.巴斯克维尔庄园"
+        },
+        {
+          "step": 15,
+          "goal": "visit.紫杉夹道外的荒原"
+        },
+        {
+          "step": 18,
+          "goal": "howl"
+        },
+        {
+          "step": 21,
+          "goal": "visit.梅里琵宅邸"
+        },
+        {
+          "step": 23,
+          "goal": "explanation"
+        },
+        {
+          "step": 28,
+          "goal": "deduce.scent.matching_pair"
+        },
+        {
+          "step": 33,
+          "goal": "weakness"
+        },
+        {
+          "step": 35,
+          "goal": "visit.科姆特雷西镇"
+        },
+        {
+          "step": 40,
+          "goal": "paste"
+        }
+      ],
+      "voices": [
+        {
+          "event": "E9",
+          "call": "1.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 1,
+          "digest": "c0e014a15293d15fe8d436052d00481cd1a43bcf5d08ad5f9f66b27d32be6dc0",
+          "recipients": [
+            "henry",
+            "mortimer",
+            "watson"
+          ]
+        },
+        {
+          "event": "E11",
+          "call": "1.henry.speak.2",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 1,
+          "digest": "b3e413ae3d3013966ff0855c72e771132c22f8be1a3906b7bd4b0e4e962ed5c3",
+          "recipients": [
+            "henry",
+            "mortimer",
+            "watson"
+          ]
+        },
+        {
+          "event": "E87",
+          "call": "11.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 11,
+          "digest": "f853f704f662389b2943f6b9b83fa57471bf5cd3a73ec3c41c98bec69c693b08",
+          "recipients": [
+            "henry",
+            "mortimer",
+            "watson"
+          ]
+        },
+        {
+          "event": "E88",
+          "call": "11.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 11,
+          "digest": "be35437bc1857d320c233e22df99744af989f05d651e11d3343d7821d5b7e8ca",
+          "recipients": [
+            "henry",
+            "mortimer",
+            "watson"
+          ]
+        },
+        {
+          "event": "E115",
+          "call": "12.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 12,
+          "digest": "25f4b90e12c9b8a403e93eb875048c352f3c6cc6b7acb190f1b2fe643837f984",
+          "recipients": [
+            "henry",
+            "holmes",
+            "mortimer",
+            "watson"
+          ]
+        },
+        {
+          "event": "E119",
+          "call": "13.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 13,
+          "digest": "f62bcca38c0cf9609ab781ed63613d8493c8c86fc753429c1c124478ffa3d3b3",
+          "recipients": [
+            "henry",
+            "holmes",
+            "mortimer",
+            "watson"
+          ]
+        },
+        {
+          "event": "E128",
+          "call": "14.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 14,
+          "digest": "0608fe2cce0baa0f9052953f8c6640c16a6d4185594b0e3395154ce3a809b483",
+          "recipients": [
+            "henry",
+            "holmes",
+            "mortimer",
+            "watson"
+          ]
+        },
+        {
+          "event": "E172",
+          "call": "19.beryl.speak.1",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 19,
+          "digest": "6306382953fd8738078729e8b1b0562428a3353b8fc6555feb08dd7789d39256",
+          "recipients": [
+            "beryl",
+            "holmes"
+          ]
+        },
+        {
+          "event": "E176",
+          "call": "19.beryl.speak.2",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 19,
+          "digest": "3c8e24b23ecc5245614f96a274562c365ae4cb7a28ee52f2420ae8dd4b3f972d",
+          "recipients": [
+            "beryl",
+            "holmes"
+          ]
+        },
+        {
+          "event": "E186",
+          "call": "20.beryl.speak.1",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": true,
+          "excerpt": false,
+          "step": 20,
+          "digest": "28367f703997e8e5305dd1dc809544f05f920787f4d6a493eed371758f820a89",
+          "recipients": [
+            "beryl",
+            "holmes"
+          ]
+        },
+        {
+          "event": "E212",
+          "call": "23.stapleton.speak.1",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 23,
+          "digest": "e669c825b1878bb7c7bc8619c60af710f3c625b63b3bcb62245313ca48a847a3",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E217",
+          "call": "23.stapleton.speak.3",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 23,
+          "digest": "4e902e28a68040d4608faa8bf33ad8c3ea6ab0a2bfe04944eb54bc71cc2a2137",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E230",
+          "call": "24.stapleton.speak.1",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 24,
+          "digest": "a7607fe75c2852ab8491d7c87accb99501deb4ab321012d7ef074d04b27f16d8",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E283",
+          "call": "30.stapleton.speak.2",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 30,
+          "digest": "9d6d494ffef20ad589348fff8ea334d51b6fa58c07d7a6b26cdce727990e1f40",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E287",
+          "call": "30.stapleton.speak.3",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 30,
+          "digest": "4735a6722e7156dc923c763e06b29add1cbf790b0686c53d00d1ddd5bd5ff561",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E298",
+          "call": "32.stapleton.speak.1",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 32,
+          "digest": "105d7795fed0c3518ad252751421d774050a0510a964d95c705f67ed6e0f519a",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E302",
+          "call": "32.stapleton.speak.2",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 32,
+          "digest": "1b55c3d25f3ec7dd64df0325c5b155e54a51b00ed2e18c1a87f05e72b5bbef27",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E313",
+          "call": "33.stapleton.speak.1",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 33,
+          "digest": "7525bb97070d6ec7aead8feda98bdb35567b4321e171101336480d1c4a0dc2cb",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E317",
+          "call": "33.stapleton.speak.2",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 33,
+          "digest": "b70e2c7dfa1203a60ca42fac9f0281ad627958685273d42b9e73fc65589e8ccb",
+          "recipients": [
+            "holmes",
+            "stapleton"
+          ]
+        },
+        {
+          "event": "E354",
+          "call": "38.laura.speak.1",
+          "actor": "laura",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 38,
+          "digest": "5574f47479575f0fda73bfed0f0741a012b318a3d3fdd46eccfc210fa2c64963",
+          "recipients": [
+            "holmes",
+            "laura"
+          ]
+        },
+        {
+          "event": "E360",
+          "call": "38.laura.speak.3",
+          "actor": "laura",
+          "kind": "speak",
+          "private": false,
+          "excerpt": false,
+          "step": 38,
+          "digest": "a8dfd1bb30a45c32daff8ba78fce3e78bc15708deac31379cffc7438630761f8",
+          "recipients": [
+            "holmes",
+            "laura"
+          ]
+        }
+      ],
+      "issues": [
+        [
+          38,
+          "open_action_unresolved"
+        ]
+      ],
+      "counts": {
+        "schedule": 10,
+        "departure": 1,
+        "act": 40,
+        "speech": 40,
+        "rewrite": 8,
+        "response": 26,
+        "exchange_end": 12,
+        "leave": 10,
+        "arrive": 11,
+        "setting": 6,
+        "scene_progress": 40,
+        "attention": 19,
+        "inspect": 17,
+        "fieldwork": 5,
+        "redirect": 17,
+        "commitment": 11,
+        "observe": 21,
+        "intention_step": 13,
+        "inference": 3,
+        "recall": 2,
+        "revisit": 8,
+        "reflect": 10,
+        "defer": 7,
+        "due": 9,
+        "decision": 4,
+        "mutate": 3,
+        "event": 5,
+        "offer": 1,
+        "bid": 2,
+        "retract": 3,
+        "lamp_out": 1,
+        "thought": 5,
+        "testing": 2,
+        "depart": 1,
+        "withheld": 1,
+        "clarify": 1
+      },
+      "requests": {
+        "ok": 231
+      },
+      "calls": 230,
+      "known": [
+        "article.editorial",
+        "article.joined_words",
+        "article.snips",
+        "boots.black_still_missing",
+        "boots.brown_recovered",
+        "boots.worn_black",
+        "correspondence.thanks",
+        "explanation.bittern",
+        "explanation.mud_or_water",
+        "howl.rising_cry",
+        "howl.uncertain_direction",
+        "ink.jessamine",
+        "ink.spatters",
+        "kennel.bones",
+        "kennel.chain",
+        "kennel.mine",
+        "kennel.wands",
+        "owner.left_foot",
+        "owner.left_stamp",
+        "owner.remaining_boot",
+        "path.collection",
+        "path.landmarks",
+        "prints.ash_account",
+        "prints.moor_gate",
+        "prints.toes_account",
+        "scent.lost_boot",
+        "scent.right_foot",
+        "scent.right_stamp",
+        "typewriter.brand",
+        "warning.handwritten_moor",
+        "warning.postmark",
+        "warning.warning_words",
+        "warning_outside.orchids",
+        "warning_outside.wands"
+      ]
+    },
+    "strategy": "plan"
+  }
+]

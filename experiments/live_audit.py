@@ -57,7 +57,7 @@ def verify_usage(data, db):
     return dict(Counter(r[1] for r in rows))
 
 
-def plan_sources(events, calls):
+def plan_sources(events, calls, *, allow_unlabelled=False):
     """Trace a deterministic hop to the earlier choice by the same agent.
 
     A free suggestion from the director is insufficient. The selection,
@@ -78,8 +78,13 @@ def plan_sources(events, calls):
             if not e.get("route"):
                 pending.clear()
     acts = {e["step"]: e for e in events if e["kind"] == "act"}
+    def automatic(event):
+        # The archived 357f79d logged act and attention before the controller
+        # field existed. The optional path still requires the actual intention
+        # response, the matched commitment and the identical executed action.
+        return event.get("controller") == "agent" or (allow_unlabelled and "controller" not in event)
     return {n: row for n, row in result.items() if n in acts and acts[n]["action"] == row["action"]
-            and acts[n].get("controller") == "agent" and acts[n]["tool"] in ("move", "inspect", "read", "ask")}
+            and automatic(acts[n]) and acts[n]["tool"] in ("move", "inspect", "read", "ask")}
 
 
 def export(path, db):

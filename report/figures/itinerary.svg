@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 303" width="900" height="303">
+<title>第一局第 25 至 28 步的个人地图与意图执行记录</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="20" font-weight="700" text-anchor="start">(a)  第 25 步选定回书房追问身高</text>
+<text x="565" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="20" font-weight="700" text-anchor="start">(b)  每步执行后分别登记</text>
+<path d="M10,41 L890,41" stroke="#B4C8CC" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M541,54 L541,288" stroke="#B4C8CC" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M88 136 V91 M322 155 V221" stroke="#73868B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 5"/>
+<path d="M469,136 L469,91" stroke="#73868B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="88" cy="83" r="7" fill="#F0F5F6" stroke="#73868B" stroke-width="1.8"/>
+<text x="88" y="70" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">顶层门外</text>
+<circle cx="322" cy="226" r="7" fill="#F0F5F6" stroke="#73868B" stroke-width="1.8"/>
+<text x="322" y="255" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">运动场</text>
+<circle cx="469" cy="83" r="7" fill="#F0F5F6" stroke="#73868B" stroke-width="1.8"/>
+<text x="469" y="70" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">卧室</text>
+<text x="88" y="190" font-family="Microsoft YaHei" fill="#285F92" font-size="18" font-weight="700" text-anchor="middle">楼上第二间</text>
+<circle cx="88" cy="145" r="12" fill="white" stroke="#285F92" stroke-width="2.8"/>
+<circle cx="88" cy="145" r="6" fill="#285F92" stroke="none" stroke-width="1.8"/>
+<text x="205" y="190" font-family="Microsoft YaHei" fill="#006B65" font-size="18" font-weight="700" text-anchor="middle">楼上第一间</text>
+<circle cx="205" cy="145" r="12" fill="white" stroke="#006B65" stroke-width="2.8"/>
+<circle cx="205" cy="145" r="6" fill="#006B65" stroke="none" stroke-width="1.8"/>
+<text x="322" y="190" font-family="Microsoft YaHei" fill="#006B65" font-size="18" font-weight="700" text-anchor="middle">石院</text>
+<circle cx="322" cy="145" r="12" fill="white" stroke="#006B65" stroke-width="2.8"/>
+<circle cx="322" cy="145" r="6" fill="#006B65" stroke="none" stroke-width="1.8"/>
+<text x="469" y="190" font-family="Microsoft YaHei" fill="#9E501C" font-size="18" font-weight="700" text-anchor="middle">书房</text>
+<circle cx="469" cy="145" r="12" fill="white" stroke="#9E501C" stroke-width="2.8"/>
+<circle cx="469" cy="145" r="6" fill="#9E501C" stroke="none" stroke-width="1.8"/>
+<path d="M102,145 L190,145" stroke="#006B65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M190 145 L181.0 140.05 L181.0 149.95Z" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<text x="146.0" y="129" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">第 25 步</text>
+<path d="M219,145 L307,145" stroke="#006B65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M307 145 L298.0 140.05 L298.0 149.95Z" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<text x="263.0" y="129" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">第 26 步</text>
+<path d="M336,145 L454,145" stroke="#006B65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M454 145 L445.0 140.05 L445.0 149.95Z" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<text x="395.0" y="129" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">第 27 步</text>
+<g transform="translate(469 237) scale(0.75)">
+<circle cx="0" cy="0" r="35" fill="#D9EEEA" stroke="none" stroke-width="1.8"/>
+<path d="M-29 19 Q-19 14 -13 13 L-12 3 C-19 -5 -15 -18 -9 -22 Q1 -29 12 -17 L14 -9 L18 -3 14 -2 Q14 7 10 8 L5 8 6 13 Q18 17 24 23 A34 34 0 0 1 -29 19Z" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-12 10 L0 18 6 13 14 17 5 31 -5 20 Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<path d="M-5 17 L2 19 7 18 4 22 8 31 4 33 0 24 -6 21 Z" stroke="#006B65" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-17 14 L-13 20 -17 22 -6 31 M12 16 L16 22 13 23 12 30" stroke="#D9EEEA" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M-16 -12 Q-24 -22 -8 -26 Q7 -30 15 -16 M-16 -9 L-10 -15 -5 -22" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-7 -7 L8 -8 M12 -6 L16 -6" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="10" cy="-6" r="4" fill="none" stroke="white" stroke-width="1.5"/>
+<path d="M-5 2 L5 5 14 1 Q16 13 8 16 Q-5 12 -5 2" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-3 4 L3 10 M4 7 L9 12" stroke="white" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<path d="M469,200 L469,207" stroke="#9E501C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="469" y="287" font-family="Microsoft YaHei" fill="#9E501C" font-size="17" font-weight="700" text-anchor="middle">追问苏姆斯</text>
+<circle cx="24" cy="280" r="6" fill="#F0F5F6" stroke="#73868B" stroke-width="1.8"/>
+<text x="41" y="286" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">已见过的其他通路</text>
+<path d="M215,280 L253,280" stroke="#006B65" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M253 280 L244.0 275.05 L244.0 284.95Z" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<text x="266" y="286" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">实际移动</text>
+<text x="593" y="74" font-family="Microsoft YaHei" fill="#445D6C" font-size="18" font-weight="700" text-anchor="middle">步数</text>
+<text x="702" y="74" font-family="Microsoft YaHei" fill="#445D6C" font-size="18" font-weight="700" text-anchor="middle">执行状态</text>
+<text x="834" y="74" font-family="Microsoft YaHei" fill="#445D6C" font-size="18" font-weight="700" text-anchor="middle">新增材料</text>
+<path d="M568,88 L883,88" stroke="#B4C8CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="593" y="121" font-family="Arial" fill="#17364A" font-size="18" font-weight="700" text-anchor="middle">25</text>
+<text x="702" y="121" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="400" text-anchor="middle">途中</text>
+<text x="834" y="121" font-family="Arial" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">0</text>
+<text x="593" y="164" font-family="Arial" fill="#17364A" font-size="18" font-weight="700" text-anchor="middle">26</text>
+<text x="702" y="164" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="400" text-anchor="middle">途中</text>
+<text x="834" y="164" font-family="Arial" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">0</text>
+<text x="593" y="207" font-family="Arial" fill="#17364A" font-size="18" font-weight="700" text-anchor="middle">27</text>
+<text x="702" y="207" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="400" text-anchor="middle">已抵达</text>
+<text x="834" y="207" font-family="Arial" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">0</text>
+<rect x="562" y="223" width="325" height="41" rx="5" fill="#D9EEEA" stroke="none" stroke-width="1"/>
+<text x="593" y="250" font-family="Arial" fill="#006B65" font-size="18" font-weight="700" text-anchor="middle">28</text>
+<text x="702" y="250" font-family="Microsoft YaHei" fill="#006B65" font-size="18" font-weight="700" text-anchor="middle">发问并获答</text>
+<text x="834" y="250" font-family="Arial" fill="#006B65" font-size="19" font-weight="700" text-anchor="middle">1</text>
+<text x="724" y="292" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">到达目的地后再决定如何开口</text>
+</svg>

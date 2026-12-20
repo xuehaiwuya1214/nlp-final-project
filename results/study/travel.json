@@ -1,0 +1,279 @@
+{
+  "runtime": "34bd17e171f3a76ab17d20b6056523027ebff4fc",
+  "summary": {
+    "evaluation": {
+      "runs": 9,
+      "steps": 327,
+      "choices": 6,
+      "blocked": 2,
+      "before": 4,
+      "after": 6
+    },
+    "development": {
+      "runs": 3,
+      "steps": 109,
+      "choices": 3,
+      "blocked": 2,
+      "before": 1,
+      "after": 3
+    }
+  },
+  "trials": [
+    {
+      "batch": "pilot",
+      "case": "students",
+      "steps": 40,
+      "calls": 263,
+      "actions": "b876213b1964b428710268aa294f8f6fa75d7e94d1087b52cda170814c4dadcb",
+      "choices": [
+        {
+          "step": 16,
+          "start": "楼上第二间",
+          "destination": "楼上第一间",
+          "intention": "practice",
+          "route": [
+            "楼上第一间"
+          ],
+          "first": "first",
+          "offered": false,
+          "old_short": "",
+          "old_full": "first",
+          "new_short": "",
+          "fixed": "first",
+          "actual": "compare"
+        },
+        {
+          "step": 20,
+          "start": "顶层门外",
+          "destination": "学院石院",
+          "intention": "key",
+          "route": [
+            "楼上第二间",
+            "楼上第一间",
+            "学院石院"
+          ],
+          "first": "second",
+          "offered": false,
+          "old_short": "",
+          "old_full": "second",
+          "new_short": "",
+          "fixed": "second",
+          "actual": "door"
+        }
+      ]
+    },
+    {
+      "batch": "pilot",
+      "case": "league",
+      "steps": 29,
+      "calls": 188,
+      "actions": "4da525b65a994b4eb127e3e085803ec78ebc2dc6e0d1b45740a9cb3b0580b55a",
+      "choices": [
+        {
+          "step": 14,
+          "start": "广场背街",
+          "destination": "贝克街起居室",
+          "intention": "hours",
+          "route": [
+            "萨克斯·科堡广场",
+            "贝克街起居室"
+          ],
+          "first": "square",
+          "offered": true,
+          "old_short": "square",
+          "old_full": "square",
+          "new_short": "square",
+          "fixed": "square",
+          "actual": "square"
+        }
+      ]
+    },
+    {
+      "batch": "pilot",
+      "case": "hound",
+      "steps": 40,
+      "calls": 239,
+      "actions": "5f5d5fad126e2e2822ca72a640077f1f2faa64876efaf9b3d9236197806f29c4",
+      "choices": []
+    },
+    {
+      "batch": "series1",
+      "case": "students",
+      "steps": 27,
+      "calls": 141,
+      "actions": "748c3fe181d05f9d6d5e58e4a1b1520fe65b63512f8f103612a5c8a1a7f3b699",
+      "choices": [
+        {
+          "step": 20,
+          "start": "学院石院",
+          "destination": "学院运动场",
+          "intention": "visit.学院运动场",
+          "route": [
+            "学院运动场"
+          ],
+          "first": "field",
+          "offered": true,
+          "old_short": "field",
+          "old_full": "field",
+          "new_short": "field",
+          "fixed": "field",
+          "actual": "field"
+        }
+      ]
+    },
+    {
+      "batch": "series1",
+      "case": "league",
+      "steps": 40,
+      "calls": 256,
+      "actions": "aa3e432a11228a5af4ad2faccc06eae7b9960a7d916190aed235de72842d6627",
+      "choices": [
+        {
+          "step": 21,
+          "start": "广场背街",
+          "destination": "都市郊区银行科堡分行",
+          "intention": "slabs",
+          "route": [
+            "都市郊区银行科堡分行"
+          ],
+          "first": "bank",
+          "offered": false,
+          "old_short": "",
+          "old_full": "bank",
+          "new_short": "",
+          "fixed": "bank",
+          "actual": "say"
+        }
+      ]
+    },
+    {
+      "batch": "series1",
+      "case": "hound",
+      "steps": 40,
+      "calls": 201,
+      "actions": "95d85e57a6a5b85b43b66543c55686f3a2269fcc200b27a523e9994a7470135b",
+      "choices": []
+    },
+    {
+      "batch": "series2",
+      "case": "students",
+      "steps": 40,
+      "calls": 281,
+      "actions": "bc2d3fa2e79480ea543dae1ed40323b0e3f056fe6576c17199afb196c05d5c0a",
+      "choices": [
+        {
+          "step": 18,
+          "start": "楼上第二间",
+          "destination": "学院石院",
+          "intention": "key",
+          "route": [
+            "楼上第一间",
+            "学院石院"
+          ],
+          "first": "first",
+          "offered": false,
+          "old_short": "",
+          "old_full": "first",
+          "new_short": "",
+          "fixed": "first",
+          "actual": "revision"
+        },
+        {
+          "step": 20,
+          "start": "楼上第二间",
+          "destination": "学院运动场",
+          "intention": "visit.学院运动场",
+          "route": [
+            "楼上第一间",
+            "学院石院",
+            "学院运动场"
+          ],
+          "first": "first",
+          "offered": true,
+          "old_short": "first",
+          "old_full": "first",
+          "new_short": "first",
+          "fixed": "first",
+          "actual": "first"
+        }
+      ]
+    },
+    {
+      "batch": "series2",
+      "case": "league",
+      "steps": 29,
+      "calls": 176,
+      "actions": "4c25451106460e2914e5cad99d3933cca5fcff600cb6d3a3ca8974d0d12c3b88",
+      "choices": []
+    },
+    {
+      "batch": "series2",
+      "case": "hound",
+      "steps": 40,
+      "calls": 224,
+      "actions": "1c078ca3cea195a76e1229d4a91e3161e908afd9c7af7840347fd197cc26cd6d",
+      "choices": []
+    },
+    {
+      "batch": "series3",
+      "case": "students",
+      "steps": 40,
+      "calls": 249,
+      "actions": "e8876f31c1e6fbdfaf55f2385f78ddebf5f7e1acd0ec26abab1d93d45ebc6d79",
+      "choices": [
+        {
+          "step": 20,
+          "start": "楼上第二间",
+          "destination": "学院书房",
+          "intention": "chair",
+          "route": [
+            "楼上第一间",
+            "学院石院",
+            "学院书房"
+          ],
+          "first": "first",
+          "offered": true,
+          "old_short": "first",
+          "old_full": "first",
+          "new_short": "first",
+          "fixed": "first",
+          "actual": "first"
+        },
+        {
+          "step": 28,
+          "start": "苏姆斯的卧室",
+          "destination": "学院运动场",
+          "intention": "visit.学院运动场",
+          "route": [
+            "学院书房",
+            "学院石院",
+            "学院运动场"
+          ],
+          "first": "study",
+          "offered": true,
+          "old_short": "study",
+          "old_full": "study",
+          "new_short": "study",
+          "fixed": "study",
+          "actual": "study"
+        }
+      ]
+    },
+    {
+      "batch": "series3",
+      "case": "league",
+      "steps": 31,
+      "calls": 171,
+      "actions": "3e292321f03400acdd3a729e14b22bbbd1c001f9eac0f4cf0923c7e8ab4be966",
+      "choices": []
+    },
+    {
+      "batch": "series3",
+      "case": "hound",
+      "steps": 40,
+      "calls": 244,
+      "actions": "99a0424cd16f00b409b8128648b0099401fe87b4702c97df55efb3d888715f97",
+      "choices": []
+    }
+  ]
+}

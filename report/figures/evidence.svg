@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318">
+<title>一项比对需要来自两地的四条亲历记录</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="24" font-family="Microsoft YaHei" fill="#17364A" font-size="20" font-weight="700" text-anchor="start">(a)  原著细节与本轮查验</text>
+<text x="538" y="24" font-family="Microsoft YaHei" fill="#17364A" font-size="20" font-weight="700" text-anchor="start">(b)  保持内容不变，替换来源</text>
+<path d="M10,40 L890,40" stroke="#B4C8CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M516,51 L516,309" stroke="#B4C8CC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="18" y="75" font-family="Microsoft YaHei" fill="#285F92" font-size="20" font-weight="700" text-anchor="start">庄园</text>
+<text x="73" y="75" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">亨利同意出示</text>
+<text x="274" y="75" font-family="Microsoft YaHei" fill="#006B65" font-size="20" font-weight="700" text-anchor="start">泥沼</text>
+<text x="329" y="75" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">查验遗落物</text>
+<g transform="translate(38 90) scale(0.94)">
+<path d="M18 7 Q39 14 80 6 L75 38 Q86 58 106 68 Q119 74 138 80 Q151 86 144 98 C127 102 90 102 68 96 Q49 88 39 91 L8 92 L8 71 Q7 59 16 51 Z" stroke="#17364A" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<path d="M8 91 L42 90 L68 95 Q104 100 146 95 L145 102 Q103 110 67 101 Q51 95 40 96 L39 102 H7Z" stroke="#17364A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#B9844C"/>
+<path d="M21 15 Q45 21 73 13 M14 69 Q32 58 57 86 M20 52 Q50 50 63 46 Q66 68 97 84 M61 20 L59 43 M109 74 Q93 77 92 96 M20 85 L36 84 M116 81 Q141 83 139 90" stroke="#8AAAB4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M62 23 L82 20 M61 29 L81 27 M61 35 L80 33 M60 41 L82 39 M64 47 L85 44 M70 53 L89 49 M77 60 L94 54 M85 67 L100 60 M12 79 Q29 70 39 82" stroke="white" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M46 27 Q11 12 23 32 Q30 45 46 27 Q60 9 53 18 M46 27 Q56 40 36 48" stroke="#D99542" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="45" cy="26" r="4" fill="#FAEDD7" stroke="#D99542" stroke-width="1"/>
+</g>
+<g transform="translate(311 90) scale(0.94)">
+<g transform="translate(150 0) scale(-1 1)">
+<path d="M18 7 Q39 14 80 6 L75 38 Q86 58 106 68 Q119 74 138 80 Q151 86 144 98 C127 102 90 102 68 96 Q49 88 39 91 L8 92 L8 71 Q7 59 16 51 Z" stroke="#17364A" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<path d="M8 91 L42 90 L68 95 Q104 100 146 95 L145 102 Q103 110 67 101 Q51 95 40 96 L39 102 H7Z" stroke="#17364A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#B9844C"/>
+<path d="M21 15 Q45 21 73 13 M14 69 Q32 58 57 86 M20 52 Q50 50 63 46 Q66 68 97 84 M61 20 L59 43 M109 74 Q93 77 92 96 M20 85 L36 84 M116 81 Q141 83 139 90" stroke="#8AAAB4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M62 23 L82 20 M61 29 L81 27 M61 35 L80 33 M60 41 L82 39 M64 47 L85 44 M70 53 L89 49 M77 60 L94 54 M85 67 L100 60 M12 79 Q29 70 39 82" stroke="white" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M46 27 Q11 12 23 32 Q30 45 46 27 Q60 9 53 18 M46 27 Q56 40 36 48" stroke="#D99542" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="45" cy="26" r="4" fill="#FAEDD7" stroke="#D99542" stroke-width="1"/>
+</g>
+</g>
+<text x="107" y="219" font-family="Microsoft YaHei" fill="#285F92" font-size="18" font-weight="700" text-anchor="middle">左脚  ·  厂记</text>
+<path d="M73,229 L73,239" stroke="#285F92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M137,229 L137,239" stroke="#285F92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M73 239 H137" stroke="#285F92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M107 239 V253 H245" stroke="#285F92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="382" y="219" font-family="Microsoft YaHei" fill="#006B65" font-size="18" font-weight="700" text-anchor="middle">右脚  ·  厂记</text>
+<path d="M348,229 L348,239" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M412,229 L412,239" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M348 239 H412" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M382 239 V253 H245" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M245,253 L245,269" stroke="#17364A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M245 269 L249.4 261.0 L240.6 261.0Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="245" y="296" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">比对两只靴子的厂记与左右脚</text>
+<text x="590" y="76" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">左脚</text>
+<text x="675" y="76" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">左靴厂记</text>
+<text x="762" y="76" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">右脚</text>
+<text x="842" y="76" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">右靴厂记</text>
+<circle cx="590" cy="109" r="13" fill="#D9EEEA" stroke="#006B65" stroke-width="1.7"/>
+<path d="M583 109 l5 5 9 -11" stroke="#006B65" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="675" cy="109" r="13" fill="#D9EEEA" stroke="#006B65" stroke-width="1.7"/>
+<path d="M668 109 l5 5 9 -11" stroke="#006B65" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="762" cy="109" r="13" fill="#D9EEEA" stroke="#006B65" stroke-width="1.7"/>
+<path d="M755 109 l5 5 9 -11" stroke="#006B65" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="842" cy="109" r="13" fill="#D9EEEA" stroke="#006B65" stroke-width="1.7"/>
+<path d="M835 109 l5 5 9 -11" stroke="#006B65" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="718" y="152" font-family="Microsoft YaHei" fill="#006B65" font-size="18" font-weight="700" text-anchor="middle">四项均亲历，开放比对操作</text>
+<circle cx="590" cy="220" r="13" fill="#D9EEEA" stroke="#006B65" stroke-width="1.7"/>
+<path d="M583 220 l5 5 9 -11" stroke="#006B65" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="675" cy="220" r="13" fill="#D9EEEA" stroke="#006B65" stroke-width="1.7"/>
+<path d="M668 220 l5 5 9 -11" stroke="#006B65" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="762" cy="220" r="13" fill="#D9EEEA" stroke="#006B65" stroke-width="1.7"/>
+<path d="M755 220 l5 5 9 -11" stroke="#006B65" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="842" cy="220" r="13" fill="#FAEDD7" stroke="#9E501C" stroke-width="1.7"/>
+<text x="842" y="226" font-family="Microsoft YaHei" fill="#9E501C" font-size="16" font-weight="700" text-anchor="middle">引</text>
+<text x="718" y="263" font-family="Microsoft YaHei" fill="#9E501C" font-size="18" font-weight="700" text-anchor="middle">右靴厂记仅为转述，继续查证</text>
+<path d="M542,174 L889,174" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 4"/>
+<text x="718" y="300" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">比对本身仍须由角色选择执行</text>
+</svg>

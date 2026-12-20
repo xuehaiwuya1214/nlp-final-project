@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>贝克街案卷 · 自主模拟实验</title>
+<style>
+:root{--paper:#faf8f2;--ink:#122e3c;--muted:#526571;--green:#00685c;--sea:#d5e9e4;--orange:#91481e;--sand:#f9ead6;--edge:#d6dad5;--serif:Georgia,'Songti SC','STSong','SimSun',serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 'Segoe UI','Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit;cursor:pointer}button,select,.link{border:1px solid #afbbb9;border-radius:5px;background:white;padding:6px 12px}
+button:hover,.link:hover{border-color:var(--green);color:var(--green)}button[disabled]{opacity:.45;cursor:default}a{color:var(--green)}a.link{text-decoration:none;display:inline-block}
+:focus-visible{outline:3px solid #bf7128;outline-offset:3px}
+header{background:#112f3c;color:#fffef5;border-bottom:3px solid #be9355}
+.wrap{width:min(1160px,93%);margin:0 auto}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:10px;flex-wrap:wrap}
+.brand{display:flex;gap:15px;align-items:center}.mark{padding:0 15px 0 0;border-right:1px solid #547381;color:#ffe1a9;font:italic 31px var(--serif)}
+.kicker{letter-spacing:.12em;font:600 12px/1.6 'Segoe UI',sans-serif;color:#f3d4a1}
+h1,h2,h3,p{margin:0}h1{font:700 24px/1.45 var(--serif);letter-spacing:.06em}
+h2{font:700 26px/1.55 var(--serif)}h3{font:bold 18px/1.45 var(--serif)}.top a{color:#ffedcf;font-size:14px;text-underline-offset:4px}
+nav{display:flex;gap:12px}nav button{background:none;border:0;border-radius:0;color:#d8e4e7;padding:10px 18px;border-bottom:4px solid transparent;font-weight:600}
+nav button[aria-pressed=true],nav button:hover{border-color:#f3d4a1;color:#ffe5b2}
+main{padding:26px 0 42px}.heading,.row,.filters,.foot,.pair{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.heading,.foot{justify-content:space-between}
+.heading{margin-bottom:14px}.muted,.help{color:var(--muted);font-size:14px}.help{margin:12px 0 20px;max-width:75em}
+.filters{padding:14px 0 18px;border-top:1px solid var(--edge)}.filters label{display:flex;gap:5px;align-items:center;color:var(--muted);font-size:14px}select{color:var(--ink);max-width:100%;font-size:15px}
+.switches{display:flex;flex-wrap:wrap;gap:4px}button[aria-pressed=true]:not(nav button){background:var(--green);color:white;border-color:var(--green)}
+.sheet{background:white;border:1px solid var(--edge);border-radius:8px;overflow:auto;margin-bottom:18px}
+table{width:100%;border-spacing:0;text-align:right;white-space:nowrap;font-size:15px}th,td{padding:14px 12px;border-bottom:1px solid #e4e9e6}th{font-size:14px;background:#eff2ee}
+tr:last-child td{border:0}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white;z-index:1}th:first-child{background:#eff2ee}
+tbody tr.ours td{background:#f4faf9;font-weight:bold}tbody tr:hover td{background:#f6f4ea}td:first-child{font-weight:600;min-width:125px}
+td.best{color:var(--green);font-weight:700}.meter{width:100%;height:4px;border-radius:2px;background:#e6ebe9;margin-top:5px;overflow:hidden}.meter i{height:100%;display:block;background:#acc1c2}.best i{background:var(--green)}
+small{font-size:13px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{padding:18px 19px;background:white;border:1px solid var(--edge);border-radius:8px;min-width:0}
+.panel h3,.panel .row{margin-bottom:8px}.tag{display:inline-block;border-radius:3px;padding:1px 8px;background:var(--sea);color:var(--green);font-size:13px;font-weight:600}
+#note{margin-bottom:12px;color:var(--orange)}details{background:#eff2ee;border-radius:6px;padding:8px 14px;margin:14px 0;line-height:1.8;font-size:14px}
+summary{cursor:pointer;font-weight:600}details p{white-space:pre-line;margin-top:10px}#dims{margin:5px 0}.dim{padding:6px 13px;font-size:14px}
+.reasons{display:flex;align-items:baseline;gap:12px;min-height:112px;margin:12px 0;border-top:1px solid var(--edge);padding-top:12px}
+.grade{font:700 36px var(--serif);color:var(--green)}.reason{font-size:15px;color:#354b56}.ref{display:block;border:0;font-size:14px;background:none;padding:2px 0;color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.script{max-height:54vh;overflow:auto;scrollbar-width:thin;border-top:1px solid var(--edge);padding:7px 7px 5px 0}
+.line{display:grid;grid-template-columns:2.2em 1fr;gap:8px;font:16px/1.86 var(--serif);padding:7px 9px;margin:3px 0;border-left:3px solid transparent;overflow-wrap:anywhere;white-space:pre-wrap}
+.line b{font:13px/2.2 'Segoe UI',sans-serif;color:#5d717b;text-align:center}.selected{background:#fff3d9;border-color:#c58a41}.selected b{color:var(--orange)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0 16px;font-size:14px}.legend span:before{content:' ';display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:middle}
+.track{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px}
+.track button{font:600 14px/1.55 'Segoe UI',sans-serif;border:1px solid transparent;padding:7px 0;position:relative;border-radius:4px}
+.track .dry,.dry:before{color:#485f6a;background:#e4e9e8}.track .wet,.wet:before{color:#055e56;background:#c3e7de}
+.track .ready:after{content:' ';background:#a05429;width:6px;height:6px;border-radius:100%;position:absolute;bottom:3px;right:4px}.ready:before{background:#a05429;border-radius:50%}
+.track .solved,.solved:before{background:#0e665f;color:white}.track button.sel{outline:2px solid var(--ink);outline-offset:1px}
+.track .later{border:1px dashed #956134}.track .later:first-of-type{margin-top:6px}
+.foot{margin:18px 0}.details{word-break:break-word}.details code{color:#295363;font-size:13px}.steptext{white-space:pre-line;font:17px/1.82 var(--serif);margin:10px 0}
+.filters label,.filters select{min-width:0;max-width:100%}.filters label{flex-wrap:wrap}
+.probe-lead{font:18px/1.85 var(--serif);margin:12px 0 18px}.probe-result{margin:12px 0 8px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.probe-result strong{color:var(--green)}.probe-result.wrong strong{color:var(--orange)}
+.panel .event{display:grid;grid-template-columns:3.1em 1fr;align-items:baseline;gap:7px;padding:8px 0;border-top:1px solid var(--edge)}
+.event time{color:var(--muted);font-size:13px}.event.key{background:#fff3d9}.examples{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#progress{font-weight:bold}.mini{font-size:13px}.aside{color:#536a72;background:#f0f4f3;padding:10px 15px;font-size:14px;margin:13px 0;border-left:3px solid #427673}
+footer{padding:17px 0;border-top:1px solid #bcc8c5;color:var(--muted);font-size:13px;display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:780px){.cards{grid-template-columns:1fr}.heading{gap:8px}h1{font-size:20px}h2{font-size:22px}.top{padding:16px 0 10px}.top a{font-size:13px}
+nav{gap:5px;justify-content:space-between}nav button{font-size:14px;padding:10px 5px}.filters,.row{gap:8px}.filters label{font-size:13px}button,select{font-size:14px;padding:6px 8px}
+td,th{padding:12px 9px}table{font-size:14px}.track{grid-template-columns:repeat(10,minmax(0,1fr))}.track button{font-size:13px}.panel{padding:14px 11px}
+.reasons{min-height:0}.script{max-height:40vh}.mark{font-size:24px}.line{grid-template-columns:1.6em 1fr;padding:6px 4px}
+main{padding-top:16px}.brand{gap:10px}.mark{padding-right:10px}.track .ready:after{width:4px;height:4px;right:2px;bottom:2px}.switches{gap:5px}}
+</style>
+<header><div class="wrap">
+<div class="top"><div class="brand"><div class="mark" aria-hidden="true">221B</div><div><div class="kicker">贝克街案卷　/　实验档案</div><h1>交互式小说世界的自主模拟</h1></div></div>
+<a href="../../report/贝克街案卷-课程报告.pdf">阅读课程报告 ↗</a></div>
+<nav aria-label="查看方式"><button id="board">方法比较</button><button id="compare">逐条评审</button><button id="trajectory">长程轨迹</button><button id="probes">机制检验</button></nav>
+</div></header>
+<main class="wrap"><div id="note"></div><div id="work"></div></main>
+<div class="wrap"><footer><span>贝克街案卷 · 本页离线读取已归档的模型输出</span><a href="scores.csv">逐项评分 CSV</a><a href="materials.csv">原著材料 CSV</a><a href="summary.json">统计结果 JSON</a><a href="../../experiments/study/PROTOCOL.md">评测协议</a></footer></div>
+<script type="application/json" id="experiment"><!--DATA--></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), D=JSON.parse($("experiment").textContent), S=D.stats;
+const names={prior:"早期版",live:"改进前",bookworld:"BookWorld",evolving:"EvolvingWorld",final:"最终版"};
+const titles=Object.fromEntries(Object.keys(D.books).map(c=>[c,D.books[c].title]));
+const tracks={script:"剧本",dialogue:"对白",volume:"等字数对白"};
+const axes={script:["CF","KB","CA","CR","PC","IS","WQ"],dialogue:["VO","RE","NA"]};
+const ui={mode:"board",view:"script",case:"students",section:"all",rep:"1",x:"final",y:"bookworld",dim:"CF",agent:"final",step:1};
+const doc=$("work"), active=()=>D.books[ui.case].rounds[ui.rep];
+const node=(tag,parent,value,cls)=>{const n=document.createElement(tag); if(cls)n.className=cls; if(value!==undefined)n.textContent=value; parent.append(n);return n;};
+function btn(parent,text,on,cls,chosen){
+ const e=node("button",parent,text,cls);e.onclick=on;
+ if(chosen!==undefined)e.setAttribute("aria-pressed",String(chosen)); return e;
+}
+function choose(parent,label,choices,selected,act){
+ const l=node("label",parent,label),sel=node("select",l);sel.setAttribute("aria-label",label);
+ for(const [v,t] of Object.entries(choices)){const opt=node("option",sel,t);opt.value=v;opt.selected=v===selected;}
+ sel.onchange=()=>act(sel.value);return sel;
+}
+function controls(parent){
+ choose(parent,"作品",titles,ui.case,v=>{ui.case=v;ui.step=1;draw()});
+ choose(parent,"开局",Object.fromEntries(D.reps.map(r=>[String(r),"第 "+r+" 局"])),ui.rep,v=>{ui.rep=v;ui.step=1;draw()});
+}
+function heading(msg){const h=node("div",doc,"","heading");node("h2",h,msg);return h;}
+function switchView(p){
+ const s=node("div",p,"","switches");
+ for(const [key,txt] of Object.entries(tracks)){
+   btn(s,txt,()=>{ui.view=key;ui.dim=axes[key==="script"?"script":"dialogue"][0];draw()},"",ui.view===key);
+ }
+}
+function fmt(x){const q=Math.round(Math.abs(x)*100+1e-6);return (x<0&&q?"−":"")+(q/100).toFixed(2)}
+function signed(x){return (x>0?"+":"")+fmt(x)}
+function table(head){
+ const box=node("div",doc,"","sheet");box.tabIndex=0;
+ const t=node("table",box),row=node("tr",node("thead",t));
+ head.forEach(h=>node("th",row,h));return node("tbody",t);
+}
+function summary(){
+ const h=heading("五种方法的自主表现");switchView(h);
+ const T=S.scores[ui.view],vol=ui.view==="volume";
+ const head=node("div",doc,"","filters");
+ if(!vol)choose(head,"汇总范围",{all:"三部作品等权",...titles},ui.section,v=>{ui.section=v;draw()});
+ node("span",head,"每部作品 "+D.reps.length+" 次开局　·　"+S.judge.reviews+" 次有效换序评阅　·　满分 5 分","muted");
+ if(vol){
+  node("p",doc,"补充评测按约 450 个非空白字符取整句前缀。每一对的分差均为最终版减对手，两种顺序取均值。","help");
+  const body=table(["直接对手","声口辨识","回应质量","对白自然度","均分差","较高 / 相同 / 较低"]);
+  for(const [a,entry] of Object.entries(T.direct)){
+    const tr=node("tr",body);node("td",tr,names[a]);
+    for(const key of [...axes.dialogue,"mean"])node("td",tr,signed(entry.delta[key]));
+    const q=entry.signs.mean;node("td",tr,[q.positive,q.equal,q.negative].join(" / "));
+  }
+ }else{
+  const board=ui.section==="all"?T.board:T.by_case[ui.section],keys=[...axes[ui.view],"mean"];
+  const body=table(["方法",...axes[ui.view].map(k=>D.labels[k]),"均分"]);
+  for(const [a,item] of Object.entries(board)){
+    const tr=node("tr",body,"",a==="final"?"ours":"");node("td",tr,names[a]);
+    for(const key of keys){
+     const best=Math.max(...Object.values(board).map(v=>v[key]));
+     const td=node("td",tr,fmt(item[key]),best-item[key]<1e-7?"best":"");
+     td.title=D.rubrics[key]||"各维度等权平均";
+     const bar=node("i",node("div",td,"","meter"));bar.style.width=(item[key]/5*100)+"%";
+    }
+  }
+  node("p",doc,"深绿色标出各列最高分，横条刻度为 0 至 5。"+(ui.view==="script"?"剧本取最接近 1,400 个非空白字符的完整记录前缀。":"对白取前 8 次署名发言，若有不足则全组等量缩减。")+"每种方法先对两个位置、四个对手分别取均值，再平均各次开局。","help");
+ }
+ const layout=node("div",doc,"","cards"),left=node("div",layout,"","panel"),right=node("div",layout,"","panel");
+ node("h3",left,"从分数回到原句");node("p",left,"每对方法用 A、B 两种排列评阅。切换顺序可以看到同一段文字的分数和评语如何变化。","help");
+ btn(left,"核对本项评分 →",()=>{if(!vol&&ui.section!=="all")ui.case=ui.section;ui.mode="compare";draw()});
+ node("h3",right,"追踪一次决定的后果");node("p",right,"沿时间轴检查内部系统的行动、发言与新增材料。主实验止于第 40 步，延长部分单独标记。","help");
+ btn(right,"浏览实际轨迹 →",()=>{if(!vol&&ui.section!=="all")ui.case=ui.section;ui.mode="trajectory";draw()});
+ if(!D.preview)examples();
+ const text=node("details",doc);node("summary",text,"比较口径与模型版本");
+ node("p",text,"生成模型为 "+S.model+"，自动评审为 "+S.judge_model+"。程序、地图、行动格式和推理开销随方法而异。第一版与改进前版本均运行在线自主系统，外部方法运行作者模拟器并适配相同开场。换序评阅共用原剧本，不能视为新的开局。");
+ for(const k of Object.keys(names))node("p",text,names[k]+"　"+(k==="final"?S.runtime:S.fingerprints[k]).slice(0,7));
+}
+function review(){
+ const header=heading("匿名评审与引用原句");switchView(header);
+ const row=node("div",doc,"","filters");controls(row);
+ const vol=ui.view==="volume";
+ if(vol&&ui.x!=="final"&&ui.y!=="final")ui.x="final";
+ const pick=(side,val)=>{
+   const other=side==="x"?"y":"x";
+   if(val===ui[other]) ui[other]=ui[side];
+   ui[side]=val;
+   if(vol&&ui[other]!=="final"&&val!=="final")ui[other]="final";
+   draw();
+ };
+ choose(row,"A",names,ui.x,v=>pick("x",v));
+ btn(row,"交换顺序",()=>{[ui.x,ui.y]=[ui.y,ui.x];draw()});
+ choose(row,"B",names,ui.y,v=>pick("y",v));
+ const item=active(),score=item.scores[[ui.view,ui.x,ui.y].join(".")];
+ if(!score){node("p",doc,"本组未满足最低取样长度。");return;}
+ const dims=node("div",doc,"","switches");dims.id="dims";
+ Object.keys(score.A).forEach(key=>btn(dims,D.labels[key],()=>{ui.dim=key;draw()},"dim",key===ui.dim));
+ node("p",doc,D.rubrics[ui.dim]+(vol?"　本项仅评最终版与其他方法的组合。":""),"help");
+ const cards=node("div",doc,"","cards");
+ for(const [side,arm] of [["A",ui.x],["B",ui.y]]){
+  const [points,n,why]=score[side][ui.dim];const rows=item.packets[ui.view][arm];
+  const panel=node("section",cards,"","panel"),r=node("div",panel,"","heading");
+  node("h3",r,side+"　"+names[arm]);node("span",r,rows.length+" 条 · "+Array.from(rows.join("").replace(/\s/g,"")).length+" 字符","muted");
+  const whybox=node("div",panel,"","reasons");node("span",whybox,points,"grade");
+  const detail=node("div",whybox);node("p",detail,why,"reason");
+  const go=()=>{scroll.scrollTop=hit.offsetTop-scroll.offsetTop-Math.max(12,(scroll.clientHeight-hit.offsetHeight)/2)};
+  btn(detail,"定位第 "+n+" 条 ↓",go,"ref");
+  const scroll=node("div",panel,"","script");scroll.tabIndex=0;scroll.setAttribute("aria-label",side+" 的评审文本");
+  const nodes=rows.map((s,i)=>{const line=node("div",scroll,"","line");node("b",line,i+1);node("span",line,s);return line;});
+  const hit=nodes[Number(n)-1]; hit.classList.add("selected");
+  requestAnimationFrame(go);
+ }
+ node("p",doc,"这里显示的是当前排列下的一次模型评分。点击“交换顺序”查看反向评阅。正文按评审输入编号，金色标注对应模型引用的记录。","help");
+ const opening=node("details",doc);node("summary",opening,"查看不计分的三段共同开场");
+ D.books[ui.case].intro.forEach(t=>node("p",opening,t));
+}
+function trajectory(){
+ const header=heading("主人公的行动轨迹");
+ const a=node("div",doc,"","filters");controls(a);
+ const k={prior:names.prior,live:names.live,final:names.final};
+ choose(a,"版本",k,ui.agent,v=>{ui.agent=v;ui.step=1;draw()});
+ const b=D.books[ui.case],t=active().paths[ui.agent],n=t.steps.length;
+ const last=t.progress[t.main-1],eligible=t.progress.find(v=>v.can_solve);
+ const status=v=>v.correct?"正确提交":v.outcome?v.outcome:v.can_solve?"材料已齐，尚未提交":"材料尚未齐备";
+ node("span",header,"主实验第 "+last.step+" 步 · "+status(last),"tag");
+ const end=t.progress[n-1], extended=n>t.main;
+ let msg="本局"+(eligible?"在第 "+eligible.step+" 步首次具备支持正确解释的材料":"尚未具备支持正确解释的材料")+"。";
+ if(extended)msg+="第 41 步起为独立归档的续跑，第 "+n+" 步时"+status(end)+"。";
+ node("p",doc,msg+" 选择任一格查看当步记录。","help");
+ const legend=node("div",doc,"","legend");
+ for(const [key,what] of [["wet","有新增材料"],["dry","无新增材料"],["ready","材料齐备"],["solved","正确提交"]])node("span",legend,what,key);
+ if(extended)node("span",legend,"虚线为续跑");
+ const timeline=node("div",doc,"","track");
+ const picks=[];
+ t.progress.forEach((p,i)=>{
+   const delta=p.verified-(i?t.progress[i-1].verified:0);
+   const el=btn(timeline,p.step,()=>select(p.step),[delta?"wet":"dry",p.can_solve?"ready":"",p.correct?"solved":"",p.step>t.main?"later":""].join(" "));
+   el.title="第 "+p.step+" 步，新增 "+delta+" 项，"+status(p);
+   el.setAttribute("aria-label",el.title);picks.push(el);
+ });
+ const line=node("div",doc,"","foot"), prev=btn(line,"← 上一步",()=>select(ui.step-1)), progress=node("span",line);
+ progress.id="progress";progress.setAttribute("aria-live","polite");
+ const next=btn(line,"下一步 →",()=>select(ui.step+1));
+ const details=node("div",doc,"","cards"),scene=node("section",details,"","panel"),right=node("section",details,"","panel details");
+ function select(i){
+  if(i<1||i>n)return;
+  ui.step=i;prev.disabled=i===1;next.disabled=i===n;
+  picks.forEach((e,j)=>{e.classList.toggle("sel",i===j+1);e.setAttribute("aria-current",i===j+1?"step":"false")});
+  const action=t.steps[i-1],p=t.progress[i-1],added=p.verified-(i===1?0:t.progress[i-2].verified);
+  progress.textContent=(i>t.main?"续跑":"主实验")+" · 第 "+i+" / "+n+" 步";
+  scene.replaceChildren();right.replaceChildren();
+  node("h3",scene,action.time+"　"+(b.locations[action.at]||action.at));
+  const rows=t.rows.filter(r=>r.step===i);
+  if(!rows.length)node("p",scene,"这一步没有另行呈现文字。","help");
+  let place=b.locations[action.at]||action.at,when=action.time;
+  for(const r of rows){
+    if(place!==r.place||when!==r.time){
+       place=r.place;when=r.time;node("p",scene,when+"　"+place,"muted");
+    }
+    node("p",scene,r.text,"steptext");
+  }
+  node("h3",right,"决策与执行记录");
+  node("p",right,"累计 "+p.verified+" 项材料，本步新增 "+added+" 项。"+status(p)+"。","help");
+  node("code",right,action.event+"  ·  "+action.tool+" / "+action.action);
+  const intent=action.intention;
+  if(intent){
+   const statuses={travelling:"在途中",arrived:"已抵达，待核查",visited:"已到访",attempted:"已执行查证",replaced:"已更换",expired:"已过期"};
+   node("p",right,"延续第 "+intent.origin+" 步的计划，"+(statuses[intent.result]||intent.result)+"。","aside");
+  }
+  const choice=t.choices.find(c=>c.step===i);
+  if(choice)node("p",right,"本步意向　"+(choice.goal==="skip"?"暂缓选择":choice.goal),"muted");
+  for(const mark of action.withheld||[]){
+   node("p",right,(b.cast[mark.actor]||mark.actor)+"的一次发言因两次措辞均未通过核验而未呈现。","aside");
+   node("code",right,"核验 "+mark.attempts.join("、")+"　撤下 "+mark.event);
+  }
+  const voices=t.voices.filter(v=>v.step===i);
+  for(const v of voices){
+   const people=v.recipients.map(k=>b.cast[k]||k).join("、");
+   node("p",right,(b.cast[v.actor]||v.actor)+(v.kind==="letter"?"写信":v.private?"低语":"发言")+"　"+v.event+(people?"　接收者 "+people:""),"mini");
+   node("code",right,v.call);
+  }
+  const more=node("details",right);node("summary",more,"本步使用的模型响应（"+action.calls.length+"）");
+  if(action.plan)node("p",more,"原计划来自 "+action.plan.source);
+  action.calls.forEach(c=>node("p",more,c));
+ }
+ select(Math.min(ui.step,n));
+ const gates=S.gates["series"+ui.rep+"/"+ui.agent+"/"+ui.case];
+ const gate=node("details",doc);node("summary",gate,"查看本局最终缺少的条件（含结局）");
+ for(const [phase,result] of Object.entries(gates)){
+   const choice=result.choice;
+   node("p",gate,(phase==="main"?"主实验":"续跑")+"　"+(choice===null?"无正式提交":"已选处置为“"+b.goals[choice].label+"”"));
+   for(const entry of result.paths){
+     node("p",gate,"可行处置　"+b.goals[entry.option].label);
+     if(!entry.missing.length)node("span",gate,"本局满足其证据条件","tag");
+     for(const code of entry.missing){
+       const parts=code.split(".");
+       const label=parts[0]==="deduce"?"完成比对（"+(b.tools[parts[1]]||parts[1])+"）":b.facts[code]||b.tools[parts[0]]||code;
+       node("p",gate,"尚缺　"+label,"muted").title=code;
+     }
+   }
+ }
+ node("p",doc,"上方为全场记录，包含主人公不在场的事件。角色各自按传递关系获得记忆。调用标识对应模型响应，旧计划可直接驱动后续移动。早期版保留行动和调用记录，另外两个版本逐句核对角色发言来源。","help");
+}
+/*PROBES*/
+const modes={board:summary,compare:review,trajectory,probes};
+function draw(){
+ for(const id of Object.keys(modes))$(id).setAttribute("aria-pressed",String(ui.mode===id));
+ doc.replaceChildren();
+ modes[ui.mode]();
+}
+if(D.preview)$("probes").hidden=true;
+if(D.preview)$("note").textContent="排版校验 · 仅载入第一批记录";
+for(const id of Object.keys(modes))$(id).onclick=()=>{ui.mode=id;draw()};
+draw();
+</script>
+</html>

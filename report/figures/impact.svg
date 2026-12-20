@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="900" height="326">
+<title>最终版与各方法在相同开局中的直接评分差</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="9" y="22" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="start">最终版减对手</text>
+<text x="260" y="22" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">剧本 · 七维</text>
+<text x="509" y="22" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">对白 · 等发言数</text>
+<text x="758" y="22" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">对白 · 近似等字数</text>
+<path d="M6,34 L894,34" stroke="#B4C8CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M158,43 L158,250" stroke="#B4C8CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 5"/>
+<text x="158" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">−2</text>
+<path d="M234,43 L234,250" stroke="#73868B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="234" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M310,43 L310,250" stroke="#B4C8CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 5"/>
+<text x="310" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<text x="352" y="270" font-family="Microsoft YaHei" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">均差</text>
+<path d="M407,43 L407,250" stroke="#B4C8CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 5"/>
+<text x="407" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">−2</text>
+<path d="M483,43 L483,250" stroke="#73868B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="483" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M559,43 L559,250" stroke="#B4C8CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 5"/>
+<text x="559" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<text x="601" y="270" font-family="Microsoft YaHei" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">均差</text>
+<path d="M656,43 L656,250" stroke="#B4C8CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 5"/>
+<text x="656" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">−2</text>
+<path d="M732,43 L732,250" stroke="#73868B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="732" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M808,43 L808,250" stroke="#B4C8CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 5"/>
+<text x="808" y="270" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<text x="850" y="270" font-family="Microsoft YaHei" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">均差</text>
+<text x="8" y="75" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">早期版</text>
+<path d="M244.55555555555557,49 L244.55555555555557,89" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="247.57142857142858" cy="53" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="261.14285714285717" cy="56" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="255.71428571428572" cy="59" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="251.51428571428573" y="61.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="254.22857142857146" y="64.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="221.65714285714287" y="67.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M231.71428571428572 82.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M212.7142857142857 85.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M237.14285714285714 88.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="377" y="75" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">+0.28</text>
+<path d="M475.25925925925924,49 L475.25925925925924,89" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="483.0" cy="53" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="521.0" cy="56" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="451.3333333333333" cy="59" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="459.8" y="61.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="491.4666666666667" y="64.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="472.4666666666667" y="67.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M452.6666666666667 82.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M446.3333333333333 85.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M471.6666666666667 88.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="626" y="75" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">−0.20</text>
+<path d="M726.3703703703703,49 L726.3703703703703,89" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="713.0" cy="53" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="770.0" cy="56" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="706.6666666666666" cy="59" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="708.8" y="61.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="740.4666666666666" y="64.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="721.4666666666666" y="67.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M714.3333333333334 82.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M714.3333333333334 85.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M720.6666666666666 88.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="875" y="75" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">−0.15</text>
+<text x="8" y="127" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">改进前</text>
+<path d="M6,95 L894,95" stroke="#B4C8CC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M237.61904761904762,101 L237.61904761904762,141" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="239.42857142857142" cy="105" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="225.85714285714286" cy="108" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="263.8571428571429" cy="111" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="237.94285714285715" y="113.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="221.65714285714287" y="116.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="218.94285714285715" y="119.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M223.57142857142856 134.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M242.57142857142858 137.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M237.14285714285714 140.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="377" y="127" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">+0.10</text>
+<path d="M480.8888888888889,101 L480.8888888888889,141" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="476.6666666666667" cy="105" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="489.3333333333333" cy="108" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="508.3333333333333" cy="111" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="440.8" y="113.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="478.8" y="116.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="478.8" y="119.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M490.6666666666667 134.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M446.3333333333333 137.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M490.6666666666667 140.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="626" y="127" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">−0.06</text>
+<path d="M727.074074074074,101 L727.074074074074,141" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="732.0" cy="105" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="738.3333333333334" cy="108" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="770.0" cy="111" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="689.8" y="113.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="715.1333333333333" y="116.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="708.8" y="119.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M733.3333333333334 134.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M695.3333333333334 137.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M733.3333333333334 140.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="875" y="127" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">−0.13</text>
+<text x="8" y="179" font-family="Arial" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">BookWorld</text>
+<path d="M6,147 L894,147" stroke="#B4C8CC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M266.8730158730159,153 L266.8730158730159,193" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="285.57142857142856" cy="157" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="277.42857142857144" cy="160" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="299.14285714285717" cy="163" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="270.51428571428573" y="165.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="248.8" y="168.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="270.51428571428573" y="171.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M207.28571428571428 186.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M231.71428571428572 189.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M283.2857142857143 192.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="377" y="179" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">+0.87</text>
+<path d="M492.85185185185185,153 L492.85185185185185,193" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="495.6666666666667" cy="157" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="533.6666666666666" cy="160" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="445.0" cy="163" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="459.8" y="165.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="523.1333333333333" y="168.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="516.8" y="171.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M452.6666666666667 186.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M465.3333333333333 189.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M516.0 192.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="626" y="179" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">+0.26</text>
+<path d="M748.8888888888889,153 L748.8888888888889,193" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="744.6666666666666" cy="157" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="795.3333333333334" cy="160" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="763.6666666666666" cy="163" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="696.1333333333333" y="165.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="765.8" y="168.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="765.8" y="171.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M720.6666666666666 186.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M708.0 189.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M752.3333333333334 192.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="875" y="179" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">+0.44</text>
+<text x="8" y="231" font-family="Arial" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">EvolvingWorld</text>
+<path d="M6,199 L894,199" stroke="#B4C8CC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M221.33333333333334,205 L221.33333333333334,245" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="223.14285714285714" cy="209" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="215.0" cy="212" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="234.0" cy="215" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="224.3714285714286" y="217.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="224.3714285714286" y="220.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="205.3714285714286" y="223.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M212.71428571428572 238.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M182.85714285714286 241.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M242.57142857142856 244.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="377" y="231" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">−0.33</text>
+<path d="M468.9259259259259,205 L468.9259259259259,245" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="445.0" cy="209" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="445.0" cy="212" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="457.6666666666667" cy="215" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="440.8" y="217.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="523.1333333333333" y="220.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="485.1333333333333" y="223.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M509.66666666666663 238.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M421.0 241.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M465.3333333333333 244.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="626" y="231" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">−0.37</text>
+<path d="M728.4814814814815,205 L728.4814814814815,245" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="694.0" cy="209" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="744.6666666666666" cy="212" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<circle cx="694.0" cy="215" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<rect x="696.1333333333333" y="217.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="772.1333333333333" y="220.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="734.1333333333333" y="223.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M727.0 238.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M695.3333333333334 241.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<path d="M771.3333333333334 244.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="875" y="231" font-family="Arial" fill="#17364A" font-size="17" font-weight="700" text-anchor="end">−0.09</text>
+<path d="M6,284 L894,284" stroke="#B4C8CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="23" cy="308" r="4.5" fill="white" stroke="#285F92" stroke-width="2.2"/>
+<text x="36" y="314" font-family="Microsoft YaHei" fill="#285F92" font-size="17" font-weight="400" text-anchor="start">三个学生</text>
+<rect x="150.8" y="303.8" width="8.4" height="8.4" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<text x="168" y="314" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="400" text-anchor="start">红发会</text>
+<path d="M260 311.5 l5 -8.5 l5 8.5 Z" stroke="#9E501C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="#9E501C"/>
+<text x="278" y="314" font-family="Microsoft YaHei" fill="#9E501C" font-size="17" font-weight="400" text-anchor="start">猎犬</text>
+<path d="M357,298 L357,317" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="370" y="314" font-family="Microsoft YaHei" fill="#17364A" font-size="17" font-weight="400" text-anchor="start">直接交手均差</text>
+<text x="890" y="314" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="end">负值偏向对手，正值偏向最终版</text>
+</svg>

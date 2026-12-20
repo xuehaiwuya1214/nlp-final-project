@@ -1,0 +1,437 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 514" width="900" height="514">
+<title>成对轨迹中的材料增长、首次证据齐备和自主提交</title>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="652.2" y="39" width="233.6" height="441" rx="0" fill="#FAEDD7" stroke="none" stroke-width="1"/>
+<path d="M10,35 L891,35" stroke="#B4C8CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M15,19 L37,19" stroke="#285F92" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="45" y="25" font-family="Microsoft YaHei" fill="#285F92" font-size="17" font-weight="700" text-anchor="start">改进前</text>
+<path d="M145,19 L167,19" stroke="#006B65" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="176" y="25" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="700" text-anchor="start">最终版</text>
+<rect x="277" y="13" width="8" height="12" rx="0" fill="#445D6C" stroke="none" stroke-width="1"/>
+<text x="297" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="17" font-weight="400" text-anchor="start">材料增加</text>
+<circle cx="408" cy="19" r="6" fill="white" stroke="#9E501C" stroke-width="2.5"/>
+<text x="424" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="17" font-weight="400" text-anchor="start">首次齐备</text>
+<path d="M538 11 l8 8 l-8 8 l-8 -8Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="555" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="17" font-weight="400" text-anchor="start">正确提交</text>
+<path d="M680 13 l11 11 M680 24 l11 -11" stroke="#9E501C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="706" y="25" font-family="Microsoft YaHei" fill="#9E501C" font-size="17" font-weight="400" text-anchor="start">结束时未正确提交</text>
+<text x="10" y="62" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">作品 / 开局</text>
+<text x="190.84" y="62" font-family="Arial" fill="#17364A" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M190.84,70 L190.84,471" stroke="#B4C8CC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 4"/>
+<text x="295.96" y="62" font-family="Arial" fill="#17364A" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M295.96,70 L295.96,471" stroke="#B4C8CC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 4"/>
+<text x="412.76" y="62" font-family="Arial" fill="#17364A" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<path d="M412.76,70 L412.76,471" stroke="#B4C8CC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 4"/>
+<text x="529.56" y="62" font-family="Arial" fill="#17364A" font-size="17" font-weight="400" text-anchor="middle">30</text>
+<path d="M529.56,70 L529.56,471" stroke="#B4C8CC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 4"/>
+<text x="646.36" y="62" font-family="Arial" fill="#17364A" font-size="17" font-weight="400" text-anchor="middle">40</text>
+<path d="M646.36,70 L646.36,471" stroke="#B4C8CC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 4"/>
+<text x="763.16" y="62" font-family="Arial" fill="#17364A" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<path d="M763.16,70 L763.16,471" stroke="#B4C8CC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 4"/>
+<text x="879.96" y="62" font-family="Arial" fill="#17364A" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<path d="M879.96,70 L879.96,471" stroke="#B4C8CC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 4"/>
+<path d="M652.2,39 L652.2,480" stroke="#9E501C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 6"/>
+<text x="10" y="146" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">三个学生</text>
+<text x="117" y="102" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<text x="157" y="93" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,88 L498.52,88" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="233.76" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="245.44" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="362.23999999999995" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="420.64" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="467.35999999999996" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<circle cx="471.15999999999997" cy="88" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="479.03999999999996" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="490.71999999999997" y="82.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<path d="M494.52 81.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="157" y="109" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,104 L708.76,104" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="233.76" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="280.47999999999996" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="327.2" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="397.28" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="408.96" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="444.0" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="502.4" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="525.76" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="642.5600000000001" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<circle cx="646.36" cy="104" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="677.6" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="689.28" y="98.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M704.76 97.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="117" y="146" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<text x="157" y="137" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,132 L883.96,132" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="233.76" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="280.47999999999996" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="327.2" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="362.23999999999995" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="444.0" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="479.03999999999996" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="502.4" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="514.08" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="572.48" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="665.9200000000001" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="841.12" y="126.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<text x="157" y="153" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,148 L697.0799999999999,148" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="315.52" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="350.56" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="408.96" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="444.0" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="467.35999999999996" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="537.44" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="584.1600000000001" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="619.2" y="142.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<circle cx="623.0" cy="148" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<path d="M693.0799999999999 141.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="117" y="190" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<text x="157" y="181" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,176 L883.96,176" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="245.44" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="280.47999999999996" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="397.28" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="444.0" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="455.68" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="479.03999999999996" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="490.71999999999997" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="537.44" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="584.1600000000001" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="595.84" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="619.2" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="689.28" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="712.64" y="170.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<text x="157" y="197" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,192 L883.96,192" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="245.44" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="327.2" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="350.56" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="362.23999999999995" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="408.96" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="455.68" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="502.4" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="537.44" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="572.48" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="619.2" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="700.96" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="759.36" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="794.4" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="829.44" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="841.12" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="864.48" y="186.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M9,206 L888,206" stroke="#B4C8CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="10" y="278" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">红发会</text>
+<text x="117" y="234" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<text x="157" y="225" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,220 L685.4,220" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="245.44" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="303.84" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="397.28" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="514.08" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<circle cx="517.88" cy="220" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="607.52" y="214.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<path d="M681.4 213.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="157" y="241" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,236 L615.3199999999999,236" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="280.47999999999996" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="315.52" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="397.28" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="455.68" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="479.03999999999996" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="537.44" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="549.1200000000001" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="572.48" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="584.1600000000001" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<circle cx="587.96" cy="236" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="595.84" y="230.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M611.3199999999999 229.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="117" y="278" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<text x="157" y="269" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,264 L521.88,264" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="233.76" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<circle cx="389.4" cy="264" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="455.68" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="502.4" y="258.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<path d="M517.88 257.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="157" y="285" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,280 L837.24,280" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="198.72" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="327.2" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="444.0" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="455.68" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="584.1600000000001" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="595.84" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="712.64" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="736.0" y="274.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M828.24 275 l10 10 M828.24 285 l10 -10" stroke="#9E501C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="117" y="322" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<text x="157" y="313" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,308 L545.24,308" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="315.52" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="362.23999999999995" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="397.28" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<circle cx="401.08" cy="308" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="420.64" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="467.35999999999996" y="302.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<path d="M541.24 301.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<text x="157" y="329" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,324 L755.48,324" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="455.68" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="467.35999999999996" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="525.76" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="537.44" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="595.84" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="654.24" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="665.9200000000001" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="677.6" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="689.28" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<circle cx="693.0799999999999" cy="324" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="736.0" y="318.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<path d="M751.48 317.2 l6.8 6.8 l-6.8 6.8 l-6.8 -6.8 Z" stroke="#17364A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#17364A"/>
+<path d="M9,338 L888,338" stroke="#B4C8CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="10" y="410" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">猎犬</text>
+<text x="117" y="366" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<text x="157" y="357" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,352 L883.96,352" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="245.44" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="350.56" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="397.28" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="420.64" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="467.35999999999996" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="514.08" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="525.76" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="560.8" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="572.48" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<circle cx="576.28" cy="352" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="584.1600000000001" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="630.8800000000001" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="642.5600000000001" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="654.24" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="677.6" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="771.0400000000001" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="782.72" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="806.08" y="346.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<text x="157" y="373" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,368 L883.96,368" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="280.47999999999996" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="315.52" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="479.03999999999996" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="490.71999999999997" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="537.44" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="549.1200000000001" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="572.48" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="584.1600000000001" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="607.52" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="619.2" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="630.8800000000001" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="665.9200000000001" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="677.6" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="724.32" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="736.0" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="806.08" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="829.44" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="876.1600000000001" y="362.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<text x="117" y="410" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<text x="157" y="401" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,396 L883.96,396" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="198.72" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="245.44" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="397.28" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="420.64" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="444.0" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="479.03999999999996" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="490.71999999999997" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="514.08" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="525.76" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="537.44" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="607.52" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="642.5600000000001" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="654.24" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="700.96" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="712.64" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="782.72" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="806.08" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="841.12" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<circle cx="856.6" cy="396" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="864.48" y="390.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<text x="157" y="417" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,412 L883.96,412" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="198.72" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="210.39999999999998" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="222.07999999999998" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="233.76" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="315.52" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="327.2" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="350.56" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="408.96" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="420.64" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="490.71999999999997" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="514.08" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="525.76" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="572.48" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="595.84" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="642.5600000000001" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="654.24" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="689.28" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="700.96" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="712.64" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="794.4" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="829.44" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="841.12" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="864.48" y="406.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<text x="117" y="454" font-family="Arial" fill="#445D6C" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<text x="157" y="445" font-family="Microsoft YaHei" fill="#285F92" font-size="14" font-weight="400" text-anchor="middle">前</text>
+<path d="M185,440 L883.96,440" stroke="#285F92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="233.76" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="268.8" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="315.52" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="327.2" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="338.88" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="362.23999999999995" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="420.64" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="432.32" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="479.03999999999996" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="490.71999999999997" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="502.4" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="549.1200000000001" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="560.8" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="572.48" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="619.2" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="642.5600000000001" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="724.32" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="747.6800000000001" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="771.0400000000001" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="841.12" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<rect x="876.1600000000001" y="434.4" width="7.6" height="11.2" rx="0" fill="#285F92" stroke="none" stroke-width="1"/>
+<text x="157" y="461" font-family="Microsoft YaHei" fill="#006B65" font-size="14" font-weight="400" text-anchor="middle">新</text>
+<path d="M185,456 L883.96,456" stroke="#006B65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="187.04" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="198.72" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="257.12" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="292.15999999999997" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="350.56" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="373.92" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="385.59999999999997" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="408.96" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="444.0" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="455.68" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="479.03999999999996" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="514.08" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="525.76" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="549.1200000000001" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="595.84" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="607.52" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="654.24" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="665.9200000000001" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="700.96" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="712.64" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="736.0" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="771.0400000000001" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="782.72" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="829.44" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<circle cx="844.92" cy="456" r="5.7" fill="white" stroke="#9E501C" stroke-width="2.7"/>
+<rect x="852.8000000000001" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<rect x="864.48" y="450.4" width="7.6" height="11.2" rx="0" fill="#006B65" stroke="none" stroke-width="1"/>
+<text x="418.6" y="505" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">主实验 · 第 1 至 40 步</text>
+<text x="769.0" y="505" font-family="Microsoft YaHei" fill="#9E501C" font-size="17" font-weight="400" text-anchor="middle">续跑 · 第 41 至 60 步</text>
+</svg>

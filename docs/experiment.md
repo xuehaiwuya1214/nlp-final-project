@@ -1,5 +1,7 @@
 # 历史无人实验与复现
 
+本页保留开发中的早期评测。课程报告的三案五方实验另见[复现说明](../experiments/study/README.md)与[结果档案](../results/study/README.md)。
+
 本页记录统一实时内核上线前的实验。生成端使用 [Game](../engine.py) 并按每批参数采样，`--kernel` 是历史实验程序的选项。当前演示的玩家调查和自主调查都使用 [LiveGame](../live.py)，运行说明见[项目首页](../README.md)。
 
 实验比较多智能体系统从相同案情出发生成短剧本和对白的能力。我们把福尔摩斯也交给智能体，全程不输入玩家指令，不给出原著后续提纲。各系统生成之后，由不同模型匿名换序评阅。[多轮交互](../results/scenes/README.md)、[节奏调整](../results/tuned/README.md)和[转述及异地查证](../results/verified/README.md)均对照旧版与 BookWorld Free，[历史结果](../results/README.md)保留升级前的三轮实验。

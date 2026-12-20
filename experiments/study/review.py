@@ -83,11 +83,14 @@ def perform(caller, task):
         return verify(read(file), pkg, meta)
     if caller is None:
         raise FileNotFoundError(name)
-    failures = []
+    # A failed task may be resumed in another process. Its earlier attempts
+    # still count toward both the usage meter and the reported retry count.
+    previous = cost(tag)["calls"]
+    failures = ["no valid record before resume"] * previous
     for trial in range(4):
         try:
-            response = caller(JUDGE_SYSTEM, pkg, tag + str(trial), temp=0.1, model=JUDGE,
-                              thinking=False, limit=2600 + 800 * trial)
+            response = caller(JUDGE_SYSTEM, pkg, tag + str(previous + trial), temp=0.1, model=JUDGE,
+                              thinking=False, limit=2600 + 800 * min(3, previous + trial))
             check_response(response, pkg, rubric(meta["track"]))
             break
         except BudgetError:

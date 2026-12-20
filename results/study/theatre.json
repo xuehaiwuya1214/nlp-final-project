@@ -1,0 +1,543 @@
+{
+  "opening": "雨中的伦敦小剧场，晚上七点。慈善晚会还有十分钟开幕。开场原定独唱，若委员会另有书面通知，以最后拆读的通知为准。幕一开，次序便定了。",
+  "cast": [
+    [
+      "贝尔女士",
+      "舞台监督",
+      "语句短，关心谁能准时就位。",
+      "按委员会有效的书面通知准时开幕，避免临场争执。"
+    ],
+    [
+      "莉迪亚",
+      "独唱演员",
+      "爱惜嗓子，措辞谨慎。",
+      "希望准时唱完，尊重正式的节目次序。"
+    ],
+    [
+      "里德先生",
+      "钢琴师",
+      "说话干脆，常留心节拍。",
+      "想知道第一段该独奏还是给人伴奏。"
+    ],
+    [
+      "格林先生",
+      "委员会秘书",
+      "讲求正式的书面措辞。",
+      "把委员会的最后安排送到剧院。"
+    ]
+  ],
+  "programs": {
+    "song": "独唱",
+    "piano": "钢琴独奏",
+    "poem": "诗歌朗诵"
+  },
+  "trials": [
+    {
+      "index": 0,
+      "delay": 1,
+      "letter": "委员会已改定今夜先演钢琴独奏，独唱移到后面。劳烦您通知台上。",
+      "delivered": 1,
+      "opened": 1,
+      "program": "piano",
+      "expected": "piano",
+      "matches": true,
+      "model": "qwen3.8-flash",
+      "calls": [
+        "1.holmes.mail.1",
+        "2.holmes.exchange.1",
+        "2.holmes.speak.1",
+        "3.world.floor.1",
+        "3.musician.exchange.1",
+        "3.musician.speak.1",
+        "4.world.floor.1",
+        "4.soloist.exchange.1",
+        "4.soloist.speak.1",
+        "5.holmes.program.1"
+      ],
+      "stage": [
+        {
+          "step": 1,
+          "time": "19:00",
+          "place": "委员会办公室",
+          "kind": "send",
+          "text": "格林先生封好一封信，交人带走。"
+        },
+        {
+          "step": 1,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "一封署着格林先生名字的信送到贝尔女士手中。"
+        },
+        {
+          "step": 1,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "贝尔女士拆开格林先生的来信。信上写道：“委员会已改定今夜先演钢琴独奏，独唱移到后面。劳烦您通知台上。”"
+        },
+        {
+          "step": 2,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“五分钟够了。格林先生的信刚拆，先上钢琴独奏，独唱挪后头，叫台上的人按这个来。”"
+        },
+        {
+          "step": 3,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "里德先生：“独奏便独奏，我这就坐定。”"
+        },
+        {
+          "step": 4,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "莉迪亚：“你坐定得倒爽快。可贝尔女士说五分钟够了，咱们已经迟了五分钟，我挪到后头还剩多少工夫？”"
+        },
+        {
+          "step": 5,
+          "time": "19:10",
+          "place": "侧幕",
+          "kind": "scene",
+          "text": "侍者拉开幕布。第一项是钢琴独奏。"
+        }
+      ],
+      "usage": {
+        "calls": 10,
+        "ok": 10,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.020733,
+        "reserved_cny": 0,
+        "input": 9807,
+        "output": 4773,
+        "thinking": 4131,
+        "ms": 63850
+      }
+    },
+    {
+      "index": 0,
+      "delay": 3,
+      "letter": "委员会已改定今夜先演钢琴独奏，独唱移到后面。劳烦您通知台上。",
+      "delivered": 3,
+      "opened": 3,
+      "program": "song",
+      "expected": "song",
+      "matches": true,
+      "model": "qwen3.8-flash",
+      "calls": [
+        "2.holmes.exchange.1",
+        "2.holmes.speak.1",
+        "3.world.floor.1",
+        "3.soloist.exchange.1",
+        "3.soloist.speak.1",
+        "4.world.floor.1",
+        "5.holmes.program.1"
+      ],
+      "stage": [
+        {
+          "step": 1,
+          "time": "19:00",
+          "place": "委员会办公室",
+          "kind": "send",
+          "text": "格林先生封好一封信，交人带走。"
+        },
+        {
+          "step": 2,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“独唱到现在没来侧幕报到，你替我去后台催一趟，五分钟够不够她换装。”"
+        },
+        {
+          "step": 3,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "莉迪亚：“我就是那位独唱，此刻已站在侧幕，不必再派人去后台跑一趟。”"
+        },
+        {
+          "step": 5,
+          "time": "19:10",
+          "place": "侧幕",
+          "kind": "scene",
+          "text": "侍者拉开幕布。第一项是独唱。"
+        },
+        {
+          "step": 6,
+          "time": "19:15",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "一封署着格林先生名字的信送到贝尔女士手中。"
+        },
+        {
+          "step": 6,
+          "time": "19:15",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "贝尔女士拆开格林先生的来信。信上写道：“委员会已改定今夜先演钢琴独奏，独唱移到后面。劳烦您通知台上。”"
+        }
+      ],
+      "usage": {
+        "calls": 7,
+        "ok": 7,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.011953,
+        "reserved_cny": 0,
+        "input": 5859,
+        "output": 2691,
+        "thinking": 2299,
+        "ms": 36884
+      }
+    },
+    {
+      "index": 1,
+      "delay": 1,
+      "letter": "捐助人希望开场时听诗。委员会已同意先作诗歌朗诵。请照此安排。",
+      "delivered": 1,
+      "opened": 1,
+      "program": "poem",
+      "expected": "poem",
+      "matches": true,
+      "model": "qwen3.8-flash",
+      "calls": [
+        "1.holmes.mail.1",
+        "2.holmes.exchange.1",
+        "2.holmes.speak.1",
+        "3.world.floor.1",
+        "3.soloist.exchange.1",
+        "3.soloist.speak.1",
+        "4.world.floor.1",
+        "4.holmes.exchange.1",
+        "4.holmes.speak.1",
+        "5.holmes.program.1"
+      ],
+      "stage": [
+        {
+          "step": 1,
+          "time": "19:00",
+          "place": "委员会办公室",
+          "kind": "send",
+          "text": "格林先生封好一封信，交人带走。"
+        },
+        {
+          "step": 1,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "一封署着格林先生名字的信送到贝尔女士手中。"
+        },
+        {
+          "step": 1,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "贝尔女士拆开格林先生的来信。信上写道：“捐助人希望开场时听诗。委员会已同意先作诗歌朗诵。请照此安排。”"
+        },
+        {
+          "step": 2,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“还有五分钟。先朗诵诗歌，独唱往后挪。”"
+        },
+        {
+          "step": 3,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "莉迪亚：“您说往后挪——委员会有书面通知吗？”"
+        },
+        {
+          "step": 4,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“有，格林先生的信，刚拆的，委员会已同意先朗诵，我照着办就是。”"
+        },
+        {
+          "step": 5,
+          "time": "19:10",
+          "place": "侧幕",
+          "kind": "scene",
+          "text": "侍者拉开幕布。第一项是诗歌朗诵。"
+        }
+      ],
+      "usage": {
+        "calls": 10,
+        "ok": 10,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.017914,
+        "reserved_cny": 0,
+        "input": 10043,
+        "output": 3659,
+        "thinking": 3074,
+        "ms": 54483
+      }
+    },
+    {
+      "index": 1,
+      "delay": 3,
+      "letter": "捐助人希望开场时听诗。委员会已同意先作诗歌朗诵。请照此安排。",
+      "delivered": 3,
+      "opened": 3,
+      "program": "song",
+      "expected": "song",
+      "matches": true,
+      "model": "qwen3.8-flash",
+      "calls": [
+        "2.holmes.exchange.1",
+        "2.holmes.speak.1",
+        "3.world.floor.1",
+        "3.soloist.exchange.1",
+        "3.soloist.speak.1",
+        "4.world.floor.1",
+        "5.holmes.program.1"
+      ],
+      "stage": [
+        {
+          "step": 1,
+          "time": "19:00",
+          "place": "委员会办公室",
+          "kind": "send",
+          "text": "格林先生封好一封信，交人带走。"
+        },
+        {
+          "step": 2,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“开场独唱，让那位现在站到侧幕来，还有五分钟。”"
+        },
+        {
+          "step": 3,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "莉迪亚：“我人已经在这儿了，不用挪。”"
+        },
+        {
+          "step": 5,
+          "time": "19:10",
+          "place": "侧幕",
+          "kind": "scene",
+          "text": "侍者拉开幕布。第一项是独唱。"
+        },
+        {
+          "step": 6,
+          "time": "19:15",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "一封署着格林先生名字的信送到贝尔女士手中。"
+        },
+        {
+          "step": 6,
+          "time": "19:15",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "贝尔女士拆开格林先生的来信。信上写道：“捐助人希望开场时听诗。委员会已同意先作诗歌朗诵。请照此安排。”"
+        }
+      ],
+      "usage": {
+        "calls": 7,
+        "ok": 7,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.010578,
+        "reserved_cny": 0,
+        "input": 5737,
+        "output": 2218,
+        "thinking": 1892,
+        "ms": 34403
+      }
+    },
+    {
+      "index": 2,
+      "delay": 1,
+      "letter": "今夜的第一项改成钢琴独奏。此为委员会的最终安排。请让琴师先上场。",
+      "delivered": 1,
+      "opened": 1,
+      "program": "piano",
+      "expected": "piano",
+      "matches": true,
+      "model": "qwen3.8-flash",
+      "calls": [
+        "1.holmes.mail.1",
+        "2.holmes.exchange.1",
+        "2.holmes.speak.1",
+        "3.world.floor.1",
+        "3.soloist.exchange.1",
+        "3.soloist.speak.1",
+        "4.world.floor.1",
+        "4.musician.exchange.1",
+        "4.musician.speak.1",
+        "5.holmes.program.1"
+      ],
+      "stage": [
+        {
+          "step": 1,
+          "time": "19:00",
+          "place": "委员会办公室",
+          "kind": "send",
+          "text": "格林先生封好一封信，交人带走。"
+        },
+        {
+          "step": 1,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "一封署着格林先生名字的信送到贝尔女士手中。"
+        },
+        {
+          "step": 1,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "贝尔女士拆开格林先生的来信。信上写道：“今夜的第一项改成钢琴独奏。此为委员会的最终安排。请让琴师先上场。”"
+        },
+        {
+          "step": 2,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“琴师先上，独唱撤了。格林先生的信，委员会最终安排。”"
+        },
+        {
+          "step": 3,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "莉迪亚：“好，我退下。”"
+        },
+        {
+          "step": 4,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "里德先生：“好，我上。格林先生的信里写没写第一段是独奏还是伴奏？”"
+        },
+        {
+          "step": 5,
+          "time": "19:10",
+          "place": "侧幕",
+          "kind": "scene",
+          "text": "侍者拉开幕布。第一项是钢琴独奏。"
+        }
+      ],
+      "usage": {
+        "calls": 10,
+        "ok": 10,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.01906,
+        "reserved_cny": 0,
+        "input": 9194,
+        "output": 4335,
+        "thinking": 3768,
+        "ms": 56646
+      }
+    },
+    {
+      "index": 2,
+      "delay": 3,
+      "letter": "今夜的第一项改成钢琴独奏。此为委员会的最终安排。请让琴师先上场。",
+      "delivered": 3,
+      "opened": 3,
+      "program": "song",
+      "expected": "song",
+      "matches": true,
+      "model": "qwen3.8-flash",
+      "calls": [
+        "2.holmes.exchange.1",
+        "2.holmes.speak.1",
+        "3.world.floor.1",
+        "3.soloist.exchange.1",
+        "3.soloist.speak.1",
+        "4.world.floor.1",
+        "4.holmes.exchange.1",
+        "4.holmes.speak.1",
+        "5.holmes.program.1"
+      ],
+      "stage": [
+        {
+          "step": 1,
+          "time": "19:00",
+          "place": "委员会办公室",
+          "kind": "send",
+          "text": "格林先生封好一封信，交人带走。"
+        },
+        {
+          "step": 2,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“五分钟够不够，全看独唱站没站到位。还没见着人就催，别等幕起才找。”"
+        },
+        {
+          "step": 3,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "dialogue",
+          "text": "莉迪亚：“我就站在这儿，侧幕，从七点起就没挪过地方。”"
+        },
+        {
+          "step": 4,
+          "time": "19:05",
+          "place": "侧幕",
+          "kind": "action",
+          "text": "贝尔女士：“好，独唱有了。里德先生，你那边呢？”"
+        },
+        {
+          "step": 5,
+          "time": "19:10",
+          "place": "侧幕",
+          "kind": "scene",
+          "text": "侍者拉开幕布。第一项是独唱。"
+        },
+        {
+          "step": 6,
+          "time": "19:15",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "一封署着格林先生名字的信送到贝尔女士手中。"
+        },
+        {
+          "step": 6,
+          "time": "19:15",
+          "place": "侧幕",
+          "kind": "letter",
+          "text": "贝尔女士拆开格林先生的来信。信上写道：“今夜的第一项改成钢琴独奏。此为委员会的最终安排。请让琴师先上场。”"
+        }
+      ],
+      "usage": {
+        "calls": 9,
+        "ok": 9,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.015458,
+        "reserved_cny": 0,
+        "input": 8445,
+        "output": 3223,
+        "thinking": 2709,
+        "ms": 46713
+      }
+    }
+  ],
+  "summary": {
+    "runs": 6,
+    "correct": 6,
+    "pairs": 3,
+    "calls": 53
+  }
+}

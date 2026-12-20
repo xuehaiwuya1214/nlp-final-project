@@ -68,6 +68,7 @@ class PlanTest(unittest.TestCase):
         self.assertEqual(p.commit(Action("say", "say", ""), g.place(), 15), "replaced")
         self.assertNotIn("desk", p.tried)
         self.assertIsNone(p.active)
+        self.assertFalse(self.game.known())
 
     def test_revisit_recalls_only_the_answer_heard_from_that_person(self):
         g, plan = self.game, self.plan
@@ -82,7 +83,6 @@ class PlanTest(unittest.TestCase):
         self.assertEqual(candidates(13), [])
         self.assertIn("明天再来", candidates(16)[0])
         self.assertNotRegex(candidates(16)[0], "顾虑|旧鞋")
-        self.assertFalse(g.known())
         self.assertFalse(g.known())
 
     def test_exit_not_imagined_when_witness_is_absent(self):

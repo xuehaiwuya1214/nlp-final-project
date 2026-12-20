@@ -1,8 +1,11 @@
 * text=auto eol=lf
 *.png binary
+*.pdf binary
+*.docx binary
 *.cmd text eol=crlf
 data/sources/** -text
 data/texts/** -text
 data/index/** -text
 results/scores.csv -text
 results/trial*/scores.csv -text
+results/study/*.csv -text

@@ -1,6 +1,10 @@
 # 贝克街案卷
 
-贝克街案卷是一个基于福尔摩斯小说的多智能体互动推理系统。三案从原著中途开始，保留已经发生的案情。你可以扮演福尔摩斯，也可以让模型接替调查。**两种方式共用一局世界，只切换福尔摩斯的控制者。** 其余人物依据各自的记忆、所见与目标决定怎样行动、是否开口、透露哪些信息。
+贝克街案卷是一个面向交互式小说世界的多智能体系统。我们以三部福尔摩斯小说为例，保留开场前已经发生的事实，让人物从各自掌握的信息出发行动。你可以扮演福尔摩斯，也可以让模型接替调查。**两种方式共用一局世界，只切换福尔摩斯的控制者。** 其余人物依据各自的记忆、所见与目标决定怎样行动、是否开口、透露哪些信息。
+
+[课程报告 PDF](report/贝克街案卷-课程报告.pdf) · [可编辑 Word](report/贝克街案卷-课程报告.docx) · [五种方法的正式结果](results/study/README.md) · [逐句评审和长程轨迹](results/study/index.html)
+
+将仓库下载到本地，直接用浏览器打开 `results/study/index.html`，可以按作品、开局和维度查看匿名评语对应的原句。展开「定位报告中的实例」可跳到当时的行动、人物发言与模型调用。打开「机制检验」可交换收话人、改变信件送达时间或撤销角色配合，查看已归档的成对结果。离线阅读不需要密钥，包含剧情细节。
 
 [多智能体内核](docs/method.md) · [原著与案件数据](data/README.md) · [历史对照实验](docs/experiment.md) · [长程调查记录](results/longform/README.md)
 
@@ -41,20 +45,23 @@ python -B -X utf8 server.py --port 0 --open
 
 | 材料 | 如何解读 |
 |---|---|
+| [五方自主实验](results/study/README.md) | 课程报告采用这批结果。五种方法各重新启动九局，逐对换序评分。原著材料、剧本片段、模型响应标识、长程轨迹和单项干预可以离线核对。 |
 | [统一内核在线试跑](results/live/README.md) | 包含三案的玩家操作、全程自主调查和两次中途接手，可逐步核对角色发言与模型调用。 |
 | [BookWorld Free 对照](results/README.md)与[交互策略迭代](results/iterations.md) | 历史无人实验使用 Qwen3.8 Flash 生成，DeepSeek V4.1 Flash 匿名换序评阅，满分 5 分。第三轮双方重新生成三案。第 4 至 12 轮沿用第三轮对照文本，分别评估不同版本的短剧本与对白。 |
 | [长程调查](results/longform/README.md) | 单独记录早期无人调查的证据进展、时限和结案情况。可阅读[《红发会》完整样本](results/longform/stage04/league.md)。 |
 | [旧版路线回归](results/play/README.md) | 固定输入、预写回复、零模型调用。包括《猎犬》的 67 步操作。代码隔离在 [tests/legacy](tests/legacy/)，仅用于重现旧版行为。 |
 
-各组数据对应生成时的实现。评价当前 `LiveGame` 需使用实时新局的实际记录。可直接打开 [results/index.html](results/index.html) 阅读历史评语和原文对照，内含剧透。
+五方实验固定当前内核 `a5c2edb`。历史各组数据对应各自生成时的实现，可打开 [results/index.html](results/index.html) 查看早期实验。
 
-以下命令分别核查原文索引、运行单元测试、复核历史实验，不需要密钥。
+以下命令可离线核查原文索引、运行单元测试、重算报告结果及复核历史实验。
 
 ```sh
 python -B -X utf8 validate.py
-python -B -X utf8 -m unittest discover
+python -B -X utf8 -m unittest discover -s tests
+python -B -X utf8 -m experiments.study
+python -B -X utf8 -m experiments.study.browse --verify
 python -B -X utf8 -m experiments.live_audit --check
 python -B -X utf8 -m experiments
 ```
 
-三案取材于 Arthur Conan Doyle 的英文作品，底本、Project Gutenberg 声明及段落映射见[取材说明](data/README.md)。对照系统来自 [BookWorld 论文](https://aclanthology.org/2025.acl-long.773/)与[作者仓库的固定版本](https://github.com/alienet1109/BookWorld/tree/a00371637ca805bf4625d4610c74764f9d83bdc2)。额外模型与依赖仅在重新运行相关实验时需要，详见[复现实验](docs/experiment.md)。
+三案取材于 Arthur Conan Doyle 的英文作品，底本、Project Gutenberg 声明及段落映射见[取材说明](data/README.md)。外部方法来自 [BookWorld](https://aclanthology.org/2025.acl-long.773/) 和 [EvolvingWorld](https://aclanthology.org/2026.findings-emnlp.1366/)。[正式实验说明](experiments/study/README.md)列出固定版本、接口调整和在线复现命令。
