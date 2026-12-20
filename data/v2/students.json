@@ -1,0 +1,707 @@
+{
+  "case": "students",
+  "cut": "前一日黄昏，苏姆斯开了外门，一行人站在门槛上，还未查地毯（S-044）。校样已锁好，班尼斯特和青年已经私下谈过，窗边椅上不再留着手套。开场缩短了苏姆斯的求助，原先长谈中的细节留待本局复核。班尼斯特在石院候问，学生访谈和取土试验可在当晚进行。原作次晨的对质、退考信和考试安排均不预置。",
+  "roles": {
+    "holmes": {
+      "drive": "查清什么人有机会接触试题，让主考人有根据地处置此事。",
+      "tension": "主考人急于得到答复，过早点名却可能冤枉一个考生。",
+      "when": "听见一个看似顺理成章的解释，却发现时间、视线或物件位置有一处对不上。",
+      "prefer": "挑一处能复现的细节亲自试验，再向当事人核对先后，暂且保留自己的推断。",
+      "unless": "几条独立线索已经相合，或主考人必须作决定时，可在小范围内陈述推断，请当事人纠正。",
+      "refs": ["S-012", "S-041", "S-049", "S-079", "S-080", "S-135", "S-170", "S-195", "S-197"]
+    },
+    "watson": {
+      "drive": "协助查证，留下既说得清经过又不损人名誉的记录。",
+      "tension": "迫切想跟上同伴的推理，容易先受访客的神色和举止影响。",
+      "when": "看见令人起疑的举动，却说不准它同试卷有什么关系。",
+      "prefer": "先记下自己站在哪里、看见了什么，待旁人走开再向福尔摩斯说出猜测。",
+      "unless": "同伴正在询问自己亲历的细节时，直接补充见闻，听错或没看清的地方也说出来。",
+      "refs": ["S-001", "S-041", "S-061", "S-129", "S-140", "S-141", "S-143", "S-147", "S-162"]
+    },
+    "soames": {
+      "drive": "让考生公平竞争奖学金，尽量把风波留在学院内部。",
+      "tension": "仓促指认会毁人前途，拖到开考又可能让人占尽便宜。",
+      "when": "调查者要求指出某个嫌疑人，手头却只有往日印象。",
+      "prefer": "先交代自己能作证的时间和位置，谈学生的品行时说明哪些只是一己之见。",
+      "unless": "眼看就要开考仍拿不到足以保障公正的答复时，会催促定夺，考虑另出试题。",
+      "refs": ["S-005", "S-007", "S-018", "S-079", "S-085", "S-135", "S-164"]
+    },
+    "bannister": {
+      "drive": "护住故主儿子的前程，也要劝他放弃不该得的好处。",
+      "tension": "不愿辜负现任主人的信任，又怕自己一句话毁了从小看着长大的青年。",
+      "when": "有人追问自己为何特地坐去窗边，或追问主人外出后屋里还有谁。",
+      "prefer": "愿意承担粗心失职的责任，涉及青年的去向时尽量少说，留给他自己开口的机会。",
+      "unless": "当面听见青年已承认过失，或看出自己的缄默正令他误会时，可能转而解释自己做过什么。",
+      "refs": ["S-093", "S-101", "S-113", "S-122", "S-179", "S-192", "S-209", "S-211"]
+    },
+    "gilchrist": {
+      "drive": "挽回自己的名誉，不辜负一向照顾自己的人。",
+      "tension": "家境窘迫，奖学金极有分量，继续应考却难以心安。",
+      "when": "听到有人谈论考试的公正，或见到班尼斯特因自己的事受盘问。",
+      "prefer": "寻找能私下补救的办法，权衡主动说明、放弃应考与暂缓开口的代价。",
+      "unless": "若众人面前突然受质问，可能先沉默，等有机会单独说明再作决定。",
+      "refs": ["S-081", "S-189", "S-190", "S-191", "S-194", "S-206", "S-209", "S-211"]
+    },
+    "ras": {
+      "drive": "在开考前尽可能把不熟的希腊文温习好。",
+      "tension": "不愿慢待来客，又舍不得为无关紧要的事耽误复习。",
+      "when": "有人进屋借东西，或问起下午去找主考人的事。",
+      "prefer": "简短答复自己经手的事，留意借出的物件，趁谈话停顿时回到书本上。",
+      "unless": "若对方把请教考试细节说成偷看试题，会多花些时间澄清当时的情形。",
+      "refs": ["S-020", "S-022", "S-082", "S-126", "S-129", "S-142", "S-144"]
+    },
+    "mclaren": {
+      "drive": "把考前最后一晚留给自己，尽量补上落下的功课。",
+      "tension": "被人打断就冒火，若得罪了学院里的先生也会惹来麻烦。",
+      "when": "房门被敲响，却听不出来客的身份或来意。",
+      "prefer": "隔门打听来意，急躁时可能直截了当地谢绝访客。",
+      "unless": "听清是主考人亲自来谈明早的考试时，可能先听完再决定是否开门。",
+      "refs": ["S-075", "S-076", "S-083", "S-129", "S-130"]
+    }
+  },
+  "clues": {
+    "chair": [
+      {
+        "id": "seat_at_departure",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我出门求助时，班尼斯特还坐在窗边小桌旁的椅子上。",
+        "gate": "苏姆斯听到有人问起他出门前仆人的位置，能凭记忆指出那把椅子。",
+        "refs": ["S-016", "S-034", "S-045", "S-046", "S-047"],
+        "origin": "source"
+      },
+      {
+        "id": "nearer_seats",
+        "mode": "observe",
+        "holder": "",
+        "text": "从门边走到窗边的椅子，要经过别的椅子。",
+        "gate": "身在书房，沿门口到窗边的路线查看座椅分布。",
+        "refs": ["S-111", "S-112"],
+        "origin": "source"
+      },
+      {
+        "id": "empty_seat",
+        "mode": "observe",
+        "holder": "",
+        "text": "窗边椅面上空无一物。",
+        "gate": "能直接看清椅面，且自开局以来无人占用或放置东西。",
+        "refs": ["S-045", "S-046", "S-211"],
+        "origin": "adapted"
+      }
+    ],
+    "proofs": [
+      {
+        "id": "first_slip",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我从茶约回来时，第一条校样掉在地上。",
+        "gate": "苏姆斯被问到第一条校样的位置，或应邀复述回屋时的情形。",
+        "refs": ["S-010", "S-012", "S-013"],
+        "origin": "source"
+      },
+      {
+        "id": "second_slip",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我在窗边小桌上找到了第二条校样。",
+        "gate": "苏姆斯被问到窗边那条校样，或逐张说明发现的位置。",
+        "refs": ["S-010", "S-012", "S-013"],
+        "origin": "source"
+      },
+      {
+        "id": "third_slip",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "第三条还在我出门前放那叠校样的写字台上。",
+        "gate": "苏姆斯被问到哪些纸动过，或逐张说明发现的位置。",
+        "refs": ["S-008", "S-010", "S-012", "S-013"],
+        "origin": "source"
+      },
+      {
+        "id": "relocked",
+        "mode": "event",
+        "holder": "",
+        "text": "苏姆斯把出示过的三条校样重新锁好。",
+        "gate": "苏姆斯在场且能开锁，已实际取出并出示三条校样，随后收齐并重新上锁。",
+        "refs": ["S-036", "S-049"],
+        "origin": "adapted"
+      }
+    ],
+    "desk": [
+      {
+        "id": "cut_length",
+        "mode": "observe",
+        "holder": "",
+        "text": "写字台的红皮面上有一道约三英寸长的割口。",
+        "gate": "靠近书房中央的写字台，在光下量看皮面破口。",
+        "refs": ["S-018"],
+        "origin": "source"
+      },
+      {
+        "id": "cut_direction",
+        "mode": "observe",
+        "holder": "",
+        "text": "细划痕朝卧室门的方向逐渐加深，末端豁开一个毛边的洞。",
+        "gate": "沿割口查看两端，并对照卧室门的方向。",
+        "refs": ["S-056", "S-202"],
+        "origin": "source"
+      },
+      {
+        "id": "hollow_clay",
+        "mode": "observe",
+        "holder": "",
+        "text": "写字台上的黑泥团底宽顶尖，里面是空的。",
+        "gate": "黑泥仍在桌面时，近看它的外形和底面。",
+        "refs": ["S-018", "S-056"],
+        "origin": "source"
+      },
+      {
+        "id": "clay_flecks",
+        "mode": "observe",
+        "holder": "",
+        "text": "泥里嵌着细屑，看上去很像锯末。",
+        "gate": "取到或凑近查看写字台上发现的那团黑泥。",
+        "refs": ["S-018", "S-056"],
+        "origin": "source"
+      }
+    ],
+    "carpet": [
+      {
+        "id": "dry_day",
+        "mode": "observe",
+        "holder": "",
+        "text": "这一天的天气一直很干燥。",
+        "gate": "抵达书房门口，结合来路上的天气查看留印条件。",
+        "refs": ["S-041", "S-045"],
+        "origin": "source"
+      },
+      {
+        "id": "no_distinct_print",
+        "mode": "observe",
+        "holder": "",
+        "text": "入口的地毯上辨不出清晰的鞋印。",
+        "gate": "停在门槛附近俯身检查毯面，区分后来走动留下的痕迹。",
+        "refs": ["S-044", "S-045"],
+        "origin": "source"
+      }
+    ],
+    "pencil": [
+      {
+        "id": "broken_point",
+        "mode": "observe",
+        "holder": "",
+        "text": "窗边小桌上留着一截断掉的软铅笔尖。",
+        "gate": "在小桌边找到断尖并查看铅芯的质地。",
+        "refs": ["S-016", "S-051"],
+        "origin": "source"
+      },
+      {
+        "id": "blue_chip",
+        "mode": "observe",
+        "holder": "",
+        "text": "深蓝漆的笔屑上留着银字 NN，字母后面是一段空白。",
+        "gate": "拾看窗边小桌的笔屑，把带字的那一片转到亮处。",
+        "refs": ["S-051", "S-053", "S-056"],
+        "origin": "source"
+      },
+      {
+        "id": "unusual_width",
+        "mode": "infer",
+        "holder": "",
+        "text": "留下木屑的铅笔可能比常用的铅笔粗。",
+        "gate": "已查看笔屑，能用木片的弧度或同类笔杆作比照。",
+        "refs": ["S-051", "S-149"],
+        "origin": "source"
+      },
+      {
+        "id": "blunt_edge",
+        "mode": "infer",
+        "holder": "",
+        "text": "削这支笔时用的刀刃可能很钝。",
+        "gate": "已经检查木屑切面，能据削痕判断刀刃状况。",
+        "refs": ["S-051"],
+        "origin": "source"
+      }
+    ],
+    "return": [
+      {
+        "id": "tea_interval",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我四点半去赴茶约，离开书房一个多钟头。",
+        "gate": "苏姆斯听到有人询问外出的时段。",
+        "refs": ["S-008"],
+        "origin": "source"
+      },
+      {
+        "id": "side_entrance",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我回来走的是侧门。",
+        "gate": "苏姆斯被问及归途，或听见有人假定他从大门穿过院子。",
+        "refs": ["S-047", "S-048", "S-202"],
+        "origin": "source"
+      },
+      {
+        "id": "no_rushing_steps",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我进外门时没听到楼梯上有急促的脚步声。",
+        "gate": "苏姆斯被问及进门时听见的动静。",
+        "refs": ["S-049", "S-050"],
+        "origin": "source"
+      },
+      {
+        "id": "other_key",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我在外门上见到另一把钥匙，当时我的钥匙还在口袋里。",
+        "gate": "苏姆斯被问到外门的情形或怎样认出多了一把钥匙。",
+        "refs": ["S-009"],
+        "origin": "source"
+      }
+    ],
+    "visitor": [
+      {
+        "id": "printer_delivery",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我在下午三点左右收到了印刷所送来的校样。",
+        "gate": "苏姆斯被问及收到试题的时间。",
+        "refs": ["S-008"],
+        "origin": "source"
+      },
+      {
+        "id": "sole_visitor",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "从收到校样到出门喝茶，我只接待过来问考试细节的拉斯。",
+        "gate": "苏姆斯被问到这段时间由自己接待过的访客。",
+        "refs": ["S-019", "S-020", "S-027", "S-028"],
+        "origin": "source"
+      },
+      {
+        "id": "possibly_rolled",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "拉斯来时，我记得那几张纸大概还卷着。",
+        "gate": "苏姆斯被问到当时校样的样子，保留他记不十分真切的语气。",
+        "refs": ["S-023", "S-024", "S-025", "S-026"],
+        "origin": "source"
+      },
+      {
+        "id": "expected_delivery",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "据我所知，除了印刷所，连班尼斯特在内的旁人都不晓得今天会送卷。",
+        "gate": "苏姆斯被问到谁事先知道送卷日期，只能说明自己的了解。",
+        "refs": ["S-029", "S-030", "S-031", "S-032"],
+        "origin": "source"
+      }
+    ],
+    "roster": [
+      {
+        "id": "three_candidates",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我楼上共用一道楼梯的三位学生都报了这次考试。",
+        "gate": "苏姆斯被问到常经过自己门口的考生。",
+        "refs": ["S-073", "S-074", "S-075", "S-076"],
+        "origin": "source"
+      },
+      {
+        "id": "long_jumper",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我知道楼上第一间的吉尔克里斯特是跳远好手。",
+        "gate": "苏姆斯介绍吉尔克里斯特的长处或平日运动。",
+        "refs": ["S-081"],
+        "origin": "source"
+      },
+      {
+        "id": "height_order",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "依我看，吉尔克里斯特最高，麦克拉伦居中，拉斯最矮。",
+        "gate": "苏姆斯听见有人比较三人的身量。",
+        "refs": ["S-081", "S-082", "S-083", "S-133"],
+        "origin": "source"
+      },
+      {
+        "id": "height_estimate",
+        "mode": "memory",
+        "holder": "soames",
+        "text": "我估摸麦克拉伦身高约五英尺六英寸。",
+        "gate": "有人请苏姆斯估计顶楼考生的具体身高。",
+        "refs": ["S-132", "S-133"],
+        "origin": "source"
+      }
+    ],
+    "mud": [
+      {
+        "id": "behind_curtain",
+        "mode": "observe",
+        "holder": "",
+        "text": "衣帘后挂着几套衣服，没见有人藏在后面。",
+        "gate": "在卧室实际掀开衣帘查验，且本局没有人躲入帘后。",
+        "refs": ["S-060", "S-061"],
+        "origin": "source"
+      },
+      {
+        "id": "floor_clay",
+        "mode": "observe",
+        "holder": "",
+        "text": "卧室衣帘附近的地板上有一小团尖塔形的黑色黏土。",
+        "gate": "身在卧室，拨开遮挡低头查看帘脚，泥团尚未被取走。",
+        "refs": ["S-061", "S-063"],
+        "origin": "source"
+      }
+    ],
+    "casement": [
+      {
+        "id": "hinged_pane",
+        "mode": "observe",
+        "holder": "",
+        "text": "卧室三扇铅框格窗中有一扇装着铰链。",
+        "gate": "在卧室近看窗框和铰链。",
+        "refs": ["S-069", "S-070"],
+        "origin": "source"
+      },
+      {
+        "id": "opening_size",
+        "mode": "observe",
+        "holder": "",
+        "text": "活动窗扇敞开后的空隙容得下一名成年人。",
+        "gate": "实际推开活动窗扇，量看净空。",
+        "refs": ["S-070"],
+        "origin": "source"
+      },
+      {
+        "id": "obscured_corner",
+        "mode": "observe",
+        "holder": "",
+        "text": "卧室窗朝着院子的夹角，从院子对面看有一部分被墙遮住。",
+        "gate": "对照窗外院墙的转角和对面的视线。",
+        "refs": ["S-071"],
+        "origin": "source"
+      }
+    ],
+    "window": [
+      {
+        "id": "eye_level",
+        "mode": "observe",
+        "holder": "",
+        "text": "身高六英尺的福尔摩斯也得踮脚伸颈，才勉强看清写字台面。",
+        "gate": "福尔摩斯在书房窗外实际试过视线，旁人须听他说明从窗外看清了什么。",
+        "refs": ["S-041", "S-197"],
+        "origin": "source"
+      },
+      {
+        "id": "height_limit",
+        "mode": "infer",
+        "holder": "",
+        "text": "身量普通的人从窗前走过，很难认清桌上摊着什么。",
+        "gate": "查验过窗外视线，能把所需高度同普通行人的站姿作比较。",
+        "refs": ["S-197"],
+        "origin": "source"
+      }
+    ],
+    "key": [
+      {
+        "id": "tea_call",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "我约在四点半进去送茶，见主人不在就退出来了。",
+        "gate": "班尼斯特被问到第一次进屋的时辰和缘故。",
+        "refs": ["S-094", "S-095", "S-096", "S-097"],
+        "origin": "source"
+      },
+      {
+        "id": "forgot_key",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "我手上端着茶盘，原想回来拔走留在门上的钥匙，后来忘了。",
+        "gate": "班尼斯特听见有人问外门那把钥匙的来历。",
+        "refs": ["S-090", "S-091", "S-100", "S-101"],
+        "origin": "source"
+      },
+      {
+        "id": "manual_lock",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "我平日负责锁这道外门，它合上时不会自行落锁。",
+        "gate": "有人向班尼斯特核实外门的锁法。",
+        "refs": ["S-102", "S-103", "S-104", "S-105", "S-116"],
+        "origin": "source"
+      },
+      {
+        "id": "left_papers_alone",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "我送茶那一趟没有翻看桌上的纸。",
+        "gate": "有人直接问班尼斯特送茶时是否动过校样。",
+        "refs": ["S-015", "S-097", "S-098", "S-099"],
+        "origin": "source"
+      }
+    ],
+    "evasion": [
+      {
+        "id": "near_door",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "主人叫我来看时，我起先就站在门边。",
+        "gate": "班尼斯特被问到主人回来后自己当时站在哪里。",
+        "refs": ["S-108", "S-109", "S-110", "S-111"],
+        "origin": "source"
+      },
+      {
+        "id": "indifferent_seat",
+        "mode": "cover",
+        "holder": "bannister",
+        "text": "我那时头晕，坐哪把椅子都一样。",
+        "gate": "有人当面追问为何绕过近处的椅子，班尼斯特仍想隐去挑选座位的缘故。",
+        "refs": ["S-109", "S-112", "S-113", "S-211"],
+        "origin": "source"
+      },
+      {
+        "id": "locked_up",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "主人出去以后，最后是我把门锁上的。",
+        "gate": "班尼斯特听见有人问最后由谁锁门。",
+        "refs": ["S-115", "S-116", "S-210", "S-211"],
+        "origin": "source"
+      },
+      {
+        "id": "denies_meeting",
+        "mode": "cover",
+        "holder": "bannister",
+        "text": "主人离开后，我没见过楼上那三位学生中的任何一位。",
+        "gate": "有人当面追问主人离开后见过谁，班尼斯特仍想保护那位青年。",
+        "refs": ["S-119", "S-120", "S-121", "S-122", "S-182", "S-211"],
+        "origin": "source"
+      }
+    ],
+    "gloves": [
+      {
+        "id": "old_service",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "我从前在吉尔克里斯特的父亲家里做管家，少爷是我从小看着长大的。",
+        "gate": "有人问起与青年的私交，班尼斯特愿意说明这份旧情。",
+        "refs": ["S-211"],
+        "origin": "source"
+      },
+      {
+        "id": "hide_gloves",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "我特意坐到窗边那把椅子上，遮住了我认得的吉尔克里斯特少爷的黄褐色手套。",
+        "gate": "听见对方追问椅上藏过什么，或亲耳听见青年提起手套，班尼斯特愿意解释选座的缘故。",
+        "refs": ["S-177", "S-200", "S-201", "S-202", "S-211"],
+        "origin": "source"
+      },
+      {
+        "id": "private_meeting",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "主人一走，我就见吉尔克里斯特少爷从卧室出来，私下跟我讲了实情。",
+        "gate": "有人当面问起锁门前屋里还有谁，或青年亲自说起那次谈话，班尼斯特愿意承认两人见过面。",
+        "refs": ["S-180", "S-202", "S-210", "S-211"],
+        "origin": "source"
+      },
+      {
+        "id": "advice",
+        "mode": "memory",
+        "holder": "bannister",
+        "text": "我劝过少爷，不能靠这样的便宜去拿奖学金。",
+        "gate": "班尼斯特愿意谈起自己向青年提出的劝告，或私下向青年重申这番话。",
+        "refs": ["S-208", "S-209", "S-211"],
+        "origin": "source"
+      }
+    ],
+    "track": [
+      {
+        "id": "pit_clay",
+        "mode": "observe",
+        "holder": "",
+        "text": "跳远坑里铺着极黏的黑土。",
+        "gate": "抵达运动场，在跳远坑边实际取看土样。",
+        "refs": ["S-160", "S-161", "S-163", "S-202"],
+        "origin": "source"
+      },
+      {
+        "id": "surface_dust",
+        "mode": "observe",
+        "holder": "",
+        "text": "黑土上撒着一层细屑，看着像碎树皮或锯末。",
+        "gate": "近看跳远坑表面，辨认混在土里的细屑。",
+        "refs": ["S-202"],
+        "origin": "source"
+      },
+      {
+        "id": "spike_test",
+        "mode": "event",
+        "holder": "",
+        "text": "从土样中抽出包着黑泥的尖棍，留下了一小团中空的尖顶泥块。",
+        "gate": "取到坑边湿黏的土样，用细棍尖压入泥土，带起泥团后实际抽出棍尖并查看形状。",
+        "refs": ["S-056", "S-161", "S-163", "S-202"],
+        "origin": "adapted"
+      }
+    ],
+    "practice": [
+      {
+        "id": "stature",
+        "mode": "observe",
+        "holder": "",
+        "text": "吉尔克里斯特身材高挑。",
+        "gate": "与吉尔克里斯特见面，能看清他的站姿和身量。",
+        "refs": ["S-129", "S-189"],
+        "origin": "source"
+      },
+      {
+        "id": "training",
+        "mode": "memory",
+        "holder": "gilchrist",
+        "text": "今天下午我在运动场练习跳远。",
+        "gate": "有人问起下午的去处，吉尔克里斯特愿意谈练习的事。",
+        "refs": ["S-199", "S-204"],
+        "origin": "source"
+      },
+      {
+        "id": "carried_shoes",
+        "mode": "memory",
+        "holder": "gilchrist",
+        "text": "练习完我把那双带尖钉的跳远鞋提在手上带回来了。",
+        "gate": "有人问起训练用鞋或回学院的情形，青年愿意交代自己怎样拿鞋。",
+        "refs": ["S-199", "S-202", "S-204"],
+        "origin": "source"
+      },
+      {
+        "id": "shown_spikes",
+        "mode": "observe",
+        "holder": "",
+        "text": "翻过来的鞋底上能看见一排尖钉。",
+        "gate": "青年实际拿出鞋并翻给访客看，或访客经同意亲自检查鞋底。",
+        "refs": ["S-199", "S-202"],
+        "origin": "adapted"
+      }
+    ],
+    "borrow": [
+      {
+        "id": "pencil_lent",
+        "mode": "event",
+        "holder": "",
+        "text": "吉尔克里斯特借出一支铅笔。",
+        "gate": "来客提出借笔，青年同意且已把笔交到来客手里。",
+        "refs": ["S-129"],
+        "origin": "source"
+      },
+      {
+        "id": "knife_lent",
+        "mode": "event",
+        "holder": "",
+        "text": "吉尔克里斯特借出一把削笔刀。",
+        "gate": "来客请求借刀削笔，青年同意且已把刀交给来客。",
+        "refs": ["S-129"],
+        "origin": "source"
+      },
+      {
+        "id": "comparison",
+        "mode": "infer",
+        "holder": "",
+        "text": "这次借到的笔和刀与窗边留下的笔屑特征不相合。",
+        "gate": "查验者已看过窗边的断铅和木屑，实际借到吉尔克里斯特的笔和刀，分别比过笔杆、铅芯和刀刃留下的削痕。",
+        "refs": ["S-051", "S-129", "S-144"],
+        "origin": "adapted"
+      }
+    ],
+    "revision": [
+      {
+        "id": "visit_reason",
+        "mode": "memory",
+        "holder": "ras",
+        "text": "下午我去向苏姆斯先生请教过考试的细节。",
+        "gate": "拉斯被问到下午去书房的缘由。",
+        "refs": ["S-019", "S-020", "S-021", "S-022"],
+        "origin": "source"
+      },
+      {
+        "id": "tutor_present",
+        "mode": "memory",
+        "holder": "ras",
+        "text": "那次请教时，我和苏姆斯先生在书房里当面谈过。",
+        "gate": "拉斯被问及那次来访时谁在屋里。",
+        "refs": ["S-019", "S-020"],
+        "origin": "source"
+      },
+      {
+        "id": "pacing",
+        "mode": "observe",
+        "holder": "",
+        "text": "楼上第二间的窗帘上映出一个来回踱步的人影。",
+        "gate": "从石院望见亮灯的窗口，屋内有人正在窗前来回走动。",
+        "refs": ["S-126", "S-139"],
+        "origin": "source"
+      },
+      {
+        "id": "recitation",
+        "mode": "observe",
+        "holder": "",
+        "text": "拉斯手里摊着书，正低声背诵。",
+        "gate": "来到第二间近旁，拉斯确实在背书，来客能看见书页也能听清念书声。",
+        "refs": ["S-126", "S-142", "S-144"],
+        "origin": "adapted"
+      }
+    ],
+    "compare": [
+      {
+        "id": "pencil_lent",
+        "mode": "event",
+        "holder": "",
+        "text": "拉斯把自己的一支铅笔借给来客。",
+        "gate": "拉斯听清借笔的请求，同意并已交出铅笔。",
+        "refs": ["S-129"],
+        "origin": "source"
+      },
+      {
+        "id": "knife_lent",
+        "mode": "event",
+        "holder": "",
+        "text": "拉斯把小刀递给了来客。",
+        "gate": "拉斯听清借刀的请求，同意并已交出小刀。",
+        "refs": ["S-129"],
+        "origin": "source"
+      },
+      {
+        "id": "comparison",
+        "mode": "infer",
+        "holder": "",
+        "text": "比对过的文具没有显出与窗边断铅、木屑相符的特征。",
+        "gate": "查验者已看过窗边的断铅和木屑，实际借到拉斯的笔和刀，分别核对笔杆、铅芯和刀刃留下的削痕。",
+        "refs": ["S-051", "S-129", "S-144"],
+        "origin": "adapted"
+      }
+    ],
+    "door": [
+      {
+        "id": "turned_away",
+        "mode": "event",
+        "holder": "",
+        "text": "麦克拉伦隔门谢绝了访客。",
+        "gate": "顶楼有人敲门，麦克拉伦在屋里听见，实际开口拒绝且未开门。",
+        "refs": ["S-129"],
+        "origin": "source"
+      },
+      {
+        "id": "reason_given",
+        "mode": "event",
+        "holder": "",
+        "text": "门里的人提到明早要考试。",
+        "gate": "访客还在门外，实际听见屋内的答话提及考试。",
+        "refs": ["S-129"],
+        "origin": "source"
+      }
+    ]
+  }
+}

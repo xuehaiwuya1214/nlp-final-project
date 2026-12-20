@@ -1,0 +1,76 @@
+"""The detective has no access to the answer key, world flags or another mind."""
+from __future__ import annotations
+
+from dataclasses import replace
+
+from agents import Decision, short
+from direction import Action
+
+
+# A classroom fallback policy. It has no role in the paired LLM study.
+DEMO = {
+    "students": ["return", "proofs", "desk", "pencil", "chair", "roster", "bedroom", "mud",
+                 "study", "court", "window", "key", "evasion", "field", "track",
+                 "court", "first", "practice", "borrow", "court", "gloves"],
+    "league": ["ad", "hours", "cellar", "notice", "sponsor", "square", "paving", "shop",
+               "directions", "knees", "square", "street", "row", "bank", "gold", "slabs"],
+    "hound": ["warning", "boots", "london", "article", "ink", "station", "hall", "portrait",
+              "doctor", "family", "owner", "moor", "prints", "howl", "merripit", "path",
+              "likeness", "mire", "kennel", "scent", "paste"],
+}
+
+
+class Detective:
+    def __init__(self, actor, broker, case, strategy):
+        if strategy not in ("react", "plan"):
+            raise ValueError("请选择 react 或 plan。")
+        self.actor, self.broker, self.case, self.strategy = actor, broker, case, strategy
+        self.plan = []
+        self.actions = []
+        self.seen = {}
+        self.cursor = 0
+
+    def demo(self, options):
+        for a in options:
+            if a.kind == "read":
+                return a
+        route = DEMO[self.case]
+        while self.cursor < len(route):
+            key = route[self.cursor]
+            self.cursor += 1
+            if result := next((a for a in options if a.key == key), None):
+                return result
+        # Prefer the hypothesis accounting for more independent observations.
+        candidates = [a for a in options if a.kind == "solve"]
+        return max(candidates, key=lambda a: a.support) if candidates else options[0]
+
+    def act(self, scene, brief, notes, remaining, options, *, allow_open=True):
+        if not self.broker.live:
+            return self.demo(options)
+        local = scene["地点"]
+        self.seen[local] = [a.label for a in options if a.kind in ("move", "ask", "inspect")]
+        scope = {"委托": brief, "余时": remaining, "自己去过": self.actor.route[-10:],
+                 "近期行动": self.actions[-8:], "侦探手记": notes[-14:],
+                 "曾见的地点与操作（可能变化）": {k: v for k, v in self.seen.items() if k != local}}
+        if self.strategy == "plan" and (not self.plan or len(self.actions) % 5 == 0):
+            response = self.broker.call("holmes.plan",
+                "给这位侦探定一个可以修订的调查计划。分解为二至四个可验证的子目标，保留替代解释。"
+                '仅用手记和可见操作，不许假定结果。返回 {"计划":["子目标"]}。',
+                {**scope, "眼下": scene, "现在能做": [a.label for a in options]},
+                accept=lambda x: isinstance(x.get("计划"), list) and bool(x["计划"]))
+            if response:
+                self.plan = [short(s, 60) for s in response["计划"][:4]]
+        if self.plan:
+            scope["待检验的计划"] = self.plan
+        if allow_open:
+            options = [*options, Action("free", "free", "自拟一步现场操作，或直接向在场的人说一句话")]
+        choices = {str(i): a.label for i, a in enumerate(options)}
+        trigger = ("根据已定计划，下一项实际行动是什么？" if self.plan else
+                   "观察刚才的反馈，选择一个现在最有信息价值的行动。")
+        d = self.actor.decide(scene, trigger, choices, Decision("0"), kind="detective", extra=scope)
+        chosen = options[int(d.verb)]
+        d.verb = chosen.label
+        self.actor.adopt(d, len(self.actions))
+        if chosen.kind in ("free", "ask", "solve"):
+            chosen = replace(chosen, text=d.quote)
+        return chosen

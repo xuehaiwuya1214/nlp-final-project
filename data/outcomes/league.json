@@ -1,0 +1,43 @@
+[
+  {
+    "label": "请威尔逊清点当物，今晚守在当铺柜台",
+    "requires": [
+      "cellar",
+      "hours",
+      "notice"
+    ],
+    "correct": false
+  },
+  {
+    "label": "请警方守住当铺，另派人在背街分行的地库守夜",
+    "requires": [
+      "hours",
+      "notice",
+      "cellar",
+      "knees",
+      "paving",
+      "row"
+    ],
+    "correct": true
+  },
+  {
+    "label": "按冒名租房的把戏结案，请威尔逊等律师来信",
+    "requires": [
+      "tenant",
+      "ad",
+      "notice",
+      "pay"
+    ],
+    "correct": false
+  },
+  {
+    "label": "请董事长封存金币，连夜查验地库与当铺之间的地底",
+    "requires": [
+      "hours",
+      "notice",
+      "cellar",
+      "slabs"
+    ],
+    "correct": true
+  }
+]

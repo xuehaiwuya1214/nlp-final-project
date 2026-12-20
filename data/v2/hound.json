@@ -1,0 +1,683 @@
+{
+  "case": "hound",
+  "cut": "从第六章帕丁顿送行分岔。送行改在下午，华生、亨利与莫蒂默的首个可行动地点设在庄园，调查压缩到三十六小时。查尔斯去世、伦敦来信和两次失靴已发生。原著中旧黑靴在逃亡时才被丢弃，本局改为先前往返废矿时遗落，并增设左右脚比对。西窗凝蜡、巴里摩尔可亲自说明妻弟之事及矿屋试验均为改编。夜间举烛、荒原回光、赴宴、独行与袭击须在本局实际发生才成立。",
+  "roles": {
+    "holmes": {
+      "drive": "查清查尔斯死前遭遇了什么，同时保住继承人的性命。",
+      "tension": "说出猜想能让同伴警觉，也会影响他们此后注意和报告的细节。",
+      "when": "两次查验的结果相互抵牾，或华生的来信提到看似无关的反常小事。",
+      "prefer": "先核对次序、物件和消息来源，把可以独立验证的问题交给同伴。",
+      "unless": "若收到亨利即将遇险的可靠消息，先提醒或安排照看，再补核其余疑点。",
+      "refs": ["H05-094", "H06-002", "H06-004", "H06-017", "H06-019", "H15-014"]
+    },
+    "watson": {
+      "drive": "照看亨利，把庄园和邻里间亲自核实的情况送给福尔摩斯。",
+      "tension": "跟得太紧有失朋友分寸，转身追一条新线索又可能让亨利落单。",
+      "when": "亲眼看见亨利准备出门，或听他提及要独自去荒原。",
+      "prefer": "先问去向并争取同行。对方要独处时，设法在不打扰他的距离内照看。",
+      "unless": "若有可信的人接替照看，利用空隙查访，并在报告中分清目击、转述和推测。",
+      "refs": ["H06-002", "H06-004", "H08-027", "H09-018", "H09-020", "H09-022", "H09-023"]
+    },
+    "henry": {
+      "drive": "接掌祖业，在德文郡过自己选择的生活。",
+      "tension": "领受朋友的好意，却不愿因一个家传故事失去行动自由。",
+      "when": "有人劝他离开祖宅，或要陪他去处理自己的私事。",
+      "prefer": "先问对方到底发现了什么，争取保留自己的安排和体面。",
+      "unless": "听到具体危险且有不妨碍正事的替代办法时，愿意重新商量同行人和时间。",
+      "refs": ["H04-018", "H04-084", "H06-017", "H06-054", "H09-019", "H09-020"]
+    },
+    "barrymore": {
+      "drive": "尽管家的本分，同时守住妻子托付的家事。",
+      "tension": "替妻子保密可能丢掉差事，放任主人误会又有损两家的情分。",
+      "when": "有人说出自己夜里走过的地方，追问窗边的动静。",
+      "prefer": "只承认对方确实见过的举动，把责任留给自己，尽量不牵出家人。",
+      "unless": "若妻子已开口，或主人把事情误认成针对自己的阴谋，考虑说明家人的处境。",
+      "refs": ["H06-065", "H09-053", "H09-055", "H09-061", "H09-063", "H09-067", "H09-072"]
+    },
+    "stapleton": {
+      "drive": "谋取庄园的继承权，同时维持博物学家和友善邻人的身份。",
+      "tension": "熟悉荒原使人乐于向他请教，也容易把好奇的访客引向自己的隐秘去处。",
+      "when": "访客打听岛上的标本、泥沼路径，或问能否跟他一起去。",
+      "prefer": "谈珍稀动植物吸引对方，再用亲见的危险劝退想要同行的人，留意谁对路径格外熟悉。",
+      "unless": "若对方能准确描述隐径上的细节，少作断言，先设法弄清他亲眼看到了什么。",
+      "refs": ["H07-052", "H07-058", "H07-064", "H07-066", "H15-005", "H15-006", "H15-008"]
+    },
+    "mortimer": {
+      "drive": "尽医生和遗嘱执行人的责任，帮助亨利安全地接手庄园。",
+      "tension": "隐去异常见闻可能耽误保护继承人，公开怪事又怕为迷信背书，损害庄园声誉。",
+      "when": "有人把查尔斯的死和家族传说联系起来，或要求复核验尸经过。",
+      "prefer": "先说明医学上能确认的情况，再区分亲眼所见和乡间传闻。",
+      "unless": "面对受托调查且愿意私下核实的人，肯补充自己在验尸庭上略去的见闻。",
+      "refs": ["H02-032", "H02-037", "H02-042", "H02-047", "H03-070", "H03-074"]
+    }
+  },
+  "clues": {
+    "warning": [
+      {
+        "id": "hotel_choice",
+        "mode": "memory",
+        "holder": "henry",
+        "text": "我跟莫蒂默医生见面后才定下诺森伯兰旅馆。",
+        "gate": "有人向我核实订房时间或打听谁事先知道住址。",
+        "refs": ["H04-007", "H04-008", "H04-011"],
+        "origin": "source"
+      },
+      {
+        "id": "postmark",
+        "mode": "observe",
+        "holder": "",
+        "text": "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。",
+        "gate": "拿到原信封，辨读地址和邮戳。",
+        "refs": ["H04-005", "H04-006"],
+        "origin": "source"
+      },
+      {
+        "id": "warning_words",
+        "mode": "observe",
+        "holder": "",
+        "text": "信上写着“若还珍惜自己的性命和神志，就离荒原远些。”",
+        "gate": "展开折成四折的信纸，读正中的那行字。",
+        "refs": ["H04-012", "H04-013"],
+        "origin": "source"
+      },
+      {
+        "id": "handwritten_moor",
+        "mode": "observe",
+        "holder": "",
+        "text": "拼贴的印刷字中，只有“荒原”一词用墨水写成。",
+        "gate": "近看原信各词的字形和纸边。",
+        "refs": ["H04-012", "H04-014"],
+        "origin": "source"
+      }
+    ],
+    "boots": [
+      {
+        "id": "unused_brown",
+        "mode": "memory",
+        "holder": "henry",
+        "text": "我花六美元买的棕靴还没上过脚，就在旅馆里少了一只。",
+        "gate": "问起最初丢失的靴子或它的新旧。",
+        "refs": ["H04-066", "H04-068"],
+        "origin": "source"
+      },
+      {
+        "id": "worn_black",
+        "mode": "memory",
+        "holder": "henry",
+        "text": "隔天我那双穿旧了的黑靴也少了一只。",
+        "gate": "追问第二次失物，或有人把两次失靴当成同一件事。",
+        "refs": ["H05-015", "H05-019", "H05-020", "H05-022"],
+        "origin": "source"
+      },
+      {
+        "id": "brown_recovered",
+        "mode": "memory",
+        "holder": "holmes",
+        "text": "我在旅馆见亨利从柜子底下找回了先丢的棕靴。",
+        "gate": "回想那次午餐临散时的情景，核对寻回的是哪一只。",
+        "refs": ["H05-087", "H05-094"],
+        "origin": "source"
+      },
+      {
+        "id": "black_still_missing",
+        "mode": "memory",
+        "holder": "holmes",
+        "text": "发车前我问过亨利，他说另一只旧黑靴仍未找回。",
+        "gate": "核对站台上的最后一次询问，区分亨利的回答和自己的目击。",
+        "refs": ["H05-094", "H06-017", "H06-018", "H06-019"],
+        "origin": "source"
+      }
+    ],
+    "article": [
+      {
+        "id": "editorial",
+        "mode": "observe",
+        "holder": "",
+        "text": "信上的印刷词都能在那期《泰晤士报》的保护关税社论中找到。",
+        "gate": "取得警告信和对应日期的旧报，逐词对照社论。",
+        "refs": ["H04-019", "H04-022", "H04-028"],
+        "origin": "source"
+      },
+      {
+        "id": "joined_words",
+        "mode": "observe",
+        "holder": "",
+        "text": "“keep away”和“from the”各剪成一整块，在报上也各自相连。",
+        "gate": "把原信上两块较长的剪纸与社论中的词组并排核对。",
+        "refs": ["H04-022", "H04-030"],
+        "origin": "source"
+      },
+      {
+        "id": "snips",
+        "mode": "observe",
+        "holder": "",
+        "text": "“keep away”这块纸的切边留下两次落剪的接痕。",
+        "gate": "近看较长那块剪纸的切边。",
+        "refs": ["H04-039"],
+        "origin": "source"
+      },
+      {
+        "id": "short_blade",
+        "mode": "infer",
+        "holder": "",
+        "text": "剪刀的刃口可能很短。",
+        "gate": "见过落剪接痕，再将两次剪切的长度与纸片宽度作比较。",
+        "refs": ["H04-039"],
+        "origin": "source"
+      }
+    ],
+    "ink": [
+      {
+        "id": "spatters",
+        "mode": "observe",
+        "holder": "",
+        "text": "地址的笔画断墨三次，同一个词里还有两处溅点。",
+        "gate": "借足光线或用放大镜检查信封上的地址。",
+        "refs": ["H04-049"],
+        "origin": "source"
+      },
+      {
+        "id": "hotel_desk",
+        "mode": "infer",
+        "holder": "",
+        "text": "这行字可能出自旅馆公用写字台上缺墨的旧笔。",
+        "gate": "先查看断墨和溅点，再考虑何处常用这样的笔墨。",
+        "refs": ["H04-049"],
+        "origin": "source"
+      },
+      {
+        "id": "jessamine",
+        "mode": "observe",
+        "holder": "",
+        "text": "贴着剪字的信纸有一丝白茉莉香。",
+        "gate": "将原信纸凑到鼻端细闻。誊本和信封不能替代原纸。",
+        "refs": ["H15-019"],
+        "origin": "source"
+      }
+    ],
+    "portrait": [
+      {
+        "id": "canvas",
+        "mode": "observe",
+        "holder": "",
+        "text": "餐厅那幅羽饰宽帽骑士像背面写着雨果·巴斯克维尔和一六四七年。",
+        "gate": "在庄园餐厅找到画作，查验画布背面的题记。",
+        "refs": ["H06-069", "H13-027", "H13-028", "H13-031"],
+        "origin": "source"
+      },
+      {
+        "id": "features",
+        "mode": "observe",
+        "holder": "",
+        "text": "帽檐和长鬈发之间是一张严峻的脸，眼神冷峻，薄唇紧抿。",
+        "gate": "走近画像，在看得清五官的光线下端详。",
+        "refs": ["H13-034"],
+        "origin": "source"
+      }
+    ],
+    "family": [
+      {
+        "id": "estate_value",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "我经手查尔斯爵士的遗产，清点后才知道总值接近一百万镑。",
+        "gate": "有人以调查继承或遗嘱为由，向我核实产业价值。",
+        "refs": ["H03-070", "H05-063"],
+        "origin": "source"
+      },
+      {
+        "id": "brothers",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "据我所知，查尔斯在三兄弟中居长，亨利的父亲居次，罗杰最小。",
+        "gate": "问我亨利与查尔斯的亲属关系或家中的兄弟排行。",
+        "refs": ["H03-072"],
+        "origin": "source"
+      },
+      {
+        "id": "reported_unmarried",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "我听说罗杰终身未婚，死在美洲。",
+        "gate": "有人追问若亨利出事遗产归谁，说明这是我得来的消息。",
+        "refs": ["H03-072", "H05-064", "H05-065"],
+        "origin": "source"
+      },
+      {
+        "id": "reported_resemblance",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "我听人说罗杰生前酷似家里那幅老雨果的画像。",
+        "gate": "谈及罗杰的相貌或祖先画像。",
+        "refs": ["H03-072"],
+        "origin": "source"
+      }
+    ],
+    "doctor": [
+      {
+        "id": "heart",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "我诊治过查尔斯爵士，他的心脏病由来已久。",
+        "gate": "有人核实病史或询问验尸庭的医学证据。",
+        "refs": ["H02-032", "H02-038"],
+        "origin": "source"
+      },
+      {
+        "id": "face",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "我赶到时他面朝下倒着，脸扭曲得我几乎认不出来。",
+        "gate": "问起我到现场时死者的姿势或神情。",
+        "refs": ["H02-042"],
+        "origin": "source"
+      },
+      {
+        "id": "no_wound",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "我仔细验过尸身，没有发现外伤。",
+        "gate": "有人问及身体上是否有搏斗、撕咬或受伤的痕迹。",
+        "refs": ["H02-032", "H02-042"],
+        "origin": "source"
+      },
+      {
+        "id": "hound_tracks",
+        "mode": "memory",
+        "holder": "mortimer",
+        "text": "我在离尸体约二十码处看见了硕大的犬印，这件事我没在验尸庭上提过。",
+        "gate": "受托查案者私下追问尸身周围的痕迹或庭上未提的细节。",
+        "refs": ["H02-037", "H02-042", "H02-047", "H03-007"],
+        "origin": "source"
+      }
+    ],
+    "owner": [
+      {
+        "id": "remaining_boot",
+        "mode": "memory",
+        "holder": "henry",
+        "text": "黑靴丢了一只，另一只我在旅馆拿给人看过。",
+        "gate": "有人分清两次失靴，向我询问旧黑靴的另一只。",
+        "refs": ["H05-015", "H05-020", "H05-022"],
+        "origin": "source"
+      },
+      {
+        "id": "left_foot",
+        "mode": "observe",
+        "holder": "",
+        "text": "亨利留下的旧黑靴是左脚。",
+        "gate": "亨利同意出示并实际取出旧黑靴，查验者看清鞋底朝向。",
+        "refs": ["H05-015", "H05-022", "H14-077"],
+        "origin": "adapted"
+      },
+      {
+        "id": "left_stamp",
+        "mode": "observe",
+        "holder": "",
+        "text": "这只左脚黑靴内侧烫有“迈耶斯，多伦多”字样。",
+        "gate": "拿到亨利出示的旧黑靴，掰开靴帮辨读内侧厂记。",
+        "refs": ["H05-015", "H14-077", "H14-078"],
+        "origin": "adapted"
+      }
+    ],
+    "plans": [
+      {
+        "id": "claim_home",
+        "mode": "memory",
+        "holder": "henry",
+        "text": "在伦敦我就说过，谁也拦不住我回祖宅。",
+        "gate": "有人问我是否打算因警告信搬回伦敦。",
+        "refs": ["H04-084"],
+        "origin": "source"
+      },
+      {
+        "id": "drive_lights",
+        "mode": "event",
+        "holder": "",
+        "text": "亨利提过给宅前的车道装一排电灯的打算。",
+        "gate": "亨利到达庄园、见过昏暗的车道，并在本局亲口提到这个设想后，听者才可记录。",
+        "refs": ["H06-046", "H06-054"],
+        "origin": "source"
+      }
+    ],
+    "candle": [
+      {
+        "id": "sightline",
+        "mode": "observe",
+        "holder": "",
+        "text": "唯独西首空房的窗子正对两棵树间的缺口，能望见近处的荒原。",
+        "gate": "到庄园西回廊，在能分辨树隙的光线下逐扇比较窗外的视野。",
+        "refs": ["H08-026", "H09-004"],
+        "origin": "source"
+      },
+      {
+        "id": "wax",
+        "mode": "observe",
+        "holder": "",
+        "text": "靠玻璃的窗台上凝着几滴蜡。",
+        "gate": "在西首空房近看窗台，确认蜡迹仍在。蜡迹本身不能证明今夜有人到过。",
+        "refs": ["H08-027", "H09-004"],
+        "origin": "adapted"
+      }
+    ],
+    "signal": [
+      {
+        "id": "raised_candle",
+        "mode": "event",
+        "holder": "",
+        "text": "巴里摩尔把燃着的蜡烛举到了西窗玻璃边。",
+        "gate": "夜里巴里摩尔确实在西窗举烛，观察者同时在回廊或空房，能看清举烛人的脸。",
+        "refs": ["H08-027", "H09-045", "H09-053"],
+        "origin": "source"
+      },
+      {
+        "id": "answer_light",
+        "mode": "event",
+        "holder": "",
+        "text": "树隙外的荒原上亮起一点黄光。",
+        "gate": "夜间西窗有亮着的蜡烛，荒原一端确实亮灯，观察者正从窗边望向未被遮挡的树隙。",
+        "refs": ["H09-056", "H09-057"],
+        "origin": "source"
+      },
+      {
+        "id": "mirrored_motion",
+        "mode": "event",
+        "holder": "",
+        "text": "窗边烛光横移后，远处的光点也向一旁移动。",
+        "gate": "同一观察者连续看见近处移烛和远处移灯。只见一盏灯、举烛未获回应或烛火已灭都不能记为跟随。",
+        "refs": ["H09-057", "H09-060"],
+        "origin": "source"
+      }
+    ],
+    "kin": [
+      {
+        "id": "evasion",
+        "mode": "cover",
+        "holder": "barrymore",
+        "text": "我看那点亮光根本不值一提。",
+        "gate": "有人当面指出远处亮光，追问我在同什么人联络，而我还想保护家人。",
+        "refs": ["H09-055", "H09-059", "H09-061"],
+        "origin": "source"
+      },
+      {
+        "id": "brother",
+        "mode": "memory",
+        "holder": "barrymore",
+        "text": "越狱的塞尔登是我太太的亲弟弟。",
+        "gate": "问话人能说清两端的灯光，又把这事当成针对主人的阴谋，我愿意说明家事时才透露。",
+        "refs": ["H09-067", "H09-071", "H09-072", "H09-074", "H09-077"],
+        "origin": "adapted"
+      },
+      {
+        "id": "food_pact",
+        "mode": "memory",
+        "holder": "barrymore",
+        "text": "我答应过妻子，荒原那头若亮灯回应，就给她弟弟送些面包和肉。",
+        "gate": "已经谈及妻弟，又有人追问灯号的用途。约定本身不能证明今晚有人回灯或食物已经送到。",
+        "refs": ["H09-067", "H09-072", "H09-074", "H09-077"],
+        "origin": "adapted"
+      }
+    ],
+    "prints": [
+      {
+        "id": "moor_gate",
+        "mode": "observe",
+        "holder": "",
+        "text": "白木小门开在紫杉夹道中段，门外就是荒原。",
+        "gate": "沿夹道走到小门，实地确认朝向。",
+        "refs": ["H02-032", "H08-012"],
+        "origin": "source"
+      },
+      {
+        "id": "ash_account",
+        "mode": "observe",
+        "holder": "",
+        "text": "医生的记述提到，查尔斯的雪茄灰在小门边落过两次。",
+        "gate": "在小门旁对照当夜的书面记录，不把旧记录当作今天地上的烟灰。",
+        "refs": ["H03-045", "H03-047", "H08-012"],
+        "origin": "adapted"
+      },
+      {
+        "id": "toes_account",
+        "mode": "observe",
+        "holder": "",
+        "text": "记录里过了小门的足迹只剩前掌，一路朝远离宅子的夹道尽头去。",
+        "gate": "对照当夜记述，从门边沿夹道辨认所记方向。现场已看不见当晚的脚印。",
+        "refs": ["H02-032", "H02-042", "H03-132"],
+        "origin": "adapted"
+      },
+      {
+        "id": "track_side",
+        "mode": "observe",
+        "holder": "",
+        "text": "医生记下的大犬足印位于夹道路沿，与通往荒原的小门在同一侧。",
+        "gate": "查看医生留下的方位记述，并以实地门址核对路沿。",
+        "refs": ["H02-047", "H03-030", "H03-033"],
+        "origin": "adapted"
+      }
+    ],
+    "howl": [
+      {
+        "id": "rising_cry",
+        "mode": "event",
+        "holder": "",
+        "text": "一声低吟在荒原上渐渐涨成深沉的怒吼，又低回成断续的呜咽。",
+        "gate": "本局长声响起时，听者处于荒原上能听清这段声音的位置。单独到达荒原不保证听见。",
+        "refs": ["H07-067", "H07-068"],
+        "origin": "source"
+      },
+      {
+        "id": "uncertain_direction",
+        "mode": "event",
+        "holder": "",
+        "text": "声音仿佛从四下传来，单凭这一次听不出确切方位。",
+        "gate": "听者在风口听到了这次长声，试图辨认它的来向。",
+        "refs": ["H07-068", "H07-072"],
+        "origin": "source"
+      }
+    ],
+    "path": [
+      {
+        "id": "crossing",
+        "mode": "memory",
+        "holder": "stapleton",
+        "text": "我探出过一两条能深入格林彭泥沼的隐径。",
+        "gate": "访客向我打听本地地形或询问怎样到岛上采集。",
+        "refs": ["H07-052", "H07-058", "H07-062"],
+        "origin": "source"
+      },
+      {
+        "id": "landmarks",
+        "mode": "memory",
+        "holder": "stapleton",
+        "text": "我靠一串难记的地标认路，走错一步就可能陷进泥沼。",
+        "gate": "听见对方想单独走进去，或要我带他同行。",
+        "refs": ["H07-058", "H07-066"],
+        "origin": "source"
+      },
+      {
+        "id": "collection",
+        "mode": "cover",
+        "holder": "stapleton",
+        "text": "我往岛上跑，图的无非是那些稀罕的草木和蝴蝶。",
+        "gate": "有人追问我为何冒险过泥沼，我想把话题留在博物学上。",
+        "refs": ["H07-064", "H15-008"],
+        "origin": "adapted"
+      }
+    ],
+    "likeness": [
+      {
+        "id": "living_features",
+        "mode": "observe",
+        "holder": "",
+        "text": "斯台普顿脸上刮得很干净，下颌瘦削。",
+        "gate": "当面见到斯台普顿，在足够的光线下看清他的面容。",
+        "refs": ["H07-021"],
+        "origin": "source"
+      },
+      {
+        "id": "facial_match",
+        "mode": "infer",
+        "holder": "",
+        "text": "撇开宽帽和鬈发，画中雨果的眉眼和嘴形与斯台普顿颇为相像。",
+        "gate": "本人看过画像的五官，也看清过斯台普顿的脸，再把两者作比。相似还不能证明亲缘。",
+        "refs": ["H13-034", "H13-037", "H13-039", "H13-041"],
+        "origin": "source"
+      }
+    ],
+    "explanation": [
+      {
+        "id": "mud_or_water",
+        "mode": "cover",
+        "holder": "stapleton",
+        "text": "依我看，沼泽里泥浆下沉或水位上涨，都可能发出这种怪响。",
+        "gate": "来人描述自己听到的长声，问我能否从地貌上解释。",
+        "refs": ["H07-069", "H07-073", "H07-074"],
+        "origin": "source"
+      },
+      {
+        "id": "bittern",
+        "mode": "cover",
+        "holder": "stapleton",
+        "text": "我倒想起麻鳽，那种鸟虽罕见，叫起来却很有些声势。",
+        "gate": "对方不接受泥水的解释，坚称自己听到的是活物的叫声。",
+        "refs": ["H07-075", "H07-076", "H07-078"],
+        "origin": "source"
+      }
+    ],
+    "weakness": [
+      {
+        "id": "family_story",
+        "mode": "memory",
+        "holder": "stapleton",
+        "text": "查尔斯爵士亲口给我讲过家传猎犬的故事。",
+        "gate": "有人问我从哪里听到巴斯克维尔家的传说。",
+        "refs": ["H07-030", "H15-007"],
+        "origin": "source"
+      },
+      {
+        "id": "superstition",
+        "mode": "memory",
+        "holder": "stapleton",
+        "text": "我听说老爵士把那则传说当了真。",
+        "gate": "谈起老爵士生前怕些什么，或有人追问传说对他的影响。",
+        "refs": ["H07-030", "H15-007"],
+        "origin": "source"
+      },
+      {
+        "id": "weak_heart",
+        "mode": "memory",
+        "holder": "stapleton",
+        "text": "莫蒂默医生告诉过我，老爵士的心脏很弱。",
+        "gate": "有人问我从前是否知道老爵士的病情。",
+        "refs": ["H07-032", "H15-007"],
+        "origin": "source"
+      }
+    ],
+    "kennel": [
+      {
+        "id": "wands",
+        "mode": "observe",
+        "holder": "",
+        "text": "细杆在泥沼草丛间断续排开，标出一条曲折的路径。",
+        "gate": "沿泥沼边缘察看，能看清草丛间仍立着的细杆。",
+        "refs": ["H14-075", "H14-077"],
+        "origin": "source"
+      },
+      {
+        "id": "mine",
+        "mode": "observe",
+        "holder": "",
+        "text": "岛上留有一座大转轮和一口被碎石填去一半的矿井。",
+        "gate": "沿可辨的通路抵达岛上，查看废墟。",
+        "refs": ["H14-071", "H14-082"],
+        "origin": "source"
+      },
+      {
+        "id": "chain",
+        "mode": "observe",
+        "holder": "",
+        "text": "一间矿工旧屋的铁环上还挂着沉重的链子。",
+        "gate": "进入矿工旧屋，检查靠墙的拴系物。",
+        "refs": ["H14-082"],
+        "origin": "source"
+      },
+      {
+        "id": "bones",
+        "mode": "observe",
+        "holder": "",
+        "text": "铁链旁的地上散着许多啃过的骨头。",
+        "gate": "在旧屋内看清铁链近处的地面。",
+        "refs": ["H14-082"],
+        "origin": "source"
+      }
+    ],
+    "scent": [
+      {
+        "id": "lost_boot",
+        "mode": "observe",
+        "holder": "",
+        "text": "废矿小径一根路标旁的棉花草间卡着一只沾泥的旧黑靴。",
+        "gate": "找到废矿小径后查看路标旁的棉花草。靴子若已被取走，原处不能再发现一只。",
+        "refs": ["H14-077", "H14-079", "H14-080"],
+        "origin": "adapted"
+      },
+      {
+        "id": "right_foot",
+        "mode": "observe",
+        "holder": "",
+        "text": "从棉花草间取出的旧黑靴是右脚。",
+        "gate": "实际取得泥中的靴子，清掉附泥，检查鞋底朝向。",
+        "refs": ["H14-077", "H14-078"],
+        "origin": "adapted"
+      },
+      {
+        "id": "right_stamp",
+        "mode": "observe",
+        "holder": "",
+        "text": "这只黑靴内侧印着“迈耶斯，多伦多”。",
+        "gate": "翻开泥沼中取回的靴帮，擦去遮住厂记的污泥。",
+        "refs": ["H14-077"],
+        "origin": "source"
+      },
+      {
+        "id": "matching_pair",
+        "mode": "infer",
+        "holder": "",
+        "text": "两只旧黑靴的厂记相同、左右相配，很可能原是一双。",
+        "gate": "取得两只旧黑靴各自的颜色、厂记和左右脚记录后比对。仅见未穿过的新棕靴不能作此判断。",
+        "refs": ["H05-022", "H14-077", "H14-078", "H15-014"],
+        "origin": "adapted"
+      }
+    ],
+    "paste": [
+      {
+        "id": "tin",
+        "mode": "observe",
+        "holder": "",
+        "text": "矿工旧屋里有一只盛着黏膏的小铁罐。",
+        "gate": "进入旧矿工棚，找到铁罐并查看罐内。",
+        "refs": ["H14-082", "H14-083"],
+        "origin": "source"
+      },
+      {
+        "id": "odour",
+        "mode": "observe",
+        "holder": "",
+        "text": "罐里的膏剂几乎闻不出气味。",
+        "gate": "实际检查开盖的铁罐，留意气味。",
+        "refs": ["H14-045", "H14-083"],
+        "origin": "adapted"
+      },
+      {
+        "id": "cold_light",
+        "mode": "observe",
+        "holder": "",
+        "text": "背光处的罐沿泛出一圈淡蓝色的光。",
+        "gate": "把沾有膏剂的罐沿移入暗处观察，或在入夜后的暗室中复查。",
+        "refs": ["H14-043", "H14-083"],
+        "origin": "adapted"
+      }
+    ]
+  }
+}

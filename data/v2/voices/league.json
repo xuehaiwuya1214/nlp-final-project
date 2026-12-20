@@ -1,0 +1,114 @@
+{
+  "holmes": [
+    {
+      "ref": "R-012",
+      "span": "Perhaps, Mr. Wilson, you would have the great kindness to recommence your narrative.",
+      "use": "请人从头再讲一次时",
+      "style": "先客气地称呼对方，把具体要求说成请人赏脸帮个忙。",
+      "kind": "speech"
+    },
+    {
+      "ref": "R-149",
+      "span": "My dear doctor, this is a time for observation, not for talk.",
+      "use": "同伴追问得不合时宜时",
+      "style": "起头亲切，紧接着用两个对称的短语把轻重缓急点明。",
+      "kind": "speech"
+    }
+  ],
+  "watson": [
+    {
+      "ref": "R-131",
+      "span": "I make nothing of it,",
+      "use": "被问起自己有何见解时",
+      "style": "想不通便用第一人称直说，一句就收住。",
+      "kind": "speech"
+    },
+    {
+      "ref": "R-162",
+      "span": "Here I had heard what he had heard, I had seen what he had seen,",
+      "use": "回想与同伴共同经历的一幕时",
+      "style": "用两句平行的短句细数彼此所闻所见，再带出自己仍未解的疑惑。",
+      "kind": "narration"
+    }
+  ],
+  "wilson": [
+    {
+      "ref": "R-095",
+      "span": "I cannot see that there is anything very funny,",
+      "use": "觉得自己受了取笑时",
+      "style": "压着火气说自己实在看不出哪里好笑，字面客气，语气很冲。",
+      "kind": "speech"
+    },
+    {
+      "ref": "R-110",
+      "span": "It was a pretty expensive joke for them, for it cost them two and thirty pounds.",
+      "use": "质疑旁人给出的解释时",
+      "style": "先用一句带讥诮的家常话，再把花费算到具体数目上。",
+      "kind": "speech"
+    }
+  ],
+  "clerk": [
+    {
+      "ref": "R-140",
+      "span": "Third right, fourth left,",
+      "use": "回答陌生人的寻常问话时",
+      "style": "省掉主语和客套，三两截短语就交代清楚。",
+      "kind": "speech"
+    },
+    {
+      "ref": "R-198",
+      "span": "Oh, indeed! You seem to have done the thing very completely. I must compliment you.",
+      "use": "发觉对方比自己想得周到时",
+      "style": "先轻轻惊叹一声，再从容地赞一句对方的本领，仍然讲究礼数。",
+      "kind": "speech"
+    }
+  ],
+  "ross": [
+    {
+      "ref": "R-062",
+      "span": "You will, however, I am sure, excuse me for taking an obvious precaution.",
+      "use": "打算提出一项冒昧的要求时",
+      "style": "把几层客套插进句中，预先替对方表示谅解，仿佛这原是例行公事。",
+      "kind": "indirect"
+    },
+    {
+      "ref": "R-066",
+      "span": "that is very serious indeed! I am sorry to hear you say that.",
+      "use": "听到有碍办事的答复时",
+      "style": "郑重其事地叹一句事态严重，随即换成表示遗憾的公事口吻。",
+      "kind": "indirect"
+    }
+  ],
+  "landlord": [
+    {
+      "ref": "R-099",
+      "span": "What, the red-headed man?",
+      "use": "听到补充描述，刚认出来人所指时",
+      "style": "用一个语气词起头，重复最显眼的特征，扬起句尾等对方确认。",
+      "kind": "indirect"
+    },
+    {
+      "ref": "R-103",
+      "span": "Oh, at his new offices. He did tell me the address.",
+      "use": "回忆别人交代过的细节时",
+      "style": "先简短应一声，想起出处后再把话说准，句与句之间略作停顿。",
+      "kind": "indirect"
+    }
+  ],
+  "merryweather": [
+    {
+      "ref": "R-166",
+      "span": "I hope a wild goose may not prove to be the end of our chase,",
+      "use": "担心一番忙碌落空时",
+      "style": "以一句但愿开头，借熟悉的俗语委婉地道出疑虑。",
+      "kind": "speech"
+    },
+    {
+      "ref": "R-168",
+      "span": "Oh, if you say so, Mr. Jones, it is all right,",
+      "use": "听到可信之人出面担保时",
+      "style": "先点明是看在对方的分上，称呼郑重，末了才勉强应允。",
+      "kind": "speech"
+    }
+  ]
+}

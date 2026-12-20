@@ -1,0 +1,326 @@
+"""Per-character cognition, speech arbitration and independent testimony checks."""
+from __future__ import annotations
+
+import copy
+import re
+import threading
+from collections import Counter
+from dataclasses import asdict, dataclass, field
+
+from casebook import Ledger
+from model import BudgetError, ModelError
+
+
+def short(value, size=100):
+    return " ".join(value.split())[:size] if isinstance(value, str) else ""
+
+
+def words(text):
+    return set(re.findall(r"(?=([\u4e00-\u9fff]{2}))", text))
+
+
+class Broker:
+    """Key responses by logical request, independent of worker completion order.
+
+    The tape contains structured final answers only. Replaying it still runs the
+    world rules, perception and validation. A missing response is never fabricated.
+    """
+    def __init__(self, client=None, tag="demo", strict=False):
+        self.client, self.tag, self.strict = client, tag, strict
+        self.tick = 0
+        self.lock = threading.Lock()
+        self.output, self.failures, self.counts = {}, [], Counter()
+        self.tape = None
+
+    @property
+    def live(self):
+        return self.client is not None or self.tape is not None
+
+    def call(self, role, instruction, packet, *, accept=lambda d: True, temp=0.6, limit=1600):
+        if not self.live:
+            return None
+        with self.lock:
+            prefix = f"{self.tick}.{role}"
+            self.counts[prefix] += 1
+            key = prefix + "." + str(self.counts[prefix])
+        if self.tape is not None:
+            if key not in self.tape:
+                raise ValueError(f"录制与当前逻辑不一致（{key}）。")
+            data = self.tape[key]
+            if data is not None and (not isinstance(data, dict) or not accept(data)):
+                raise ValueError("录制中有无效字段。")
+            return copy.deepcopy(data)
+        for trial in range(2):
+            try:
+                data = self.client(instruction, packet, f"{self.tag}/{key}/{trial}",
+                                   temp=temp, limit=limit + 512 * trial)
+                if not isinstance(data, dict) or not accept(data):
+                    raise ModelError("schema")
+                with self.lock:
+                    self.output[key] = copy.deepcopy(data)
+                return data
+            except BudgetError:
+                raise
+            except ModelError as exc:
+                with self.lock:
+                    self.failures.append((key, str(exc)))
+                if str(exc).startswith(("http_401", "http_403")):
+                    raise
+                if trial and self.strict:
+                    raise
+        self.output[key] = None
+        return None
+
+
+@dataclass(frozen=True)
+class Observation:
+    id: str
+    time: str
+    source: str
+    channel: str
+    text: str
+
+
+@dataclass(frozen=True)
+class Belief:
+    subject: str
+    claim: str
+    stance: str
+    basis: str
+    since: int
+    revises: int | None = None
+
+
+@dataclass
+class Plan:
+    action: str = ""
+    aim: str = ""
+    reconsider: str = ""
+    due: int = 0
+    version: int = 0
+    basis: str = ""
+
+
+@dataclass(frozen=True)
+class Bid:
+    who: str
+    kind: str
+    to: str
+    since: int
+    expires: int
+    question: str = ""
+
+
+class Floor:
+    """Only public bids are submitted here. Motives and text stay with their owner."""
+    def __init__(self):
+        self.pending: list[Bid] = []
+        self.last: list[str] = []
+        self.unanswered: dict[str, Bid] = {}
+
+    def ask(self, target, now, question):
+        self.unanswered[question] = Bid(target, "reply", "holmes", now, now + 2, question)
+
+    def submit(self, bid):
+        if bid not in self.pending:
+            self.pending.append(bid)
+
+    def valid(self, present, now):
+        self.pending = [b for b in self.pending if b.who in present and b.to in present and b.expires >= now]
+        self.unanswered = {k: b for k, b in self.unanswered.items()
+                           if b.who in present and b.to in present and b.expires >= now}
+
+    def pick(self, present, now, urgent=()):
+        self.valid(present, now)
+        if not self.pending:
+            return None
+
+        def priority(b):
+            return (b.who in urgent, b.question in self.unanswered,
+                    now - b.since, -self.last[-3:].count(b.who))
+        winner = max(self.pending, key=priority)
+        self.pending.remove(winner)
+        self.last.append(winner.who)
+        return winner
+
+    def close(self, bid):
+        self.unanswered.pop(bid.question, None)
+
+
+@dataclass
+class Decision:
+    verb: str
+    goal: str = ""
+    when: str = ""
+    basis: str = ""
+    quote: str = ""
+    tokens: list[str] = field(default_factory=list)
+    stance: str = "存疑"
+    idea: str = ""
+    relation: str = ""
+    consent: bool = False
+    subject: str = ""
+
+
+class Character:
+    """One instance per named person. No reference to Game or any other mind."""
+    def __init__(self, book, who, broker):
+        self.who, self.card = who, book.actor_view(who)
+        self.name, self.broker = self.card["name"], broker
+        self.ledger = Ledger(book, who)
+        self.opening = book.cold_start(who)
+        self.personal = {r["token"]: r for mode in ("memory", "cover") for r in self.card[mode]}
+        self.obs: list[Observation] = []
+        self.beliefs: list[Belief] = []
+        self.relations: dict[str, list[tuple[str, str]]] = {}
+        self.plan = Plan()
+        self.loc = book.at_start[who]
+        self.inbox = {}
+        self.history = []
+        self.spoken = set()
+        self.route = [self.card["place"]]
+
+    def grounded(self, scene):
+        """Plans and guesses cannot be their own source of newly introduced names."""
+        return str([scene, self.opening, self.card["background"],
+                    [r["text"] for r in self.personal.values()],
+                    [r.text for r in self.obs if r.channel not in ("推测", "推断")]])
+
+    def see(self, time, source, channel, text):
+        ref = f"r{len(self.obs) + 1}"
+        self.obs.append(Observation(ref, time, source, channel, text))
+        return ref
+
+    def retrieve(self, query, limit=12):
+        """Keep recent events. Retrieve relevant older observations and grounds for disagreements."""
+        terms = words(query)
+        pinned = {b.basis for b in self.beliefs if b.stance in ("存疑", "不信")}
+        old = self.obs[:-6]
+        ordered = sorted(range(len(old)), key=lambda i:
+                         (2 * len(terms & words(old[i].text)) + (old[i].id in pinned), i),
+                         reverse=True)
+        result = [old[i] for i in sorted(ordered[:max(0, limit-6)])] + self.obs[-6:]
+        return [asdict(r) for r in result]
+
+    def view(self, scene, query=""):
+        card = copy.deepcopy(self.card)
+        card["place"] = scene["地点"]
+        return {"本人": card, "开场亲历": self.opening, "眼下": scene,
+                "个人记录": self.retrieve(query, 16 if self.who == "holmes" else 10),
+                "个人判断（可能有误）": [asdict(b) for b in self.beliefs[-4:]],
+                "交往": {k: v[-3:] for k, v in self.relations.items()},
+                "计划": asdict(self.plan), "近期行动": self.history[-5:]}
+
+    def adopt(self, decision, now, due=0, partner=""):
+        refs = {o.id for o in self.obs} | self.personal.keys()
+        basis = decision.basis if decision.basis in refs else ""
+        p = Plan(decision.verb, decision.goal, decision.when, due, self.plan.version + 1, basis)
+        self.plan = p
+        self.history.append((now, decision.verb, decision.goal))
+        if decision.idea and basis:
+            subject = decision.subject or partner or self.name
+            prev = next((i for i in reversed(range(len(self.beliefs)))
+                         if self.beliefs[i].subject == subject and
+                         words(decision.idea) & words(self.beliefs[i].claim)), None)
+            self.beliefs.append(Belief(subject, decision.idea, decision.stance, basis, now, prev))
+        if partner and decision.relation and basis:
+            self.relations.setdefault(partner, []).append((basis, decision.relation))
+        return p
+
+    def decide(self, scene, question, choices, fallback, *, kind="npc", extra=None):
+        """Decide privately. A speech bid does not yet contain any dialogue for the audience."""
+        packet = self.view(scene, question)
+        packet.update({"触发": question, "可选": choices})
+        if extra:
+            packet.update(extra)
+        prompt = (
+            "你是维多利亚时期案中的本人。仅用个人经历与亲闻作决定，不借读者知道的答案。"
+            "依据处境权衡目标与风险，可以改变打算。未听说的事无从知道，问句、猜测和传闻不等于事实。"
+            "从可选的键中选一项。若选择说话，先定用意和愿意透露的本人材料编号，暂时不写台词。"
+            "私有记忆里的cue是适用场合，不是已经发生的事。不要因为受询就一口气坦白所有秘密。"
+            "不得编造事实。仅当真愿意执行眼下请求的具体实物动作才令同意为true。"
+            '格式 {"选":"键","打算":"接下来想达到的具体目的，20字内","复议":"何时改变主意",'
+            '"依据":"本人一条r或m号","资料":["m1"],"同意":false,'
+            '"对象":"人物或事物","看法":"可留空的当前判断","态度":"采信/存疑/不信","交往":"对面前人的态度或留空"}。'
+        )
+        if kind == "detective":
+            prompt += (
+                "你就是侦探。优先主动取证，在对话中抓住反常之处，问题不可重复。每次执行一件事。"
+                "调查过的地点不必反复绕行。你可以用自拟行动做有目的的新尝试，须具体可执行。"
+                "在选了问话或自拟行动时，额外给出“原话”字段，填自己当下的一句直接引语或操作描述。"
+                "提问应简短、自然、有意图。动作不含结果。选提交结论须有足够根据，并在原话中作自己的简短推理。"
+            )
+        if kind == "dispatch":
+            prompt += "选择寄信时必须再写“原话”字段作为真实信文，40字内，限本人已知的具体消息，勿泄露自己的意图给无关人。"
+        if kind == "initiative":
+            prompt += "你自己决定是否开启一段谈话。必须有眼前明确缘由，选择开口后由你自己组织措辞。"
+        raw = self.broker.call(self.who + "." + kind, prompt, packet,
+                               accept=lambda x: str(x.get("选")) in choices)
+        if raw is None:
+            return fallback
+        ids = raw.get("资料")
+        allowed = [i for i in ids if isinstance(i, str) and i in self.personal] if isinstance(ids, list) else []
+        return Decision(str(raw["选"]), short(raw.get("打算"), 66), short(raw.get("复议"), 55),
+                        short(raw.get("依据"), 9), short(raw.get("原话"), 150), list(dict.fromkeys(allowed))[:4],
+                        raw.get("态度") if raw.get("态度") in ("采信", "存疑", "不信") else "存疑",
+                        short(raw.get("看法"), 64), short(raw.get("交往"), 32), raw.get("同意") is True,
+                        short(raw.get("对象"), 20))
+
+    def speak(self, scene, decision, question, default, *, revision=""):
+        """A granted turn can express, qualify or withhold what was selected."""
+        selected = {k: self.personal[k]["text"] for k in decision.tokens}
+        packet = self.view(scene, question)
+        # Disclose only the selected factual records to the phrasing step.
+        for k in ("memory", "cover"):
+            packet["本人"].pop(k)
+        packet.update({"回应对象的话": question, "表达意图": decision.goal,
+                       "策略": decision.verb, "选定的可说材料": selected,
+                       "允许配合请求中的实物动作": decision.consent, "需改正": revision})
+        raw = self.broker.call(self.who + ".speak",
+            "你刚获得发言机会。用有生活气息的中文写你此刻会说的一两句话，像柯南·道尔笔下的英国人。"
+            "抓住对方用词，有犹豫、隐瞒或回击都可以。若是主动开启交谈就主动提问或陈述。"
+            "不要朗读档案、复述舞台说明或替别人说话。"
+            "只用眼前情况和选定材料给出新事实。不知道的事不杜撰。拒绝时不假装已经交出东西。"
+            "神态只写脸部和语气，不要提及物品或操作，交接物品与演示另由现场处理。"
+            '返回 {"原话":"自然简练的直接引语，通常15至65字，不含说话人和引号","动作":"可省略的极短神态，不引入物品和新事实"}。',
+            packet, accept=lambda x: 0 < len(short(x.get("原话"), 155)) < 155)
+        if raw is None:
+            return default, ""
+        return short(raw["原话"], 155).strip("“”\""), short(raw.get("动作"), 24).strip("，。")
+
+    def check_speech(self, scene, question, quote, gesture, tokens):
+        """An independent call verifies direction, time, polarity and actual spoken fragments."""
+        chosen = {k: self.personal[k]["text"] for k in tokens if k in self.personal}
+        packet = {"身份": self.name, "在场": scene, "已知": self.card["background"],
+                  "开场": self.opening, "亲历": self.retrieve(question),
+                  "允许披露的命题": chosen, "他人刚说": question, "原话": quote, "神态": gesture}
+        raw = self.broker.call(self.who + ".audit",
+            "你是独立的证词核对员。只对本句逐项检查。允许合理的交际、拒答、情绪、主观评价和有依据的假设。"
+            "若原话或神态凭空透露案件实情、擅自完成物理动作、改动关键事实、冒充他人，判为越界。"
+            "特别核对否定、主体、数值和时态。掩饰说法也可作为说过的证词。"
+            "仅对原话确实表达的完整命题，返回原话中逐字连续的充分片段。只提一部分、疑问、猜想、反话不算。"
+            '格式 {"越界":false,"问题":"","证词":[{"编号":"m1","片段":"逐字片段"}]}。无匹配就返回空数组。',
+            packet, temp=0.05, accept=lambda x: isinstance(x.get("越界"), bool) and isinstance(x.get("证词"), list))
+        if raw is None:
+            # In the offline demo, only literal complete claims can be credited.
+            return "", [(k, s) for k, s in chosen.items() if s in quote]
+        if raw["越界"]:
+            return short(raw.get("问题")) or "话中包含没有依据的事实", []
+        return "", verified_spans(quote, raw["证词"], chosen)
+
+
+def verified_spans(quote, cited, chosen):
+    valid = {}
+    for item in cited:
+        if not isinstance(item, dict):
+            continue
+        key, span = item.get("编号"), item.get("片段")
+        if not isinstance(key, str) or key not in chosen or not isinstance(span, str):
+            continue
+        if len(span.strip()) < 2 or span not in quote:
+            continue
+        offset = quote.index(span)
+        if re.search(r"(否认|绝非|并非|哪里|没说|不是说)$", quote[:offset]):
+            continue
+        valid[key] = span
+    return list(valid.items())

@@ -1,0 +1,86 @@
+{
+  "students": {
+    "minutes_per_tick": 20,
+    "past": [
+      {"fact":"吉尔克里斯特借门上的钥匙进屋抄题，听见苏姆斯返回后躲进卧室。","refs":["S-199","S-200","S-202","S-204"]},
+      {"fact":"苏姆斯出门求助前已锁好试卷。班尼斯特认出手套，随后与青年私谈。","refs":["S-036","S-211"]}
+    ],
+    "zones": {},
+    "positions": {},
+    "travel": [],
+    "entities": {
+      "proofs": {"at":"study","state":"locked","refs":["S-036"],"origin":"source"},
+      "study_door": {"at":"study","state":"open","refs":["S-044"],"origin":"source"},
+      "paper": {"at":"holmes","state":"unused","refs":["S-044"],"origin":"adapted"},
+      "spiked_shoes": {"at":"gilchrist","state":"held","refs":["S-199","S-202"],"origin":"adapted"}
+    },
+    "wake": [
+      {"actor":"gilchrist","tick":4,"task":"考试在即，考虑是否继续应考、是否需要找人商量。","refs":["S-206","S-211"]},
+      {"actor":"soames","tick":18,"task":"在开考前还来得及核查哪些事，是否需要另作准备？","refs":["S-007","S-018"]}
+    ],
+    "requires": {
+      "pencil.unusual_width":["pencil.blue_chip"],
+      "pencil.blunt_edge":["pencil.blue_chip"],
+      "window.height_limit":["window.eye_level"],
+      "borrow.comparison":["pencil.broken_point","pencil.blue_chip","borrow.pencil_lent","borrow.knife_lent"],
+      "compare.comparison":["pencil.broken_point","pencil.blue_chip","compare.pencil_lent","compare.knife_lent"]
+    }
+  },
+  "league": {
+    "minutes_per_tick": 25,
+    "past": [
+      {"fact":"威尔逊被支开八周，办公室已关门，告示由他带走。","refs":["R-088","R-089","R-091"]},
+      {"fact":"地道已从当铺方向挖到银行下方，尚未翻开地库石板。","refs":["R-192","R-206","R-209","R-211"]}
+    ],
+    "zones": {
+      "cellar":{"parent":"shop","name":"当铺地窖","access":"店内入口","refs":["R-038","R-209"]},
+      "vault":{"parent":"bank","name":"分行地库","access":"获准下库或实际打通另一入口","refs":["R-174","R-192"]}
+    },
+    "positions": {"ross":"cellar"},
+    "travel": [],
+    "entities": {
+      "advert": {"at":"wilson","state":"unfolded","refs":["R-013","R-029"],"origin":"source"},
+      "notice": {"at":"wilson","state":"held","refs":["R-091","R-093"],"origin":"source"},
+      "paving_stone": {"at":"vault","state":"closed_over_void","refs":["R-176","R-192"],"origin":"source"},
+      "bullion": {"at":"vault","state":"packed","refs":["R-182"],"origin":"source"}
+    },
+    "wake": [
+      {"actor":"clerk","tick":6,"task":"东家已经回来过，留意店面和来往的人，权衡是否要联络同伴。","refs":["R-106","R-140","R-206"]},
+      {"actor":"merryweather","tick":15,"task":"周六晚的牌局将近，决定离行前要不要再查一次库存与门禁。","refs":["R-168","R-182"]},
+      {"actor":"ross","tick":22,"task":"到了同伴原来打算会合的时间，根据自己掌握的情况考虑下一步。","refs":["R-192","R-193","R-211"]}
+    ],
+    "requires": {
+      "cuff.writing_posture":["cuff.right_cuff","cuff.left_elbow"],
+      "paving.front_extent":["paving.solid_sound"],
+      "row.adjacency":["row.frontages"]
+    }
+  },
+  "hound": {
+    "minutes_per_tick": 60,
+    "past": [
+      {"fact":"查尔斯已死，亨利是继承人。华生受托保护亨利并向福尔摩斯报告。","refs":["H02-032","H05-063","H06-002","H06-004","H06-017"]},
+      {"fact":"没有穿过的棕靴已经找回，穿过的旧黑靴仍缺一只。","refs":["H05-020","H05-022","H05-087","H06-017","H06-018","H15-014"]}
+    ],
+    "zones": {},
+    "positions": {},
+    "travel": [{"a":"station","b":"hall","ticks":3}],
+    "entities": {
+      "warning": {"at":"holmes","state":"folded","refs":["H04-012","H04-013"],"origin":"adapted"},
+      "left_black_boot": {"at":"henry","state":"held","refs":["H05-015","H05-020","H14-077"],"origin":"adapted"},
+      "right_black_boot": {"at":"mire","state":"lost","refs":["H14-077","H14-078"],"origin":"adapted"},
+      "candle": {"at":"barrymore","state":"unlit","refs":["H09-056","H09-057"],"origin":"adapted"}
+    },
+    "wake": [
+      {"actor":"henry","tick":2,"task":"在出门前考虑去向、时间以及是否愿意有人陪同。","refs":["H09-013","H09-015"]},
+      {"actor":"watson","tick":2,"task":"安排调查与照看的先后，考虑何时给伦敦写信。","refs":["H06-002","H06-004","H08-011"]},
+      {"actor":"barrymore","tick":4,"task":"天色渐暗，权衡家中托付的事情和主人这边的差事。","refs":["H09-055","H09-067","H09-074"]},
+      {"actor":"stapleton","tick":7,"task":"根据自己听到的消息，考虑下一次与新邻居接触的机会。","refs":["H08-011","H15-013"]}
+    ],
+    "requires": {
+      "article.short_blade":["article.snips"],
+      "ink.hotel_desk":["ink.spatters"],
+      "likeness.facial_match":["portrait.features","likeness.living_features"],
+      "scent.matching_pair":["owner.left_foot","owner.left_stamp","scent.lost_boot","scent.right_foot","scent.right_stamp"]
+    }
+  }
+}

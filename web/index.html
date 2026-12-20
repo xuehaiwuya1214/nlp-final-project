@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#0b1517">
+  <title>贝克街案卷</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/web/style.css">
+  <script defer src="/web/app.js"></script>
+</head>
+<body>
+  <div id="scenery" aria-hidden="true"><img src="/design/baker-street.png" alt="" fetchpriority="high"></div>
+
+  <main id="desk">
+    <div class="cover">
+      <header>
+        <div class="address" lang="en">
+          <svg aria-hidden="true"><use href="/web/art.svg#flourish"/></svg>
+          221B Baker Street
+          <svg aria-hidden="true"><use href="/web/art.svg#flourish"/></svg>
+        </div>
+        <h1>贝克街案卷</h1>
+        <p>你是福尔摩斯。选一桩委托开始调查。</p>
+      </header>
+      <nav id="cases" aria-label="选择委托"></nav>
+      <div class="desk-status">
+        <span id="desk-status" role="status">正在翻开案卷…</span>
+        <button id="retry" hidden>重试</button>
+      </div>
+    </div>
+  </main>
+
+  <main id="investigation" hidden>
+    <header class="toolbar">
+      <div>
+        <button id="back" aria-label="返回书桌"><svg><use href="/web/art.svg#back"/></svg><span>书桌</span></button>
+        <h1 id="title" tabindex="-1"></h1>
+      </div>
+      <div class="location">
+        <span id="place" tabindex="-1"></span><i></i>
+        <div><span id="time"></span><span id="left"></span></div>
+      </div>
+      <div>
+        <button id="inbox" hidden><svg><use href="/web/art.svg#read"/></svg><span id="unread"></span></button>
+        <button id="book"><svg><use href="/web/art.svg#book"/></svg>案卷</button>
+      </div>
+    </header>
+    <section class="reader" aria-label="调查现场">
+      <div class="pages">
+        <div id="story" role="log" aria-label="调查经过" tabindex="0"></div>
+      </div>
+      <div class="controls">
+        <div class="ruling">
+          <button id="latest" hidden><span id="next-page"></span><svg><use href="/web/art.svg#down"/></svg></button>
+          <i></i>
+        </div>
+        <div id="turn-status" role="status"></div>
+        <div id="manual">
+          <p id="recording-hint" hidden>录制已暂停。可在案卷中续看，亲自行动后将按离线演示规则接手。</p>
+          <div class="suggestions">
+            <div id="quick"></div>
+            <button id="more" aria-haspopup="dialog"><span id="more-label">全部行动</span><svg><use href="/web/art.svg#up"/></svg></button>
+          </div>
+          <form id="command">
+            <svg><use href="/web/art.svg#quill"/></svg>
+            <input id="intent" aria-label="输入行动或推测" placeholder="你打算说什么，或者去做什么？" autocomplete="off">
+            <button type="submit" id="submit" aria-label="提交行动">行动<svg><use href="/web/art.svg#arrow"/></svg></button>
+          </form>
+        </div>
+        <div id="automatic" hidden>
+          <span id="running-label"></span>
+          <button id="pause"><svg><use href="/web/art.svg#pause"/></svg><span id="pause-label"></span></button>
+        </div>
+        <div id="ending" hidden>
+          <span id="outcome"></span>
+          <button id="replay">重新调查</button>
+          <button id="review"><svg><use href="/web/art.svg#book"/></svg>结案复盘</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="actions" aria-labelledby="actions-title">
+    <div class="panel-head">
+      <h2 id="actions-title">全部行动</h2>
+      <button class="close" aria-label="合上行动清单" autofocus><svg><use href="/web/art.svg#close"/></svg></button>
+    </div>
+    <div class="panel-body">
+      <p class="explain">也可以在输入框用“我怀疑……”记下推测。提交结论前会请你确认。</p>
+      <div id="choices"></div>
+    </div>
+  </dialog>
+
+  <dialog id="notebook" aria-labelledby="book-title">
+    <div class="panel-head">
+      <h2 id="book-title">侦探案卷</h2>
+      <button class="close" aria-label="合上案卷" autofocus><svg><use href="/web/art.svg#close"/></svg></button>
+    </div>
+    <div class="panel-body" id="book-content">
+      <h3 id="case-name"></h3>
+      <p id="brief"></p>
+      <p id="remaining"></p>
+      <div class="edition">
+        <span id="mode"></span>
+        <button id="watch" hidden><svg><use href="/web/art.svg#play"/></svg>观看 Qwen 录制</button>
+      </div>
+      <div id="letters"></div>
+      <div id="guidance">
+        <button id="hint"><svg><use href="/web/art.svg#hint"/></svg>请求提示</button>
+        <button id="step"><svg><use href="/web/art.svg#step"/></svg><span id="step-label"></span></button>
+        <button id="auto"><svg><use href="/web/art.svg#play"/></svg><span id="auto-label"></span></button>
+      </div>
+      <p id="field-guide" class="explain">用“我怀疑……”记录推测。向在场的人发言可写“我说……”，私下交谈可写“低声说，华生……”。也可以试试“用纸条封门”这样的行动。</p>
+      <div id="notes"></div>
+      <div class="book-foot">
+        <button id="restart">从头调查</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="retrospect" aria-labelledby="review-title">
+    <div class="panel-head">
+      <h2 id="review-title">结案复盘</h2>
+      <button class="close" aria-label="合上复盘" autofocus><svg><use href="/web/art.svg#close"/></svg></button>
+    </div>
+    <div class="panel-body">
+      <h3 id="result"></h3>
+      <div id="events"></div>
+      <button id="again">重新调查</button>
+    </div>
+  </dialog>
+
+  <dialog id="confirm" aria-labelledby="question" aria-describedby="detail">
+    <form method="dialog">
+      <h2 id="question"></h2>
+      <p id="detail"></p>
+      <div>
+        <button value="cancel" autofocus>取消</button>
+        <button value="yes" id="proceed"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

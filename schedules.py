@@ -1,0 +1,312 @@
+"""One clock for all locations. Deliver first, freeze views, decide, then commit."""
+from __future__ import annotations
+
+import heapq
+import re
+from concurrent.futures import ThreadPoolExecutor
+
+from agents import Decision
+from direction import novel_terms
+from world import World
+
+
+def guard_claim(line):
+    """Conservative offline interpretation. A quote never deploys a guard."""
+    if not re.search(r"守|埋伏|看住|把守|盯|警察|警员|巡警|查封|蹲点|设防|围堵|搜查", line):
+        return "未知"
+    if re.search(r"无人|没(?:有)?人|不会|不派|别|不必|撤走|没安排|不守|不去|不设|不打算", line):
+        return "否定"
+    if "？" in line or "?" in line:
+        return "存疑"
+    return "肯定"
+
+
+class Timeline(World):
+    def advance(self, duration):
+        self.resolve_wakes()
+        for _ in range(duration):
+            if self.tick >= self.deadline:
+                break
+            self.tick += 1
+            while self.tasks and self.tasks[0].tick <= self.tick:
+                task = heapq.heappop(self.tasks)
+                if task.version is not None and task.version != self.people[task.who].plan.version:
+                    self.log("cancel", task.who, task.kind, task=task.serial, old_version=task.version)
+                    continue
+                self.log("due", task.who, task.kind, task=task.serial)
+                self.complete(task.kind, task.who, task.data)
+            self.resolve_wakes()
+
+    def complete(self, kind, who, data):
+        if kind == "arrive":
+            self.arrive(data["dest"], who, data["group"])
+        elif kind == "conversation":
+            self.background_exchange(who)
+        elif kind == "wake":
+            self.wakes[who].append(data["task"])
+        elif kind == "deliver":
+            self.deliver(data["mail"])
+        elif kind == "expire":
+            self.expire(data["opportunity"])
+        elif kind == "rendezvous":
+            if self.flags["risk"] != "暂缓":
+                self.flags["risk"] = "会合"
+                self.wakes[who].append("原定会合时刻已到。结合你自己的消息选择继续或暂缓。")
+        elif kind == "breach":
+            self.breach()
+        elif kind == "go_out":
+            self.depart_hall()
+        elif kind == "homeward":
+            if self.people["henry"].loc == "moor":
+                companions = ["watson"] if self.people["watson"].loc == "moor" else []
+                self.move("henry", "hall", 1, companions)
+        elif kind == "echo":
+            self.lamp_reply()
+        elif kind == "extinguish":
+            self.change("candle", state="unlit")
+            self.emit("lamp_out", "barrymore", "西窗的烛光熄了。")
+        elif kind == "publish":
+            if not self.flags["withdrawn"]:
+                self.flags["withdrawn"] = True
+                self.emit("withdraw", who, "苏姆斯把一封退考申请夹进了登记簿。")
+        else:
+            raise ValueError("未知的到期任务。")
+
+    def menus(self, who):
+        """Return local capabilities and a deterministic policy for demonstrations."""
+        p = self.people[who]
+        if p.inbox:
+            return {"read": "拆开最早一封信", "defer": "稍后再读"}, Decision("read")
+        options = {"wait": "照常做事，暂不采取新行动"}
+        fallback = Decision("wait")
+        if who == "gilchrist":
+            options.update(withdraw="给主考人寄出退考信", consult="写信向班尼斯特请教")
+            fallback = Decision("withdraw", quote="先生，我不打算参加明天的考试了。")
+        elif who == "soames":
+            received = any(o.channel == "拆信" and "考" in o.text for o in p.obs)
+            if received and not self.flags["withdrawn"]:
+                options.update(register="登记收到的退考申请", forward="将收到的消息写信转告侦探")
+                fallback = Decision("register")
+            elif self.objects["proofs"]["state"] == "locked":
+                options["recheck"] = "再查一遍锁着的校样"
+                fallback = Decision("recheck")
+        elif who == "clerk":
+            heard = next((o for o in reversed(p.obs) if o.channel in ("原话", "低语") and o.source != p.name), None)
+            options.update(work="继续招呼客人，不惊动同伴")
+            if not self.flags.get("clerk_sent"):
+                options.update(warn="将自己听见或观察到的风险消息写给同伴罗斯")
+            if heard and guard_claim(heard.text) == "肯定" and "warn" in options:
+                fallback = Decision("warn", goal="给同伴示警", basis=heard.id,
+                                    quote="刚听客人说，" + heard.text + "请当心。", idea="店面可能有人把守")
+            else:
+                fallback = Decision("work")
+        elif who == "ross":
+            if self.flags["risk"] in ("已出发", "作罢", "到场"):
+                return options, fallback
+            options = {"abort": "暂停今晚尚未开始的行动", "proceed": "按原定时刻继续，不提前出发"}
+            warning = next((o for o in reversed(p.obs) if o.channel == "拆信"), None)
+            alarm = warning and (guard_claim(warning.text) == "肯定" or "当心" in warning.text)
+            if alarm or (not warning and self.flags["risk"] == "暂缓"):
+                fallback = Decision("abort", "暂缓", basis=warning.id if warning else "")
+            else:
+                fallback = Decision("proceed")
+        elif who == "merryweather":
+            options.update(check="亲自复核库门", watch="放弃牌局并安排守夜")
+            fallback = Decision("check")
+        elif who == "henry":
+            if p.loc == "hall" and not self.flags.get("henry_due"):
+                options.update(out="穿上外套，两格后出门去荒原", stay="留在庄园等候")
+                fallback = Decision("out")
+        elif who == "watson" and self.case == "hound":
+            options["report"] = "把本人已知的新情况写信报告福尔摩斯，再安排照看"
+            if p.loc == "hall":
+                options.update(escort="留在主人身边准备陪同", investigate="花一格时间去西回廊调查")
+            if p.loc == "gallery":
+                options.update(return_home="返回大厅照看亨利", watch="亲自守在西窗边一段时间")
+            if any("外套" in o.text for o in p.obs[-4:]) and "escort" in options:
+                fallback = Decision("escort")
+            elif any("已经到" in o.text or "到了" in o.text for o in p.obs[-4:]):
+                fallback = Decision("report")
+            else:
+                fallback = Decision("investigate" if p.loc == "hall" else "report")
+        elif who == "barrymore":
+            if p.loc == "gallery" and self.night() and self.objects["candle"]["state"] == "unlit":
+                options.update(signal="在西窗举烛，等候远处是否有回应", delay="再等一段时间")
+                fallback = Decision("signal")
+        elif who == "stapleton":
+            options.update(invite="寄一封简短的邀请信给亨利", stay="留在家中，暂不露面")
+            fallback = Decision("invite", quote="若有闲暇，盼您到梅里琵来。")
+        elif who == "bannister":
+            options.update(answer="给来信人回一封短信")
+        return options, fallback
+
+    def resolve_wakes(self):
+        """Do not reveal same-batch decisions to another worker, even on a slow network."""
+        batch = []
+        for who, reasons in sorted(self.wakes.items()):
+            if who == "holmes" or not reasons:
+                continue
+            if who in self.transit:
+                self.schedule(1, "wake", who, task="；".join(dict.fromkeys(reasons)))
+                continue
+            options, default = self.menus(who)
+            batch.append((who, self.scene(who), "；".join(dict.fromkeys(reasons)), options, default))
+        self.wakes.clear()
+        if not batch:
+            return
+
+        def decide(item):
+            k, local, why, allowed, base = item
+            if len(allowed) == 1:
+                return base
+            return self.people[k].decide(local, why, allowed, base, kind="dispatch")
+
+        if len(batch) > 1 and self.broker.live:
+            with ThreadPoolExecutor(max_workers=min(4, len(batch))) as pool:
+                results = list(pool.map(decide, batch))
+        else:
+            results = list(map(decide, batch))
+        for (who, _, reason, _, _), answer in zip(batch, results):
+            self.log("decision", who, answer.verb, trigger=reason, basis=answer.basis)
+            self.dispatch(who, answer)
+
+    def background_exchange(self, who):
+        """Overridden by Conversation when the local floor is available."""
+
+    def dispatch(self, who, d):
+        p, op = self.people[who], d.verb
+        if op == "read" and p.inbox:
+            self.read(who, next(iter(p.inbox)))
+            return
+        if op == "defer":
+            self.schedule(1, "wake", who, task="封口仍完好，考虑是否拆信。")
+            return
+        if op == "wait":
+            return
+        if who == "ross" and self.flags["risk"] in ("已出发", "到场", "作罢"):
+            return
+        plan = p.adopt(d, self.tick)
+        if op in ("warn", "withdraw", "consult", "forward", "invite", "report", "answer"):
+            recipient = {"warn": "ross", "withdraw": "soames", "consult": "bannister", "answer": "gilchrist",
+                         "forward": "holmes", "invite": "henry", "report": "holmes"}[op]
+            body = d.quote
+            if body and novel_terms(body, p.grounded(self.scene(who))):
+                self.log("guard", who, "信件含未曾得知的专名。")
+                body = ""
+            if not body:
+                if op == "report":
+                    detail = next((o.text for o in reversed(p.obs) if o.channel in ("目击", "亲历", "原话")),
+                                  "我们已经抵达庄园。")
+                    body = "我在" + self.place(p.loc) + "。" + detail
+                else:
+                    body = {"withdraw": "请撤下我明天的应考名额。", "consult": "能否再指点我一次？",
+                            "answer": "请依照你良心的指引行事。", "forward": "我这里收到一封有关考试的信。",
+                            "invite": "欢迎到梅里琵来访。", "warn": "来人打听事情，请小心。"}[op]
+            if op == "warn":
+                self.flags["clerk_sent"] = True
+            if op == "report":
+                self.flags["reported"] = True
+            self.send(who, recipient, body, 2)
+            if op == "report" and p.loc == "hall" and self.flags.get("henry_due", 0) > self.tick:
+                self.schedule(1, "wake", who, task="信已寄出，重新安排照看爵士。")
+        elif op == "register":
+            self.schedule(1, "publish", who, version=plan.version)
+        elif op == "recheck":
+            self.emit("check", who, "苏姆斯试了试存放校样的锁。锁扣纹丝不动。")
+        elif op in ("abort", "proceed"):
+            if op == "abort":
+                self.flags["risk"] = "暂缓"
+                self.log("replan", who, "尚未出发，取消原定会合。")
+            elif self.tick < 22:
+                plan.due = 22
+                self.schedule(22 - self.tick, "rendezvous", who, version=plan.version, priority=4)
+                self.flags["risk"] = "待定"
+            else:
+                self.flags["risk"] = "已出发"
+                self.emit("begin", who, "罗斯从地窖钻进通道。")
+                self.people[who].loc = None
+                self.transit[who] = ("cellar", "vault", self.tick + 1)
+                self.schedule(1, "breach", who, priority=0)
+        elif op == "watch" and who == "merryweather":
+            self.flags["protection"] = "安排守夜"
+            self.emit("deploy", who, "梅里韦瑟吩咐银行的人今晚留守。")
+        elif op == "check":
+            self.emit("check", who, "梅里韦瑟取出了那串长钥匙，挨道检查门锁。")
+        elif op == "out":
+            self.flags["henry_due"] = self.tick + 2
+            plan.due = self.tick + 2
+            self.emit("intend", who, "亨利爵士取下外套，朝门外望了一眼。")
+            self.schedule(2, "go_out", who, version=plan.version)
+            if self.people["watson"].loc == p.loc:
+                self.schedule(1, "wake", "watson", task="你见爵士拿起外套，考虑是否调整安排。")
+        elif op == "escort":
+            self.flags["escort"] = "准备陪同"
+            self.emit("escort", who, "华生把帽子拿在手里，留在爵士身边。")
+            if not self.flags.get("reported") and not self.flags.get("escort_reminder"):
+                self.flags["escort_reminder"] = True
+                self.schedule(3, "wake", who, task="考虑给伦敦报告亲眼见到的情况。")
+        elif op == "investigate":
+            self.flags["escort"] = "调查中"
+            self.move(who, "gallery", 1)
+            self.schedule(2, "wake", who, task="到回廊后，决定守候、离开还是寄信。")
+        elif op == "return_home":
+            self.move(who, "hall", 1)
+        elif op == "watch" and who == "watson":
+            if self.people[who].loc == "gallery":
+                self.flags["watched"].add(who)
+                self.schedule(2, "wake", who, task="回顾西窗守候期间的亲眼所见。")
+        elif op == "signal":
+            self.raise_lamp()
+        elif op == "delay":
+            self.schedule(2, "wake", who, task="重新考虑西窗的事。")
+
+    def breach(self):
+        self.transit.pop("ross", None)
+        if self.flags["protection"] == "封库":
+            self.people["ross"].loc = "cellar"
+            self.flags["risk"] = "作罢"
+            self.emit("blocked", "ross", "另一头走不通，罗斯只得折回地窖。")
+            return
+        self.people["ross"].loc = "vault"
+        self.change("paving_stone", state="open")
+        self.flags["risk"] = "到场"
+        self.emit("breach", "ross", "一方石板歪向一边，罗斯从缝里探出身来。")
+        if self.flags["protection"] in ("伏击", "安排守夜"):
+            self.flags["arrested"] = True
+            self.emit("arrest", "现场", "守夜的人一齐上前，截住了刚钻出地面的人。", loc="vault")
+        else:
+            self.flags["gold"] = "失窃"
+            self.change("bullion", state="removed", at="ross")
+            self.emit("theft", "ross", "罗斯撬开了箱盖，将金币装袋。")
+
+    def depart_hall(self):
+        if self.people["henry"].loc != "hall":
+            return
+        escort = self.flags["escort"] == "准备陪同" and self.people["watson"].loc == "hall"
+        self.move("henry", "moor", 1, ["watson"] if escort else [])
+        self.schedule(3, "homeward", "henry")
+        if not escort:
+            self.flags["danger"] = "独行"
+
+    def night(self):
+        return self.hour() >= 18 or self.hour() < 6
+
+    def raise_lamp(self):
+        if not self.night() or self.people["barrymore"].loc != "gallery" or self.objects["candle"]["state"] != "unlit":
+            return
+        self.change("candle", state="lit")
+        self.witness("signal.raised_candle", self.present("gallery"), "barrymore", "event")
+        self.schedule(1, "echo", "barrymore")
+        self.schedule(2, "extinguish", "barrymore")
+
+    def lamp_reply(self):
+        if (not self.night() or self.objects["candle"]["state"] != "lit" or
+                self.flags.get("obscured") or self.people["barrymore"].loc != "gallery"):
+            return
+        observers = self.present("gallery") & (self.flags["watched"] | {"barrymore"})
+        self.witness("signal.answer_light", observers, "barrymore", "event")
+        both = {k for k in observers if "signal.raised_candle" in self.known(k)}
+        if both:
+            self.witness("signal.mirrored_motion", both, "barrymore", "event")
+        if "watson" in observers:
+            self.schedule(1, "wake", "watson", task="你在守候时见到了光，考虑是否继续观察。")

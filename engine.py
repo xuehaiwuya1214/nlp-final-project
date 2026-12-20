@@ -1,0 +1,356 @@
+"""Baker Street MAS. Shared interaction boundary for players, agents and recordings."""
+from __future__ import annotations
+
+import copy
+import secrets
+from collections import Counter
+from pathlib import Path
+
+from agents import Broker
+from casebook import CASES, DATA, CaseBook, Entry, read_json
+from detective import Detective
+from dialogue import Conversation
+from direction import Action, novel_terms
+
+ROOT = Path(__file__).resolve().parent
+RECORDINGS = ROOT / "recordings"
+
+# A relevant atomic observation is required for consequential conclusions.
+NEEDED = {
+    "desk": {"desk.hollow_clay", "desk.cut_direction"}, "proofs": {"proofs.relocked"},
+    "key": {"key.forgot_key"}, "gloves": {"gloves.hide_gloves", "gloves.private_meeting"},
+    "practice": {"practice.training", "practice.shown_spikes"}, "track": {"track.spike_test"},
+    "hours": {"hours.shift", "hours.no_leave"}, "notice": {"notice.dissolution"},
+    "cellar": {"cellar.camera"}, "slabs": {"slabs.hollow_sound"}, "row": {"row.frontages"},
+    "signal": {"signal.answer_light"}, "path": {"path.crossing"}, "scent": {"scent.right_stamp"},
+    "owner": {"owner.left_stamp"}, "doctor": {"doctor.heart"}, "likeness": {"likeness.living_features"},
+}
+
+
+def catalog():
+    return [{k: row[k] for k in ("id", "title", "lead")}
+            for row in (read_json(DATA / "cases" / (c + ".json")) for c in CASES)]
+
+
+class Game(Conversation):
+    def __init__(self, case, *, ask=None, tag="demo", strategy="react", strict=False, recording=None):
+        if case not in CASES:
+            raise ValueError("没有这份委托。")
+        super().__init__(CaseBook(case), Broker(ask, tag, strict))
+        self.id = secrets.token_hex(16)
+        self.outcomes = read_json(DATA / "outcomes" / (case + ".json"))
+        self.pending_speech = {}
+        self.detective = Detective(self.h, self.broker, case, strategy)
+        self.attempts = Counter()
+        self.solved = None
+        self.tape_end = 0
+        self.turns = 0
+        self.replaying = False
+        self.problems = []
+        if recording:
+            if recording.get("case") != case or recording.get("schema") != 3 or ask:
+                raise ValueError("这份录制无法播放。")
+            self.replaying = True
+            self.broker.tape = recording["calls"]
+            self.tape_end = recording["steps"]
+
+    def supported(self, goal):
+        known, topics = self.known(), self.topics()
+        if not all(k in topics and NEEDED.get(k, set()) <= known for k in goal["requires"]):
+            return False
+        for t in ("scent", "likeness"):
+            if t in goal["requires"] and not any(
+                    k.startswith(t + ".") for k in self.flags.get("inferences", ())):
+                return False
+        return True
+
+    def verbs(self):
+        if self.case != "students" or self.h.loc not in ("study", "court"):
+            return {}
+        return {"close": "掩上书房门", "open": "推开书房门", "seal": "在关好的门缝上作标记",
+                "check": "复查自己先前留下的标记"}
+
+    def available(self):
+        if self.done:
+            return []
+        here, known, topics = self.present(self.h.loc), self.known(), self.topics()
+        actions, followups = [], []
+        for code, msg in self.h.inbox.items():
+            actions.append(Action("read", code, "拆阅" + self.name(msg.sender) + "的信"))
+        if self.floor.pending:
+            self.floor.valid(here, self.tick)
+            if self.floor.pending:
+                actions.append(Action("other", "resume", "听刚才要开口的人把话说完"))
+        for key, row in self.book.tools.items():
+            portable = key == "boots" or (key == "warning" and self.objects["warning"]["at"] == "holmes")
+            if (row["loc"] != self.h.loc and not portable) or not set(row["requires"]) <= topics:
+                continue
+            target = row.get("ask")
+            if key == "signal" and not self.night():
+                continue
+            if key == "likeness" and "stapleton" not in here:
+                continue
+            if key == "knees" and "clerk" not in here:
+                continue
+            if target:
+                if target not in here:
+                    continue
+                aux = set(self.book.parts(key, "memory", "cover"))
+                full = aux and aux <= known
+                if key in topics and (full or self.attempts[key] >= 2 or key in ("borrow", "compare", "door", "slabs")):
+                    continue
+                a = Action("ask", key, ("再问一次 · " if self.attempts[key] else "") + row["label"], target)
+                (followups if self.attempts[key] else actions).append(a)
+            elif key not in topics:
+                actions.append(Action("inspect", key, row["label"]))
+        for k, needed in self.book.world["requires"].items():
+            if k not in self.flags.get("inferences", set()) and self.h.ledger.can_compare(k):
+                topic = k.split(".")[0]
+                actions.append(Action("inspect", "deduce." + k, "比对手记 · " + self.book.tools[topic]["label"]))
+        for dest in self.places[self.h.loc]["links"]:
+            actions.append(Action("move", dest, "去" + self.place(dest)))
+        actions.extend(followups)
+        for uid, item in self.opportunities.items():
+            if item.at != self.h.loc or item.expires <= self.tick or item.accepted:
+                continue
+            if item.kind == "捎信" and "watson" in here:
+                continue
+            ask = "捎一封催询近况的信给华生" if item.kind == "捎信" else "帮忙留意接下来的过客"
+            actions.append(Action("assign", uid, "请" + item.who + ask))
+        if self.case == "hound" and "watson" not in here:
+            actions.append(Action("assign", "report", "寄信请华生报告最新情况"))
+        if self.verbs():
+            door = self.objects["study_door"]
+            ops = ["close"] if door["state"] == "open" else ["open", "seal"]
+            if door.get("mark"):
+                ops = [op for op in ops if op != "seal"] + ["check"]
+            actions.extend(Action("other", op, self.verbs()[op]) for op in ops)
+        actions.append(Action("wait", "wait", "在这里等一会儿"))
+        for i, goal in enumerate(self.outcomes):
+            if self.supported(goal):
+                actions.append(Action("solve", str(i), goal["label"], support=len(goal["requires"])))
+        return actions
+
+    def parse(self, text, options):
+        here = self.present(self.h.loc)
+        people = {k: self.name(k) for k in sorted(here)}
+        aliases = {k: v["aliases"] for k, v in self.book.tools.items()}
+        return self.world_agent.interpret(text, self.scene(), options, people, aliases, self.verbs())
+
+    def detect(self, options):
+        a = self.detective.act(self.scene(), self.data["brief"], self.notes, self.deadline - self.tick, options)
+        if a.kind == "free":
+            original = a
+            a = self.parse(a.text, options) if a.text else None
+            if not a or a.kind == "note":
+                self.log("clarify", "holmes", original.text, {"holmes"})
+                self.problems.append((self.rev, "open_action_unresolved"))
+                # The detective is asked afresh, with the failed attempt in memory.
+                self.h.see(self.clock(), "现场", "反馈", "此前想做的事暂时无法执行。请选择具体工具。")
+                a = self.detective.act(self.scene(), self.data["brief"], self.notes,
+                                       self.deadline - self.tick, options, allow_open=False)
+        if a.text and a.kind in ("ask", "solve", "say"):
+            allowed = self.h.grounded(self.scene()) + (a.label if a.kind != "say" else "")
+            if novel_terms(a.text, allowed):
+                self.log("guard", "holmes", "提问或结案包含未知专名。")
+                self.problems.append((self.rev, "unseen_term"))
+                if a.kind == "say":
+                    a = self.detective.act(self.scene(), self.data["brief"], self.notes,
+                                           self.deadline - self.tick, options, allow_open=False)
+                a = Action(a.kind, a.key, a.label, a.target)
+        return a
+
+    def inspect(self, a):
+        key, loc = a.key, self.h.loc
+        self.emit("inspect", "holmes", "福尔摩斯" + a.label + "。", style="action")
+        if key.startswith("deduce."):
+            self.compare(key[7:])
+            return
+        if key == "boots":
+            # Personal recollection, not a statement acquired from an absent witness.
+            for i, token in self.book.local["holmes"].items():
+                if token.startswith("boots."):
+                    text = self.book.materials[token]["text"]
+                    e = self.emit("recall", "holmes", text, {"holmes"}, channel="回忆", part=token)
+                    self.h.ledger.entries.append(Entry(e["id"], "回忆", "本人", text, token))
+                    self.note("回忆", text, "福尔摩斯")
+            return
+        if key == "signal":
+            self.flags["watched"].add("holmes")
+            self.emit("look", "holmes", "隔着玻璃，福尔摩斯盯住两棵树间的空隙。", {"holmes"})
+            return
+        if key == "howl" and not self.night():
+            self.emit("listen", "现场", "此刻风里听不到什么。", {"holmes"})
+            return
+        self.examine(self.book.parts(key, "observe", "event"))
+        if key == "scent":
+            self.change("right_black_boot", state="held", at="holmes")
+        if key == "track":
+            self.flags["sample"] = True
+
+    def execute(self, a):
+        duration = 1
+        if a.kind == "move":
+            duration = next((r["ticks"] for r in self.book.world["travel"]
+                             if {self.h.loc, a.key} == {r["a"], r["b"]}), 1)
+            if self.tick + duration > self.deadline:
+                self.emit("blocked", "现场", "留给这趟路的时间已经不够了。", {"holmes"})
+                return self.deadline - self.tick
+            companions = []
+            if self.case != "hound" and "watson" in self.present(self.h.loc):
+                companions.append("watson")
+            if self.h.loc == "vault" and "merryweather" in self.present("vault"):
+                companions.append("merryweather")
+            if self.case == "hound":
+                self.flags["watched"].discard("holmes")
+            self.move("holmes", a.key, duration, companions)
+        elif a.kind in ("ask", "say"):
+            self.converse(a)
+        elif a.kind == "inspect":
+            self.inspect(a)
+        elif a.kind == "wait":
+            self.emit("wait", "holmes", "福尔摩斯停下脚步，静听了一会儿。", {"holmes"}, style="action")
+        elif a.kind == "read":
+            self.read("holmes", a.key)
+        elif a.kind == "assign":
+            if a.key == "report":
+                self.send("holmes", "watson", "请尽快把最近亲眼所见的情况写信告诉我。")
+            else:
+                self.accept_offer(a.key)
+        elif a.kind == "other":
+            if a.key == "resume":
+                self.handle_floor()
+            else:
+                self.door(a.key, method="头发" if "头发" in a.text else "纸条")
+        elif a.kind == "solve":
+            self.finish(a)
+            return 0
+        else:
+            raise ValueError("请说明下一步行动。")
+        return duration
+
+    def finish(self, a=None):
+        if a is None:
+            self.outcome = "调查时限已到"
+            text = "时限已过，眼下收集的材料还没有化成一份正式结论。"
+        else:
+            index = int(a.key)
+            goal = self.outcomes[index]
+            if not self.supported(goal):
+                raise ValueError("目前的材料还不足以提交这份结论。")
+            self.solved = goal["correct"]
+            self.emit("conclusion", "holmes", "福尔摩斯作出决定，" + goal["label"] + "。", {"holmes"}, style="action")
+            if a.text:
+                self.speak("holmes", a.text, purpose="conclusion")
+            self.outcome = "推断成立" if self.solved else "推断有误"
+            text = "这份解释与案发前留下的痕迹相合。" if self.solved else "这份说法没能解释案发前留下的全部痕迹。"
+        if self.case == "league":
+            if self.solved:
+                self.flags["protection"] = "伏击" if a.key == "1" else "封库"
+                self.log("deploy", "holmes", self.flags["protection"], {"holmes"})
+            if self.tick < 24:
+                self.advance(24 - self.tick)
+            if self.flags["gold"] == "失窃":
+                text += "分行清点时，箱里的金币已经少了。"
+            elif self.flags["arrested"]:
+                text += "守夜的人在地库截住了从地下钻出来的来客，金币仍在箱里。"
+            else:
+                text += "清点的结果是金币无缺，守卫未能当场拿到人。"
+        elif self.case == "students" and self.flags.get("withdrawn"):
+            text += "登记簿里已经夹进了一份退考申请。"
+        elif self.case == "hound":
+            text += "结案时亨利爵士" + {"独行": "仍在独自外出。", "有伴": "有华生随行。"}.get(
+                self.flags["danger"], "在庄园里。")
+        self.tell("scene", text)
+        self.done = True
+
+    def step(self, action="auto", text=""):
+        """Keep a failed request from committing a partial turn. Paid calls stay in the ledger."""
+        if not self.broker.live:
+            return self._apply(action, text)
+        locked = [self.book, self.broker.client, self.broker.lock, self.broker.tape]
+        before = copy.deepcopy(self.__dict__, {id(obj): obj for obj in locked})
+        try:
+            return self._apply(action, text)
+        except Exception:
+            self.__dict__ = before
+            raise
+
+    def _apply(self, action, text):
+        if self.done:
+            raise ValueError("调查已经结束。")
+        if self.replaying and (action not in ("auto", "hint") or text):
+            self.replaying = False
+            self.broker.tape = None
+        options = self.available()
+        self.broker.tick = self.turns + 1
+        if action == "hint":
+            item = next((a for a in options if a.kind in ("inspect", "ask", "read")), options[0])
+            tip = "不妨试试这一步，" + item.label + "。"
+            self.tell("hint", tip)
+            self.note("提示", tip, "案卷")
+            self.rev += 1
+            return
+        if text.strip():
+            a = self.parse(text, options)
+            if a is None:
+                raise ValueError("这一步还不够明确。请指明眼前的人、物或地点，或从全部行动中选一项。")
+        elif action == "auto":
+            a = self.detect(options)
+        else:
+            a = next((a for i, a in enumerate(options) if action == self.mask(i)), None)
+            if not a:
+                raise ValueError("动作已过期，请重新选择。")
+        if a.kind == "note":
+            self.note("推测", a.text, "福尔摩斯")
+            self.h.see(self.clock(), "本人", "推测", a.text)
+            self.tell("hint", "记下待核实的推测。")
+            self.rev += 1
+            return
+        start = len(self.story)
+        self.log("act", "holmes", a.label, {"holmes"}, action=a.key, tool=a.kind)
+        self.detective.actions.append(a.label)
+        self.attempts[a.key] += 1
+        duration = self.execute(a)
+        self.advance(duration)
+        self.floor.valid(self.present(self.h.loc), self.tick)
+        if not self.done and a.kind in ("move", "inspect"):
+            self.invite_initiative(a)
+        if not self.done and self.tick >= self.deadline:
+            self.finish()
+        if not self.done and a.kind in ("ask", "say", "inspect", "other") and (
+                len(self.story[start:]) < 3 or self.turns % 3 == 0):
+            frame = self.director.frame(self.scene(), self.story[start:], self.book.style_cues("watson", narration=True))
+            if frame:
+                self.tell("scene", frame)
+        self.turns += 1
+        if self.replaying and self.turns >= self.tape_end:
+            self.replaying = False
+            self.broker.tape = None
+            if not self.done:
+                self.tell("hint", "本段自主录制到此为止。案卷和现场已保留，接下来由你接手。")
+        self.rev += 1
+
+    def mask(self, i):
+        return f"t{self.rev}-{i}"
+
+    def view(self):
+        choices = [dict(id=self.mask(i), kind=o.kind, label=o.label) for i, o in enumerate(self.available())]
+        review = [dict(time=e["time"], place=self.book.zones.get(e["at"], "途中"),
+                       text=("当时未见 · " if "holmes" not in e["to"] else "") + e["text"]) for e in self.events
+                  if self.done and e["kind"] in ("send", "read", "replan", "withdraw", "intend", "breach",
+                      "arrest", "theft", "conclusion", "inference", "blocked", "object", "escort", "report")]
+        return copy.deepcopy(dict(id=self.id, rev=self.rev, case=self.case, title=self.data["title"],
+            place=self.place(), image=self.places[self.h.loc]["image"], time=self.clock(),
+            brief=self.data["brief"], online=bool(self.broker.client), replay=self.replaying,
+            canReplay=(RECORDINGS / f"{self.case}.json").is_file(), story=self.story,
+            choices=choices, notes=self.notes, mail=[o for o in choices if o["kind"] == "read"],
+            done=self.done, outcome=self.outcome, review=review, deadline=self.deadline,
+            remaining=self.deadline-self.tick))
+
+
+def open_replay(case):
+    if case not in CASES or not (RECORDINGS / f"{case}.json").is_file():
+        raise ValueError("没有可用的录制。")
+    tape = read_json(RECORDINGS / f"{case}.json")
+    return Game(case, strategy=tape["strategy"], recording=tape)

@@ -1,0 +1,48 @@
+[
+  {
+    "label": "请苏姆斯辞退班尼斯特，按仆人私翻校样处理",
+    "requires": [
+      "key",
+      "evasion"
+    ],
+    "correct": false
+  },
+  {
+    "label": "请吉尔克里斯特解释钉鞋，从书房的切口追到里间",
+    "requires": [
+      "desk",
+      "mud",
+      "track",
+      "practice",
+      "proofs"
+    ],
+    "correct": true
+  },
+  {
+    "label": "取消拉斯的应考资格，认定他折返抄题",
+    "requires": [
+      "visitor",
+      "revision",
+      "proofs"
+    ],
+    "correct": false
+  },
+  {
+    "label": "请吉尔克里斯特说明手套的来历，听取班尼斯特的证词",
+    "requires": [
+      "proofs",
+      "key",
+      "gloves"
+    ],
+    "correct": true
+  },
+  {
+    "label": "以拒绝查验为由，请学院取消麦克拉伦的资格",
+    "requires": [
+      "roster",
+      "door",
+      "proofs"
+    ],
+    "correct": false
+  }
+]

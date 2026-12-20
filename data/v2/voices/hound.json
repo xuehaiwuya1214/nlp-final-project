@@ -1,0 +1,98 @@
+{
+  "holmes": [
+    {
+      "ref": "H06-002",
+      "span": "I wish you simply to report facts in the fullest possible manner to me",
+      "use": "把查访托付给同伴时",
+      "style": "用客气的第一人称提要求，限定只做一件事，却把这件事要做得多细说得很清楚。",
+      "kind": "speech"
+    },
+    {
+      "ref": "H06-006",
+      "span": "By no means. You could not make a greater mistake.",
+      "use": "同伴贸然提出处置办法时",
+      "style": "先用极短的否定截住话头，再用一句分量更重的判断点明错误，解释留在后头。",
+      "kind": "speech"
+    }
+  ],
+  "watson": [
+    {
+      "ref": "H09-018",
+      "span": "Well, you know what my instructions are. I am sorry to intrude,",
+      "use": "职责所在又怕打搅朋友时",
+      "style": "先提一句双方都知道的嘱托，随即为自己的冒昧致歉，给朋友留足面子。",
+      "kind": "speech"
+    },
+    {
+      "ref": "H08-027",
+      "span": "I do not trouble you with my theories, for you asked me to furnish you only with facts.",
+      "use": "写信报告一件尚无定论的见闻时",
+      "style": "写完所见便转向收信人，像在同老朋友说话，提醒自己把猜想暂且搁下。",
+      "kind": "narration"
+    }
+  ],
+  "henry": [
+    {
+      "ref": "H04-018",
+      "span": "It seems to me that all you gentlemen know a great deal more than I do about my own affairs.",
+      "use": "觉得旁人有事瞒着自己时",
+      "style": "开头仍以诸位先生相称，话锋一转，把重音落到自己的事上，客气里透着恼火。",
+      "kind": "speech"
+    },
+    {
+      "ref": "H04-084",
+      "span": "Whichever it is, my answer is fixed.",
+      "use": "旁人反复劝阻而自己已有主意时",
+      "style": "把旁人列举的种种可能用半句话带过，后半句干脆拍板。",
+      "kind": "speech"
+    }
+  ],
+  "barrymore": [
+    {
+      "ref": "H09-055",
+      "span": "If it concerned no one but myself I would not try to keep it from you.",
+      "use": "被追问牵涉旁人的私事时",
+      "style": "用假设句表明自己原本愿意坦白，让听者明白为难之处，却不点出牵涉的人。",
+      "kind": "speech"
+    },
+    {
+      "ref": "H09-063",
+      "span": "Very good, sir. If I must I must.",
+      "use": "主人下了最后通牒时",
+      "style": "先恭敬应一声先生，再把同一个短语重复一遍。话极少，听得出已经拿定主意。",
+      "kind": "speech"
+    }
+  ],
+  "stapleton": [
+    {
+      "ref": "H07-054",
+      "span": "Do you observe anything remarkable about that?",
+      "use": "向初次来访的人讲解时",
+      "style": "讲到要紧处先停下，像博物学教师那样请听者自己指出异常，再接着讲解。",
+      "kind": "speech"
+    },
+    {
+      "ref": "H07-066",
+      "span": "For God’s sake put such an idea out of your mind",
+      "use": "访客坚持要冒险时",
+      "style": "忽然收起讲解时的从容，先脱口一声恳求，再用急促的祈使句劝人打消念头。",
+      "kind": "speech"
+    }
+  ],
+  "mortimer": [
+    {
+      "ref": "H03-070",
+      "span": "From the accounts which have reached us he is an excellent fellow in every way.",
+      "use": "受询评价自己不熟悉的人时",
+      "style": "先交代消息是听来的，再给出评价，即使满口称许也保留这一层限定。",
+      "kind": "speech"
+    },
+    {
+      "ref": "H03-074",
+      "span": "I fear lest I should be swayed too much by my own obvious interest in the matter",
+      "use": "自己的职责可能影响判断，想征询别人的意见时",
+      "style": "先郑重说出自己可能存有的偏见，用一句委婉的自我质疑引出求教之意。",
+      "kind": "speech"
+    }
+  ]
+}

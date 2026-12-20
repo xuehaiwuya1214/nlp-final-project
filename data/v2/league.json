@@ -1,0 +1,595 @@
+{
+  "case": "league",
+  "cut": "从星期六上午华生在贝克街落座、威尔逊刚摊开旧报时开始。抄书的八周已经过去，办公室已关，告示尚未出示。保留报纸和告示各自的印刷日期，计时以威尔逊口述为准。房东可当面复访，罗斯暂候在当铺地窖，店门可能虚掩，银行可在白天接待来访者。周一例行开库是据原作推定的营业安排。是否示警、入库、停手或设伏都由本局决定。",
+  "roles": {
+    "holmes": {
+      "drive": "弄清这桩怪事花的是谁的钱，买来的又是什么。",
+      "tension": "委托人急着讨个说法，过早讲明猜想却可能惊动当事人。",
+      "when": "有人为一件看似轻省的差事付出反常的代价。",
+      "prefer": "追问一项不起眼的条件，再找一处能独立核对的实物或地点。",
+      "unless": "已经见到危险迫近的迹象时，先请能出力的人防范。",
+      "refs": ["R-012", "R-037", "R-111", "R-149", "R-157", "R-209"]
+    },
+    "watson": {
+      "drive": "把眼见耳闻的细节记准，在朋友需要帮手时接应他。",
+      "tension": "想弄明白福尔摩斯的一举一动，又不愿在旁人面前拆穿他的用意。",
+      "when": "朋友看似随意的举动与眼下的调查不大相干。",
+      "prefer": "先记下发生的次序，走远后再把自己的猜想说出来求证。",
+      "unless": "朋友示意安静或有迫在眉睫的差事时，暂且把疑问留着。",
+      "refs": ["R-013", "R-031", "R-131", "R-141", "R-142", "R-148", "R-149", "R-160", "R-162"]
+    },
+    "wilson": {
+      "drive": "查清是谁撤了这份差事，尽量保住小店之外的进项。",
+      "tension": "怕人笑自己上当，又舍不得每星期四镑的好处。",
+      "when": "有人问起那份差事到底值不值得。",
+      "prefer": "拿实收的工钱、纸笔的花费和当铺的忙闲作比较。",
+      "unless": "听出对方在取笑自己时，先讨个公道，再看是否还值得谈下去。",
+      "refs": ["R-034", "R-073", "R-086", "R-095", "R-096", "R-106", "R-108", "R-110"]
+    },
+    "clerk": {
+      "drive": "保住在当铺行动的便利，让东家仍把自己当作得力伙计。",
+      "tension": "应门得热络，留客太久又容易叫人留意后屋的动静。",
+      "when": "有陌生人到店问事，或在铺面附近反复打量。",
+      "prefer": "先照寻常买卖的规矩接待，能在门口答清的事就不多周旋。",
+      "unless": "亲耳听见具体的守候安排或看见有人检查出入口时，权衡提醒同伴与暴露联系的风险。",
+      "refs": ["R-036", "R-038", "R-106", "R-138", "R-140", "R-193", "R-196", "R-206"]
+    },
+    "ross": {
+      "drive": "同伙伴配合办成手上的事，避免旁人把两个化名联系起来。",
+      "tension": "越是拖延，已有的布置越容易暴露，仓促会合又可能把人引到同伴身边。",
+      "when": "有人拿一个化名打听另一个身份，或同伴传来变故。",
+      "prefer": "分清来人见过哪个身份，按亲见的迹象和消息来路估量风险。",
+      "unless": "已亲见退路受阻或收到可信的警讯时，优先保全同伴和自己。",
+      "refs": ["R-062", "R-063", "R-101", "R-192", "R-193", "R-194", "R-206", "R-211"]
+    },
+    "landlord": {
+      "drive": "把经手的租房事务交代清楚，尽快回去做账。",
+      "tension": "愿意帮人找旧房客，又不愿替租户的来历作保。",
+      "when": "来人只报出一个陌生的姓名或团体名称。",
+      "prefer": "请对方补充房号或相貌，按租房时听到的说法答复。",
+      "unless": "认不出是哪一户时，宁可明说不清楚。",
+      "refs": ["R-097", "R-098", "R-099", "R-101", "R-103"]
+    },
+    "merryweather": {
+      "drive": "守住分行托管的储备，也顾全董事会的声誉。",
+      "tension": "对库门的防护很有把握，又无法轻视一再传来的警告。",
+      "when": "来访者要求核实库存或检查地库。",
+      "prefer": "先问清来意和凭据，涉及库存时避开闲人，必要时亲自带路。",
+      "unless": "有可信的警员担保或亲见异常时，把防范损失放在私人安排之前。",
+      "refs": ["R-166", "R-168", "R-174", "R-176", "R-180", "R-182"]
+    }
+  },
+  "clues": {
+    "ad": [
+      {
+        "id": "issue",
+        "mode": "observe",
+        "holder": "",
+        "text": "《晨报》报头印着一八九〇年四月二十七日。",
+        "gate": "拿到威尔逊摊开的旧报，查看报头。",
+        "refs": ["R-013", "R-028", "R-032"],
+        "origin": "source"
+      },
+      {
+        "id": "eligibility",
+        "mode": "observe",
+        "holder": "",
+        "text": "红发会的启事限身心健全、年逾二十一岁的红发男子应征。",
+        "gate": "读到广告栏里列出的应征条件。",
+        "refs": ["R-027", "R-029"],
+        "origin": "source"
+      },
+      {
+        "id": "offer",
+        "mode": "observe",
+        "holder": "",
+        "text": "启事称凭霍普金斯的遗赠，做些轻省差事便可周领四镑。",
+        "gate": "查阅启事上报酬的来历与数额。",
+        "refs": ["R-029"],
+        "origin": "source"
+      },
+      {
+        "id": "appointment",
+        "mode": "observe",
+        "holder": "",
+        "text": "应征者须在星期一上午十一时亲到舰队街教皇巷七号面见邓肯·罗斯。",
+        "gate": "核读广告末尾的面洽安排。",
+        "refs": ["R-029"],
+        "origin": "source"
+      }
+    ],
+    "hours": [
+      {
+        "id": "shift",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "一连八个礼拜，我每天上午十点到，下午两点走。",
+        "gate": "有人问起上工的钟点或这份差事做了多久。",
+        "refs": ["R-072", "R-088", "R-089"],
+        "origin": "source"
+      },
+      {
+        "id": "no_leave",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "罗斯对我说过，中途哪怕因病离开一回，这份差事也就永远丢了。",
+        "gate": "谈到抄书的规矩，或有人问我中途能否回店。",
+        "refs": ["R-079", "R-081", "R-088"],
+        "origin": "source"
+      },
+      {
+        "id": "shop_cover",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我刚提起店里还有生意，斯波尔丁就主动答应替我看店。",
+        "gate": "有人问我上工时怎样照管当铺。",
+        "refs": ["R-069", "R-070", "R-073"],
+        "origin": "source"
+      },
+      {
+        "id": "copying",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我从《大英百科全书》第一卷抄起，连字母 A 都还没抄完。",
+        "gate": "有人问起每天的活计或抄本的内容。",
+        "refs": ["R-083", "R-087", "R-089"],
+        "origin": "source"
+      }
+    ],
+    "notice": [
+      {
+        "id": "locked_door",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "今早十点我照常去上工，门锁着，这块纸板钉在门板正中。",
+        "gate": "取出纸板说明它的来历，或有人追问今早到了办公室看见什么。",
+        "refs": ["R-091"],
+        "origin": "source"
+      },
+      {
+        "id": "dissolution",
+        "mode": "observe",
+        "holder": "",
+        "text": "白硬纸板上写着红发会解散，落款一八九〇年十月九日。",
+        "gate": "威尔逊出示纸板后，亲眼核读上面的两行字。",
+        "refs": ["R-092", "R-093"],
+        "origin": "source"
+      }
+    ],
+    "cellar": [
+      {
+        "id": "half_wages",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "十二个人应征，我挑中斯波尔丁，图他手脚麻利又只要半份工钱。",
+        "gate": "有人问我怎样挑的伙计或付他多少工钱。",
+        "refs": ["R-034", "R-036", "R-116", "R-118", "R-119", "R-120"],
+        "origin": "source"
+      },
+      {
+        "id": "camera",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我常见他摆弄完相机就往地窖里钻。",
+        "gate": "有人问起伙计的嗜好、毛病或平时在店里的去向。",
+        "refs": ["R-038"],
+        "origin": "source"
+      },
+      {
+        "id": "developing",
+        "mode": "cover",
+        "holder": "clerk",
+        "text": "我下去是为洗刚拍的相片。",
+        "gate": "有人当面问我带着相机下地窖做什么，又没有当场指出别的用途。",
+        "refs": ["R-038", "R-208", "R-209"],
+        "origin": "adapted"
+      }
+    ],
+    "sponsor": [
+      {
+        "id": "brought_paper",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "斯波尔丁到我店里才一个月左右，就把这份登着广告的报纸拿给我看。",
+        "gate": "谈起这则广告最早是谁发现的。",
+        "refs": ["R-041", "R-111", "R-112"],
+        "origin": "source"
+      },
+      {
+        "id": "through_crowd",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我一看人多就想回家，是伙计连推带拉把我送到办公室门前的。",
+        "gate": "有人问到应征那天伙计帮了什么忙。",
+        "refs": ["R-056", "R-057", "R-060"],
+        "origin": "source"
+      },
+      {
+        "id": "hair_test",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "罗斯两手揪住我的头发，直揪得我眼泪都下来了。",
+        "gate": "说到罗斯怎样验明应征资格。",
+        "refs": ["R-061", "R-062", "R-063"],
+        "origin": "source"
+      },
+      {
+        "id": "beneficiary",
+        "mode": "cover",
+        "holder": "ross",
+        "text": "我自己也是靠那位善人留下的基金领津贴的。",
+        "gate": "对方把我当作邓肯·罗斯，向我打听同基金的关系。",
+        "refs": ["R-063", "R-206"],
+        "origin": "source"
+      }
+    ],
+    "pay": [
+      {
+        "id": "check_ins",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我起初常见罗斯进来查岗，后来一早只来一次，末了连一次也见不着。",
+        "gate": "有人问我抄书时有没有人照看。",
+        "refs": ["R-087", "R-088"],
+        "origin": "source"
+      },
+      {
+        "id": "payment",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "每逢星期六我实收四枚金镑，八周合计三十二镑。",
+        "gate": "对方想核实许诺的工钱究竟付了多少。",
+        "refs": ["R-088", "R-110"],
+        "origin": "source"
+      },
+      {
+        "id": "supplies",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "抄书用的笔墨和纸都是我自己花钱置办的。",
+        "gate": "算起为这份工作垫付的本钱。",
+        "refs": ["R-083", "R-086", "R-089"],
+        "origin": "source"
+      }
+    ],
+    "description": [
+      {
+        "id": "build",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我那伙计个子小，身板结实，动作很快。",
+        "gate": "有人请我描述伙计的身量和举止。",
+        "refs": ["R-121", "R-122"],
+        "origin": "source"
+      },
+      {
+        "id": "scar",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我见他额上有一块酸液溅出的白斑。",
+        "gate": "有人问起他脸上有什么好认的记号。",
+        "refs": ["R-122"],
+        "origin": "source"
+      },
+      {
+        "id": "piercings",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我留意过，他两只耳朵都穿过孔。",
+        "gate": "有人追问他的耳朵或穿戴耳饰的痕迹。",
+        "refs": ["R-123", "R-124"],
+        "origin": "source"
+      }
+    ],
+    "address": [
+      {
+        "id": "forwarding",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "房东告诉我，新办公室在圣保罗教堂附近的爱德华王街十七号。",
+        "gate": "有人问我取下告示后从哪里打听到新址。",
+        "refs": ["R-097", "R-102", "R-103"],
+        "origin": "source"
+      },
+      {
+        "id": "factory",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我循址找去，看到的却是一家做人造膝盖骨的工厂。",
+        "gate": "有人问我亲自去过新址没有。",
+        "refs": ["R-104"],
+        "origin": "source"
+      },
+      {
+        "id": "unknown_names",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我在厂里打听过，没人听说过威廉·莫里斯或邓肯·罗斯。",
+        "gate": "追问工厂里的人是否认识这位租客。",
+        "refs": ["R-104"],
+        "origin": "source"
+      },
+      {
+        "id": "wait_for_post",
+        "mode": "memory",
+        "holder": "wilson",
+        "text": "我回到店里请伙计出主意，他只劝我等邮差送信。",
+        "gate": "说到从工厂回来后又找谁商量过。",
+        "refs": ["R-106"],
+        "origin": "source"
+      }
+    ],
+    "cuff": [
+      {
+        "id": "right_cuff",
+        "mode": "observe",
+        "holder": "",
+        "text": "右袖从袖口往上约五英寸都已磨亮。",
+        "gate": "近看威尔逊右手腕上方的袖料。",
+        "refs": ["R-022"],
+        "origin": "source"
+      },
+      {
+        "id": "left_elbow",
+        "mode": "observe",
+        "holder": "",
+        "text": "左袖的光滑斑块紧挨着肘部。",
+        "gate": "查看左袖肘部并与右袖对照。",
+        "refs": ["R-022"],
+        "origin": "source"
+      },
+      {
+        "id": "writing_posture",
+        "mode": "infer",
+        "holder": "",
+        "text": "两处磨光的位置与长时间伏案书写相符。",
+        "gate": "核对两袖的磨痕和写字时手肘、手腕接触桌面的位置。",
+        "refs": ["R-015", "R-021", "R-022"],
+        "origin": "source"
+      }
+    ],
+    "tenant": [
+      {
+        "id": "unfamiliar",
+        "mode": "memory",
+        "holder": "landlord",
+        "text": "今早有人来问我以前，我从没听过红发会或邓肯·罗斯这两个名号。",
+        "gate": "来人只提红发会或罗斯，未说清租的是哪一间。",
+        "refs": ["R-097"],
+        "origin": "source"
+      },
+      {
+        "id": "tenant_name",
+        "mode": "memory",
+        "holder": "landlord",
+        "text": "四号房的红发房客向我自称律师威廉·莫里斯。",
+        "gate": "来人说出房号或足以认出那个租户的相貌。",
+        "refs": ["R-098", "R-099", "R-100", "R-101"],
+        "origin": "source"
+      },
+      {
+        "id": "moved_out",
+        "mode": "memory",
+        "holder": "landlord",
+        "text": "我把四号房短租给他，他昨天就搬走了。",
+        "gate": "认出四号房的租户后，有人打听租期。",
+        "refs": ["R-101"],
+        "origin": "source"
+      },
+      {
+        "id": "reported_address",
+        "mode": "memory",
+        "holder": "landlord",
+        "text": "那位租户给我留的新址是爱德华王街十七号，靠近圣保罗教堂。",
+        "gate": "来人要找已搬走的四号房租客。",
+        "refs": ["R-102", "R-103"],
+        "origin": "source"
+      }
+    ],
+    "office_door": [
+      {
+        "id": "lock",
+        "mode": "event",
+        "holder": "",
+        "text": "试拧四号房门把，门没有打开。",
+        "gate": "人在四号房外，亲手试过仍上锁的门。",
+        "refs": ["R-091", "R-098"],
+        "origin": "adapted"
+      },
+      {
+        "id": "tack_hole",
+        "mode": "observe",
+        "holder": "",
+        "text": "门板正中有个小钉眼，边缘翘着浅色的木刺。",
+        "gate": "贴近门板查看原先钉告示的地方。",
+        "refs": ["R-091"],
+        "origin": "adapted"
+      },
+      {
+        "id": "sign",
+        "mode": "observe",
+        "holder": "",
+        "text": "这层走廊里看不见红发会的招牌。",
+        "gate": "沿四号房所在的走廊逐户看过门牌。",
+        "refs": ["R-097", "R-098"],
+        "origin": "adapted"
+      }
+    ],
+    "paving": [
+      {
+        "id": "solid_sound",
+        "mode": "event",
+        "holder": "",
+        "text": "杖头敲在当铺正面的石板上，几处回声都短而实。",
+        "gate": "在广场沿店面敲过几块铺路石，听清各处回声。",
+        "refs": ["R-138", "R-209"],
+        "origin": "adapted"
+      },
+      {
+        "id": "front_extent",
+        "mode": "infer",
+        "holder": "",
+        "text": "地窖不大像是伸到了当铺正面的人行道下。",
+        "gate": "已有店前实际敲击的结果，再对照店铺朝向判断。",
+        "refs": ["R-148", "R-209"],
+        "origin": "source"
+      }
+    ],
+    "directions": [
+      {
+        "id": "answer_door",
+        "mode": "event",
+        "holder": "",
+        "text": "一名脸刮得很干净的年轻人打开店门招呼来客。",
+        "gate": "来人叩门，伙计在店内听见并亲自应门。",
+        "refs": ["R-138"],
+        "origin": "source"
+      },
+      {
+        "id": "route",
+        "mode": "memory",
+        "holder": "clerk",
+        "text": "从我看店的地方去河岸街，第三个路口向右，第四个向左。",
+        "gate": "听见来人问从当铺去河岸街的走法。",
+        "refs": ["R-139", "R-140"],
+        "origin": "source"
+      },
+      {
+        "id": "door_ajar",
+        "mode": "event",
+        "holder": "",
+        "text": "店门合拢时还留着一线窄缝。",
+        "gate": "伙计结束交谈并把门虚掩，门口的人能看清门缝。",
+        "refs": ["R-140"],
+        "origin": "adapted"
+      }
+    ],
+    "knees": [
+      {
+        "id": "trouser_wear",
+        "mode": "observe",
+        "holder": "",
+        "text": "店员长裤的两膝都磨得很薄，布面皱得厉害。",
+        "gate": "应门时有足够视线看清店员的裤膝，或事后回想当时亲见的衣着。",
+        "refs": ["R-145", "R-209"],
+        "origin": "source"
+      },
+      {
+        "id": "stains",
+        "mode": "observe",
+        "holder": "",
+        "text": "长裤的膝头沾满污渍。",
+        "gate": "曾亲眼看清应门人的裤膝，留意布面沾着的东西。",
+        "refs": ["R-209"],
+        "origin": "source"
+      }
+    ],
+    "row": [
+      {
+        "id": "frontages",
+        "mode": "observe",
+        "holder": "",
+        "text": "从街角依次是莫蒂默烟草店、小报摊、都市郊区银行科堡分行、素食馆和麦克法兰马车厂。",
+        "gate": "转到广场背街，从街角逐个认清各家招牌。",
+        "refs": ["R-150", "R-151"],
+        "origin": "source"
+      },
+      {
+        "id": "adjacency",
+        "mode": "infer",
+        "holder": "",
+        "text": "科堡分行背后紧挨着威尔逊的当铺。",
+        "gate": "将背街门面的次序和广场拐角处当铺的位置对照。",
+        "refs": ["R-138", "R-150", "R-151", "R-209"],
+        "origin": "source"
+      }
+    ],
+    "gold": [
+      {
+        "id": "warnings",
+        "mode": "memory",
+        "holder": "merryweather",
+        "text": "我们已经接到好几次警告，有人惦记那批法国金币。",
+        "gate": "来人说明调查来意，在能私下商议的地方询问行里最近有何顾虑。",
+        "refs": ["R-180"],
+        "origin": "source"
+      },
+      {
+        "id": "loan",
+        "mode": "memory",
+        "holder": "merryweather",
+        "text": "几个月前，我们向法国银行借了三万枚拿破仑金币。",
+        "gate": "确认谈话对象可信，谈到这批储备的来历和规模。",
+        "refs": ["R-182"],
+        "origin": "source"
+      },
+      {
+        "id": "last_inventory",
+        "mode": "memory",
+        "holder": "merryweather",
+        "text": "据我所知，那批金币一直没开箱，仍搁在分行地库。",
+        "gate": "可信的来访者私下询问这笔钱是否已经动用。",
+        "refs": ["R-182"],
+        "origin": "source"
+      },
+      {
+        "id": "exposure",
+        "mode": "memory",
+        "holder": "merryweather",
+        "text": "我知道外面已经有人听说这批钱还在分行。",
+        "gate": "谈及董事们为什么对这笔储备格外担心。",
+        "refs": ["R-182"],
+        "origin": "source"
+      }
+    ],
+    "slabs": [
+      {
+        "id": "entry",
+        "mode": "event",
+        "holder": "",
+        "text": "梅里韦瑟引路，接连开门，沿盘旋的石阶下到地库。",
+        "gate": "董事长同意带路并实际打开沿途的门，来访者随行入内。",
+        "refs": ["R-174"],
+        "origin": "adapted"
+      },
+      {
+        "id": "crates",
+        "mode": "observe",
+        "holder": "",
+        "text": "地库四周堆着许多大木箱。",
+        "gate": "已进入地库，有光照见仍留在库里的箱子。",
+        "refs": ["R-174"],
+        "origin": "source"
+      },
+      {
+        "id": "hollow_sound",
+        "mode": "event",
+        "holder": "",
+        "text": "木箱旁的石板受杖尖一击，底下传来一声空响。",
+        "gate": "有人实际敲到地库内那块石板，石板下仍有空隙，观察者在听力所及之处。",
+        "refs": ["R-176", "R-178"],
+        "origin": "source"
+      }
+    ],
+    "weekend": [
+      {
+        "id": "opening_rule",
+        "mode": "memory",
+        "holder": "merryweather",
+        "text": "我们分行照例从星期六收库歇到星期一早上。",
+        "gate": "有人向我核实周末例行开库的时刻。",
+        "refs": ["R-129", "R-157", "R-211"],
+        "origin": "adapted"
+      },
+      {
+        "id": "whist",
+        "mode": "memory",
+        "holder": "merryweather",
+        "text": "二十七年来，我还没错过一回星期六晚上的牌局。",
+        "gate": "有人提到要我在星期六晚上抽空帮忙。",
+        "refs": ["R-168"],
+        "origin": "source"
+      }
+    ]
+  }
+}

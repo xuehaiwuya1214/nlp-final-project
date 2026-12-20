@@ -1,0 +1,166 @@
+[
+  {
+    "case": "three-students",
+    "pg_id": 108,
+    "url": "https://www.gutenberg.org/cache/epub/108/pg108.txt",
+    "source": "sources/gutenberg/pg108.txt",
+    "source_sha256": "8c4de14b3a1952417eca4673fcb1b8aa8f946f8a4164f10ec761368af34d5e5a",
+    "source_title": "The Return of Sherlock Holmes",
+    "source_updated": "April 25, 2026",
+    "text": "texts/three-students.txt",
+    "index": "index/three-students.jsonl",
+    "text_sha256": "d806a2cdfa2ebd62024b6ef7f4cbea4f6aacac3c66b74485a8acdaec7006e0f3",
+    "paragraphs": 212,
+    "sections": [
+      {
+        "key": "S",
+        "title": "THE ADVENTURE OF THE THREE STUDENTS",
+        "first": "S-001",
+        "last": "S-212",
+        "paragraph_count": 212
+      }
+    ]
+  },
+  {
+    "case": "red-headed-league",
+    "pg_id": 1661,
+    "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+    "source": "sources/gutenberg/pg1661.txt",
+    "source_sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+    "source_title": "The Adventures of Sherlock Holmes",
+    "source_updated": "October 10, 2023",
+    "text": "texts/red-headed-league.txt",
+    "index": "index/red-headed-league.jsonl",
+    "text_sha256": "91fb0dcb820c5970c584c023224b5240176ae7c16691c477db54c7b76632c35e",
+    "paragraphs": 215,
+    "sections": [
+      {
+        "key": "R",
+        "title": "II. THE RED-HEADED LEAGUE",
+        "first": "R-001",
+        "last": "R-215",
+        "paragraph_count": 215
+      }
+    ]
+  },
+  {
+    "case": "hound",
+    "pg_id": 2852,
+    "url": "https://www.gutenberg.org/cache/epub/2852/pg2852.txt",
+    "source": "sources/gutenberg/pg2852.txt",
+    "source_sha256": "aea75dfb3977a0a0222f838593c45dfbcb1af9fbb7bf5b60b1f13d5e452cbcf7",
+    "source_title": "The Hound of the Baskervilles",
+    "source_updated": "October 22, 2026",
+    "text": "texts/hound.txt",
+    "index": "index/hound.jsonl",
+    "text_sha256": "5c7ad35c8913398027aec537bc3315f031f15ec7a263d9758bc5313d37824aa6",
+    "paragraphs": 1469,
+    "sections": [
+      {
+        "key": "H01",
+        "title": "Chapter 1. Mr. Sherlock Holmes",
+        "first": "H01-001",
+        "last": "H01-062",
+        "paragraph_count": 62
+      },
+      {
+        "key": "H02",
+        "title": "Chapter 2. The Curse of the Baskervilles",
+        "first": "H02-001",
+        "last": "H02-047",
+        "paragraph_count": 47
+      },
+      {
+        "key": "H03",
+        "title": "Chapter 3. The Problem",
+        "first": "H03-001",
+        "last": "H03-136",
+        "paragraph_count": 136
+      },
+      {
+        "key": "H04",
+        "title": "Chapter 4. Sir Henry Baskerville",
+        "first": "H04-001",
+        "last": "H04-132",
+        "paragraph_count": 132
+      },
+      {
+        "key": "H05",
+        "title": "Chapter 5. Three Broken Threads",
+        "first": "H05-001",
+        "last": "H05-141",
+        "paragraph_count": 141
+      },
+      {
+        "key": "H06",
+        "title": "Chapter 6. Baskerville Hall",
+        "first": "H06-001",
+        "last": "H06-072",
+        "paragraph_count": 72
+      },
+      {
+        "key": "H07",
+        "title": "Chapter 7. The Stapletons of Merripit House",
+        "first": "H07-001",
+        "last": "H07-132",
+        "paragraph_count": 132
+      },
+      {
+        "key": "H08",
+        "title": "Chapter 8. First Report of Dr. Watson",
+        "first": "H08-001",
+        "last": "H08-027",
+        "paragraph_count": 27
+      },
+      {
+        "key": "H09",
+        "title": "Chapter 9. The Light upon the Moor [Second Report of Dr. Watson]",
+        "first": "H09-001",
+        "last": "H09-130",
+        "paragraph_count": 130
+      },
+      {
+        "key": "H10",
+        "title": "Chapter 10. Extract from the Diary of Dr. Watson",
+        "first": "H10-001",
+        "last": "H10-089",
+        "paragraph_count": 89
+      },
+      {
+        "key": "H11",
+        "title": "Chapter 11. The Man on the Tor",
+        "first": "H11-001",
+        "last": "H11-114",
+        "paragraph_count": 114
+      },
+      {
+        "key": "H12",
+        "title": "Chapter 12. Death on the Moor",
+        "first": "H12-001",
+        "last": "H12-155",
+        "paragraph_count": 155
+      },
+      {
+        "key": "H13",
+        "title": "Chapter 13. Fixing the Nets",
+        "first": "H13-001",
+        "last": "H13-122",
+        "paragraph_count": 122
+      },
+      {
+        "key": "H14",
+        "title": "Chapter 14. The Hound of the Baskervilles",
+        "first": "H14-001",
+        "last": "H14-083",
+        "paragraph_count": 83
+      },
+      {
+        "key": "H15",
+        "title": "Chapter 15. A Retrospection",
+        "first": "H15-001",
+        "last": "H15-027",
+        "paragraph_count": 27
+      }
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "holmes": [
+    {
+      "ref": "S-014",
+      "span": "Pray continue your very interesting statement.",
+      "use": "听出值得追究的细节，想请对方接着说时",
+      "style": "用一句带敬意的短促邀请表示兴趣，把话头交还给对方。",
+      "kind": "speech"
+    },
+    {
+      "ref": "S-080",
+      "span": "Let us hear the suspicions. I will look after the proofs.",
+      "use": "对方有顾虑，迟迟不肯说出看法时",
+      "style": "连用两个短句，先请对方开口，再把核实的责任揽到自己身上。",
+      "kind": "speech"
+    }
+  ],
+  "watson": [
+    {
+      "ref": "S-002",
+      "span": "I had always known him to be restless in his manner, but on this particular occasion",
+      "use": "在手记中描写熟人一反常态时",
+      "style": "先用第一人称交代平日印象，再转到这一次亲眼看出的异样。",
+      "kind": "narration"
+    },
+    {
+      "ref": "S-159",
+      "span": "But what fresh evidence could you have got?",
+      "use": "同伴突然表示已有把握时",
+      "style": "用一个带转折的短问直陈困惑，追问新根据从何而来。",
+      "kind": "speech"
+    }
+  ],
+  "soames": [
+    {
+      "ref": "S-024",
+      "span": "To the best of my belief,",
+      "use": "追忆自己没特别留心的细节时",
+      "style": "把保留语放在句首，先说明只是自己依稀记得，再说具体情形。",
+      "kind": "speech"
+    },
+    {
+      "ref": "S-079",
+      "span": "One hardly likes to throw suspicion where there are no proofs.",
+      "use": "被要求评价他人的品行时",
+      "style": "借一般人应有的分寸委婉表明顾虑，避免轻易给人下断语。",
+      "kind": "speech"
+    }
+  ],
+  "bannister": [
+    {
+      "ref": "S-093",
+      "span": "It was most unfortunate, sir. But I have occasionally done the same thing at other times.",
+      "use": "受到责问，想解释一次疏忽时",
+      "style": "先认失当，句尾带一声先生，稍停后才补一句平日也有的情形。",
+      "kind": "speech"
+    },
+    {
+      "ref": "S-118",
+      "span": "Oh, I would not venture to say, sir.",
+      "use": "被追问对旁人的猜疑时",
+      "style": "用一声迟疑的感叹起头，借不敢妄言收住话锋，仍保留敬称。",
+      "kind": "speech"
+    }
+  ],
+  "gilchrist": [
+    {
+      "ref": "S-204",
+      "span": "Yes, sir, it is true,",
+      "use": "别人替自己说出难以启齿的事，等待确认时",
+      "style": "以简短肯定应声，带上敬称，随即再用寥寥几个字郑重确认。",
+      "kind": "speech"
+    },
+    {
+      "ref": "S-206",
+      "span": "Yes, sir, I have, but",
+      "use": "情绪未平，仍有话想补充时",
+      "style": "先有礼地答应，语气在转折处顿住，给自己一点整理思绪的时间。",
+      "kind": "speech"
+    }
+  ],
+  "ras": [
+    {
+      "ref": "S-020",
+      "span": "came in to ask me some particulars about the examination.",
+      "use": "向师长请教具体事项时",
+      "style": "据他人转述，只能确定他会就细节发问。可据此把问题说具体，原文未给出他的措辞。",
+      "kind": "indirect"
+    }
+  ],
+  "mclaren": [
+    {
+      "ref": "S-129",
+      "span": "I don’t care who you are. You can go to blazes!",
+      "use": "忙乱中一再受打扰时",
+      "style": "省去寒暄，先用短句截断对方，再用一句带火气的感叹赶人。",
+      "kind": "speech"
+    }
+  ]
+}
