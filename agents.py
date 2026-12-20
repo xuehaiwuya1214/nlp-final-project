@@ -461,6 +461,10 @@ class Character:
                        "旁听者若没有亲身经历或自己的利害，不替别人追问无关枝节。"
                        "有人向你询问一件物品的来历时，先核对你是否认识它。不能因它出现在你的屋里就说是你的，"
                        "也不能因为你是最后在场的人就编出一段经历。你可以礼貌地纠正问话人的预设。")
+        if self.broker.unified and kind == "detective":
+            prompt += ("问题只选要证实的一点。别替证人想出解释或提议一串物件，"
+                       "尤其不要在问句里偷放没有见过的前提。刚才同一个人说话时，不重复全名称呼。"
+                       "能用现成动作就直接选它。只有可选动作都办不到时才自拟。")
         raw = self.broker.call(self.who + "." + kind, prompt, packet,
                                accept=lambda x: str(x.get("选")) in choices)
         if raw is None:
@@ -520,7 +524,7 @@ class Character:
                                       "不重复刚才的开头，不向新听众复述私下谈话。")
             packet["此刻"] = ("先回答对方最想知道的一点。只说你选定的细节和亲历，"
                               "不补编动机、颜色、数量、警卫布置或身体动作。叙述两件事时不要改变它们的先后。"
-                              "不复述问题，不必每次都叫对方的名字。动作留空。"
+                              "不复述问题，不必每次都叫对方的名字。"
                               "没有依据就让对方知道你不清楚，拒绝可以很短。"
                               "若获准展示物品，只表达愿意配合，不预先描述未查验的东西。")
             if revision:
@@ -530,6 +534,16 @@ class Character:
                 packet["回应动作"] = ("既已决定配合，直接表示允许或带路。此句不附加问题或条件。"
                                     "不要描述展示结果，由现场观察确定。")
             packet["查验边界"] = ("刚提出查验时，事情尚未发生。没有实际目击记录就不能说已经看见、听见或测出了什么。")
+            # The writer works on a short exchange. Keep the exact wording
+            # of this listener and the speaker's stake ahead of generic
+            # stylistic instructions and the actor's remote history.
+            heard = [o for o in self.obs if o.channel == "原话"]
+            packet["话头"] = [(o.source, o.text) for o in heard[-4:]]
+            packet["眼下的利害"] = self.intent.aim if self.intent and self.intent.location == self.loc else decision.goal
+            packet["分寸"] = ("让身份从你计较什么、肯告诉谁、在哪儿住口显出来。按当时的利害说话，"
+                             "别替别人总结推理。上一句问得很窄时几字也够。"
+                             "遇到误解，先从你知道的那件事说起。没有新理由，不把短答扩成质问或教训。"
+                             "少用破折号、排比和故作机智的反讽。神态以留空为宜，只有口气忽变时才写。")
         raw = self.broker.call(self.who + ".speak",
             "你刚获得发言机会。用有生活气息的中文写你此刻会说的一两句话，像柯南·道尔笔下的英国人。"
             "带着自己的目的开口，主动补充、质疑、辩解或讨个说法。能用一件具体经历带出态度就不列举资料。"

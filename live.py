@@ -14,6 +14,7 @@ from casebook import DATA, read_json
 from dialogue import PHYSICAL
 from direction import Action
 from engine import Game
+from itinerary import Itinerary
 from live_moor import LiveMoor
 from live_memory import enrich
 from model import ModelError
@@ -27,6 +28,7 @@ class LiveGame(LiveMoor, Game):
             raise ValueError("实时调查需要模型连接。可单独查看历史录制。")
         super().__init__(case, ask=ask, tag=tag, strategy=strategy, strict=True)
         self.broker.unified = True
+        self.detective.field = Itinerary()
         self.broker.tag = f"{tag}/{self.id}"
         self._used_sources = set()
         # The common prologue ends before the first investigation step.
@@ -293,6 +295,8 @@ class LiveGame(LiveMoor, Game):
         return super().examine(keys, who, shared)
 
     def execute(self, a):
+        if self.broker.tick and self.transit:
+            self.en_route()
         if a.key == "wait_light" and self.case == "hound":
             self.emit("wait", "holmes", "福尔摩斯决定等到清晨，有动静便起身。", {"holmes"}, style="action")
             while self.tick < self.deadline and self.hour() != 7:

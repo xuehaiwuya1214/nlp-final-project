@@ -148,6 +148,8 @@ class Conversation(Timeline):
     def realize(self, bid, intent, question):
         p = self.people[bid.who]
         scene = self.scene(bid.who)
+        if self.broker.unified and bid.to in self.present(p.loc):
+            scene["说话对象"] = self.name(bid.to)
         recipient = {"listener": bid.to} if self.broker.unified else {}
         audit = dict(recipient, intent=intent) if self.broker.unified else {}
         context = p.grounded(scene)

@@ -19,6 +19,7 @@ from dialogue import PHYSICAL
 from interactions import SceneConversation
 from grounding import draft_issue, repair_action
 from direction import Action, novel_terms
+from itinerary import Itinerary
 
 ROOT = Path(__file__).resolve().parent
 RECORDINGS = ROOT / "recordings"
@@ -210,6 +211,9 @@ class Game(SceneConversation):
             return self.detective.demo(options)
         if self.broker.guided:
             options = [a for a in options if a.kind != "solve"]
+            # The director can prioritize an ordinary choice. An intention
+            # already selected by the actor must see every legal exit.
+            feasible = tuple(options)
             self.detective.inquiry.current = None
             self.detective.inquiry.refresh(self.place(), options, self.h.ledger.entries, self.broker.tick)
             if self.broker.pursues:
@@ -281,7 +285,8 @@ class Game(SceneConversation):
         planned = None
         if self.broker.pursues and not pending and not offer:
             planner = self.detective.field
-            planned = planner.attempt(self.detective, self.scene(), options, self.data["brief"],
+            planned = planner.attempt(self.detective, self.scene(),
+                                      feasible if isinstance(planner, Itinerary) else options, self.data["brief"],
                                       self.deadline - self.tick, self.broker.tick)
             if planner.last_decision:
                 self.log("commitment", "holmes", "自行选择待核问题", {"holmes"}, choice=planner.last_decision)
@@ -607,6 +612,14 @@ class Game(SceneConversation):
         self.attempts[a.key] += 1
         duration = self.execute(a)
         self.advance(duration)
+        route = self.detective.field
+        if isinstance(route, Itinerary) and route.active:
+            origin = route.started
+            goal = route.active.question.key
+            status = route.commit(a, self.place(), self.broker.tick, player=self.player_turn)
+            if status:
+                self.log("intention_step", "holmes", status, {"holmes"}, origin=origin, goal=goal,
+                         action=a.key, execution=enacted["id"], new_information=len(self.known() - known))
         self.floor.valid(self.present(self.h.loc), self.tick)
         if self.broker.interactive:
             self.requests = {k: v for k, v in self.requests.items()

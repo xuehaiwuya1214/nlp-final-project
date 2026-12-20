@@ -121,6 +121,19 @@ def trace_issue(case, actor, line):
     new sound as an observation, for example, needs an actual measurement.
     """
     seen = {e.material for e in actor.ledger.entries if e.channel == "亲历"}
+    # The embedded claim in "apart from X, what other ...?" survives a
+    # question mark. Check it against personal evidence, ignoring a new
+    # leading question or the actor's own supposition.
+    if "除了" in line:
+        independent = str([actor.card["background"], actor.opening,
+                           [r["text"] for r in actor.personal.values()],
+                           [e.text for e in actor.ledger.entries if e.material]])
+        for match in re.finditer(r"除了([^，。？！、,?]{2,10}?)(?:以?外)?[，,]", line):
+            premise = match[1]
+            if (not re.search(r"^[我您你他她这那]|以往|眼下|今天|刚才", premise) and
+                    premise not in independent and not any(premise[i:i + 2] in independent
+                                                          for i in range(len(premise) - 1))):
+                return "问题里预设了一项没有独立根据的事情。直接询问对方亲见的情形，不要沿用这个前提。"
     for sentence in re.findall(r"[^。！？?!；]+[。！？?!；]*", line):
         if re.search(r"[？?]|若是|若有|若真|假如|倘若|如果|是否|或许|可能|不知|据说|您说|你说", sentence):
             continue

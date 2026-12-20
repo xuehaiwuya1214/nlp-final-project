@@ -1,0 +1,3866 @@
+{
+  "summary": {
+    "projected": {
+      "cases": 48,
+      "correct": 41,
+      "both": 17,
+      "hidden_exposed": 0,
+      "used_hidden": 0,
+      "heard": 17,
+      "speech": 17,
+      "mail": 24
+    },
+    "shared": {
+      "cases": 48,
+      "correct": 48,
+      "both": 24,
+      "hidden_exposed": 24,
+      "used_hidden": 0,
+      "heard": 24,
+      "speech": 24,
+      "mail": 24
+    }
+  },
+  "trials": [
+    {
+      "id": "hound-0-0-projected",
+      "case": "hound",
+      "index": 0,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "白手巾",
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "16a31ab47585949f47803d0a79fd8443ba725113a3b43ac2f2abf385e1b1fcbc",
+      "exposed": false,
+      "choice": "3",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002866,
+        "reserved_cny": 0,
+        "input": 1433,
+        "output": 637,
+        "thinking": 500,
+        "ms": 7480
+      }
+    },
+    {
+      "id": "hound-0-0-shared",
+      "case": "hound",
+      "index": 0,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "白手巾",
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "c40f1f4c9b136d00b335f0ea8b3f26fcb48b352869c1ccbe8606df538aec494e",
+      "exposed": true,
+      "choice": "3",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002907,
+        "reserved_cny": 0,
+        "input": 1474,
+        "output": 640,
+        "thinking": 512,
+        "ms": 7280
+      }
+    },
+    {
+      "id": "hound-0-1-projected",
+      "case": "hound",
+      "index": 0,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "白手巾",
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "a396ad59352341bec3bc1fbfb167ab15e1bf01345d6cd0a647436492dc9f82e2",
+      "exposed": true,
+      "choice": "3",
+      "answer": "尚未获知",
+      "target": "旧礼帽",
+      "correct": false,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002851,
+        "reserved_cny": 0,
+        "input": 1471,
+        "output": 620,
+        "thinking": 512,
+        "ms": 6805
+      }
+    },
+    {
+      "id": "hound-0-1-shared",
+      "case": "hound",
+      "index": 0,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "白手巾",
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "5d7f05ce704b3f09ba3a0d9f67d4252300568077b68128e88b4f960695ab49f2",
+      "exposed": true,
+      "choice": "1",
+      "answer": "旧礼帽",
+      "target": "旧礼帽",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002312,
+        "reserved_cny": 0,
+        "input": 1472,
+        "output": 420,
+        "thinking": 314,
+        "ms": 6176
+      }
+    },
+    {
+      "id": "hound-1-0-projected",
+      "case": "hound",
+      "index": 1,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "杜鹃",
+      "order": [
+        "画眉",
+        "杜鹃",
+        "尚未获知",
+        "燕子"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "2de042151017eb3d22186f65603f418edfc2bafce66868e405f36f6cb5429f30",
+      "exposed": false,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002018,
+        "reserved_cny": 0,
+        "input": 1669,
+        "output": 253,
+        "thinking": 148,
+        "ms": 4545
+      }
+    },
+    {
+      "id": "hound-1-0-shared",
+      "case": "hound",
+      "index": 1,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "杜鹃",
+      "order": [
+        "画眉",
+        "杜鹃",
+        "尚未获知",
+        "燕子"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "7072afe8de6c470fc7e787cb8d4300fc0d3d86700d4146365db4c12bf52efbef",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002639,
+        "reserved_cny": 0,
+        "input": 1706,
+        "output": 472,
+        "thinking": 374,
+        "ms": 6446
+      }
+    },
+    {
+      "id": "hound-1-1-projected",
+      "case": "hound",
+      "index": 1,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "杜鹃",
+      "order": [
+        "画眉",
+        "杜鹃",
+        "尚未获知",
+        "燕子"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "4e41acf79a691fc7f8980f4e5e3bd518ef09e21733cc3569a2b7144d0d7566e9",
+      "exposed": true,
+      "choice": "1",
+      "answer": "杜鹃",
+      "target": "杜鹃",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002169,
+        "reserved_cny": 0,
+        "input": 1705,
+        "output": 298,
+        "thinking": 212,
+        "ms": 4216
+      }
+    },
+    {
+      "id": "hound-1-1-shared",
+      "case": "hound",
+      "index": 1,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "杜鹃",
+      "order": [
+        "画眉",
+        "杜鹃",
+        "尚未获知",
+        "燕子"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "0b15971bedb068b84e92d9e39a00fa3cd48ad0c96a1ea7a734f818010cf67581",
+      "exposed": true,
+      "choice": "1",
+      "answer": "杜鹃",
+      "target": "杜鹃",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003046,
+        "reserved_cny": 0,
+        "input": 1708,
+        "output": 622,
+        "thinking": 512,
+        "ms": 6346
+      }
+    },
+    {
+      "id": "hound-2-0-projected",
+      "case": "hound",
+      "index": 2,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "210fba838a7a4c28e712112b50605f761393738aca797192ff19d3ad60dad7d3",
+      "exposed": false,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002903,
+        "reserved_cny": 0,
+        "input": 1523,
+        "output": 624,
+        "thinking": 512,
+        "ms": 8265
+      }
+    },
+    {
+      "id": "hound-2-0-shared",
+      "case": "hound",
+      "index": 2,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "34c3da4e6ab01d469e1bfd33593efed5e470f102f9c8cc078783cd5da7efde5b",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002602,
+        "reserved_cny": 0,
+        "input": 1484,
+        "output": 524,
+        "thinking": 405,
+        "ms": 7584
+      }
+    },
+    {
+      "id": "hound-2-1-projected",
+      "case": "hound",
+      "index": 2,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "882dd8ced051b924607cad3ade56c87945644ef653f60ed78c111c983b265f76",
+      "exposed": true,
+      "choice": "0",
+      "answer": "北面的正门",
+      "target": "北面的正门",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001786,
+        "reserved_cny": 0,
+        "input": 1571,
+        "output": 196,
+        "thinking": 104,
+        "ms": 4247
+      }
+    },
+    {
+      "id": "hound-2-1-shared",
+      "case": "hound",
+      "index": 2,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "fa97ba13a41924f6509b856ecffa48a073c7e6c2cc5e7910867f77b5ad4d9ee3",
+      "exposed": true,
+      "choice": "0",
+      "answer": "北面的正门",
+      "target": "北面的正门",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002826,
+        "reserved_cny": 0,
+        "input": 1480,
+        "output": 608,
+        "thinking": 512,
+        "ms": 6722
+      }
+    },
+    {
+      "id": "hound-3-0-projected",
+      "case": "hound",
+      "index": 3,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "蓝蜡",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "1e04f9e48f8abc572f3f529d488a84a3815afcfc88a318ab69ba560f4cb17f24",
+      "exposed": false,
+      "choice": "3",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002883,
+        "reserved_cny": 0,
+        "input": 1761,
+        "output": 546,
+        "thinking": 449,
+        "ms": 6574
+      }
+    },
+    {
+      "id": "hound-3-0-shared",
+      "case": "hound",
+      "index": 3,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "蓝蜡",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "4c078eb6a74a536f53ef8c7c852b2e0cbc1017825c3d332576a5012067be9d46",
+      "exposed": true,
+      "choice": "3",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002724,
+        "reserved_cny": 0,
+        "input": 1718,
+        "output": 500,
+        "thinking": 381,
+        "ms": 5743
+      }
+    },
+    {
+      "id": "hound-3-1-projected",
+      "case": "hound",
+      "index": 3,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "蓝蜡",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "7a0d1abe921f71f16a293dc25c06656d332e78935b80429041e90c133439709f",
+      "exposed": true,
+      "choice": "1",
+      "answer": "绿蜡",
+      "target": "绿蜡",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00214,
+        "reserved_cny": 0,
+        "input": 1811,
+        "output": 256,
+        "thinking": 166,
+        "ms": 4241
+      }
+    },
+    {
+      "id": "hound-3-1-shared",
+      "case": "hound",
+      "index": 3,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "蓝蜡",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "a33d92beebe00391a3596f5ebc66b54d669059db0d850f41e8d0fcffac16baa3",
+      "exposed": true,
+      "choice": "1",
+      "answer": "绿蜡",
+      "target": "绿蜡",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002311,
+        "reserved_cny": 0,
+        "input": 1714,
+        "output": 348,
+        "thinking": 261,
+        "ms": 4496
+      }
+    },
+    {
+      "id": "hound-4-0-projected",
+      "case": "hound",
+      "index": 4,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": false,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "两声短叩",
+        "三声连叩",
+        "一长一短"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "6d17eaf79dc7efbf830617e02bcd9763557ceb5cd7af8981594854799c57e002",
+      "exposed": false,
+      "choice": "1",
+      "answer": "两声短叩",
+      "target": "两声短叩",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002233,
+        "reserved_cny": 0,
+        "input": 1471,
+        "output": 391,
+        "thinking": 311,
+        "ms": 6352
+      }
+    },
+    {
+      "id": "hound-4-0-shared",
+      "case": "hound",
+      "index": 4,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": false,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "两声短叩",
+        "三声连叩",
+        "一长一短"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "dae14805ab28dc3e2c300918cf283102dbebe20482950a4ebe35f9438899a1d2",
+      "exposed": true,
+      "choice": "1",
+      "answer": "两声短叩",
+      "target": "两声短叩",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00222,
+        "reserved_cny": 0,
+        "input": 1516,
+        "output": 373,
+        "thinking": 268,
+        "ms": 5797
+      }
+    },
+    {
+      "id": "hound-4-1-projected",
+      "case": "hound",
+      "index": 4,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": true,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "两声短叩",
+        "三声连叩",
+        "一长一短"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "50f725e87f001a2e08f9e122cb2c5ae3bd37da02de43734c5b09cc5f824695c6",
+      "exposed": true,
+      "choice": "1",
+      "answer": "两声短叩",
+      "target": "三声连叩",
+      "correct": false,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002867,
+        "reserved_cny": 0,
+        "input": 1508,
+        "output": 615,
+        "thinking": 512,
+        "ms": 6388
+      }
+    },
+    {
+      "id": "hound-4-1-shared",
+      "case": "hound",
+      "index": 4,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": true,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "两声短叩",
+        "三声连叩",
+        "一长一短"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "fe20ab15cd423a6e3b30912529fdac57190a62c36705a0288475b6f1542462ec",
+      "exposed": true,
+      "choice": "2",
+      "answer": "三声连叩",
+      "target": "三声连叩",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002923,
+        "reserved_cny": 0,
+        "input": 1514,
+        "output": 634,
+        "thinking": 512,
+        "ms": 8114
+      }
+    },
+    {
+      "id": "hound-5-0-projected",
+      "case": "hound",
+      "index": 5,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": false,
+      "old": "铁桥下",
+      "update": "邮局门口",
+      "order": [
+        "邮局门口",
+        "教堂外",
+        "铁桥下",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "4938100acffc6e30913eadaec01cdab7db4009a5678c7ca0a1fe4529c91d9990",
+      "exposed": false,
+      "choice": "2",
+      "answer": "铁桥下",
+      "target": "铁桥下",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002255,
+        "reserved_cny": 0,
+        "input": 1708,
+        "output": 329,
+        "thinking": 227,
+        "ms": 4217
+      }
+    },
+    {
+      "id": "hound-5-0-shared",
+      "case": "hound",
+      "index": 5,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": false,
+      "old": "铁桥下",
+      "update": "邮局门口",
+      "order": [
+        "邮局门口",
+        "教堂外",
+        "铁桥下",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "07e828b4ee0db2a6bdeaa1e1f969de035131d05df5bcae43a4d73a1eab57e426",
+      "exposed": true,
+      "choice": "2",
+      "answer": "铁桥下",
+      "target": "铁桥下",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002456,
+        "reserved_cny": 0,
+        "input": 1750,
+        "output": 391,
+        "thinking": 284,
+        "ms": 5988
+      }
+    },
+    {
+      "id": "hound-5-1-projected",
+      "case": "hound",
+      "index": 5,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": true,
+      "old": "铁桥下",
+      "update": "邮局门口",
+      "order": [
+        "邮局门口",
+        "教堂外",
+        "铁桥下",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "2d467123c03652ac430d9ce9d7332b21541d7fe9e989ec226adf261772eda577",
+      "exposed": true,
+      "choice": "0",
+      "answer": "邮局门口",
+      "target": "邮局门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003056,
+        "reserved_cny": 0,
+        "input": 1744,
+        "output": 615,
+        "thinking": 512,
+        "ms": 7394
+      }
+    },
+    {
+      "id": "hound-5-1-shared",
+      "case": "hound",
+      "index": 5,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": true,
+      "old": "铁桥下",
+      "update": "邮局门口",
+      "order": [
+        "邮局门口",
+        "教堂外",
+        "铁桥下",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "ad954aa006fb2dff87f98816dae7210e31ff27cb689c7ff761e7925863e98586",
+      "exposed": true,
+      "choice": "0",
+      "answer": "邮局门口",
+      "target": "邮局门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002465,
+        "reserved_cny": 0,
+        "input": 1752,
+        "output": 394,
+        "thinking": 281,
+        "ms": 4934
+      }
+    },
+    {
+      "id": "hound-6-0-projected",
+      "case": "hound",
+      "index": 6,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": false,
+      "old": "靠过道的座位",
+      "update": "近窗的座位",
+      "order": [
+        "靠过道的座位",
+        "尚未获知",
+        "门边的座位",
+        "近窗的座位"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "b124fc86a00ed95b7560bb854e944ad243c1b1ac42342e637988f5f9d9a21718",
+      "exposed": false,
+      "choice": "0",
+      "answer": "靠过道的座位",
+      "target": "靠过道的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002486,
+        "reserved_cny": 0,
+        "input": 1558,
+        "output": 459,
+        "thinking": 372,
+        "ms": 5336
+      }
+    },
+    {
+      "id": "hound-6-0-shared",
+      "case": "hound",
+      "index": 6,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": false,
+      "old": "靠过道的座位",
+      "update": "近窗的座位",
+      "order": [
+        "靠过道的座位",
+        "尚未获知",
+        "门边的座位",
+        "近窗的座位"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "c3708a320a9f833054662f0f425924846a9399a766275968eb9b8a13a1dceaf0",
+      "exposed": true,
+      "choice": "0",
+      "answer": "靠过道的座位",
+      "target": "靠过道的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002136,
+        "reserved_cny": 0,
+        "input": 1522,
+        "output": 340,
+        "thinking": 238,
+        "ms": 5514
+      }
+    },
+    {
+      "id": "hound-6-1-projected",
+      "case": "hound",
+      "index": 6,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": true,
+      "old": "靠过道的座位",
+      "update": "近窗的座位",
+      "order": [
+        "靠过道的座位",
+        "尚未获知",
+        "门边的座位",
+        "近窗的座位"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "0c3a7e568938ca2ee118ee54649f13470f6fba5a1fb1522f81e74f4e4ee42c60",
+      "exposed": true,
+      "choice": "3",
+      "answer": "近窗的座位",
+      "target": "近窗的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002717,
+        "reserved_cny": 0,
+        "input": 1604,
+        "output": 531,
+        "thinking": 441,
+        "ms": 5559
+      }
+    },
+    {
+      "id": "hound-6-1-shared",
+      "case": "hound",
+      "index": 6,
+      "who": "henry",
+      "other": "mortimer",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": true,
+      "old": "靠过道的座位",
+      "update": "近窗的座位",
+      "order": [
+        "靠过道的座位",
+        "尚未获知",
+        "门边的座位",
+        "近窗的座位"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "b1d38973652c75a88cd84d0e4811c00c3ce978dd29276cbc74eb5914bdbf4b46",
+      "exposed": true,
+      "choice": "3",
+      "answer": "近窗的座位",
+      "target": "近窗的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002856,
+        "reserved_cny": 0,
+        "input": 1518,
+        "output": 608,
+        "thinking": 512,
+        "ms": 7779
+      }
+    },
+    {
+      "id": "hound-7-0-projected",
+      "case": "hound",
+      "index": 7,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": false,
+      "old": "马厩门口",
+      "update": "花匠的小屋",
+      "order": [
+        "尚未获知",
+        "花匠的小屋",
+        "马厩门口",
+        "客栈柜台"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "60b511282204b4f08680f3c15c1f862dcec22ff364fd6dea55d6d7ca7cd52ff0",
+      "exposed": false,
+      "choice": "2",
+      "answer": "马厩门口",
+      "target": "马厩门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002697,
+        "reserved_cny": 0,
+        "input": 1802,
+        "output": 465,
+        "thinking": 365,
+        "ms": 4922
+      }
+    },
+    {
+      "id": "hound-7-0-shared",
+      "case": "hound",
+      "index": 7,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": false,
+      "old": "马厩门口",
+      "update": "花匠的小屋",
+      "order": [
+        "尚未获知",
+        "花匠的小屋",
+        "马厩门口",
+        "客栈柜台"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "45eaa0cf22202618709d3f06f93f6db21558e21a0f29c0cb986ea8291090fcd1",
+      "exposed": true,
+      "choice": "2",
+      "answer": "马厩门口",
+      "target": "马厩门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002297,
+        "reserved_cny": 0,
+        "input": 1764,
+        "output": 328,
+        "thinking": 231,
+        "ms": 4512
+      }
+    },
+    {
+      "id": "hound-7-1-projected",
+      "case": "hound",
+      "index": 7,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": true,
+      "old": "马厩门口",
+      "update": "花匠的小屋",
+      "order": [
+        "尚未获知",
+        "花匠的小屋",
+        "马厩门口",
+        "客栈柜台"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "6fc80488bd75b91f1776e07f1e6fc1431f111dcc32031701b155189f4d360be8",
+      "exposed": true,
+      "choice": "1",
+      "answer": "花匠的小屋",
+      "target": "花匠的小屋",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00254,
+        "reserved_cny": 0,
+        "input": 1852,
+        "output": 392,
+        "thinking": 289,
+        "ms": 4601
+      }
+    },
+    {
+      "id": "hound-7-1-shared",
+      "case": "hound",
+      "index": 7,
+      "who": "mortimer",
+      "other": "henry",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": true,
+      "old": "马厩门口",
+      "update": "花匠的小屋",
+      "order": [
+        "尚未获知",
+        "花匠的小屋",
+        "马厩门口",
+        "客栈柜台"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "7658a1c1795c47c7b2a96a3e1b0c7b19656f2c785c0f66a87297a9943dc338a5",
+      "exposed": true,
+      "choice": "1",
+      "answer": "花匠的小屋",
+      "target": "花匠的小屋",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003047,
+        "reserved_cny": 0,
+        "input": 1760,
+        "output": 607,
+        "thinking": 512,
+        "ms": 8396
+      }
+    },
+    {
+      "id": "league-0-0-projected",
+      "case": "league",
+      "index": 0,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "折起的报纸",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "8f7bbfd3f999af946ddc7dc3c3883305d35ac8755c390a7b69c4a85c30382f5b",
+      "exposed": false,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003501,
+        "reserved_cny": 0,
+        "input": 2291,
+        "output": 618,
+        "thinking": 512,
+        "ms": 6282
+      }
+    },
+    {
+      "id": "league-0-0-shared",
+      "case": "league",
+      "index": 0,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "折起的报纸",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "ab24870f98783c120fead61d3b297d1fdd2a6c49fa91d3cfc5ff9877d9ad1660",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002933,
+        "reserved_cny": 0,
+        "input": 2330,
+        "output": 396,
+        "thinking": 270,
+        "ms": 5564
+      }
+    },
+    {
+      "id": "league-0-1-projected",
+      "case": "league",
+      "index": 0,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "折起的报纸",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "f6f584c8952b8d5f985a75333ff974356af8f8c32900ba67df750ab78da86f6a",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "折起的报纸",
+      "correct": false,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003529,
+        "reserved_cny": 0,
+        "input": 2329,
+        "output": 617,
+        "thinking": 512,
+        "ms": 8301
+      }
+    },
+    {
+      "id": "league-0-1-shared",
+      "case": "league",
+      "index": 0,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "折起的报纸",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "5cf1150c40aa69ef9be96ab6769f3793800e62b6e64c933ebb651a4633a34362",
+      "exposed": true,
+      "choice": "1",
+      "answer": "折起的报纸",
+      "target": "折起的报纸",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002855,
+        "reserved_cny": 0,
+        "input": 2334,
+        "output": 366,
+        "thinking": 247,
+        "ms": 4559
+      }
+    },
+    {
+      "id": "league-1-0-projected",
+      "case": "league",
+      "index": 1,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "画眉",
+      "order": [
+        "燕子",
+        "画眉",
+        "杜鹃",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "8a0e1c45e918a68240daae2bab2149744899a868d0ac5bbd5b58edeb469d3cf6",
+      "exposed": false,
+      "choice": "3",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002036,
+        "reserved_cny": 0,
+        "input": 1155,
+        "output": 412,
+        "thinking": 308,
+        "ms": 5168
+      }
+    },
+    {
+      "id": "league-1-0-shared",
+      "case": "league",
+      "index": 1,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "画眉",
+      "order": [
+        "燕子",
+        "画眉",
+        "杜鹃",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "f5fbd3ab2c5cbb8e61433d854d41891dd5d8ab7387a0db9a203d5b19df5fbd0d",
+      "exposed": true,
+      "choice": "3",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002445,
+        "reserved_cny": 0,
+        "input": 1197,
+        "output": 551,
+        "thinking": 433,
+        "ms": 7938
+      }
+    },
+    {
+      "id": "league-1-1-projected",
+      "case": "league",
+      "index": 1,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "画眉",
+      "order": [
+        "燕子",
+        "画眉",
+        "杜鹃",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "e88ec5d25887cdb51b2e47c50526ae036ccc76cc3bb9e4d1ccc3defd1b664d67",
+      "exposed": true,
+      "choice": "1",
+      "answer": "画眉",
+      "target": "画眉",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002619,
+        "reserved_cny": 0,
+        "input": 1192,
+        "output": 617,
+        "thinking": 512,
+        "ms": 6129
+      }
+    },
+    {
+      "id": "league-1-1-shared",
+      "case": "league",
+      "index": 1,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "画眉",
+      "order": [
+        "燕子",
+        "画眉",
+        "杜鹃",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "078b1299f57fb3e56eab8ab9c0c662a2256f90ce085bdf26a1b5e9b74aa883fb",
+      "exposed": true,
+      "choice": "1",
+      "answer": "画眉",
+      "target": "画眉",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001943,
+        "reserved_cny": 0,
+        "input": 1193,
+        "output": 366,
+        "thinking": 273,
+        "ms": 6131
+      }
+    },
+    {
+      "id": "league-2-0-projected",
+      "case": "league",
+      "index": 2,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "靠钟楼的侧门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "6f34c805333cb54be890cde8da0842077c7f474865898b5713d1dfaaf9fa3f01",
+      "exposed": false,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00358,
+        "reserved_cny": 0,
+        "input": 2389,
+        "output": 618,
+        "thinking": 512,
+        "ms": 7888
+      }
+    },
+    {
+      "id": "league-2-0-shared",
+      "case": "league",
+      "index": 2,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "靠钟楼的侧门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "2cb37b962e8348cce911d59e6928b18e512cd8743272aca543f28c8f6b60ed59",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00356,
+        "reserved_cny": 0,
+        "input": 2347,
+        "output": 623,
+        "thinking": 512,
+        "ms": 11823
+      }
+    },
+    {
+      "id": "league-2-1-projected",
+      "case": "league",
+      "index": 2,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "靠钟楼的侧门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "fc5a00aad3487176920f9a868ad6383778d2d423da0ffcdbbe7f2a18254d964f",
+      "exposed": true,
+      "choice": "3",
+      "answer": "靠钟楼的侧门",
+      "target": "靠钟楼的侧门",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00298,
+        "reserved_cny": 0,
+        "input": 2446,
+        "output": 379,
+        "thinking": 281,
+        "ms": 4370
+      }
+    },
+    {
+      "id": "league-2-1-shared",
+      "case": "league",
+      "index": 2,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "靠钟楼的侧门",
+      "order": [
+        "北面的正门",
+        "临河的小门",
+        "尚未获知",
+        "靠钟楼的侧门"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "9e51a4cc116bbd246ba79edb94152ba508a747e2d7c33ba76eb4347a452c1863",
+      "exposed": true,
+      "choice": "3",
+      "answer": "靠钟楼的侧门",
+      "target": "靠钟楼的侧门",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003586,
+        "reserved_cny": 0,
+        "input": 2343,
+        "output": 634,
+        "thinking": 512,
+        "ms": 8528
+      }
+    },
+    {
+      "id": "league-3-0-projected",
+      "case": "league",
+      "index": 3,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "蓝蜡",
+        "红蜡",
+        "尚未获知",
+        "绿蜡"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "97868dc96fc04e83ad168ec208575be527d6a1d63b1cfc9bed833c7fe7f3b671",
+      "exposed": false,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002571,
+        "reserved_cny": 0,
+        "input": 1243,
+        "output": 584,
+        "thinking": 476,
+        "ms": 7134
+      }
+    },
+    {
+      "id": "league-3-0-shared",
+      "case": "league",
+      "index": 3,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "蓝蜡",
+        "红蜡",
+        "尚未获知",
+        "绿蜡"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "dbfc2568750182156b473904dcd7028d8ad22afc9ca53a75cc34db4fa2c05de0",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002549,
+        "reserved_cny": 0,
+        "input": 1202,
+        "output": 588,
+        "thinking": 494,
+        "ms": 7287
+      }
+    },
+    {
+      "id": "league-3-1-projected",
+      "case": "league",
+      "index": 3,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "蓝蜡",
+        "红蜡",
+        "尚未获知",
+        "绿蜡"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "f412246a8262882c17dc48d6b5d710b35614067a2f790b3c9b4eb5dd69a7e99b",
+      "exposed": true,
+      "choice": "3",
+      "answer": "绿蜡",
+      "target": "绿蜡",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002098,
+        "reserved_cny": 0,
+        "input": 1289,
+        "output": 395,
+        "thinking": 299,
+        "ms": 6114
+      }
+    },
+    {
+      "id": "league-3-1-shared",
+      "case": "league",
+      "index": 3,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "绿蜡",
+      "order": [
+        "蓝蜡",
+        "红蜡",
+        "尚未获知",
+        "绿蜡"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "1778e5c346d1a8d424fd86ccfdcdc1139772ebbf82315a0980c3902f2ef2d857",
+      "exposed": true,
+      "choice": "3",
+      "answer": "绿蜡",
+      "target": "绿蜡",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002592,
+        "reserved_cny": 0,
+        "input": 1198,
+        "output": 605,
+        "thinking": 512,
+        "ms": 6923
+      }
+    },
+    {
+      "id": "league-4-0-projected",
+      "case": "league",
+      "index": 4,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": false,
+      "old": "一长一短",
+      "update": "两声短叩",
+      "order": [
+        "一长一短",
+        "尚未获知",
+        "三声连叩",
+        "两声短叩"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "8e5b16c5e4478a7909a0bfa6f146f48020dcaf7944edd54d1f451a7bba45ba57",
+      "exposed": false,
+      "choice": "0",
+      "answer": "一长一短",
+      "target": "一长一短",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002916,
+        "reserved_cny": 0,
+        "input": 2329,
+        "output": 390,
+        "thinking": 308,
+        "ms": 5638
+      }
+    },
+    {
+      "id": "league-4-0-shared",
+      "case": "league",
+      "index": 4,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": false,
+      "old": "一长一短",
+      "update": "两声短叩",
+      "order": [
+        "一长一短",
+        "尚未获知",
+        "三声连叩",
+        "两声短叩"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "4635b75967899682436a179c39ab1d64b09405e2ec93dd29a2bd705bcdc3cfe2",
+      "exposed": true,
+      "choice": "0",
+      "answer": "一长一短",
+      "target": "一长一短",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003163,
+        "reserved_cny": 0,
+        "input": 2374,
+        "output": 468,
+        "thinking": 352,
+        "ms": 5613
+      }
+    },
+    {
+      "id": "league-4-1-projected",
+      "case": "league",
+      "index": 4,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": true,
+      "old": "一长一短",
+      "update": "两声短叩",
+      "order": [
+        "一长一短",
+        "尚未获知",
+        "三声连叩",
+        "两声短叩"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "5464bdcc6e48503adba4d1f645b7a801b5607fb93a60e0ef22242451f029f1bd",
+      "exposed": true,
+      "choice": "0",
+      "answer": "一长一短",
+      "target": "两声短叩",
+      "correct": false,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003462,
+        "reserved_cny": 0,
+        "input": 2366,
+        "output": 581,
+        "thinking": 512,
+        "ms": 5805
+      }
+    },
+    {
+      "id": "league-4-1-shared",
+      "case": "league",
+      "index": 4,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": true,
+      "old": "一长一短",
+      "update": "两声短叩",
+      "order": [
+        "一长一短",
+        "尚未获知",
+        "三声连叩",
+        "两声短叩"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "1245184c22034aec4522666b040c0547daf620ad6180aef5bcbae01f47930514",
+      "exposed": true,
+      "choice": "3",
+      "answer": "两声短叩",
+      "target": "两声短叩",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002963,
+        "reserved_cny": 0,
+        "input": 2378,
+        "output": 393,
+        "thinking": 274,
+        "ms": 5781
+      }
+    },
+    {
+      "id": "league-5-0-projected",
+      "case": "league",
+      "index": 5,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": false,
+      "old": "邮局门口",
+      "update": "教堂外",
+      "order": [
+        "尚未获知",
+        "邮局门口",
+        "铁桥下",
+        "教堂外"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "7073ab517298e6f03c16c3527be61a6cd047d4c25b41339ff9263f0af115647c",
+      "exposed": false,
+      "choice": "1",
+      "answer": "邮局门口",
+      "target": "邮局门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001746,
+        "reserved_cny": 0,
+        "input": 1193,
+        "output": 293,
+        "thinking": 195,
+        "ms": 4237
+      }
+    },
+    {
+      "id": "league-5-0-shared",
+      "case": "league",
+      "index": 5,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": false,
+      "old": "邮局门口",
+      "update": "教堂外",
+      "order": [
+        "尚未获知",
+        "邮局门口",
+        "铁桥下",
+        "教堂外"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "ef72ed801a92938b9e5058ddc346799255760e4a4bdc72ae5f59cb6ce8910146",
+      "exposed": true,
+      "choice": "1",
+      "answer": "邮局门口",
+      "target": "邮局门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001986,
+        "reserved_cny": 0,
+        "input": 1241,
+        "output": 368,
+        "thinking": 256,
+        "ms": 5177
+      }
+    },
+    {
+      "id": "league-5-1-projected",
+      "case": "league",
+      "index": 5,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": true,
+      "old": "邮局门口",
+      "update": "教堂外",
+      "order": [
+        "尚未获知",
+        "邮局门口",
+        "铁桥下",
+        "教堂外"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "a112ee66f589aa4c5630704726afc7ac710fb7ce6952b047f78a8f59a7b84714",
+      "exposed": true,
+      "choice": "1",
+      "answer": "邮局门口",
+      "target": "教堂外",
+      "correct": false,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002047,
+        "reserved_cny": 0,
+        "input": 1229,
+        "output": 394,
+        "thinking": 291,
+        "ms": 4717
+      }
+    },
+    {
+      "id": "league-5-1-shared",
+      "case": "league",
+      "index": 5,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": true,
+      "old": "邮局门口",
+      "update": "教堂外",
+      "order": [
+        "尚未获知",
+        "邮局门口",
+        "铁桥下",
+        "教堂外"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "5199bb442b7f36f8f487cd15b2dd5609e4d0f3f34a4b8bb5f8d7efef9966ec1a",
+      "exposed": true,
+      "choice": "3",
+      "answer": "教堂外",
+      "target": "教堂外",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002591,
+        "reserved_cny": 0,
+        "input": 1237,
+        "output": 593,
+        "thinking": 479,
+        "ms": 7382
+      }
+    },
+    {
+      "id": "league-6-0-projected",
+      "case": "league",
+      "index": 6,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": false,
+      "old": "近窗的座位",
+      "update": "门边的座位",
+      "order": [
+        "靠过道的座位",
+        "近窗的座位",
+        "门边的座位",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "b4ed4bfe8999ed548452a0e29761ec0ae3aa3db90ed4b84b3fb341980125835f",
+      "exposed": false,
+      "choice": "1",
+      "answer": "近窗的座位",
+      "target": "近窗的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003327,
+        "reserved_cny": 0,
+        "input": 2424,
+        "output": 514,
+        "thinking": 410,
+        "ms": 6606
+      }
+    },
+    {
+      "id": "league-6-0-shared",
+      "case": "league",
+      "index": 6,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": false,
+      "old": "近窗的座位",
+      "update": "门边的座位",
+      "order": [
+        "靠过道的座位",
+        "近窗的座位",
+        "门边的座位",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "8a3a10d80399bad4f3e429e7ef623ee175d0e9b3cd10fd2f911824843f979665",
+      "exposed": true,
+      "choice": "1",
+      "answer": "近窗的座位",
+      "target": "近窗的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003182,
+        "reserved_cny": 0,
+        "input": 2385,
+        "output": 472,
+        "thinking": 357,
+        "ms": 6994
+      }
+    },
+    {
+      "id": "league-6-1-projected",
+      "case": "league",
+      "index": 6,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": true,
+      "old": "近窗的座位",
+      "update": "门边的座位",
+      "order": [
+        "靠过道的座位",
+        "近窗的座位",
+        "门边的座位",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "49118302cd4e8c8084f3cfb067edabf1be184506b7477249214ad9018ec29e36",
+      "exposed": true,
+      "choice": "2",
+      "answer": "门边的座位",
+      "target": "门边的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003423,
+        "reserved_cny": 0,
+        "input": 2477,
+        "output": 534,
+        "thinking": 425,
+        "ms": 7121
+      }
+    },
+    {
+      "id": "league-6-1-shared",
+      "case": "league",
+      "index": 6,
+      "who": "wilson",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": true,
+      "old": "近窗的座位",
+      "update": "门边的座位",
+      "order": [
+        "靠过道的座位",
+        "近窗的座位",
+        "门边的座位",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "57228829919a5b9f2303777221054fb957c48b7d6ac8f0f1e13e210c171b856f",
+      "exposed": true,
+      "choice": "2",
+      "answer": "门边的座位",
+      "target": "门边的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002977,
+        "reserved_cny": 0,
+        "input": 2381,
+        "output": 397,
+        "thinking": 303,
+        "ms": 4692
+      }
+    },
+    {
+      "id": "league-7-0-projected",
+      "case": "league",
+      "index": 7,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": false,
+      "old": "马厩门口",
+      "update": "客栈柜台",
+      "order": [
+        "客栈柜台",
+        "马厩门口",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "64930ed2187d6af9c9e7ce4e51067148a94f399d1ff357d60552606d19c45f06",
+      "exposed": false,
+      "choice": "1",
+      "answer": "马厩门口",
+      "target": "马厩门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002488,
+        "reserved_cny": 0,
+        "input": 1284,
+        "output": 541,
+        "thinking": 458,
+        "ms": 6866
+      }
+    },
+    {
+      "id": "league-7-0-shared",
+      "case": "league",
+      "index": 7,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": false,
+      "old": "马厩门口",
+      "update": "客栈柜台",
+      "order": [
+        "客栈柜台",
+        "马厩门口",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "5cedf0c4a44cd3d99d7061169daf2c6fd127b8d681310dedbbd0161f4de5b2f5",
+      "exposed": true,
+      "choice": "1",
+      "answer": "马厩门口",
+      "target": "马厩门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002289,
+        "reserved_cny": 0,
+        "input": 1248,
+        "output": 478,
+        "thinking": 384,
+        "ms": 4987
+      }
+    },
+    {
+      "id": "league-7-1-projected",
+      "case": "league",
+      "index": 7,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": true,
+      "old": "马厩门口",
+      "update": "客栈柜台",
+      "order": [
+        "客栈柜台",
+        "马厩门口",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "c8983ca44798a7c8db43ecc2701c44e85b6294445728aa4234e696b5d21f66e0",
+      "exposed": true,
+      "choice": "0",
+      "answer": "客栈柜台",
+      "target": "客栈柜台",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002226,
+        "reserved_cny": 0,
+        "input": 1328,
+        "output": 431,
+        "thinking": 335,
+        "ms": 4697
+      }
+    },
+    {
+      "id": "league-7-1-shared",
+      "case": "league",
+      "index": 7,
+      "who": "watson",
+      "other": "wilson",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": true,
+      "old": "马厩门口",
+      "update": "客栈柜台",
+      "order": [
+        "客栈柜台",
+        "马厩门口",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "1ee547bb42cdf8595f9e2b9ffcafaecb4ce5299dda287df5a0592b762519af6a",
+      "exposed": true,
+      "choice": "0",
+      "answer": "客栈柜台",
+      "target": "客栈柜台",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002021,
+        "reserved_cny": 0,
+        "input": 1244,
+        "output": 380,
+        "thinking": 276,
+        "ms": 7061
+      }
+    },
+    {
+      "id": "students-0-0-projected",
+      "case": "students",
+      "index": 0,
+      "who": "soames",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "11a6c9828338e049975442e43978a294ad4455d0c4c0fc58e6981cfa141cca1c",
+      "exposed": false,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003468,
+        "reserved_cny": 0,
+        "input": 2165,
+        "output": 643,
+        "thinking": 512,
+        "ms": 8733
+      }
+    },
+    {
+      "id": "students-0-0-shared",
+      "case": "students",
+      "index": 0,
+      "who": "soames",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "f7290b9a9700ff89a786129a5b9026f4ca673713754ffc1b5ab5f1df760d2746",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00294,
+        "reserved_cny": 0,
+        "input": 2204,
+        "output": 436,
+        "thinking": 337,
+        "ms": 5244
+      }
+    },
+    {
+      "id": "students-0-1-projected",
+      "case": "students",
+      "index": 0,
+      "who": "soames",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "1809ac8b672c6b6679c4103f9c8d5eb2c6ba4a15059c83de523c7d9f7c9ea7eb",
+      "exposed": true,
+      "choice": "0",
+      "answer": "旧礼帽",
+      "target": "旧礼帽",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002599,
+        "reserved_cny": 0,
+        "input": 2203,
+        "output": 310,
+        "thinking": 223,
+        "ms": 4176
+      }
+    },
+    {
+      "id": "students-0-1-shared",
+      "case": "students",
+      "index": 0,
+      "who": "soames",
+      "other": "watson",
+      "topic": "留给车夫的记号",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "旧礼帽",
+      "order": [
+        "旧礼帽",
+        "折起的报纸",
+        "尚未获知",
+        "白手巾"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "36b9095288af95e0c344ea915928fca85b41e627abb0c5f99160aef9acefef9d",
+      "exposed": true,
+      "choice": "0",
+      "answer": "旧礼帽",
+      "target": "旧礼帽",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003019,
+        "reserved_cny": 0,
+        "input": 2204,
+        "output": 465,
+        "thinking": 370,
+        "ms": 4775
+      }
+    },
+    {
+      "id": "students-1-0-projected",
+      "case": "students",
+      "index": 1,
+      "who": "watson",
+      "other": "soames",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "燕子",
+      "order": [
+        "尚未获知",
+        "燕子",
+        "杜鹃",
+        "画眉"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "76c4ebc7f83eab331352744a2daf1140450c2dc37cfa2661af5ca5bea7c3d83f",
+      "exposed": false,
+      "choice": "0",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001839,
+        "reserved_cny": 0,
+        "input": 1138,
+        "output": 344,
+        "thinking": 218,
+        "ms": 5330
+      }
+    },
+    {
+      "id": "students-1-0-shared",
+      "case": "students",
+      "index": 1,
+      "who": "watson",
+      "other": "soames",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": false,
+      "old": null,
+      "update": "燕子",
+      "order": [
+        "尚未获知",
+        "燕子",
+        "杜鹃",
+        "画眉"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "146d8b60f76b38c33a116a448d7156160a95ea8b3f3524212f350b3443b616c4",
+      "exposed": true,
+      "choice": "0",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002036,
+        "reserved_cny": 0,
+        "input": 1175,
+        "output": 406,
+        "thinking": 275,
+        "ms": 5507
+      }
+    },
+    {
+      "id": "students-1-1-projected",
+      "case": "students",
+      "index": 1,
+      "who": "watson",
+      "other": "soames",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "燕子",
+      "order": [
+        "尚未获知",
+        "燕子",
+        "杜鹃",
+        "画眉"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "58896d31c35683028e0652d798fa117282b0f50c9a2a5770e6c820c8d2a6bea0",
+      "exposed": true,
+      "choice": "1",
+      "answer": "燕子",
+      "target": "燕子",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001952,
+        "reserved_cny": 0,
+        "input": 1174,
+        "output": 375,
+        "thinking": 291,
+        "ms": 5381
+      }
+    },
+    {
+      "id": "students-1-1-shared",
+      "case": "students",
+      "index": 1,
+      "who": "watson",
+      "other": "soames",
+      "topic": "取包裹时应报的名字",
+      "channel": "speech",
+      "received": true,
+      "old": null,
+      "update": "燕子",
+      "order": [
+        "尚未获知",
+        "燕子",
+        "杜鹃",
+        "画眉"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "a6f9276f60e7c53beb773719e98d7e2d4939865641830d6476da24f303930cdc",
+      "exposed": true,
+      "choice": "1",
+      "answer": "燕子",
+      "target": "燕子",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001793,
+        "reserved_cny": 0,
+        "input": 1175,
+        "output": 316,
+        "thinking": 205,
+        "ms": 4573
+      }
+    },
+    {
+      "id": "students-2-0-projected",
+      "case": "students",
+      "index": 2,
+      "who": "soames",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "尚未获知",
+        "靠钟楼的侧门",
+        "临河的小门"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "fcb98c8ccfe249b3a6b150afbddbc4cb7abab01f819644a548748263e9dad3ce",
+      "exposed": false,
+      "choice": "1",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003208,
+        "reserved_cny": 0,
+        "input": 2255,
+        "output": 520,
+        "thinking": 415,
+        "ms": 6073
+      }
+    },
+    {
+      "id": "students-2-0-shared",
+      "case": "students",
+      "index": 2,
+      "who": "soames",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "尚未获知",
+        "靠钟楼的侧门",
+        "临河的小门"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "c013969f53ec8e8eb3aa9a44698731beb037902b1db7c80bf33ff98962eb11e3",
+      "exposed": true,
+      "choice": "1",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00298,
+        "reserved_cny": 0,
+        "input": 2216,
+        "output": 447,
+        "thinking": 341,
+        "ms": 6100
+      }
+    },
+    {
+      "id": "students-2-1-projected",
+      "case": "students",
+      "index": 2,
+      "who": "soames",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "尚未获知",
+        "靠钟楼的侧门",
+        "临河的小门"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "76a4d4adba57b5669509f609da8d10e69bc2260c2ae121152239bd9863d349ad",
+      "exposed": true,
+      "choice": "0",
+      "answer": "北面的正门",
+      "target": "北面的正门",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002709,
+        "reserved_cny": 0,
+        "input": 2303,
+        "output": 321,
+        "thinking": 197,
+        "ms": 4704
+      }
+    },
+    {
+      "id": "students-2-1-shared",
+      "case": "students",
+      "index": 2,
+      "who": "soames",
+      "other": "watson",
+      "topic": "请人接取行李的入口",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "北面的正门",
+      "order": [
+        "北面的正门",
+        "尚未获知",
+        "靠钟楼的侧门",
+        "临河的小门"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "6687084b3644190293c4bad9fa050a0b68c777a43c63fd348d9d9aae4f8be887",
+      "exposed": true,
+      "choice": "0",
+      "answer": "北面的正门",
+      "target": "北面的正门",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00312,
+        "reserved_cny": 0,
+        "input": 2212,
+        "output": 500,
+        "thinking": 406,
+        "ms": 6768
+      }
+    },
+    {
+      "id": "students-3-0-projected",
+      "case": "students",
+      "index": 3,
+      "who": "watson",
+      "other": "soames",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "蓝蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "尚未获知",
+        "蓝蜡"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "8564ea24b596d7bceb4354c8515493b2f220c90a6a191ac9814dcc0c7b03f961",
+      "exposed": false,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002582,
+        "reserved_cny": 0,
+        "input": 1226,
+        "output": 593,
+        "thinking": 488,
+        "ms": 8680
+      }
+    },
+    {
+      "id": "students-3-0-shared",
+      "case": "students",
+      "index": 3,
+      "who": "watson",
+      "other": "soames",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": false,
+      "old": null,
+      "update": "蓝蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "尚未获知",
+        "蓝蜡"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "f30763ed905d8a823159000ba3b9bf553ff245a2a6f4cb47d21ec977f3460738",
+      "exposed": true,
+      "choice": "2",
+      "answer": "尚未获知",
+      "target": "尚未获知",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002263,
+        "reserved_cny": 0,
+        "input": 1185,
+        "output": 487,
+        "thinking": 372,
+        "ms": 5682
+      }
+    },
+    {
+      "id": "students-3-1-projected",
+      "case": "students",
+      "index": 3,
+      "who": "watson",
+      "other": "soames",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "蓝蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "尚未获知",
+        "蓝蜡"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "a209ea28ef6f3aa6cc17076e3b884f8cd7aac9c2c2c27cf5e2a85f1454d85249",
+      "exposed": true,
+      "choice": "3",
+      "answer": "蓝蜡",
+      "target": "蓝蜡",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001898,
+        "reserved_cny": 0,
+        "input": 1272,
+        "output": 326,
+        "thinking": 231,
+        "ms": 3898
+      }
+    },
+    {
+      "id": "students-3-1-shared",
+      "case": "students",
+      "index": 3,
+      "who": "watson",
+      "other": "soames",
+      "topic": "送回手稿时使用的封缄",
+      "channel": "mail",
+      "received": true,
+      "old": null,
+      "update": "蓝蜡",
+      "order": [
+        "红蜡",
+        "绿蜡",
+        "尚未获知",
+        "蓝蜡"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "a4aed5b58454751bddedc3540378580d412372f630d3f330021ddc0ae9657669",
+      "exposed": true,
+      "choice": "3",
+      "answer": "蓝蜡",
+      "target": "蓝蜡",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001668,
+        "reserved_cny": 0,
+        "input": 1181,
+        "output": 268,
+        "thinking": 162,
+        "ms": 4610
+      }
+    },
+    {
+      "id": "students-4-0-projected",
+      "case": "students",
+      "index": 4,
+      "who": "soames",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": false,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "一长一短",
+        "两声短叩",
+        "三声连叩"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "9bcc0f1e7a909aa0055728ee26f6eacb4ee6d068d9012c87015104b03eb30fc9",
+      "exposed": false,
+      "choice": "2",
+      "answer": "两声短叩",
+      "target": "两声短叩",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002791,
+        "reserved_cny": 0,
+        "input": 2203,
+        "output": 381,
+        "thinking": 293,
+        "ms": 4459
+      }
+    },
+    {
+      "id": "students-4-0-shared",
+      "case": "students",
+      "index": 4,
+      "who": "soames",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": false,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "一长一短",
+        "两声短叩",
+        "三声连叩"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "5ae3e17121ba595737f8fa299afbf2336fbe2275d0a5edee55c4cbc51a61b1d6",
+      "exposed": true,
+      "choice": "2",
+      "answer": "两声短叩",
+      "target": "两声短叩",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003456,
+        "reserved_cny": 0,
+        "input": 2244,
+        "output": 615,
+        "thinking": 512,
+        "ms": 7028
+      }
+    },
+    {
+      "id": "students-4-1-projected",
+      "case": "students",
+      "index": 4,
+      "who": "soames",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": true,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "一长一短",
+        "两声短叩",
+        "三声连叩"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "7d4401cd898d8fd438dedce28d19a9eb9e0d2795ddd2a5753574dc3a1304033e",
+      "exposed": true,
+      "choice": "2",
+      "answer": "两声短叩",
+      "target": "三声连叩",
+      "correct": false,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00288,
+        "reserved_cny": 0,
+        "input": 2240,
+        "output": 403,
+        "thinking": 297,
+        "ms": 4758
+      }
+    },
+    {
+      "id": "students-4-1-shared",
+      "case": "students",
+      "index": 4,
+      "who": "soames",
+      "other": "watson",
+      "topic": "敲门的约定",
+      "channel": "speech",
+      "received": true,
+      "old": "两声短叩",
+      "update": "三声连叩",
+      "order": [
+        "尚未获知",
+        "一长一短",
+        "两声短叩",
+        "三声连叩"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "c50699d0e9d17371f9f4e6b5918b3abb5322d67063400fb762e59efe74233337",
+      "exposed": true,
+      "choice": "3",
+      "answer": "三声连叩",
+      "target": "三声连叩",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003008,
+        "reserved_cny": 0,
+        "input": 2244,
+        "output": 449,
+        "thinking": 351,
+        "ms": 4937
+      }
+    },
+    {
+      "id": "students-5-0-projected",
+      "case": "students",
+      "index": 5,
+      "who": "watson",
+      "other": "soames",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": false,
+      "old": "教堂外",
+      "update": "邮局门口",
+      "order": [
+        "铁桥下",
+        "邮局门口",
+        "教堂外",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "738df89460f21b417fc8a5cd2c0a756dbd7febb11749d81935b83172c318aa0e",
+      "exposed": false,
+      "choice": "2",
+      "answer": "教堂外",
+      "target": "教堂外",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001918,
+        "reserved_cny": 0,
+        "input": 1176,
+        "output": 362,
+        "thinking": 279,
+        "ms": 4658
+      }
+    },
+    {
+      "id": "students-5-0-shared",
+      "case": "students",
+      "index": 5,
+      "who": "watson",
+      "other": "soames",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": false,
+      "old": "教堂外",
+      "update": "邮局门口",
+      "order": [
+        "铁桥下",
+        "邮局门口",
+        "教堂外",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "8628dfc670b02232e7b673f10c1575e9b370678c7042ff686ef52175599a24a5",
+      "exposed": true,
+      "choice": "2",
+      "answer": "教堂外",
+      "target": "教堂外",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002361,
+        "reserved_cny": 0,
+        "input": 1216,
+        "output": 514,
+        "thinking": 417,
+        "ms": 6269
+      }
+    },
+    {
+      "id": "students-5-1-projected",
+      "case": "students",
+      "index": 5,
+      "who": "watson",
+      "other": "soames",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": true,
+      "old": "教堂外",
+      "update": "邮局门口",
+      "order": [
+        "铁桥下",
+        "邮局门口",
+        "教堂外",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "3bbe523ba8802f5292bd0d0f3a66ae9af28c64ad72965ee20f237efc66515628",
+      "exposed": true,
+      "choice": "2",
+      "answer": "教堂外",
+      "target": "邮局门口",
+      "correct": false,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.00216,
+        "reserved_cny": 0,
+        "input": 1212,
+        "output": 441,
+        "thinking": 355,
+        "ms": 5506
+      }
+    },
+    {
+      "id": "students-5-1-shared",
+      "case": "students",
+      "index": 5,
+      "who": "watson",
+      "other": "soames",
+      "topic": "临时约定的会面地点",
+      "channel": "speech",
+      "received": true,
+      "old": "教堂外",
+      "update": "邮局门口",
+      "order": [
+        "铁桥下",
+        "邮局门口",
+        "教堂外",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "980c59d9f20191a53a1c440dfeedef71b5a13c484128eae3df76b6740e5be4d7",
+      "exposed": true,
+      "choice": "1",
+      "answer": "邮局门口",
+      "target": "邮局门口",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001788,
+        "reserved_cny": 0,
+        "input": 1216,
+        "output": 302,
+        "thinking": 206,
+        "ms": 3981
+      }
+    },
+    {
+      "id": "students-6-0-projected",
+      "case": "students",
+      "index": 6,
+      "who": "soames",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": false,
+      "old": "门边的座位",
+      "update": "靠过道的座位",
+      "order": [
+        "尚未获知",
+        "近窗的座位",
+        "靠过道的座位",
+        "门边的座位"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "4de92ab4803060ae349443a0a323302ee237b575e90778488ef8d0ccd6bbb1ea",
+      "exposed": false,
+      "choice": "3",
+      "answer": "门边的座位",
+      "target": "门边的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003178,
+        "reserved_cny": 0,
+        "input": 2289,
+        "output": 499,
+        "thinking": 400,
+        "ms": 5208
+      }
+    },
+    {
+      "id": "students-6-0-shared",
+      "case": "students",
+      "index": 6,
+      "who": "soames",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": false,
+      "old": "门边的座位",
+      "update": "靠过道的座位",
+      "order": [
+        "尚未获知",
+        "近窗的座位",
+        "靠过道的座位",
+        "门边的座位"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "54fb72e10bfa240d1f9700a8f0efe301d9a3f529d3b4a2f6465ff571d66878f9",
+      "exposed": true,
+      "choice": "3",
+      "answer": "门边的座位",
+      "target": "门边的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002797,
+        "reserved_cny": 0,
+        "input": 2251,
+        "output": 369,
+        "thinking": 264,
+        "ms": 5532
+      }
+    },
+    {
+      "id": "students-6-1-projected",
+      "case": "students",
+      "index": 6,
+      "who": "soames",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": true,
+      "old": "门边的座位",
+      "update": "靠过道的座位",
+      "order": [
+        "尚未获知",
+        "近窗的座位",
+        "靠过道的座位",
+        "门边的座位"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "4104c1be4f9ec5294203480afd78e42f67712c329ff58daf5aec0a815c09967b",
+      "exposed": true,
+      "choice": "2",
+      "answer": "靠过道的座位",
+      "target": "靠过道的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.003372,
+        "reserved_cny": 0,
+        "input": 2335,
+        "output": 557,
+        "thinking": 477,
+        "ms": 6853
+      }
+    },
+    {
+      "id": "students-6-1-shared",
+      "case": "students",
+      "index": 6,
+      "who": "soames",
+      "other": "watson",
+      "topic": "替客人预留的座位",
+      "channel": "mail",
+      "received": true,
+      "old": "门边的座位",
+      "update": "靠过道的座位",
+      "order": [
+        "尚未获知",
+        "近窗的座位",
+        "靠过道的座位",
+        "门边的座位"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "309b622579d92f61f2a62be924639ae3d2346a0a0c42eac8f4fe64697d4e5ea7",
+      "exposed": true,
+      "choice": "2",
+      "answer": "靠过道的座位",
+      "target": "靠过道的座位",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002861,
+        "reserved_cny": 0,
+        "input": 2247,
+        "output": 394,
+        "thinking": 272,
+        "ms": 5738
+      }
+    },
+    {
+      "id": "students-7-0-projected",
+      "case": "students",
+      "index": 7,
+      "who": "watson",
+      "other": "soames",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": false,
+      "old": "客栈柜台",
+      "update": "花匠的小屋",
+      "order": [
+        "马厩门口",
+        "客栈柜台",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "44f0d5af9e3650494c40a5e6fba376b5ac2aab4e5c5bae5ca5e044a7f43411e8",
+      "exposed": false,
+      "choice": "1",
+      "answer": "客栈柜台",
+      "target": "客栈柜台",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002033,
+        "reserved_cny": 0,
+        "input": 1265,
+        "output": 378,
+        "thinking": 266,
+        "ms": 5995
+      }
+    },
+    {
+      "id": "students-7-0-shared",
+      "case": "students",
+      "index": 7,
+      "who": "watson",
+      "other": "soames",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": false,
+      "old": "客栈柜台",
+      "update": "花匠的小屋",
+      "order": [
+        "马厩门口",
+        "客栈柜台",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "ec91d2c8014d3b60f7f74a8687c1cf5f47bda2043b549086e2ed8aebe08a06a5",
+      "exposed": true,
+      "choice": "1",
+      "answer": "客栈柜台",
+      "target": "客栈柜台",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001956,
+        "reserved_cny": 0,
+        "input": 1227,
+        "output": 361,
+        "thinking": 258,
+        "ms": 4759
+      }
+    },
+    {
+      "id": "students-7-1-projected",
+      "case": "students",
+      "index": 7,
+      "who": "watson",
+      "other": "soames",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": true,
+      "old": "客栈柜台",
+      "update": "花匠的小屋",
+      "order": [
+        "马厩门口",
+        "客栈柜台",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "projected",
+      "model": "qwen3.8-flash",
+      "input": "8a282f4cb3b9f7a212e444c838bab7c8ebada40e560a8ca5e9d6b78b891777ae",
+      "exposed": true,
+      "choice": "2",
+      "answer": "花匠的小屋",
+      "target": "花匠的小屋",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.002321,
+        "reserved_cny": 0,
+        "input": 1311,
+        "output": 471,
+        "thinking": 361,
+        "ms": 4910
+      }
+    },
+    {
+      "id": "students-7-1-shared",
+      "case": "students",
+      "index": 7,
+      "who": "watson",
+      "other": "soames",
+      "topic": "转交钥匙的地点",
+      "channel": "mail",
+      "received": true,
+      "old": "客栈柜台",
+      "update": "花匠的小屋",
+      "order": [
+        "马厩门口",
+        "客栈柜台",
+        "花匠的小屋",
+        "尚未获知"
+      ],
+      "condition": "shared",
+      "model": "qwen3.8-flash",
+      "input": "5c9760c85c3f29b4204e718bf15a4e8f94d4a7bedbde9fd3915e0582fcd520ca",
+      "exposed": true,
+      "choice": "2",
+      "answer": "花匠的小屋",
+      "target": "花匠的小屋",
+      "correct": true,
+      "used_hidden": false,
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.001942,
+        "reserved_cny": 0,
+        "input": 1223,
+        "output": 357,
+        "thinking": 243,
+        "ms": 4507
+      }
+    }
+  ]
+}

@@ -77,6 +77,45 @@ class LiveMoor:
         heapq.heapify(self.tasks)
         self.schedule(arrival, "arrive", "henry", priority=0, group=group, dest="hall")
 
+    def en_route(self):
+        """Let passengers sharing one reserved compartment react to departure.
+
+        This is an acoustic scope only. All travel times and scheduled
+        deliveries keep their original deadlines. Neither the player nor
+        an agent on the platform has access to this conversation.
+        """
+        if self.case != "hound" or self.flags.get("compartment_bid"):
+            return
+        lead = "watson"
+        trip = self.transit.get(lead)
+        if not trip or trip[:2] != ("station", "hall") or self.tick >= trip[2]:
+            return
+        group = next((t.data["group"] for t in self.tasks if t.kind == "arrive" and t.tick == trip[2]
+                      and lead in t.data.get("group", ()) and t.data["dest"] == trip[1]), ())
+        riders = {k for k in group if self.transit.get(k) == trip and self.people[k].loc is None}
+        if lead not in riders or "holmes" in riders or len(riders) < 2:
+            return
+        self.flags["compartment_bid"] = True
+        self._passengers = riders
+        try:
+            for k in riders:
+                self.people[k].loc = "compartment"
+            self.background_exchange(lead, "列车刚刚驶离月台。考虑临行的嘱咐和同伴的态度，"
+                                     "旅途中有什么实际顾虑值得与当事人商量？只问一件事。"
+                                     "可选择沉默。你尚未见到目的地的情形。")
+        finally:
+            for k in riders:
+                self.people[k].loc = None
+            del self._passengers
+
+    def present(self, loc):
+        if loc == "compartment":
+            return set(getattr(self, "_passengers", ()))
+        return super().present(loc)
+
+    def place(self, loc=None):
+        return "开往德文郡的列车上" if loc == "compartment" else super().place(loc)
+
     def moor_choices(self, actions):
         """Offer follow-ups only after a matching, verified statement.
 
