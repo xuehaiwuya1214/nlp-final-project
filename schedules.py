@@ -55,7 +55,11 @@ class Timeline(World):
         if kind == "arrive":
             self.arrive(data["dest"], who, data["group"])
         elif kind == "conversation":
-            if "cue" in data and self.broker.interactive:
+            if data.get("consult") and self.broker.interactive:
+                self.background_exchange(who,
+                    "你刚拆读了福尔摩斯的来信。若信中有一项在场者可以澄清的具体疑点，"
+                    "选最合适的人当面核实。不要公开私信或托付的内容。无须询问就选quiet。", letter=True)
+            elif "cue" in data and self.broker.interactive:
                 self.background_exchange(who, data["cue"])
             else:
                 self.background_exchange(who)
@@ -206,7 +210,15 @@ class Timeline(World):
     def dispatch(self, who, d):
         p, op = self.people[who], d.verb
         if op == "read" and p.inbox:
-            self.read(who, next(iter(p.inbox)))
+            mail = next(iter(p.inbox))
+            sender = p.inbox[mail].sender
+            self.read(who, mail)
+            if (self.broker.verified and self.broker.interactive and who == "watson"
+                    and sender == "holmes" and not self.flags.get("consulted_by_mail")):
+                # One local check before reconsidering the reply. Watson may
+                # decline or be alone by then. No evidence is granted here.
+                self.flags["consulted_by_mail"] = True
+                self.schedule(1, "conversation", who, priority=1, consult=True)
             return
         if op == "defer":
             self.schedule(1, "wake", who, task="封口仍完好，考虑是否拆信。")

@@ -166,6 +166,8 @@ class Conversation(Timeline):
                     continue
             if self.broker.interactive and re.search("手|掌|指尖|握|搓|衣|杖|钥匙|帽|怀表|门|茶|桌|椅|碰|抚|摸", gesture):
                 gesture = ""
+            if self.broker.verified and re.search("压低|低声|小声|悄悄|凑近|耳语", gesture):
+                gesture = ""
             if re.search("放|取|纸|开门|箱|信封|翻|摊|递|物|交给|推|刀|鞋|锁|拿|扔|交出|说出|写|微微|似乎|语气|像是", gesture):
                 gesture = ""
             if self.case == "league" and re.search(
@@ -191,6 +193,8 @@ class Conversation(Timeline):
         self.log("withheld", p.who, "两次表达均未通过核验。")
         if self.broker.interactive:
             intent.consent = False
+            if self.broker.verified:
+                return "", "", []
         return "这件事，我眼下还说不好。", "", []
 
     def converse(self, action):

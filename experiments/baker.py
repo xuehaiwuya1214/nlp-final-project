@@ -30,7 +30,7 @@ def play(case, client, run, steps, strategy="react", chars=0):
     begin = time.monotonic()
     if tape.exists():
         previous = json.loads(tape.read_text(encoding="utf-8"))
-        if previous["strategy"] != strategy or previous["case"] != case or previous["schema"] not in (4, 5):
+        if previous["strategy"] != strategy or previous["case"] != case or previous["schema"] not in (4, 5, 6):
             raise ValueError("用不同的运行名开始新实验。")
         g.broker.schema = previous["schema"]
         g.broker.tape = previous["calls"]

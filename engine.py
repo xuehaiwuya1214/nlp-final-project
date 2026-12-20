@@ -9,7 +9,8 @@ from pathlib import Path
 
 import affordances
 import pacing
-from agents import Broker
+import recipient
+from agents import Broker, attributes_claim
 from casebook import CASES, DATA, CaseBook, Entry, read_json
 from detective import Detective
 from interactions import SceneConversation
@@ -18,7 +19,7 @@ from direction import Action, novel_terms
 
 ROOT = Path(__file__).resolve().parent
 RECORDINGS = ROOT / "recordings"
-PLAYABLE = ("trial02", "trial03", "trial04", "trial05", "trial06", "trial07", "trial08", "trial09")
+PLAYABLE = tuple(f"trial{i:02d}" for i in range(2, 13))
 
 # A relevant atomic observation is required for consequential conclusions.
 NEEDED = {
@@ -58,7 +59,7 @@ class Game(SceneConversation):
         self.replaying = False
         self.problems = []
         if recording:
-            if recording.get("case") != case or recording.get("schema") not in (3, 4, 5) or ask:
+            if recording.get("case") != case or recording.get("schema") not in (3, 4, 5, 6) or ask:
                 raise ValueError("这份录制无法播放。")
             self.broker.schema = recording["schema"]
             self.broker.legacy = recording["schema"] == 3
@@ -163,6 +164,9 @@ class Game(SceneConversation):
         here = self.present(self.h.loc)
         people = {k: self.name(k) for k in sorted(here)}
         aliases = {k: v["aliases"] for k, v in self.book.tools.items()}
+        if self.broker.verified and recipient.is_speech(text):
+            # Do not turn quoted references to mail, doors or objects into actions.
+            return self.world_agent.interpret(text, self.scene(), options, people, aliases, self.verbs())
         special = re.match("^(我说|低声|我怀疑|我猜|我推测|我认为|推测|我问|告诉|问)", text)
         if not special:
             if not self.broker.legacy and (probe := affordances.match(text, options)):
@@ -271,7 +275,7 @@ class Game(SceneConversation):
                 if a.kind in ("say", "ask") and pacing.repeated(self.h, a.text):
                     issue = "同侦探刚说过的内容重复，转去核实。"
                     self.log("repeat_blocked", "holmes", issue)
-                elif pacing.needs_verification(a):
+                elif pacing.needs_verification(a) or (self.broker.verified and attributes_claim(a.text)):
                     issue, _ = self.h.check_speech(self.scene(), "", a.text, "", list(self.h.personal))
             if unseen or issue:
                 self.log("guard", "holmes", issue or "提问或结案包含未知专名。")
@@ -441,6 +445,10 @@ class Game(SceneConversation):
         if self.replaying and (action not in ("auto", "hint") or text):
             self.replaying = False
             self.broker.tape = None
+        if not self.broker.live and self.broker.schema < 6:
+            # Once a player takes over, old recordings no longer dictate how
+            # their free-form speech is addressed. Keep the legacy strategy.
+            self.broker.schema = 6
         options = self.available()
         self.player_turn = action != "auto" or bool(text.strip())
         self.broker.tick = self.turns + 1

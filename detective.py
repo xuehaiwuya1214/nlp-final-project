@@ -28,6 +28,7 @@ class Detective:
         self.plan = []
         self.actions = []
         self.seen = {}
+        self.connections = {}
         self.cursor = 0
         self.last_choice = None
         self.rejected = []
@@ -60,6 +61,23 @@ class Detective:
         candidates = [a for a in options if a.kind == "solve"]
         return max(candidates, key=lambda a: a.support) if candidates else options[0]
 
+    def frontiers(self, place, options):
+        """Shortest known walks to unvisited exits. No access to the case map."""
+        links = tuple(a.label[1:] for a in options if a.kind == "move" and a.label.startswith("去"))
+        self.connections.setdefault(place, set()).update(links)
+        todo = [(place, dest) for dest in links]
+        visited, paths = {place}, []
+        for path in todo:
+            last = path[-1]
+            if last in visited:
+                continue
+            visited.add(last)
+            if last not in self.connections:
+                paths.append(" → ".join(path))
+            else:
+                todo.extend((*path, dest) for dest in sorted(self.connections[last]) if dest not in visited)
+        return paths[:4]
+
     def act(self, scene, brief, notes, remaining, options, *, allow_open=True):
         if not self.broker.live:
             return self.demo(options)
@@ -69,6 +87,10 @@ class Detective:
                  "最近未完成的尝试（没有提供新事实）": self.rejected[-2:],
                  "近期行动": self.actions[-8:], "侦探手记": notes[-14:],
                  "曾见的地点与操作（可能变化）": {k: v for k, v in self.seen.items() if k != local}}
+        if self.broker.verified:
+            routes = self.frontiers(local, options)
+            if routes and len(self.actions) >= 10:
+                scope["先前见过的路口通向的未访地点（仅供查路）"] = routes
         if self.strategy == "plan" and (not self.plan or len(self.actions) % 5 == 0):
             response = self.broker.call("holmes.plan",
                 "给这位侦探定一个可以修订的调查计划。分解为二至四个可验证的子目标，保留替代解释。"

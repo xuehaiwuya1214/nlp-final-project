@@ -15,9 +15,10 @@ from experiments.judge import LABELS, fingerprint, count
 from model import BASE
 
 SERIES = {"scenes": ("trial04", "trial05", "trial06"),
-          "tuned": ("trial07", "trial08", "trial09")}
+          "tuned": ("trial07", "trial08", "trial09"),
+          "verified": ("trial10", "trial11", "trial12")}
 SCHEMA = {compare.FROZEN: 3, **dict.fromkeys(SERIES["scenes"], 4),
-          **dict.fromkeys(SERIES["tuned"], 5)}
+          **dict.fromkeys(SERIES["tuned"], 5), **dict.fromkeys(SERIES["verified"], 6)}
 METRICS = ("dialogue", "RE", "VO", "NA", "PC", "script", "CF", "KB", "CA", "CR", "IS", "WQ")
 TITLE = {**LABELS, "dialogue": "对白均分", "script": "剧本均分"}
 
@@ -150,6 +151,10 @@ def tables(summary, series="scenes"):
         heading = ["# 第二版微调后的三案重复评测", "",
                    "本页汇总第二版微调后的三轮新样本。我们沿用[上一批评测](../scenes/README.md)"
                    "的取样规则、量表和两个冻结对照，两批样本分别统计。", ""]
+    if series == "verified":
+        heading = ["# 第三版三案重复评测", "",
+                   "在[第二版](../tuned/README.md)的基础上，我们增加了转述来源核对和异地查证，"
+                   "保留原有取样规则、量表和两个冻结对照。以下结果仅统计新生成的第三批。", ""]
     lines = [*heading,
              "我们让福尔摩斯与其他角色共同自主行动，做了三轮独立生成。每轮覆盖《三个学生》《红发会》《巴斯克维尔的猎犬》。"
              "九条新轨迹分别与第三轮冻结的旧版和 BookWorld Free 轨迹配对。每项满分 5 分，每组由 DeepSeek 换序评两次。"
@@ -209,7 +214,7 @@ def tables(summary, series="scenes"):
             lines.append("| " + " | ".join(map(str, [run, name, a["characters"], a["actions"], a["speech"],
                           f"{a['immediate']}/{a['direct_questions']}", a["long_exchanges"], a["longest"],
                           a["consecutive_reverse"], a["unresolved"], a["withheld"]])) + " |")
-    option = " --series tuned" if series == "tuned" else ""
+    option = "" if series == "scenes" else " --series " + series
     lines += ["", f"在仓库根目录执行 `python -B -X utf8 -m experiments.stability{option} --check` 可以离线重放、核对事件指纹和评分、重新计算表格。", ""]
     return "\n".join(lines)
 

@@ -177,7 +177,12 @@ class World:
         self.people[who].spoken.update(k for k, _ in spans)
         if who != "clerk" and "clerk" in heard and self.case == "league" and who in ("holmes", "watson"):
             self.wakes["clerk"].append("店门口有人谈话。你确实听见了刚才那句话，权衡是否需要转告。")
-        if who == "henry" and "电灯" in line and loc == "hall" and not re.search("不|没|无", line):
+        drive = "电灯" in line and not re.search("不|没|无", line)
+        if drive and self.broker.verified:
+            drive = any("电灯" in s and "车道" in s and re.search(r"我.{0,6}(?:准备|打算|计划|决定|要|想).{0,12}(?:装|安|架|立|设)", s)
+                        and not re.search(r"[？?]|若是|如果|假如|据说|听说|他(?:说|问)|要是|[“”]", s)
+                        for s in re.findall(r"[^。！？?!]+[。！？?!]?", line))
+        if who == "henry" and loc == "hall" and drive:
             self.witness("plans.drive_lights", heard, who, "event")
         return e
 

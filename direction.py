@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import recipient
 from dataclasses import dataclass, field
 
 from agents import short, words
@@ -117,16 +118,30 @@ class WorldAgent:
         people = {k: v for k, v in people.items() if k != "holmes"}
         private = bool(re.search(r"低声|悄悄|耳语|私下|只对|附耳", text))
         named = next((k for k, name in people.items() if name.split("·")[-1] in text or name in text), "")
+        speech_only = self.broker.verified and recipient.is_speech(text)
+        if self.broker.verified:
+            private = recipient.is_private(text)
+            named = recipient.resolve(text, people) or ""
+            if private and not named:
+                return None
+            if speech_only and named and re.search(r"[：:]", text):
+                quote = re.split(r"[：:]", text, maxsplit=1)[1].strip(' “”"「」')
+                if not quote:
+                    return None
+                return Action("say", "say", text, named, quote, private)
         if re.match(r"^(我说|说[，：:]|低声说|我低声说|悄悄说|私下说|大声说)", text):
             speech = re.sub(r"^(我?低声说|我说|说|悄悄说|私下说|大声说)[ ，：:“]*", "", text).rstrip("”")
             if not speech or (private and not named):
                 return None
             return Action("say", "say", text, named, speech, private)
         safe = [a for a in actions if a.kind != "solve"]
+        if speech_only:
+            safe = [a for a in safe if a.kind == "ask" and (not named or a.target == named)]
+            verbs = {}
         for a in safe:
-            if a.label == text:
+            if a.label == text and not private:
                 return a
-        if re.search("门", text):
+        if not speech_only and re.search("门", text):
             op = None
             if re.search("查看|检查|复查|看看", text) and re.search("纸|封|标记|头发", text):
                 op = "check"
@@ -153,16 +168,22 @@ class WorldAgent:
             op, target = str(raw["操作"]), short(raw.get("对象"))
             quote = short(raw.get("原话"), 180)
             private = private or raw.get("私语") is True
+            if self.broker.verified and private and not named:
+                return None
             if op.isdigit() and len(op) < 5 and int(op) < len(safe):
                 a = safe[int(op)]
+                if self.broker.verified and private and (a.kind != "ask" or a.target != named):
+                    return None
                 if private and not a.target:
                     return None
                 if a.kind == "ask":
                     return Action(a.kind, a.key, a.label, a.target, quote or text, private)
                 return a
             if op == "say" and quote and (target in people or (not target and not private)):
+                if self.broker.verified and private and target != named:
+                    return None
                 return Action("say", "say", text, target, quote, private)
-            if op in verbs:
+            if op in verbs and not (self.broker.verified and private):
                 return Action("other", op, text, text=text)
             return None
 
@@ -176,7 +197,7 @@ class WorldAgent:
                 if a.kind == "ask" and private:
                     return Action(a.kind, a.key, a.label, a.target, text, True)
                 return a
-        if named and re.search(r"问|说|告诉|对|[？?]", text):
+        if named and (speech_only or re.search(r"问|说|告诉|对|[？?]", text)):
             return Action("say", "say", text, named, text, private)
         return None
 
@@ -256,6 +277,11 @@ class SceneDirector:
         if not raw:
             return ""
         value = short(raw["旁白"], 68)
+        if self.broker.verified and (len(value) < 8 or not value.endswith(("。", "！", "？", "……"))
+                                     or len(value) > 55):
+            # Ignore incomplete clauses, including a sentence split across
+            # multiple JSON fields. Never reconstruct missing words.
+            return ""
         if self.broker.interactive and re.search(
                 "一向|平日|往日|向来|从未|素来|历来|多年前|想通|心里|早已|他知道|暗想|意识到|打定|牢记|一贯", value):
             return ""

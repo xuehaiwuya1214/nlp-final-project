@@ -10,7 +10,8 @@ from experiments.judge import fingerprint
 from experiments.stability import behavior, clock_minutes
 from model import BASE, Client, totals
 
-SERIES = {"scenes": ("trial04", "endurance"), "tuned": ("trial07", "endurance_tuned")}
+SERIES = {"scenes": ("trial04", "endurance"), "tuned": ("trial07", "endurance_tuned"),
+          "verified": ("trial10", "endurance_verified")}
 STEPS = 26
 
 

@@ -19,6 +19,32 @@ def words(text):
     return set(re.findall(r"(?=([\u4e00-\u9fff]{2}))", text))
 
 
+def attributes_claim(text):
+    """High-certainty claims that somebody made an admission or promise."""
+    return bool(re.search(r"承认|亲口(?:说|讲|答)|亲自(?:说|讲)过|招认|坦白过|明明说|明确说过|亲口答应", text))
+
+
+def supports_attribution(rows, result, speaker):
+    ref, part = result.get("转述依据"), result.get("原句")
+    if not isinstance(part, str) or len(part.strip()) < 3:
+        return False
+    for row in rows:
+        if row["id"] != ref or part not in row["text"]:
+            continue
+        if row["channel"] not in ("原话", "低语", "拆信"):
+            return False
+        if row["channel"] != "拆信" and row["source"] == speaker:
+            return False
+        # Check the enclosing sentence, so citing just the middle of a
+        # refusal cannot make it an affirmative statement.
+        for clause in re.findall(r"[^。！？?!]+[。！？?!]?", row["text"]):
+            if part in clause and not re.search(
+                    r"[？?]|不.{0,6}(?:交代|奉告|方便说|愿说|承认)|无可奉告|没(?:有)?承认|记不清|不清楚|"
+                    r"拒绝|也许|是否|好像|说不准|未必|说不好|可能|据说|听说", clause):
+                return True
+    return False
+
+
 class Broker:
     """Key responses by logical request, independent of worker completion order.
 
@@ -33,7 +59,12 @@ class Broker:
         self.tape = None
         # v3 tapes must consume exactly their original requests and actions.
         self.legacy = False
-        self.schema = 5
+        self.schema = 6
+
+    @property
+    def verified(self):
+        """Keep the published tapes on the exact rules they were generated with."""
+        return self.schema >= 6
 
     @property
     def interactive(self):
@@ -226,7 +257,8 @@ class Character:
         """Plans and guesses cannot be their own source of newly introduced names."""
         return str([scene, self.opening, self.card["background"],
                     [r["text"] for r in self.personal.values()],
-                    [r.text for r in self.obs if r.channel not in ("推测", "推断")]])
+                    [r.text for r in self.obs if r.channel not in ("推测", "推断")
+                     and not (self.broker.verified and r.channel == "行动未执行")]])
 
     def see(self, time, source, channel, text):
         ref = f"r{len(self.obs) + 1}"
@@ -342,6 +374,10 @@ class Character:
                     "向同伴讨论时只谈已见的细节和可能性。查验的结果等实际行动返回，不能在问题中编出。"
                     "避免暗示查明了动机、地点之间的关系或幕后计划。"
                 )
+        if self.broker.verified and kind == "detective":
+            prompt += ("行动要能检验一个具体猜想。分清证人拒绝交代与证人承认事实。"
+                       "证人能做的事须等他本人答复。若已有足够互证，请作决断，别为凑齐细节耽误时机。"
+                       "走到尽头就回想去过的路，优先去尚有关键疑点的地点。不要向同伴重复打听双方都不知道的事。")
         raw = self.broker.call(self.who + "." + kind, prompt, packet,
                                accept=lambda x: str(x.get("选")) in choices)
         if raw is None:
@@ -382,6 +418,10 @@ class Character:
             )
             if decision.response in ("收束", "作答", "部分回答", "拒绝"):
                 packet["语境"] += "把意思说完就停，这句话不附加反问。"
+        if self.broker.verified:
+            packet["分辨转述"] = ("拒答没有承认任何事。引述别人要能指出本人当时的原话。"
+                               "别人转述的说法可能有误，不要随声附和。"
+                               "受人所托还未查验时别编结果，想实际派人、写信或动身就让出话轮。")
         raw = self.broker.call(self.who + ".speak",
             "你刚获得发言机会。用有生活气息的中文写你此刻会说的一两句话，像柯南·道尔笔下的英国人。"
             "带着自己的目的开口，主动补充、质疑、辩解或讨个说法。能用一件具体经历带出态度就不列举资料。"
@@ -423,6 +463,17 @@ class Character:
             packet["来源限制"] = ("新证词需有亲历、本人背景或允许披露的命题支撑。禁止将别人问题的预设当成自己的观察。"
                                 "不能自称看到了刚被要求检查的东西。地理关系、色泽、数目、外貌和过去对话要逐项有据。"
                                 "合理推测须明确留有不确定性，不能以已经查实的口气下结论。")
+        attributed = self.broker.verified and attributes_claim(quote)
+        if self.broker.verified:
+            packet["亲历"] = [r for r in self.retrieve(question + " " + quote, 16)
+                            if r["channel"] not in ("推测", "行动未执行", "收到信封")]
+            packet["核对转述"] = ("只用亲历中实际听见的本人原话或已拆读的信核对谁对谁说了什么。"
+                                "拒答或没有否认都不能算承认。本人重复过的猜测、旁人附和也不能证明证人承认。"
+                                "许诺做事不等于已经完成，尤其注意守夜、派人和寄信。")
+            if attributed:
+                packet["附加返回字段"] = ("本句包含认定他人说过某话的表达。请在返回对象另加“转述依据”字段，"
+                                      "填亲历中该人原话的r编号，并将其连续原文填入“原句”，不含引号。"
+                                      "若不能直接支持，改判越界。")
         raw = self.broker.call(self.who + ".audit",
             "你是独立的证词核对员。只对本句逐项检查。允许合理的交际、拒答、情绪、主观评价和有依据的假设。"
             "若原话或神态凭空透露案件实情、擅自完成物理动作、改动关键事实、冒充他人，判为越界。"
@@ -435,6 +486,8 @@ class Character:
             return "", [(k, s) for k, s in chosen.items() if s in quote]
         if raw["越界"]:
             return short(raw.get("问题")) or "话中包含没有依据的事实", []
+        if attributed and not supports_attribution(packet["亲历"], raw, self.name):
+            return "找不到当事人明确承认的原话。只说自己看到的事实或请对方澄清。", []
         return "", verified_spans(quote, raw["证词"], chosen)
 
 

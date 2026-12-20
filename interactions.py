@@ -53,6 +53,8 @@ class SceneConversation(Conversation):
             self.log("response", "holmes", "暂不回答，转为行动", question=old["id"], answer="")
             return None
         line, _, _ = self.realize(Bid("holmes", "reply", target, self.tick, self.tick), d, prompt)
+        if not line:
+            return None
         if self.broker.paced and (pacing.repeated(self.h, line) or line.endswith(("?", "？"))):
             self.log("repeat_blocked", "holmes", "收尾时不再启动盘问。")
             return None
@@ -101,14 +103,14 @@ class SceneConversation(Conversation):
         self.acknowledge(e)
         self.exchange(e, topic)
 
-    def background_exchange(self, who, cue=""):
+    def background_exchange(self, who, cue="", *, letter=False):
         if not self.broker.interactive:
             return super().background_exchange(who)
         p = self.people[who]
         here = self.present(p.loc)
         if len(here) < 2 or "holmes" in here or who not in here:
             return
-        if cue and "henry" not in here:
+        if cue and not letter and "henry" not in here:
             return
         options = {k: "同" + self.name(k) + "核实一个与你当前职责有关的疑点" for k in sorted(here - {who})}
         options["quiet"] = "场合不合适或没有要紧事，不打扰同伴"
@@ -116,7 +118,8 @@ class SceneConversation(Conversation):
                "别泛泛查问邻里名单，不向当事人透露别人的隐私。")
         if cue:
             why = cue
-            options = {k: v for k, v in options.items() if k in {"henry", "quiet"}}
+            if not letter:
+                options = {k: v for k, v in options.items() if k in {"henry", "quiet"}}
         d = p.decide(self.scene(who), why, options, Decision("quiet"), kind="initiative")
         if d.verb != "quiet":
             target, d.verb = d.verb, "ask"
@@ -144,6 +147,8 @@ class SceneConversation(Conversation):
         p.engage(d, self.tick, self.name(target))
         trigger += " 现在主动向" + self.name(target) + "开口。"
         line, gesture, spans = self.realize(Bid(who, d.verb, target, self.tick, self.tick), d, trigger)
+        if not line:
+            return
         e = self.speak(who, line, target=target, gesture=gesture, spans=spans, purpose="initiative")
         self.exchange(e, "", initiating=d.verb)
 
@@ -262,6 +267,8 @@ class SceneConversation(Conversation):
         if topic not in {"proofs", "roster"}:
             d.tokens = d.tokens[:2]
         line, gesture, spans = self.realize(bid, d, trigger)
+        if not line:
+            return d, None
         if ((self.broker.paced and pacing.repeated(p, line)) or
                 any(r["who"] == bid.who and resembles(r["text"], line) > 0.67 for r in x.lines)):
             self.log("repeat_blocked", bid.who, "重复之前的话，停止。")
