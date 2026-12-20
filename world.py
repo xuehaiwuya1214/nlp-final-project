@@ -233,6 +233,8 @@ class World:
         self.schedule(delay, "deliver", target, priority=0, mail=code)
         self.emit("send", who, f"{self.name(who)}封好一封信，交人带走。", mail=code)
         self.people[who].see(self.clock(), self.name(target), "寄出", body)
+        if who == "holmes":
+            self.note("去信", body, "寄给" + self.name(target))
         return code
 
     def deliver(self, code):
@@ -245,7 +247,7 @@ class World:
             return
         letter.delivered = self.tick
         self.people[who].inbox[code] = letter
-        self.emit("deliver", who, f"一封署着{self.name(letter.sender)}名字的信送到了，封口还好好的。",
+        self.emit("deliver", who, f"一封署着{self.name(letter.sender)}名字的信送到{self.name(who)}手中。",
                   {who}, style="letter", channel="收到信封", mail=code)
         if who != "holmes":
             self.wakes[who].append("有一封尚未拆封的信，你可以选择现在拆读。")
@@ -256,7 +258,7 @@ class World:
             raise ValueError("没有这封待拆的信。")
         letter = p.inbox.pop(code)
         letter.opened = self.tick
-        self.emit("read", who, self.name(letter.sender) + "来信写道：“" + letter.body + "”",
+        self.emit("read", who, self.name(who) + "拆开" + self.name(letter.sender) + "的来信。信上写道：“" + letter.body + "”",
                   {who}, style="letter", channel="拆信", mail=code)
         if who == "holmes":
             self.note("来信", letter.body, self.name(letter.sender))

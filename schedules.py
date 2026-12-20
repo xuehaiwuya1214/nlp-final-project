@@ -42,6 +42,19 @@ class Timeline(World):
             self.arrive(data["dest"], who, data["group"])
         elif kind == "conversation":
             self.background_exchange(who)
+        elif kind == "measure":
+            if self.people[who].loc == "court":
+                self.emit("test", who, "华生踮起脚，从格窗外试了两回。", loc="court")
+                self.people[who].see(self.clock(), "格窗", "亲历", "不踮脚便看不全书房里的桌面。")
+                self.move(who, "study", 1)
+                self.schedule(1, "report_test", who)
+        elif kind == "report_test":
+            if self.people[who].loc == "study":
+                line = "站在窗下，我得踮起脚才看得全那张桌面。"
+                if self.h.loc == "study":
+                    self.speak(who, line, target="holmes", purpose="report")
+                else:
+                    self.send(who, "holmes", line)
         elif kind == "wake":
             self.wakes[who].append(data["task"])
         elif kind == "deliver":
@@ -189,15 +202,19 @@ class Timeline(World):
         if op in ("warn", "withdraw", "consult", "forward", "invite", "report", "answer"):
             recipient = {"warn": "ross", "withdraw": "soames", "consult": "bannister", "answer": "gilchrist",
                          "forward": "holmes", "invite": "henry", "report": "holmes"}[op]
-            body = d.quote
+            body = p.letter(self.scene(who), self.name(recipient), d)
             if body and novel_terms(body, p.grounded(self.scene(who))):
                 self.log("guard", who, "信件含未曾得知的专名。")
                 body = ""
             if not body:
                 if op == "report":
-                    detail = next((o.text for o in reversed(p.obs) if o.channel in ("目击", "亲历", "原话")),
-                                  "我们已经抵达庄园。")
-                    body = "我在" + self.place(p.loc) + "。" + detail
+                    detail = next((o for o in reversed(p.obs)
+                                   if o.channel in ("目击", "亲历", "原话") and o.source != p.name), None)
+                    body = "我在" + self.place(p.loc) + "。"
+                    if detail:
+                        body += (detail.source + "刚说过，" if detail.channel == "原话" else "") + detail.text
+                    else:
+                        body += "我暂时没有别的发现。"
                 else:
                     body = {"withdraw": "请撤下我明天的应考名额。", "consult": "能否再指点我一次？",
                             "answer": "请依照你良心的指引行事。", "forward": "我这里收到一封有关考试的信。",

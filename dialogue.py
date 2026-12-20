@@ -51,6 +51,15 @@ PHYSICAL = {"proofs": "取出校样演示后上锁", "borrow": "借出笔和刀"
 
 
 class Conversation(Timeline):
+    @staticmethod
+    def request_matches(topic, line):
+        checks = {"borrow": ("笔", "刀"), "compare": ("笔", "刀"),
+                  "proofs": ("校样|试卷|纸页|三页|三条", "看|给|拿|取|摆|摊|复原|重排|出示|示范"),
+                  "practice": ("鞋", "看|给|翻|瞧|底"), "owner": ("靴|鞋", "看|瞧|检查|给|出示"),
+                  "slabs": ("库|石板|下去|地下|存放|脚下|保管|库房", "去|看|领|带|听|下|进|查|瞧|探"),
+                  "directions": ("路|河岸街|怎么走",)}
+        return all(re.search(pattern, line) for pattern in checks.get(topic, ()))
+
     def background_exchange(self, who):
         """An independently chosen, locally audible exchange, even off camera."""
         here = self.present(self.people[who].loc)
@@ -127,7 +136,7 @@ class Conversation(Timeline):
             ids = ids[:1]
         base = Decision("decline" if who == "mclaren" else "reply" if direct else "quiet",
                         tokens=ids[:3], consent=topic in PHYSICAL)
-        request = PHYSICAL.get(topic) if direct else ""
+        request = PHYSICAL.get(topic) if direct and self.request_matches(topic, question) else ""
         person = actor.decide(self.scene(who), question, options, base, kind="bid",
                               extra={"是否点名": direct, "当面希望你配合的动作": request or "无",
                                      "建议": "未经点名时，只有关系到你切身利益或你有独到意见才插话。"})
@@ -146,9 +155,12 @@ class Conversation(Timeline):
         reason = ""
         for _ in range(2):
             line, gesture = p.speak(scene, intent, question, default, revision=reason)
-            if re.search("放|取|纸|开门|箱|信封|翻|摊|递|物|交给|推|刀|鞋|锁|拿|扔|交出|说出|写", gesture):
+            if re.search("放|取|纸|开门|箱|信封|翻|摊|递|物|交给|推|刀|鞋|锁|拿|扔|交出|说出|写|微微|似乎|语气|像是", gesture):
                 gesture = ""
-            if novel_terms(line + gesture, context):
+            if self.case == "league" and re.search(
+                    r"(?:伙计|店员|学徒)(?:叫|是|名叫|姓|那位|邓肯·)?罗斯|罗斯.{0,4}(?:伙计|店员|当铺里做事)", line):
+                reason = "请根据本人记忆核对雇佣关系，分清差事的经理和当铺店员。"
+            elif novel_terms(line + gesture, context):
                 reason = "出现未听过的人或物。"
             else:
                 reason, spans = p.check_speech(scene, question, line, gesture, intent.tokens)
@@ -165,14 +177,17 @@ class Conversation(Timeline):
             raise ValueError("说话的人已经不在这里了。")
         question = action.text or QUESTIONS.get(topic, action.label)
         e = self.speak("holmes", question, target=who, private=action.private, purpose="question" if who else "remark")
+        if topic in PHYSICAL and not self.request_matches(topic, question):
+            topic = "say"
         candidates = [who] if who else []
         if who:
             self.floor.ask(who, self.tick, e["id"])
         if not action.private:
             # One eligible bystander may bid. Never expose an unspoken draft to them.
+            repeated = self.floor.last[-1:] == [who]
             available = [k for k in sorted(here - {who, "holmes"}) if
                          self.name(k).split("·")[-1] in question or (k == "watson" and
-                         (not who or self.tick % 3 == 1))]
+                         (not who or repeated or self.tick % 3 == 1))]
             candidates += available[:1]
         if not candidates:
             return
@@ -215,9 +230,40 @@ class Conversation(Timeline):
             count += 1
             if winner.question:
                 self.cooperate(topic, winner.who, intent, event)
+            if winner.question and intent.verb == "reply" and winner.who == "watson":
+                self.delegate(question, line, intent)
+            if winner.question and intent.verb == "reply" and not private:
+                self.elicit_followup(winner, line, verified)
             if self.director.stop(winner.kind, count):
                 break
         self.pending_speech = {b: v for b, v in self.pending_speech.items() if b in self.floor.pending}
+
+    def elicit_followup(self, winner, line, details):
+        """An invited observer must respond to the actual answer, not a predicted line."""
+        if (not self.broker.live or self.floor.pending or not details or "watson" not in self.present(self.h.loc)
+                or winner.who == "watson" or self.tick < self.flags.get("follow_after", 0)):
+            return
+        if self.floor.last[-2:].count(winner.who) < 2 and self.tick:
+            return
+        p = self.people["watson"]
+        trigger = self.name(winner.who) + "刚说：" + line
+        options = {"join": "以医生或朋友的立场提出自己才会有的反应、异议或提醒",
+                   "ask": "替读者向福尔摩斯追问一个疑点", "quiet": "暂无可补充的事"}
+        intent = p.decide(self.scene("watson"), trigger, options, Decision("quiet"), kind="initiative")
+        self.flags["follow_after"] = self.tick + 4
+        if intent.verb == "quiet":
+            return
+        bid = Bid("watson", intent.verb, "holmes", self.tick, self.tick + 1)
+        self.floor.submit(bid)
+        self.pending_speech[bid] = (intent, trigger, "", False)
+
+    def delegate(self, question, line, intent):
+        if (self.case == "students" and self.h.loc == "study" and "窗" in question
+                and re.search("看看|试|踮脚|瞧|望|看清", question)
+                and (intent.consent or re.search("我去|就去|这就|试试|我来", line))
+                and not re.search("不去|办不到|别去|不想|无法", line)):
+            self.move("watson", "court", 1)
+            self.schedule(1, "measure", "watson", priority=3)
 
     def cooperate(self, topic, who, intent, event):
         """Consent is not testimony. The transaction checks presence, state and access again."""

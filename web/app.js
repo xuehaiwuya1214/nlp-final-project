@@ -187,7 +187,7 @@ function passage(item, previous) {
   const entry = element("article", "entry " + item.kind);
   const action = item.kind === "action" || item.kind === "hint";
   const placeChanged = item.place && previous && item.place !== previous.place;
-  const timeChanged = previous && (item.time !== previous.time || previous.kind === "scene");
+  const timeChanged = previous && item.time !== previous.time;
   if (action || placeChanged || timeChanged || item.kind === "letter") {
     const label = [item.time, placeChanged && item.place, item.kind === "hint" && "提示"];
     const heading = element("time", "", label.filter(Boolean).join(" · "));

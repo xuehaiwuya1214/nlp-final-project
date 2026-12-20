@@ -37,6 +37,7 @@ class CaseBook:
         self.case = case
         self.scenario = base
         self.opening = read_json(DATA / "openings.json")[case]
+        self.fieldwork = read_json(DATA / "fieldwork.json")[case]
         self.tools = {c["id"]: c for c in base["clues"]}
         self.roles = extra["roles"]
         self.voices = read_json(DATA / "v2/voices" / (case + ".json"))

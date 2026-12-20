@@ -146,8 +146,8 @@ def review(root, client, case, track, reverse):
     order = METHODS[::-1] if reverse else METHODS
     pkg = packet(common, material_by_track[track], track, order)
     digest = fingerprint([JUDGE_SYSTEM, pkg])
-    tag = f"{root.name}/judge/{case}/{track}/{int(reverse)}"
-    out = root / "judge" / case / f"{track}_{int(reverse)}.json"
+    tag = f"{root.name}/judge_direct/{case}/{track}/{int(reverse)}"
+    out = root / "judge_direct" / case / f"{track}_{int(reverse)}.json"
     if out.is_file():
         row = read_json(out)
         if digest != row["input_sha256"]:
@@ -156,14 +156,15 @@ def review(root, client, case, track, reverse):
         return row
     for n in range(3):
         try:
-            result = client(JUDGE_SYSTEM, pkg, f"{tag}/{n}", temp=0.1, model=JUDGE, limit=5400 + n*1000)
+            result = client(JUDGE_SYSTEM, pkg, f"{tag}/{n}", temp=0.1, model=JUDGE,
+                            thinking=False, limit=2600 + n*800)
             check_response(result, pkg, track)
             break
         except (ValueError, ModelError) as err:
             if n == 2 or str(err) in ("budget", "size_limit"):
                 raise
             print("retry", tag, str(err), flush=True)
-    row = dict(case=case, track=track, order=order, input_sha256=digest,
+    row = dict(case=case, track=track, order=order, input_sha256=digest, thinking=False,
                scores=result, usage=totals(client.path, tag + "/"))
     save(out, row)
     print("judged", case, track, int(reverse),
@@ -192,4 +193,4 @@ if __name__ == "__main__":
     if caller:
         with ThreadPoolExecutor(max_workers=3) as pool:
             list(pool.map(lambda t: review(root, caller, *t), tasks))
-        print(totals(caller.path, root.name + "/judge/"))
+        print(totals(caller.path, root.name + "/judge_direct/"))

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import re
 import secrets
 from collections import Counter
 from pathlib import Path
@@ -70,6 +71,13 @@ class Game(Conversation):
         return {"close": "掩上书房门", "open": "推开书房门", "seal": "在关好的门缝上作标记",
                 "check": "复查自己先前留下的标记"}
 
+    def local_checks(self):
+        """Only objects already visible, and only after the first inspection if required."""
+        seen = self.known()
+        for item in self.book.fieldwork.get(self.h.loc, ()):
+            if set(item.get("requires", ())) <= seen:
+                yield item
+
     def available(self):
         if self.done:
             return []
@@ -106,7 +114,14 @@ class Game(Conversation):
         for k, needed in self.book.world["requires"].items():
             if k not in self.flags.get("inferences", set()) and self.h.ledger.can_compare(k):
                 topic = k.split(".")[0]
-                actions.append(Action("inspect", "deduce." + k, "比对手记 · " + self.book.tools[topic]["label"]))
+                subject = {"row":"当铺和背街各家的位置", "cuff":"左右袖口的磨痕", "article":"剪口的接痕",
+                           "ink":"笔画上的墨迹", "likeness":"古画和眼前的面孔", "scent":"两只靴子的厂记",
+                           "window":"站在格窗外的视线", "paving":"石板的回声", "pencil":"笔屑形态",
+                           "borrow":"借来的文具和桌上的笔屑", "compare":"拉斯的文具和笔屑"}
+                actions.append(Action("inspect", "deduce." + k, "仔细比对" + subject[topic]))
+        for item in self.local_checks():
+            if item["object"] == "军用地形图" and not self.attempts["field.军用地形图"]:
+                actions.append(Action("inspect", "field.军用地形图", "摊开军用地形图，核对庄园四周的地势"))
         for dest in self.places[self.h.loc]["links"]:
             actions.append(Action("move", dest, "去" + self.place(dest)))
         actions.extend(followups)
@@ -135,34 +150,80 @@ class Game(Conversation):
         here = self.present(self.h.loc)
         people = {k: self.name(k) for k in sorted(here)}
         aliases = {k: v["aliases"] for k, v in self.book.tools.items()}
+        special = re.match("^(我说|低声|我怀疑|我猜|我推测|我认为|推测|我问|告诉|问)", text)
+        if not special:
+            for item in self.local_checks():
+                if (any(k in text for k in item["aliases"]) and not any(
+                        name.split("·")[-1] in text for k, name in people.items() if k != "holmes")):
+                    obj = item["object"]
+                    return Action("inspect", "field." + obj, "查验" + obj, text=text)
+        if self.case == "hound" and "watson" not in here and "华生" in text and re.search("信|电报", text):
+            if not special:
+                return Action("assign", "report", "写信给华生", text=text)
         return self.world_agent.interpret(text, self.scene(), options, people, aliases, self.verbs())
 
     def detect(self, options):
-        a = self.detective.act(self.scene(), self.data["brief"], self.notes, self.deadline - self.tick, options)
+        if not self.broker.live:
+            return self.detective.demo(options)
+        # The player keeps every action. With no new information an autonomous
+        # detective must switch tactics before resuming an identical wait.
+        history = [e["action"] for e in self.events if e["kind"] == "act"]
+        recent = history[-3:]
+        shortlist = [x for x in options if
+                     not (x.key == "wait" and "wait" in recent) and
+                     not (x.key == "report" and "report" in history[-5:]) and
+                     not (x.kind in ("ask", "other") and recent.count(x.key) >= 2)]
+        options = shortlist or options
+        scene = self.scene()
+        scene["现场还能核对"] = [x["object"] for x in self.local_checks()
+                                  if not self.attempts["field." + x["object"]]]
+        scene["可操作的环境"] = list(self.verbs().values())
+        a = self.detective.act(scene, self.data["brief"], self.notes, self.deadline - self.tick, options)
         if a.kind == "free":
             original = a
             a = self.parse(a.text, options) if a.text else None
-            if not a or a.kind == "note":
+            if not a or a.kind == "note" or (a.key in recent and
+                    (a.key in {"wait", "report"} or a.key.startswith("field."))):
                 self.log("clarify", "holmes", original.text, {"holmes"})
-                self.problems.append((self.rev, "open_action_unresolved"))
-                # The detective is asked afresh, with the failed attempt in memory.
-                self.h.see(self.clock(), "现场", "反馈", "此前想做的事暂时无法执行。请选择具体工具。")
+                self.problems.append((self.turns + 1, "open_action_unresolved"))
+                self.detective.reject("刚才的做法在这里不可行，没有获得新消息。换一个可以查验的方向。", self.clock())
+                options = [o for o in options if o.key not in ("wait", "report")] or options
                 a = self.detective.act(self.scene(), self.data["brief"], self.notes,
                                        self.deadline - self.tick, options, allow_open=False)
-        if a.text and a.kind in ("ask", "solve", "say"):
+        if a.text and a.kind in ("ask", "solve", "say", "assign"):
             allowed = self.h.grounded(self.scene()) + (a.label if a.kind != "say" else "")
             if novel_terms(a.text, allowed):
                 self.log("guard", "holmes", "提问或结案包含未知专名。")
-                self.problems.append((self.rev, "unseen_term"))
+                self.problems.append((self.turns + 1, "unseen_term"))
+                self.detective.reject("这项说法尚未查明，请依据自己掌握的材料提问。", self.clock())
                 if a.kind == "say":
                     a = self.detective.act(self.scene(), self.data["brief"], self.notes,
                                            self.deadline - self.tick, options, allow_open=False)
                 a = Action(a.kind, a.key, a.label, a.target)
+        if a.kind == "ask" and a.text and not self.request_matches(a.key, a.text):
+            # Don't turn a generic question into a loan or consent to a search.
+            a = Action("say", "say", a.label, a.target, a.text, a.private)
+        if a.kind == "say" and a.text:
+            # A free-form line must not disguise a failed or absent addressee.
+            a = Action(a.kind, a.key, "向" + (self.name(a.target) if a.target else "在场的人") + "发言",
+                       a.target, a.text, a.private)
         return a
 
     def inspect(self, a):
         key, loc = a.key, self.h.loc
-        self.emit("inspect", "holmes", "福尔摩斯" + a.label + "。", style="action")
+        private = key.startswith("deduce.") or key == "boots"
+        self.emit("inspect", "holmes", "福尔摩斯" + a.label + "。", {"holmes"} if private else None, style="action")
+        if key.startswith("field."):
+            item = next((r for r in self.local_checks() if key == "field." + r["object"]), None)
+            if not item:
+                raise ValueError("需要先查验原物。")
+            # Supplementary observations have a source, but cannot unlock an ending.
+            self.emit("fieldwork", "现场", item["description"], {"holmes"}, refs=item["refs"])
+            self.note("查验", item["description"], item["object"])
+            if item["object"] == "军用地形图":
+                self.note("推测", "林缘这一线或许就是紫杉夹道，仍须到现场核实。", "地图比照")
+                self.flags["mapped"] = True
+            return
         if key.startswith("deduce."):
             self.compare(key[7:])
             return
@@ -171,7 +232,7 @@ class Game(Conversation):
             for i, token in self.book.local["holmes"].items():
                 if token.startswith("boots."):
                     text = self.book.materials[token]["text"]
-                    e = self.emit("recall", "holmes", text, {"holmes"}, channel="回忆", part=token)
+                    e = self.emit("recall", "holmes", "手记上写着，“" + text + "”", {"holmes"}, channel="回忆", part=token)
                     self.h.ledger.entries.append(Entry(e["id"], "回忆", "本人", text, token))
                     self.note("回忆", text, "福尔摩斯")
             return
@@ -214,7 +275,7 @@ class Game(Conversation):
             self.read("holmes", a.key)
         elif a.kind == "assign":
             if a.key == "report":
-                self.send("holmes", "watson", "请尽快把最近亲眼所见的情况写信告诉我。")
+                self.send("holmes", "watson", a.text or "请尽快把最近亲眼所见的情况写信告诉我。")
             else:
                 self.accept_offer(a.key)
         elif a.kind == "other":
@@ -309,7 +370,7 @@ class Game(Conversation):
             return
         start = len(self.story)
         self.log("act", "holmes", a.label, {"holmes"}, action=a.key, tool=a.kind)
-        self.detective.actions.append(a.label)
+        self.detective.commit(a, self.tick)
         self.attempts[a.key] += 1
         duration = self.execute(a)
         self.advance(duration)
@@ -318,9 +379,11 @@ class Game(Conversation):
             self.invite_initiative(a)
         if not self.done and self.tick >= self.deadline:
             self.finish()
-        if not self.done and a.kind in ("ask", "say", "inspect", "other") and (
-                len(self.story[start:]) < 3 or self.turns % 3 == 0):
+        if (not self.done and a.kind in ("ask", "say", "inspect", "other")
+                and self.tick >= self.flags.get("frame_after", 0)
+                and len(self.story[start:]) <= 3):
             frame = self.director.frame(self.scene(), self.story[start:], self.book.style_cues("watson", narration=True))
+            self.flags["frame_after"] = self.tick + 3
             if frame:
                 self.tell("scene", frame)
         self.turns += 1

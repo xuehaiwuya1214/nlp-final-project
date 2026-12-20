@@ -1,0 +1,218 @@
+[
+  {
+    "question": "RQ1",
+    "test": "改变卧室内的私下查验，院中仆人的视图是否相同",
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "question": "RQ1",
+    "test": "公开告知后仆人的视图是否变化",
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "question": "RQ1",
+    "test": "提问或告知后是否自动得到手套证词",
+    "observed": false,
+    "expected": false,
+    "passed": true
+  },
+  {
+    "question": "RQ1",
+    "test": "只说工时，入卷材料有哪些",
+    "observed": [
+      "hours.shift"
+    ],
+    "expected": [
+      "hours.shift"
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ1",
+    "test": "公开示警时店员是否听见",
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "question": "RQ2",
+    "test": "公开示警后的寄信、拆信、暂缓与黄金状态",
+    "observed": [
+      true,
+      true,
+      true,
+      "在库"
+    ],
+    "expected": [
+      true,
+      true,
+      true,
+      "在库"
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ1",
+    "test": "同义改写时店员是否听见",
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "question": "RQ2",
+    "test": "同义改写后的寄信、拆信、暂缓与黄金状态",
+    "observed": [
+      true,
+      true,
+      true,
+      "在库"
+    ],
+    "expected": [
+      true,
+      true,
+      true,
+      "在库"
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ1",
+    "test": "否定时店员是否听见",
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "question": "RQ2",
+    "test": "否定后的寄信、拆信、暂缓与黄金状态",
+    "observed": [
+      false,
+      false,
+      false,
+      "失窃"
+    ],
+    "expected": [
+      false,
+      false,
+      false,
+      "失窃"
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ1",
+    "test": "只告诉华生时店员是否听见",
+    "observed": false,
+    "expected": false,
+    "passed": true
+  },
+  {
+    "question": "RQ2",
+    "test": "只告诉华生后的寄信、拆信、暂缓与黄金状态",
+    "observed": [
+      false,
+      false,
+      false,
+      "失窃"
+    ],
+    "expected": [
+      false,
+      false,
+      false,
+      "失窃"
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ2",
+    "test": "离开后门缝纸条落地，侦探是否同步知情",
+    "observed": [
+      "fallen",
+      false
+    ],
+    "expected": [
+      "fallen",
+      false
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ2",
+    "test": "复查只确认标记受扰",
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "question": "RQ2",
+    "test": "过晚送达的示警能否撤销已经发生的入库",
+    "observed": "到场",
+    "expected": "到场",
+    "passed": true
+  },
+  {
+    "question": "RQ3",
+    "test": "信已送达，拆阅前能否看见正文",
+    "observed": [
+      true,
+      false
+    ],
+    "expected": [
+      true,
+      false
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ3",
+    "test": "拆信后获得转述，是否同时拥有亲历证据",
+    "observed": [
+      true,
+      false
+    ],
+    "expected": [
+      true,
+      false
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ3",
+    "test": "长途旅行中能否听见出发地或终点交谈",
+    "observed": [
+      false,
+      false
+    ],
+    "expected": [
+      false,
+      false
+    ],
+    "passed": true
+  },
+  {
+    "question": "RQ3",
+    "test": "三格后抵达庄园",
+    "observed": "hall",
+    "expected": "hall",
+    "passed": true
+  },
+  {
+    "question": "RQ3",
+    "test": "紧急打断后恢复原问题",
+    "observed": [
+      "watson",
+      "clerk",
+      "q"
+    ],
+    "expected": [
+      "watson",
+      "clerk",
+      "q"
+    ],
+    "passed": true
+  }
+]

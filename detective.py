@@ -29,6 +29,22 @@ class Detective:
         self.actions = []
         self.seen = {}
         self.cursor = 0
+        self.last_choice = None
+        self.rejected = []
+
+    def reject(self, reason, time):
+        """A blocked intention cannot become a memory of something that happened."""
+        self.last_choice = None
+        self.rejected.append(reason)
+        self.actor.see(time, "现场", "行动未执行", reason)
+
+    def commit(self, choice, now):
+        if self.last_choice:
+            action = self.last_choice
+            action.verb = choice.label
+            self.actor.adopt(action, now)
+            self.last_choice = None
+        self.actions.append(choice.label)
 
     def demo(self, options):
         for a in options:
@@ -50,6 +66,7 @@ class Detective:
         local = scene["地点"]
         self.seen[local] = [a.label for a in options if a.kind in ("move", "ask", "inspect")]
         scope = {"委托": brief, "余时": remaining, "自己去过": self.actor.route[-10:],
+                 "最近未完成的尝试（没有提供新事实）": self.rejected[-2:],
                  "近期行动": self.actions[-8:], "侦探手记": notes[-14:],
                  "曾见的地点与操作（可能变化）": {k: v for k, v in self.seen.items() if k != local}}
         if self.strategy == "plan" and (not self.plan or len(self.actions) % 5 == 0):
@@ -69,8 +86,7 @@ class Detective:
                    "观察刚才的反馈，选择一个现在最有信息价值的行动。")
         d = self.actor.decide(scene, trigger, choices, Decision("0"), kind="detective", extra=scope)
         chosen = options[int(d.verb)]
-        d.verb = chosen.label
-        self.actor.adopt(d, len(self.actions))
-        if chosen.kind in ("free", "ask", "solve"):
+        self.last_choice = d
+        if chosen.kind in ("free", "ask", "solve") or chosen.key == "report":
             chosen = replace(chosen, text=d.quote)
         return chosen

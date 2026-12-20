@@ -173,6 +173,12 @@ def audit(case, manifest):
         check(set(beat["heard"]) <= set(book.roles), case + " opening witness")
         for who, line in beat["lines"]:
             check(who in beat["heard"] and line, case + " opening speaker")
+    for loc, checks in book.fieldwork.items():
+        check(loc in book.zones, "unknown fieldwork site")
+        for row in checks:
+            refs(row)
+            check(row["aliases"] and row["description"] and row["object"], "empty local check")
+            check(set(row.get("requires", ())) <= set(book.materials), "unknown fieldwork prerequisite")
     for location, place in base["places"].items():
         for other in place["links"]:
             check(location in base["places"][other]["links"], case + " broken exit")

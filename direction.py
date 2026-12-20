@@ -74,6 +74,8 @@ class WorldAgent:
         name, phrase = short(raw["来客"], 12), short(raw.get("所见"), 42)
         if name not in visitors or name not in phrase or novel_terms(phrase, "") or "“" in phrase:
             return None
+        if phrase[-1] not in "。！？":
+            phrase += "。"
         duration = raw.get("停留")
         ttl = duration if type(duration) is int and 2 <= duration <= 5 else 3
         return name, phrase, "捎信" if raw.get("可托") == "捎信" else "留意", ttl
@@ -162,16 +164,16 @@ class SceneDirector:
         if not records or not self.broker.live:
             return ""
         body = [r["text"] for r in records]
-        data = {"地点与时刻": scene, "已经发生": body, "近景已写": self.recent[-3:], "文风": style}
+        data = {"地点与时刻": scene, "已经发生": body, "文风": style}
         raw = self.broker.call("narrator",
-            "为中文侦探小说写一笔镜头过渡。只能用已有的光线、声响、动作或人物神态，"
-            "把读者留在此刻此地。不要复述对话，不可替人物思考，不出现新证据、人物、物品、身体接触、"
-            "新行动或事件结局。避免故弄玄虚、明喻、惯用套话和反复写手指。宁可留空。"
+            "为中文侦探小说写一句简短的过渡。借眼前具体物件、动作或神态，照应对方刚说的话或刚做的事。"
+            "不要复述对话，不可替人物思考，不出现新证据、人物、物品、身体接触、新行动或事件结局。"
+            "不写光线、暮色、壁炉、影子、沉默、静止和钟声。避免故弄玄虚、明喻、套话。宁可留空。"
             '返回 {"旁白":"12至38字或空字符串"}。', data, accept=lambda r: isinstance(r.get("旁白"), str))
         if not raw:
             return ""
         value = short(raw["旁白"], 68)
-        if (not value or novel_terms(value, str(data)) or re.search("[“”「」]", value) or
+        if (not value or novel_terms(value, str(data)) or re.search("[“”「」光影]|暮色|没动|壁炉|一寸|静了", value) or
                 any(resembles(value, v) > 0.38 for v in body + self.recent[-3:])):
             return ""
         self.recent.append(value)
