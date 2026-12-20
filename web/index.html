@@ -46,6 +46,7 @@
         <button id="book"><svg><use href="/web/art.svg#book"/></svg>案卷</button>
       </div>
     </header>
+    <div id="company" hidden></div>
     <section class="reader" aria-label="调查现场">
       <div class="pages">
         <div id="story" role="log" aria-label="调查经过" tabindex="0"></div>
@@ -87,7 +88,7 @@
       <button class="close" aria-label="合上行动清单" autofocus><svg><use href="/web/art.svg#close"/></svg></button>
     </div>
     <div class="panel-body">
-      <p class="explain">也可以在输入框用“我怀疑……”记下推测。提交结论前会请你确认。</p>
+      <p class="explain" id="action-guide">也可以在输入框用“我怀疑……”记下推测。提交结论前会请你确认。</p>
       <div id="choices"></div>
     </div>
   </dialog>
@@ -99,6 +100,7 @@
     </div>
     <div class="panel-body" id="book-content">
       <h3 id="case-name"></h3>
+      <p id="intro"></p>
       <p id="brief"></p>
       <p id="remaining"></p>
       <div class="edition">
@@ -111,7 +113,7 @@
         <button id="step"><svg><use href="/web/art.svg#step"/></svg><span id="step-label"></span></button>
         <button id="auto"><svg><use href="/web/art.svg#play"/></svg><span id="auto-label"></span></button>
       </div>
-      <p id="field-guide" class="explain">用“我怀疑……”记录推测。向在场的人发言可写“我说……”，私下交谈可写“低声说，华生……”。也可以试试“用纸条封门”这样的行动。</p>
+      <p id="field-guide" class="explain"></p>
       <div id="notes"></div>
       <div class="book-foot">
         <button id="restart">从头调查</button>

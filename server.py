@@ -5,12 +5,14 @@ import threading
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit,parse_qs
-from engine import KERNELS, PLAYABLE, ROOT, Game, catalog, open_replay
+from engine import KERNELS, PLAYABLE, ROOT, catalog
+from play import PlayerGame, player_replay
 from model import Client, BudgetError, ModelError
 
 ASSETS = {"/web/"+n: ROOT/"web"/n for n in ("index.html","style.css","app.js","art.svg")}
 ASSETS.update({"/design/"+n+".png": ROOT/"design"/(n+".png")
-               for n in ("baker-street","study","court","square","bank","hall","station","moor")})
+               for n in ("baker-street","study","court","square","bank","hall","station","moor",
+                         "gallery","mire","merripit","vault","coombe")})
 ASSETS["/"]=ASSETS["/web/index.html"]
 ASSETS["/web/"]=ASSETS["/"]
 ASSETS["/favicon.ico"]=ASSETS["/web/art.svg"]
@@ -28,8 +30,10 @@ class Server(ThreadingHTTPServer):
         super().__init__(("127.0.0.1",port),Handler)
 
     def create(self,k,recording=False):
-        g=(open_replay(k, self.playback) if recording else
-           Game(k, ask=self.ask, tag="demo", strict=bool(self.ask), playback=self.playback, kernel=self.kernel))
+        playback = {"league": "stage04", "hound": "stage06", "students": "return1"}.get(k) if (
+            self.playback == "showcase" and isinstance(k, str)) else self.playback
+        g=(player_replay(k, playback) if recording else
+           PlayerGame(k, ask=self.ask, tag="demo", strict=bool(self.ask), playback=playback, kernel=self.kernel))
         with self.guard:
             if len(self.sessions)>=40:
                 self.sessions.pop(next(iter(self.sessions)))
@@ -122,7 +126,7 @@ if __name__=="__main__":
     parser.add_argument("--port",type=int,default=8765)
     parser.add_argument("--open",action="store_true")
     parser.add_argument("--online",action="store_true")
-    parser.add_argument("--playback", choices=PLAYABLE, default="trial03")
+    parser.add_argument("--playback", choices=(*PLAYABLE, "showcase"), default="showcase")
     parser.add_argument("--kernel", choices=KERNELS, default="current", help="新局的在线策略，录制始终按原版本播放")
     parser.add_argument("--cap",type=float,default=10)
     opt=parser.parse_args()

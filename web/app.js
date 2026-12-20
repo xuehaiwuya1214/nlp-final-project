@@ -227,8 +227,13 @@ function render(view, initial = false, follow = true) {
   scene(game.image, game.time);
   $("place").textContent = game.place;
   $("time").textContent = game.time;
-  $("left").textContent = game.done || game.remaining == null ? "" : "余 " + game.remaining + " 步";
-  $("left").classList.toggle("urgent", game.remaining <= Math.max(3, game.deadline / 6));
+  $("left").textContent = game.done ? "" : "余 " + game.timeLeft;
+  $("left").classList.toggle("urgent", game.remainingMinutes <= 90);
+  const company = game.company?.join("、");
+  $("company").hidden = !company || game.done;
+  $("company").textContent = company ? "在场　" + company : "";
+  $("action-guide").textContent = (company ? "在场有" + company + "。可低声单独询问。" : "眼下只有你一人。") +
+    "用“我怀疑……”记下推测。提交结论前会请你确认。";
   $("inbox").hidden = !game.mail.length || game.done;
   $("unread").textContent = game.mail.length;
   $("inbox").setAttribute("aria-label", game.mail.length + " 封未读来信");
@@ -260,6 +265,7 @@ function choiceButton(item) {
   const button = element("button", "choice " + item.kind);
   const name = { say: "ask", other: "quill" }[item.kind] || item.kind;
   button.append(icon(name), element("span", "", item.label));
+  if (item.duration) button.append(element("small", "cost", item.duration));
   button.onclick = async () => {
     if (item.kind === "solve" && !await confirmAction("提交结论？", item.label, "确认提交")) return;
     document.querySelector("dialog[open]")?.close();
@@ -272,13 +278,22 @@ function displayChoices() {
   $("quick").replaceChildren();
   $("choices").replaceChildren();
   const options = game.choices.filter(choice => choice.kind !== "read");
-  const suggestions = options.filter(choice => choice.kind !== "solve");
+  const suggestions = options.filter(choice => choice.kind !== "solve" && !choice.preview && !choice.label.startsWith("展开可提交"))
+    .sort((a, b) => (a.priority ?? 3) - (b.priority ?? 3));
   $("more-label").textContent = options.length > suggestions.length ? "行动与结案" : "全部行动";
-  const pool = suggestions.length ? suggestions : options;
-  const alternative = pool.find(item => item.kind !== pool[0].kind && ["ask", "inspect"].includes(item.kind));
+  const pool = suggestions.length ? suggestions.slice() : options.slice();
+  const review = options.find(item => item.preview);
+  if (review && (pool[1]?.priority ?? 8) > 3) {
+    pool.splice(pool.length && pool[0].priority < 5 ? 1 : 0, 0, review);
+  } else if (game.mail.length && (pool[1]?.priority ?? 8) > 3) {
+    pool.splice(1, 0, game.mail[0]);
+  }
+  const alternative = pool.find(item => item.kind !== pool[0].kind && ["ask", "inspect"].includes(item.kind)
+    && (item.priority ?? 3) <= Math.max(3, pool[1]?.priority ?? 3));
   for (const item of [pool[0], alternative || pool[1]]) if (item) $("quick").append(choiceButton(item));
   options.push(...game.mail.map(item => ({ ...item, kind: "read" })));
-  for (const [kind, name] of Object.entries(types)) {
+  const kinds = Object.entries(types).sort(([a], [b]) => Number(b === "solve") - Number(a === "solve"));
+  for (const [kind, name] of kinds) {
     const group = options.filter(item => item.kind === kind);
     if (!group.length) continue;
     $("choices").append(element("h4", "", name), ...group.map(choiceButton));
@@ -300,12 +315,16 @@ function showPanel(id) {
 
 function openBook(inbox = false) {
   pause();
-  $("case-name").textContent = game.title;
+  $("case-name").textContent = [game.title, game.chapter].filter(Boolean).join(" · ");
+  $("intro").textContent = game.intro;
   $("brief").textContent = game.brief;
-  $("remaining").textContent = game.remaining == null || game.done ? ""
-    : "余 " + game.remaining + " 步，共 " + game.deadline + " 步。" +
-      (game.case === "hound" ? "长途旅行需要多步。" : "");
-  $("mode").textContent = game.replay ? "Qwen 录制" : game.online ? "Qwen 在线" : "离线演示";
+  $("remaining").textContent = "已行动 " + game.turn + " 次" + (game.done ? "。" :
+    "，还剩 " + game.timeLeft + "。路程和问话各自耗时，记下推测和请求提示不耗时。");
+  $("mode").textContent = game.replay ? "Qwen 录制 " + game.turn + " / " + game.tapeLength :
+    game.online ? "Qwen 在线" : "离线调查";
+  $("field-guide").textContent = (game.replay ? "暂停后可以亲自接手。录制保留了当时模型的原话。" :
+    game.online ? "在线模式由模型生成角色回应。" : "离线模式可用日常说法询问和行动，连续调查按预设路线演示。") +
+    "每次做一件事。可用“我怀疑……”记下推测，也可低声单独问话。";
   $("watch").hidden = !game.canReplay || game.replay;
   $("step-label").textContent = game.replay ? "观看一步" : "自动一步";
   $("auto-label").textContent = game.replay ? "继续观看" : "连续调查";
@@ -317,7 +336,7 @@ function openBook(inbox = false) {
     for (const item of game.mail) $("letters").append(choiceButton({ ...item, kind: "read" }));
   }
   $("notes").replaceChildren();
-  const headings = { 物证: "亲眼所见", 证词: "他人证词", 推测: "待核实的推测", 委托: "委托", 来信: "已读来信", 提示: "提示" };
+  const headings = { 物证: "亲眼所见", 证词: "他人证词", 推测: "待核实的推测", 委托: "委托", 来信: "已读来信", 提示: "提示", 见闻: "走访见闻" };
   const kinds = new Set([...Object.keys(headings), ...game.notes.map(item => item.kind)]);
   for (const kind of kinds) {
     const items = game.notes.filter(item => item.kind === kind);
@@ -347,7 +366,7 @@ async function restart() {
 
 function beginContinuous() {
   running = true;
-  $("running-label").textContent = game.replay ? "正在播放 Qwen 录制…" : "福尔摩斯正在自主调查…";
+  $("running-label").textContent = game.replay ? "正在播放 Qwen 录制…" : game.online ? "福尔摩斯正在自主调查…" : "正在演示调查路线…";
   $("pause-label").textContent = game.replay ? "暂停观看" : "暂停并接手";
   $("automatic").hidden = false;
   $("manual").hidden = true;
@@ -367,7 +386,7 @@ function pause() {
 
 async function step(command) {
   if (busy || !game || game.done) return;
-  const follow = !readingHistory();
+  const follow = !running || !readingHistory();
   const inInput = document.activeElement === intent;
   setBusy(true);
   status();
@@ -378,7 +397,10 @@ async function step(command) {
     const tookOver = game.replay && !view.replay && !view.done;
     if (tookOver) pause();
     status(tookOver ? "你已接手，接下来按离线演示规则调查。" : "");
-    render(view, false, follow && !readingHistory());
+    const reviewing = !running && !view.done && !game.choices.some(item => item.kind === "solve")
+      && view.choices.some(item => item.kind === "solve");
+    render(view, false, follow && (!running || !readingHistory()));
+    if (reviewing) showPanel("actions");
     if (running) {
       const delay = Math.min(9000, Math.max(3000, (view.story.at(-1)?.text.length || 0) * 65));
       timer = setTimeout(() => step({ action: "auto" }), delay);
@@ -413,8 +435,7 @@ $("inbox").onclick = () => openBook(true);
 $("more").onclick = () => showPanel("actions");
 $("restart").onclick = $("replay").onclick = $("again").onclick = restart;
 $("watch").onclick = async () => {
-  const round = game.playback === "trial02" ? "第 2 轮" : "第 3 轮复测";
-  const detail = "将从头播放" + round + "的 Qwen 录制，替换当前书签。暂停后可接手，按离线演示规则继续调查。";
+  const detail = "从头播放《" + game.title + "》的 Qwen 调查录制，替换当前书签。录制可能停在调查途中。暂停后可亲自接手，按离线规则继续。";
   if (!await confirmAction("观看 Qwen 录制？", detail, "开始观看")) return;
   $("notebook").close();
   await openCase(game.case, { replay: true });

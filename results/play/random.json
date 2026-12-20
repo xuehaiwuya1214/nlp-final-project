@@ -1,0 +1,9 @@
+{
+  "seeds_per_case": 20,
+  "limit": 65,
+  "executed": {
+    "students": 1300,
+    "league": 1215,
+    "hound": 1222
+  }
+}

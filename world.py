@@ -214,9 +214,13 @@ class World:
 
     def examine(self, keys, who="holmes", shared=False):
         audience = self.present(self.people[who].loc) if shared else {who}
+        keys = tuple(keys)
         text = "".join(self.witness(k, audience, who, self.book.materials[k]["mode"], show=False) for k in keys)
         if text and "holmes" in audience:
-            self.tell("scene", text)
+            self.tell("scene", self.describe_observation(keys, text))
+        return text
+
+    def describe_observation(self, keys, text):
         return text
 
     def compare(self, key):
@@ -293,8 +297,11 @@ class World:
             self.people[k].intent = None
             self.people[k].loc = None
             self.transit[k] = (loc, dest, self.tick + duration)
-        self.schedule(duration, "arrive", who, priority=0, group=group, dest=dest)
+        self.schedule_arrival(duration, who, group, dest)
         return duration
+
+    def schedule_arrival(self, duration, who, group, dest):
+        self.schedule(duration, "arrive", who, priority=0, group=group, dest=dest)
 
     def arrive(self, dest, who, group):
         for k in group:

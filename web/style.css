@@ -152,6 +152,30 @@ svg {
 #left { color: #eedcc1; font-size: .85em; letter-spacing: .04em; white-space: nowrap; }
 #left:not(:empty) { margin-left: 12px; padding-left: 12px; border-left: 1px solid var(--rule); }
 #left.urgent { color: #ffb992; font-weight: 650; }
+#company {
+  position: absolute;
+  top: calc(max(22px, env(safe-area-inset-top)) + 49px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 15px;
+  color: #efe1c4;
+  padding: 3px 14px;
+  background: linear-gradient(90deg, transparent, #091312a8 10% 90%, transparent);
+  text-align: center;
+  max-width: 95%;
+  width: max-content;
+  text-shadow: 0 1px 3px #000;
+  pointer-events: none;
+}
+.choice .cost { margin-left: auto; flex-shrink: 0; font-size: .8em; opacity: .8; }
+#quick .cost { display:none; }
+@media (max-width: 700px) {
+  #company { top: calc(max(12px, env(safe-area-inset-top)) + 55px); font-size: 13px; }
+  #left:not(:empty) {letter-spacing: 0;}
+}
+@media (max-height: 620px) {
+  #company { display:none; }
+}
 .toolbar button:enabled:hover, #more:enabled:hover { color: white; text-shadow: 0 0 8px var(--gold); }
 .location i, .ruling i {
   display: block;

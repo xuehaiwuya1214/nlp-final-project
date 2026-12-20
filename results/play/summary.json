@@ -1,0 +1,233 @@
+[
+  {
+    "route": "students",
+    "title": "学院、运动场与私下证词",
+    "case": "students",
+    "turns": 44,
+    "inputs": 45,
+    "end": "22:36",
+    "effect": "私下作证",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 16,
+      "say": 2,
+      "inspect": 13,
+      "move": 12,
+      "read": 0,
+      "assign": 0,
+      "wait": 0,
+      "other": 0,
+      "solve": 1
+    }
+  },
+  {
+    "route": "league",
+    "title": "会址、背街与银行地库",
+    "case": "league",
+    "turns": 27,
+    "inputs": 28,
+    "end": "21:00",
+    "effect": "抓获，金币无缺",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 10,
+      "say": 0,
+      "inspect": 8,
+      "move": 6,
+      "read": 0,
+      "assign": 0,
+      "wait": 0,
+      "other": 2,
+      "solve": 1
+    }
+  },
+  {
+    "route": "league-public",
+    "title": "当铺公开谈论警戒",
+    "case": "league",
+    "turns": 17,
+    "inputs": 18,
+    "end": "21:00",
+    "effect": "同伙收到示警，未抓到人",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 5,
+      "say": 1,
+      "inspect": 4,
+      "move": 5,
+      "read": 0,
+      "assign": 0,
+      "wait": 0,
+      "other": 1,
+      "solve": 1
+    }
+  },
+  {
+    "route": "league-private",
+    "title": "在当铺只告诉华生",
+    "case": "league",
+    "turns": 18,
+    "inputs": 19,
+    "end": "21:00",
+    "effect": "抓获，金币无缺",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 5,
+      "say": 1,
+      "inspect": 4,
+      "move": 5,
+      "read": 0,
+      "assign": 0,
+      "wait": 0,
+      "other": 2,
+      "solve": 1
+    }
+  },
+  {
+    "route": "hound",
+    "title": "伦敦、庄园、失靴与家系",
+    "case": "hound",
+    "turns": 67,
+    "inputs": 68,
+    "end": "翌日 22:12",
+    "effect": "华生陪同",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 10,
+      "say": 9,
+      "inspect": 23,
+      "move": 15,
+      "read": 3,
+      "assign": 1,
+      "wait": 2,
+      "other": 3,
+      "solve": 1
+    }
+  },
+  {
+    "route": "hound-letter",
+    "title": "残信、晚宴与白木门",
+    "case": "hound",
+    "turns": 62,
+    "inputs": 63,
+    "end": "翌日 20:29",
+    "effect": "门边救人",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 11,
+      "say": 9,
+      "inspect": 18,
+      "move": 15,
+      "read": 1,
+      "assign": 1,
+      "wait": 1,
+      "other": 5,
+      "solve": 1
+    }
+  },
+  {
+    "route": "hound-rescue",
+    "title": "调开华生，立即出手",
+    "case": "hound",
+    "turns": 50,
+    "inputs": 52,
+    "end": "翌日 20:00",
+    "effect": "门边救人",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 7,
+      "say": 4,
+      "inspect": 19,
+      "move": 13,
+      "read": 1,
+      "assign": 1,
+      "wait": 0,
+      "other": 4,
+      "solve": 1
+    }
+  },
+  {
+    "route": "hound-delay",
+    "title": "调开华生，继续等待",
+    "case": "hound",
+    "turns": 50,
+    "inputs": 52,
+    "end": "翌日 21:00",
+    "effect": "推断正确，亨利受伤",
+    "outcome": "查明原委，亨利受伤",
+    "actions": {
+      "ask": 7,
+      "say": 4,
+      "inspect": 19,
+      "move": 13,
+      "read": 1,
+      "assign": 1,
+      "wait": 1,
+      "other": 3,
+      "solve": 1
+    }
+  },
+  {
+    "route": "hound-escort",
+    "title": "让华生陪同",
+    "case": "hound",
+    "turns": 48,
+    "inputs": 50,
+    "end": "翌日 20:00",
+    "effect": "华生陪同",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 7,
+      "say": 3,
+      "inspect": 19,
+      "move": 13,
+      "read": 1,
+      "assign": 1,
+      "wait": 0,
+      "other": 3,
+      "solve": 1
+    }
+  },
+  {
+    "route": "hound-stay",
+    "title": "请亨利留在庄园",
+    "case": "hound",
+    "turns": 47,
+    "inputs": 49,
+    "end": "翌日 09:58",
+    "effect": "亨利答应留在家中",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 7,
+      "say": 4,
+      "inspect": 19,
+      "move": 12,
+      "read": 1,
+      "assign": 1,
+      "wait": 0,
+      "other": 2,
+      "solve": 1
+    }
+  },
+  {
+    "route": "students-letter",
+    "title": "退考信与当面对质",
+    "case": "students",
+    "turns": 47,
+    "inputs": 48,
+    "end": "22:52",
+    "effect": "本人私下承认",
+    "outcome": "推断成立",
+    "actions": {
+      "ask": 18,
+      "say": 1,
+      "inspect": 13,
+      "move": 14,
+      "read": 0,
+      "assign": 0,
+      "wait": 0,
+      "other": 0,
+      "solve": 1
+    }
+  }
+]

@@ -6,6 +6,8 @@ const {spawn} = require("node:child_process");
 const assert = require("node:assert/strict");
 const pw = require("playwright");
 const root = path.resolve(__dirname, "..");
+const routes = require("../experiments/player-routes.json");
+const playback = { students: "return1", league: "stage04", hound: "stage06" };
 const out = path.join(root, "runs", "ui");
 fs.mkdirSync(out, {recursive: true});
 const srv = spawn(process.argv[2] || "python", ["-B", "-X", "utf8", "server.py", "--port", "0"],
@@ -41,7 +43,7 @@ async function test() {
         await page.locator("#intent").fill(label.slice(1));
         await page.locator("#intent").press("Enter");
       } else {
-        await page.locator("#more").click();
+        if (!await page.locator("#actions").isVisible()) await page.locator("#more").click();
         await page.locator("#choices button").filter({hasText:label}).first().click();
         if (submit) await page.locator("#proceed").click();
       }
@@ -51,16 +53,26 @@ async function test() {
       await page.locator("#book").isEnabled();
       return data;
     }
-    if (name === "league") {
-      const route = ["看看今早钉在门上的东西","请威尔逊讲讲抄书的规矩","问威尔逊平日如何雇用伙计",
-        "去萨克斯·科堡广场","去当铺门前","!我说，今晚守正门。",
-        "敲门向店员问去河岸街的路","退下台阶","去萨克斯·科堡广场",
-        "用手杖敲敲当铺前的铺路石","去广场背街","从街角挨家记下店铺的次序","请警方守住当铺"];
+    for (const scenario of Object.keys(routes).filter(k => routes[k].case === name &&
+        (process.env.ALL_ROUTES === "1" || k === name || k === "league-public" || k === "hound-letter"))) {
+      const {commands: route, turns} = routes[scenario];
       let last;
-      for (let i=0;i<route.length;i++) last=await act(route[i],i===route.length-1);
-      assert(last.done && last.outcome === "推断成立");
+      for (let i=0;i<route.length;i++) {
+        const cmd = route[i];
+        last=await act(cmd.startsWith("#") ? cmd.slice(1) : "!" + cmd, i===route.length-1);
+        if (scenario === "hound" && i === 31) {
+          await page.reload();
+          await page.locator("#intent").waitFor();
+          assert.equal(await page.evaluate(() => game.turn), last.turn);
+        }
+      }
+      assert.equal(last.turn, turns);
+      assert.equal(last.outcome, scenario === "hound-delay" ? "查明原委，亨利受伤" : "推断成立");
+      console.log(scenario, last.turn, last.time, last.outcome);
+      assert(last.done);
       await page.locator("#review").click();
-      assert.match(await page.locator("#events").innerText(), /取消原定会合/);
+      if (scenario === "league-public") assert.match(await page.locator("#events").innerText(), /取消原定会合/);
+      if (scenario === "hound-letter") assert.match(await page.locator("#events").innerText(), /拉到门后/);
       await page.locator("#retrospect .close").click();
       await page.locator("#replay").click();
       await page.locator("#proceed").click();
@@ -73,7 +85,7 @@ async function test() {
       await page.locator("#proceed").click();
       await page.locator("#pause").click();
       const replay=await (await response).json();
-      assert(replay.replay && replay.rev===1 && !replay.online && replay.playback==="trial03");
+      assert(replay.replay && replay.rev===1 && !replay.online && replay.playback===playback[name]);
       await page.locator("#intent").waitFor();
       await page.locator("#book").click();
       const hint=next();

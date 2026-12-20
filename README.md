@@ -2,7 +2,7 @@
 
 贝克街案卷是一个基于福尔摩斯原著的多智能体互动推理系统。我们将《三个学生》《红发会》《巴斯克维尔的猎犬》整理成三个案件世界。人物各自保存经历、判断、关系和计划，世界引擎负责位置、时间、物件与消息传递。玩家能扮演福尔摩斯，也能让智能体独立调查，随时暂停接手。
 
-[长程调查与剧本](results/longform/README.md) · [运行原理](docs/method.md) · [三案数据](data/README.md) · [对白与节奏实验](results/iterations.md) · [方法复现](docs/experiment.md)
+[玩家试玩与逐步记录](results/play/README.md) · [长程调查与剧本](results/longform/README.md) · [运行原理](docs/method.md) · [三案数据](data/README.md) · [对白与节奏实验](results/iterations.md) · [方法复现](docs/experiment.md)
 
 ![贝克街案卷首页，选择三个学生、红发会或巴斯克维尔的猎犬](docs/home.png)
 
@@ -13,19 +13,19 @@
 Windows 双击 [Start-Demo.cmd](Start-Demo.cmd)。其他平台在项目根目录执行以下命令，端口由系统分配。
 
 ```sh
-python -B -X utf8 server.py --port 0 --open --playback stage04
+python -B -X utf8 server.py --port 0 --open
 ```
 
 | 体验 | 操作 |
 |---|---|
-| 亲自调查 | 选择委托，点击建议或展开“全部行动”。可以输入“我说，今晚守正门。”或“我怀疑有人说谎”。在《三个学生》试试先掩上书房门，再在门缝夹纸条。 |
+| 亲自调查 | 每次做一件事。点击建议或展开“全部行动”，也可以输入“查看窗下的小桌”“私下问班尼斯特，锁门前见到了谁？”等。用“我怀疑……”记推测。点击“展开可提交的推断”后仍能继续调查。 |
 | 观看真实模型运行 | 双击启动后进入《红发会》，打开“案卷”，选择“观看 Qwen 录制”。这一局从三段开场独立演化到第 28 步。可以暂停、单步前进、查看手记或接手。接手后按离线规则继续。 |
-| 离线自动演示 | 在新开的一局中打开“案卷”，选择“自动一步”或“连续调查”。固定策略可完整走到结案。结案后能复盘部分当时未见的事件。 |
+| 离线自动演示 | 在新开的一局中打开“案卷”，选择“自动一步”或“连续调查”。演示路线每次从现场可用的操作中选择。三案新局分别需要 22、20、48 步。 |
 | 阅读对照结果 | 在文件管理器中直接打开 [results/index.html](results/index.html)。选择轮次、案件和评分维度，查看两个排列下的评语、原句和完整送评片段。内含剧透。 |
 
 演示服务只监听本机。控制台关闭后游戏进度失效。录制保留模型的结构化回答，播放时引擎重算现场。还未结案的录制可以继续调查。新版的“提示”只给一个可追究的疑点。可提交的具体推断默认收起，主动展开才会显示。
 
-双击脚本选用 `stage04`。下列命令可看另一组录制 `return2`，它从相同的第 26 步存档切换到跨场景查证策略。界面沿用旧版轮次文案，实际录制以命令行参数为准。直接运行服务并省略 `--playback` 时仍播放历史样本 `trial03`。
+双击脚本和命令行默认使用 `showcase`。只有点“观看 Qwen 录制”时才会加载模型轨迹。《三个学生》选用 `return1` 的 40 步，《红发会》选用 `stage04` 的 28 步，《猎犬》选用 `stage06` 的 26 步。前后两案留有接手空间，《红发会》录制本身已结案。下列命令可看另一组录制 `return2`。
 
 ```sh
 python -B -X utf8 server.py --port 0 --open --playback return2
@@ -45,11 +45,17 @@ python -B -X utf8 server.py --online --cap 10 --port 0 --open
 
 | 研究问题 | 内核做法 | 一个可检验的现象 |
 |---|---|---|
-| RQ1　角色是否忠于原著与当下所知 | 按案构建 20 个独立角色实例。人物资料、私有记忆、带依据的判断、发言意向与证词核对分开处理 | 侦探在卧室发现东西，院里的仆人要等消息传过去才会知道 |
+| RQ1　角色是否忠于原著与当下所知 | 研究版本含 20 个角色实例，玩家版另有两位《猎犬》人物。每人保存自己的经历和发言依据 | 同一个问题，管家当众不愿回答，看到证据并能私下说话时才肯解释 |
 | RQ2　偏离原著的行动能否产生持续后果 | World Agent 解释新意图并提出临时机会，World Engine 核验条件、更新状态、安排延迟事件 | 当铺伙计听到风声后可以写信示警。信件送达的时间影响同伙能否及时改主意 |
 | RQ3　对话与异地事件如何共同推进 | 角色决定是否接话，现场调度器处理插话和待答问题，统一时钟推进异地行动 | 华生在庄园行动时，福尔摩斯可以在伦敦查报纸。收到信封和读到信文分别发生 |
 
 [角色与发言](agents.py) · [侦探的 ReAct 和 Plan-and-Solve 策略](detective.py) · [世界智能体](direction.py) · [世界状态](world.py) · [事件调度](schedules.py) · [多轮交互](interactions.py) · [节奏策略](pacing.py) · [交互入口](engine.py)
+
+## 玩家调查
+
+进入《猎犬》时，华生一行刚离开帕丁顿。可以回贝克街查信，也可以搭下一班车追去庄园。问话、走路和坐火车各花不同的时间。案卷里可以核对人物原话、物证、自己的猜想和未读信件。选择“连续调查”可随时暂停，选择“观看 Qwen 录制”会替换当前案件书签。
+
+我们在 Chrome 中以福尔摩斯的身份完成了 11 条离线路线，合计 477 个主行动。其中《猎犬》的两条长线分别走了 62 和 67 步。玩家版使用[交互入口](play.py)、[现场与人物](play_scenes.py)、[荒原事件](play_moor.py)和[残信调查](play_letter.py)。[试玩记录](results/play/README.md)列出每条路线的输入、行为统计与结局。
 
 ## 长程调查
 
@@ -96,6 +102,7 @@ python -B -X utf8 server.py --online --cap 10 --port 0 --open
 ```sh
 python -B -X utf8 validate.py
 python -B -X utf8 -m unittest discover
+python -B -X utf8 -m experiments.players --random
 python -B -X utf8 -m experiments
 python -B -X utf8 -m experiments.trajectory
 python -B -X utf8 -m experiments.longform
@@ -105,8 +112,8 @@ python -B -X utf8 -m experiments.checkpoint
 python -B -X utf8 -m experiments.accounts
 ```
 
-前四条命令核对原文和人物权限、运行测试、复算历史实验并统计剧本中的对白和行动。后五条复核长程调查、同存档续演、换序评阅、最后一步的修正和结案陈述。离线验证无需密钥。重新生成样本、运行上游 BookWorld 和调用评委的步骤见[实验设置与复现](docs/experiment.md)。
+前三条核对原文、运行测试、重走玩家路线并随机试用菜单。其余命令复算历史实验、统计对白和行动并核对长程调查。离线验证无需密钥。重新生成样本、运行上游 BookWorld 和调用评委的步骤见[实验设置与复现](docs/experiment.md)。
 
 ## 来源
 
-三案取材于 Arthur Conan Doyle 的英文作品，原始版本、Project Gutenberg 声明和段落映射见[取材说明](data/README.md)。界面及场景插画沿用本课程项目前一版。相关研究为 Ran 等人的 [BOOKWORLD: From Novels to Interactive Agent Societies for Story Creation，ACL 2025](https://aclanthology.org/2025.acl-long.773/)。上游程序和 BGE 模型权重由复跑者单独获取。
+三案取材于 Arthur Conan Doyle 的英文作品，原始版本、Project Gutenberg 声明和段落映射见[取材说明](data/README.md)。插画沿用课程项目前一版的风格，新增西回廊、格林彭泥沼、梅里琵、科姆特雷西及地库的生成插画。相关研究为 Ran 等人的 [BOOKWORLD: From Novels to Interactive Agent Societies for Story Creation，ACL 2025](https://aclanthology.org/2025.acl-long.773/)。上游程序和 BGE 模型权重由复跑者单独获取。

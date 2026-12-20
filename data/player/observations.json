@@ -1,0 +1,14 @@
+{
+  "desk.cut_length desk.cut_direction desk.hollow_clay desk.clay_flecks": "灯影掠过红皮面，照出一道约三英寸长的割痕。起初只是一线，越往卧室门的方向越深，尽头的皮子竟豁了个洞。旁边有一小团黑泥，底宽顶尖。福尔摩斯把它翻过来，里面是空的，泥里嵌着些锯末似的细屑。",
+  "mud.behind_curtain mud.floor_clay": "帘子一掀，几件衣服跟着晃了晃，后面并没有人。福尔摩斯蹲下身去。帘脚边的地板上，粘着一小团塔尖似的黑泥。",
+  "track.pit_clay track.surface_dust track.spike_test": "跳远坑里铺的是极黏的黑土，上面撒着一层碎树皮似的细屑。福尔摩斯拿一根尖棍往土里一戳。裹上来的泥剥下来一看，尖顶，中空。",
+  "chair.nearer_seats chair.empty_seat": "门边就有椅子。要坐到窗下那一把，得经过好几把才行。福尔摩斯往椅面上瞥了一眼，什么也没有。",
+  "borrow.pencil_lent borrow.knife_lent": "吉尔克里斯特把一支铅笔连同削笔刀递了过来。",
+  "compare.pencil_lent compare.knife_lent": "拉斯借给福尔摩斯一支铅笔，又把自己的小刀递给他。",
+  "knees.trouser_wear knees.stains": "那年轻人的裤子一到膝头便皱成一团。两膝的布都磨得很薄，上头沾满了污渍。",
+  "owner.left_foot owner.left_stamp": "亨利从行李中取出一只旧黑靴，左脚的。福尔摩斯把靴筒翻向灯光，里面烫着一行小字，“迈耶斯，多伦多”。",
+  "scent.lost_boot scent.right_foot scent.right_stamp": "一根路标底下，棉花草里卡着一只沾满泥浆的旧黑靴。福尔摩斯提起来看了看，是右脚的。擦去里面的湿泥，一行字露了出来，“迈耶斯，多伦多”。",
+  "paste.tin paste.odour paste.cold_light": "罐子里盛着一团黏膏，凑近了几乎闻不出气味。福尔摩斯用手一遮光，罐沿竟浮出淡蓝的一圈。",
+  "prints.moor_gate prints.ash_account prints.toes_account": "白木门在紫杉夹道的半途，推门出去便是荒原。照医生的记录，查尔斯手里那支雪茄在这里落了两次灰。过了小门，足迹只剩前掌的印子，一直通向远离宅子的夹道尽头。",
+  "prints.moor_gate prints.ash_account prints.toes_account prints.track_side": "白木门在紫杉夹道的半途，门外便是荒原。福尔摩斯摊开医生的记录。查尔斯的雪茄在这里落了两次灰。再往前，只有前掌的印子，一直通向远离宅子的夹道尽头。他用指甲顺着路沿划了一道，医生标出的犬印同小门恰好在一侧。"
+}

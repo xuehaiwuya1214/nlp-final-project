@@ -493,9 +493,12 @@ class Game(SceneConversation):
 
     def step(self, action="auto", text=""):
         """Keep a failed request from committing a partial turn. Paid calls stay in the ledger."""
-        if not self.broker.live:
+        switching = self.replaying and hasattr(self, "begin_play") and (text or action not in ("auto", "hint"))
+        if not self.broker.live and not getattr(self, "playing", False) and not switching:
             return self._apply(action, text)
-        locked = [self.book, self.broker.client, self.broker.lock, self.broker.tape]
+        locked = [self.broker.client, self.broker.lock, self.broker.tape]
+        if not switching:
+            locked.append(self.book)
         before = copy.deepcopy(self.__dict__, {id(obj): obj for obj in locked})
         try:
             return self._apply(action, text)
@@ -605,7 +608,13 @@ class Game(SceneConversation):
         if (not self.done and a.kind in ("ask", "say", "inspect", "other")
                 and self.tick >= self.flags.get("frame_after", 0)
                 and len(self.story[start:]) <= 3):
-            frame = self.director.frame(self.scene(), self.story[start:], self.book.style_cues("watson", narration=True))
+            style = self.book.style_cues("watson", narration=True)
+            if getattr(self, "playing", False):
+                style = [{"use": "第三人称现场白描", "style": "只描述此地可见的动静。不使用我、你或读者称呼。"}]
+            frame = self.director.frame(self.scene(), self.story[start:], style)
+            if getattr(self, "playing", False) and (re.search("[我你您咱]|读者|各位|谁知|殊不知", frame) or
+                    any(self.name(k).split("·")[-1] in frame for k in self.people if k not in self.present(self.h.loc))):
+                frame = ""
             self.flags["frame_after"] = self.tick + 3
             if frame:
                 self.tell("scene", frame)
@@ -625,14 +634,15 @@ class Game(SceneConversation):
 
     def view(self):
         choices = [dict(id=self.mask(i), kind=o.kind, label=o.label) for i, o in enumerate(self.available())]
-        if self.broker.schema >= 8 and self.expose_at != self.turns and any(
+        if (self.broker.schema >= 8 or hasattr(self, "begin_play")) and self.expose_at != self.turns and any(
                 c["kind"] == "solve" for c in choices):
             choices = [c for c in choices if c["kind"] != "solve"]
             choices.append(dict(id=self.mask("theories"), kind="other", label="展开可提交的推断（含案情假设）"))
         review = [dict(time=e["time"], place=self.book.zones.get(e["at"], "途中"),
                        text=("当时未见 · " if "holmes" not in e["to"] else "") + e["text"]) for e in self.events
                   if self.done and e["kind"] in ("send", "read", "replan", "withdraw", "intend", "breach",
-                      "arrest", "theft", "conclusion", "inference", "blocked", "object", "escort", "report")]
+                      "arrest", "theft", "conclusion", "inference", "blocked", "object", "escort", "report",
+                      "dinner", "mist", "rescue", "danger", "testimony", "encounter")]
         return copy.deepcopy(dict(id=self.id, rev=self.rev, case=self.case, title=self.data["title"],
             place=self.place(), image=self.places[self.h.loc]["image"], time=self.clock(),
             brief=self.data["brief"], online=bool(self.broker.client), replay=self.replaying,
