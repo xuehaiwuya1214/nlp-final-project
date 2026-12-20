@@ -12,6 +12,52 @@ QUANTITY = re.compile(r"(?:[一二三四五六七八九十百千万两零〇\d]+
                       r"(?:钟头|小时|分钟|时辰|先令|便士|英镑|金镑|英尺|英寸|英里|码|镑|磅|岁|点半|点钟|点|周年|个月|礼拜|星期)")
 
 
+def duration_facts(statements):
+    """Derive only unambiguous, same-statement, whole-hour day shifts."""
+    names = ("零", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二")
+    hours = {s: i for i, s in enumerate(names)}
+    hours["两"] = 2
+    values = set()
+    for statement in statements:
+        match = re.search(r"上午([一二两三四五六七八九十]{1,2})点(?:钟)?(?:到|上工|开始)[，、至 ]*"
+                          r"下午([一二两三四五六七八九十]{1,2})点(?:钟)?(?:走|下工|结束)", statement)
+        if not match:
+            continue
+        start, end = (hours.get(v, -1) for v in match.groups())
+        duration = end + 12 - start
+        if 1 <= start <= 11 and 1 <= end <= 11 and 1 <= duration <= 12:
+            values.add("由上述起止时刻可算出历时" + names[duration] + "个小时。")
+    return sorted(values)
+
+
+def clock_equivalents(rows):
+    """Whole-hour clock conversions supported by one audited statement.
+
+    No calendar assumptions, concatenation of statements or inference from
+    the case book. AM and PM must be explicit in the witness's own words.
+    """
+    numbers = {n: i for i, n in enumerate(("零", "一", "二", "三", "四", "五",
+                                        "六", "七", "八", "九", "十", "十一", "十二"))}
+    numbers["两"] = 2
+    result = []
+    for row in rows:
+        if row.channel != "证词":
+            continue
+        # A bounded interval can end at punctuation without the word "走".
+        # Keep the older dialogue audit unchanged for historical recordings.
+        interval = re.sub(r"(下午[一二两三四五六七八九十]{1,2}点钟?)(?=[，。；、]|$)",
+                          r"\1结束", row.text)
+        values = duration_facts([interval])
+        if not values:
+            continue
+        result.extend(values)
+        for ampm, hour in re.findall(r"(上午|下午)([一二两三四五六七八九十]{1,2})点(?!半|[零一二两三四五六七八九十])",
+                                     row.text):
+            if 0 < numbers.get(hour, -1) < 12:
+                result.append(str(numbers[hour] + (12 if ampm == "下午" else 0)) + "点")
+    return list(dict.fromkeys(result))
+
+
 def unsupported_quantity(quote, sources):
     def norm(value):
         return value.replace("个", "").replace("钟头", "小时").replace("点钟", "点")

@@ -2,7 +2,7 @@
 
 贝克街案卷是一个基于福尔摩斯原著的多智能体互动推理系统。我们将《三个学生》《红发会》《巴斯克维尔的猎犬》整理成三个案件世界。人物各自保存经历、判断、关系和计划，世界引擎负责位置、时间、物件与消息传递。玩家能扮演福尔摩斯，也能让智能体独立调查，随时暂停接手。
 
-[运行原理](docs/method.md) · [三案数据](data/README.md) · [三次改进的结果对比](results/iterations.md) · [最新实验和九份剧本](results/verified/README.md) · [方法复现](docs/experiment.md)
+[长程调查与剧本](results/longform/README.md) · [运行原理](docs/method.md) · [三案数据](data/README.md) · [对白与节奏实验](results/iterations.md) · [方法复现](docs/experiment.md)
 
 ![贝克街案卷首页，选择三个学生、红发会或巴斯克维尔的猎犬](docs/home.png)
 
@@ -13,22 +13,22 @@
 Windows 双击 [Start-Demo.cmd](Start-Demo.cmd)。其他平台在项目根目录执行以下命令，端口由系统分配。
 
 ```sh
-python -B -X utf8 server.py --port 0 --open
+python -B -X utf8 server.py --port 0 --open --playback stage04
 ```
 
 | 体验 | 操作 |
 |---|---|
 | 亲自调查 | 选择委托，点击建议或展开“全部行动”。可以输入“我说，今晚守正门。”或“我怀疑有人说谎”。在《三个学生》试试先掩上书房门，再在门缝夹纸条。 |
-| 观看真实模型运行 | 进入任一案件，打开“案卷”，选择“观看 Qwen 录制”。默认播放第三轮复测。可以暂停、单步前进、查看手记或接手。接手后按离线规则继续。 |
+| 观看真实模型运行 | 双击启动后进入《红发会》，打开“案卷”，选择“观看 Qwen 录制”。这一局从三段开场独立演化到第 28 步。可以暂停、单步前进、查看手记或接手。接手后按离线规则继续。 |
 | 离线自动演示 | 在新开的一局中打开“案卷”，选择“自动一步”或“连续调查”。固定策略可完整走到结案。结案后能复盘部分当时未见的事件。 |
 | 阅读对照结果 | 在文件管理器中直接打开 [results/index.html](results/index.html)。选择轮次、案件和评分维度，查看两个排列下的评语、原句和完整送评片段。内含剧透。 |
 
-演示服务只监听本机。控制台关闭后游戏进度失效。录制保留模型的结构化回答，播放时引擎重算现场。自动实验按片段长度停止，播放完可继续调查。
+演示服务只监听本机。控制台关闭后游戏进度失效。录制保留模型的结构化回答，播放时引擎重算现场。还未结案的录制可以继续调查。新版的“提示”只给一个可追究的疑点。可提交的具体推断默认收起，主动展开才会显示。
 
-双击脚本默认回放旧版 trial03。在线生成和批量实验使用最新内核。下列命令可离线观看新版，另外两轮为 trial11 和 trial12。界面沿用旧版轮次文案，实际录制以命令行参数为准。查看两地并行的完整读者剧本可直接打开[新版续写](results/verified/README.md)。
+双击脚本选用 `stage04`。下列命令可看另一组录制 `return2`，它从相同的第 26 步存档切换到跨场景查证策略。界面沿用旧版轮次文案，实际录制以命令行参数为准。直接运行服务并省略 `--playback` 时仍播放历史样本 `trial03`。
 
 ```sh
-python -B -X utf8 server.py --port 0 --open --playback trial10
+python -B -X utf8 server.py --port 0 --open --playback return2
 ```
 
 ### 在线生成
@@ -39,6 +39,8 @@ python -B -X utf8 server.py --online --cap 10 --port 0 --open
 
 需要有权调用 `qwen3.8-flash` 的阿里云百炼账号。可以按终端提示隐藏输入密钥，也可以通过环境变量 `DASHSCOPE_API_KEY` 提供。在线运行时，控制台会启动带“Qwen 在线”标记的本地应用。模型负责角色选择、台词、信件、开放行动解释和部分旁白。调查动作和当前可见记录会送到百炼，调用产生费用。`--cap` 为本项目本地账本的累计人民币预算。已经保存的模型录制无需密钥。
 
+已有在线实验记录时，先运行 `python -B -X utf8 model.py` 查看本地累计用量。若已超过示例中的 10 元，在线模式需要在可用预算内指定更高的累计上限，程序最高允许 40 元。离线回放不受影响。
+
 ## 我们实现了什么
 
 | 研究问题 | 内核做法 | 一个可检验的现象 |
@@ -48,6 +50,12 @@ python -B -X utf8 server.py --online --cap 10 --port 0 --open
 | RQ3　对话与异地事件如何共同推进 | 角色决定是否接话，现场调度器处理插话和待答问题，统一时钟推进异地行动 | 华生在庄园行动时，福尔摩斯可以在伦敦查报纸。收到信封和读到信文分别发生 |
 
 [角色与发言](agents.py) · [侦探的 ReAct 和 Plan-and-Solve 策略](detective.py) · [世界智能体](direction.py) · [世界状态](world.py) · [事件调度](schedules.py) · [多轮交互](interactions.py) · [节奏策略](pacing.py) · [交互入口](engine.py)
+
+## 长程调查
+
+一次询问可以得到口供，但未必能让证人拿出原物。我们让福尔摩斯记住两者之间的差别，在转场后也能回去查证。委托人可以主动提议帮忙，侦探也可以另作选择。模型先根据手记写出自己的推断，独立的核对步骤再判断其处置方向，世界引擎最后检查实际证据。
+
+可对照阅读[从开场调查的《红发会》](results/longform/stage04/league.md)与[从旧存档继续调查的同案](results/longform/return2/league.md)。[实验记录](results/longform/README.md)列出完整样本、未解案件、评分和复现方法。
 
 ## 内核改进对对白和互动节奏的影响
 
@@ -67,7 +75,7 @@ python -B -X utf8 server.py --online --cap 10 --port 0 --open
 
 第三版的九局都继续演化至第 26 个主行动，两局中断后从存档恢复。九局均未集齐正确结案的材料。评分后，我们修复了点名换人及实物查验权限，改进了无效操作编号的重试。按[指定路线接手](tests/test_continuation.py)后九局都能结案。接手测试和[点名复测](results/address_check.json)独立于表中分数。
 
-在线启动和批量生成均支持 `--kernel`。默认的 `current` 包含评分后的修正，`verified` 对应上表的第三版，`tuned` 为第二版，`scenes` 为第一版。此参数控制新局，录制按原版本回放。
+在线启动和批量生成均支持 `--kernel`。默认的 `current` 包含长程查证和最新的结案核验，`field` 对应九局续演，`verified` 对应上表的第三版，`tuned` 为第二版，`scenes` 为第一版。此参数控制新局，录制按原版本回放。
 
 ## 重构前的无玩家复测
 
@@ -90,9 +98,14 @@ python -B -X utf8 validate.py
 python -B -X utf8 -m unittest discover
 python -B -X utf8 -m experiments
 python -B -X utf8 -m experiments.trajectory
+python -B -X utf8 -m experiments.longform
+python -B -X utf8 -m experiments.revisit
+python -B -X utf8 -m experiments.callbacks
+python -B -X utf8 -m experiments.checkpoint
+python -B -X utf8 -m experiments.accounts
 ```
 
-这些命令依次核对原文和人物权限、运行测试、复算全部历史与新版实验、统计剧本中对白和行动的分布。验证时无需密钥。重新生成样本、运行上游 BookWorld 和调用评委的步骤见[实验设置与复现](docs/experiment.md)。
+前四条命令核对原文和人物权限、运行测试、复算历史实验并统计剧本中的对白和行动。后五条复核长程调查、同存档续演、换序评阅、最后一步的修正和结案陈述。离线验证无需密钥。重新生成样本、运行上游 BookWorld 和调用评委的步骤见[实验设置与复现](docs/experiment.md)。
 
 ## 来源
 

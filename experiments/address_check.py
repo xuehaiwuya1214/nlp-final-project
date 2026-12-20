@@ -76,7 +76,7 @@ def compare(old, prefix, *, client=None, calls=None):
         require(calls is not None and key in calls, f"缺少新增录制 {key}")
         return deepcopy(calls[key])
 
-    game = Game("league", ask=callback, tag="address_check/league", strict=True)
+    game = Game("league", ask=callback, tag="address_check/league", strict=True, kernel="unguided")
     require(game.broker.schema == 7, "请使用第 7 版内核复测")
     for _ in range(14):
         game.step()

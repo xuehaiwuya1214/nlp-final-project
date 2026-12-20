@@ -1,0 +1,46 @@
+{
+  "repeat": {
+    "n": 9,
+    "correct": 0,
+    "wrong": 0,
+    "eligible": 0,
+    "timeout": 2,
+    "coverage": 0.5852,
+    "coverage_26": 0.5852,
+    "new_after_20": 4.3333,
+    "materials": 24.3333,
+    "nudges": 0,
+    "taken": 0,
+    "thoughts": 0,
+    "offers": 0,
+    "scores": {
+      "dialogue": 3.3333,
+      "pace": 2.3333,
+      "continuity": 3.1111,
+      "fairness": 3.3889,
+      "agency": 3.1667
+    }
+  },
+  "return": {
+    "n": 9,
+    "correct": 1,
+    "wrong": 0,
+    "eligible": 4,
+    "timeout": 1,
+    "coverage": 0.8481,
+    "coverage_26": 0.5852,
+    "new_after_20": 6.3333,
+    "materials": 29.5556,
+    "nudges": 48,
+    "taken": 36,
+    "thoughts": 14,
+    "offers": 3,
+    "scores": {
+      "dialogue": 3.6667,
+      "pace": 3.1667,
+      "continuity": 4,
+      "fairness": 3.8889,
+      "agency": 3.6111
+    }
+  }
+}

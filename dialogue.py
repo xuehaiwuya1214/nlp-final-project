@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from agents import Bid, Decision, words
 from direction import novel_terms
-from grounding import draft_issue, fresh_line, grounded_clauses
+from grounding import draft_issue, duration_facts, fresh_line, grounded_clauses
 from schedules import Timeline
 
 # Prompts for the human interface and deterministic fallback only. An autonomous
@@ -160,6 +160,8 @@ class Conversation(Timeline):
                 line = fresh_line(p, line)
                 permitted = str([p.opening, p.card["background"], [p.personal[k]["text"] for k in intent.tokens],
                                  [o.text for o in p.obs if o.channel not in {"推测", "推断", "行动未执行"}]])
+                if self.broker.responsive:
+                    permitted += str(duration_facts(p.personal[k]["text"] for k in intent.tokens))
                 reason = draft_issue(self.case, line, permitted)
                 if reason:
                     self.log("rewrite", p.who, reason)

@@ -5,6 +5,8 @@ from dataclasses import replace
 
 from agents import Decision, short
 from direction import Action
+from inquiry import Inquiry, label
+from commitment import FieldPlan
 
 
 # A classroom fallback policy. It has no role in the paired LLM study.
@@ -32,6 +34,8 @@ class Detective:
         self.cursor = 0
         self.last_choice = None
         self.rejected = []
+        self.inquiry = Inquiry()
+        self.field = FieldPlan()
 
     def reject(self, reason, time):
         """A blocked intention cannot become a memory of something that happened."""
@@ -60,6 +64,24 @@ class Detective:
         # Prefer the hypothesis accounting for more independent observations.
         candidates = [a for a in options if a.kind == "solve"]
         return max(candidates, key=lambda a: a.support) if candidates else options[0]
+
+    def depart(self, scene, original, options, brief):
+        """Give the actor a chance to reconsider, never execute a suggested route."""
+        alternatives = self.inquiry.before_leaving(scene["地点"], options)
+        if not alternatives:
+            return original
+        seen = {e.material for e in self.actor.ledger.entries if e.material}
+        actions = [original, *alternatives]
+        choices = {str(i): label(a, seen) for i, a in enumerate(actions)}
+        q = "你正打算" + original.label + "。离开前掂量一下，有没有只在这里方便核实、直接关系委托的事？"
+        scope = {"委托": brief, "原意": self.last_choice.goal if self.last_choice else "",
+                 "临行一念": "保留原计划选0，若此刻核实更合算就换一项。不要假定结果，问人需写出请求原话。"}
+        d = self.actor.decide(scene, q, choices, Decision("0"), kind="detective", extra=scope)
+        chosen = actions[int(d.verb)]
+        if chosen is original or chosen.kind == "ask" and not d.quote:
+            return original
+        self.last_choice = d
+        return replace(chosen, text=d.quote if chosen.kind == "ask" else "")
 
     def frontiers(self, place, options):
         """Shortest known walks to unvisited exits. No access to the case map."""
@@ -103,7 +125,13 @@ class Detective:
             scope["待检验的计划"] = self.plan
         if allow_open:
             options = [*options, Action("free", "free", "自拟一步现场操作，或直接向在场的人说一句话")]
-        choices = {str(i): a.label for i, a in enumerate(options)}
+        if self.broker.guided:
+            seen = {e.material for e in self.actor.ledger.entries if e.material}
+            choices = {str(i): label(a, seen) for i, a in enumerate(options)}
+            scope["已留下的物证与证词（按来源，不含未核实猜测）"] = [
+                [e.source, e.text] for e in self.actor.ledger.entries if e.material][-45:]
+        else:
+            choices = {str(i): a.label for i, a in enumerate(options)}
         trigger = ("根据已定计划，下一项实际行动是什么？" if self.plan else
                    "观察刚才的反馈，选择一个现在最有信息价值的行动。")
         d = self.actor.decide(scene, trigger, choices, Decision("0"), kind="detective", extra=scope)

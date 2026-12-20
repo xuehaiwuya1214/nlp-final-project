@@ -10,6 +10,8 @@ from pathlib import Path
 import affordances
 import pacing
 import recipient
+import reflection
+import openings
 from agents import Broker, KERNELS, attributes_claim
 from casebook import CASES, DATA, CaseBook, Entry, read_json
 from detective import Detective
@@ -20,7 +22,8 @@ from direction import Action, novel_terms
 
 ROOT = Path(__file__).resolve().parent
 RECORDINGS = ROOT / "recordings"
-PLAYABLE = tuple(f"trial{i:02d}" for i in range(2, 13))
+PLAYABLE = tuple(f"trial{i:02d}" for i in range(2, 13)) + (
+    "stage02", "stage03", "stage04", "stage05", "stage06", "return1", "return2", "return3")
 
 # A relevant atomic observation is required for consequential conclusions.
 NEEDED = {
@@ -58,15 +61,23 @@ class Game(SceneConversation):
         self.requests = {}
         self.detective = Detective(self.h, self.broker, case, strategy)
         self.attempts = Counter()
+        self.expose_at = -1
         self.solved = None
         self.tape_end = 0
         self.turns = 0
         self.replaying = False
         self.problems = []
+        self.transition = None
         if recording:
             if recording.get("case") != case or recording.get("schema") not in (3, *KERNELS.values()) or ask:
                 raise ValueError("这份录制无法播放。")
             self.broker.schema = recording["schema"]
+            if "transition" in recording:
+                after = recording["transition"]
+                if not isinstance(after, int) or recording["schema"] != 11 or not 0 < after < recording["steps"]:
+                    raise ValueError("录制的续演位置无效。")
+                self.transition = after
+                self.broker.schema = 6
             self.broker.legacy = recording["schema"] == 3
             self.replaying = True
             self.broker.tape = recording["calls"]
@@ -196,6 +207,12 @@ class Game(SceneConversation):
     def detect(self, options):
         if not self.broker.live:
             return self.detective.demo(options)
+        if self.broker.guided:
+            options = [a for a in options if a.kind != "solve"]
+            self.detective.inquiry.current = None
+            self.detective.inquiry.refresh(self.place(), options, self.h.ledger.entries, self.broker.tick)
+            if self.broker.pursues:
+                self.detective.field.remember(self.place(), options)
         # The player keeps every action. With no new information an autonomous
         # detective must switch tactics before resuming an identical wait.
         history = [e["action"] for e in self.events if e["kind"] == "act"]
@@ -214,6 +231,11 @@ class Game(SceneConversation):
             if pending and pending[-1]["step"] == self.broker.tick - 1:
                 if reply := self.pick_up(pending[-1]):
                     return reply
+            offer = openings.hear(self, options) if self.broker.responsive else None
+            if self.broker.guided and not pending and not offer:
+                verdict = reflection.consider(self)
+                if verdict:
+                    return verdict
             state = self.director.enter(self.h.loc, self.tick)
             self.director.advise(self.world_agent, state, options,
                                  [(r.source, r.channel, r.text) for r in self.h.obs[-8:]])
@@ -252,9 +274,33 @@ class Game(SceneConversation):
                 options = pacing.alternatives(self, options, state, pending)
                 if state.suggestion not in {o.label for o in options}:
                     scene.pop("可考虑的下一步（可另选）", None)
+        planned = None
+        if self.broker.pursues and not pending and not offer:
+            planner = self.detective.field
+            planned = planner.attempt(self.detective, self.scene(), options, self.data["brief"],
+                                      self.deadline - self.tick, self.broker.tick)
+            if planner.last_decision:
+                self.log("commitment", "holmes", "自行选择待核问题", {"holmes"}, choice=planner.last_decision)
+        if planned:
+            scene.pop("可考虑的下一步（可另选）", None)
+        elif self.broker.responsive and offer:
+            e, action = offer
+            if action not in options:
+                options.append(action)
+            scene["当事人刚刚主动提起"] = self.name(e["who"]) + "：“" + e["text"] + "”"
+            scene["回应选择"] = "若愿意，可当场" + action.label + "。也可另有打算。"
+            scene.pop("可考虑的下一步（可另选）", None)
+        elif self.broker.reflective and not pending and (
+                method := self.detective.inquiry.pursue(scene, options, self.broker.tick)):
+            scene.pop("可考虑的下一步（可另选）", None)
+            self.log("testing", "holmes", method.label, {"holmes"}, method=method.key)
+        elif self.broker.guided and not pending:
+            self.detective.inquiry.attend(scene, options, self.broker.tick, responsive=self.broker.responsive)
+            if self.detective.inquiry.current:
+                scene.pop("可考虑的下一步（可另选）", None)
         allow_open = not self.broker.paced or pacing.open_slot(state, pending)
-        a = self.detective.act(scene, self.data["brief"], self.notes, self.deadline - self.tick, options,
-                               allow_open=allow_open)
+        a = planned or self.detective.act(scene, self.data["brief"], self.notes, self.deadline - self.tick, options,
+                                          allow_open=allow_open)
         if a.kind == "say" and not a.text:
             options = [o for o in options if o.kind != "say"]
             self.detective.reject("刚才没有说出口，先查验别处。", self.clock())
@@ -279,6 +325,12 @@ class Game(SceneConversation):
                     scene["尚未执行"] = original.text
                 a = self.detective.act(scene if self.broker.interactive else self.scene(), self.data["brief"], self.notes,
                                        self.deadline - self.tick, options, allow_open=False)
+        if self.broker.responsive and a.kind == "move" and not pending and not planned:
+            prev = a
+            checked = self.detective.inquiry.departures.copy()
+            a = self.detective.depart(self.scene(), a, options, self.data["brief"])
+            if checked != self.detective.inquiry.departures:
+                self.log("departure", "holmes", "临行复议", {"holmes"}, intended=prev.key, choice=a.key)
         if a.text and a.kind in ("ask", "solve", "say", "assign"):
             allowed = self.h.grounded(self.scene()) + (a.label if a.kind != "say" else "")
             issue = draft_issue(self.case, a.text, allowed) if self.broker.interactive else ""
@@ -454,9 +506,17 @@ class Game(SceneConversation):
     def _apply(self, action, text):
         if self.done:
             raise ValueError("调查已经结束。")
+        if action == self.mask("theories") and not text and self.broker.schema >= 8:
+            if self.expose_at == self.turns or not any(a.kind == "solve" for a in self.available()):
+                raise ValueError("暂时没有新的推断可供查阅。")
+            self.expose_at = self.turns
+            self.tell("hint", "可在「行动与结案」里对照不同推断。继续调查后，选项会重新收起。")
+            self.rev += 1
+            return
         if self.replaying and (action not in ("auto", "hint") or text):
             self.replaying = False
             self.broker.tape = None
+            self.transition = None
         options = self.available()
         if not self.broker.live:
             # Decode a takeover click using the menu the player actually
@@ -464,9 +524,27 @@ class Game(SceneConversation):
             self.broker.schema = KERNELS["current"]
         self.player_turn = action != "auto" or bool(text.strip())
         self.broker.tick = self.turns + 1
+        if self.transition and self.turns < self.transition and not self.player_turn:
+            # Shadow memory has no influence on the original prefix.
+            self.detective.inquiry.refresh(self.place(), options, self.h.ledger.entries, self.broker.tick)
+            self.detective.field.remember(self.place(), options)
         if action == "hint":
             item = next((a for a in options if a.kind in ("inspect", "ask", "read")), options[0])
             tip = "不妨试试这一步，" + item.label + "。"
+            if self.broker.schema >= 8:
+                # Looking at a hint must not advance an investigation or a replay.
+                memory = copy.deepcopy(self.detective.inquiry)
+                memory.refresh(self.place(), options, self.h.ledger.entries, self.broker.tick)
+                q = memory.choose(self.place(), options, self.broker.tick, manual=True)
+                if q:
+                    tip = ("想到先前在" + q.place + "的情形，" if q.way else "") + q.text
+                elif item.kind == "move":
+                    tip = self.place(item.key) + "那边，还有谁能印证这件事？"
+                else:
+                    tip = "还有哪些话只凭转述，能找一件原物来印证吗？"
+                self.tell("hint", tip)
+                self.rev += 1
+                return
             self.tell("hint", tip)
             self.note("提示", tip, "案卷")
             self.rev += 1
@@ -490,6 +568,15 @@ class Game(SceneConversation):
         start = len(self.story)
         before = len(self.events)
         known = self.known()
+        if self.player_turn and self.broker.schema >= 8:
+            self.detective.inquiry.refresh(self.place(), options, self.h.ledger.entries, self.broker.tick)
+        if self.broker.guided and not self.player_turn:
+            reflection.publish_thought(self, a)
+        if self.broker.schema >= 8 or self.transition:
+            self.detective.inquiry.record(a)
+            if self.broker.reflective and self.detective.inquiry.hypothesis_test and (
+                    a.key == self.detective.inquiry.hypothesis_test[0].key):
+                self.detective.inquiry.hypothesis_test = None
         if self.broker.interactive:
             state = self.director.enter(self.h.loc, self.tick)
             d = self.detective.last_choice
@@ -523,6 +610,8 @@ class Game(SceneConversation):
             if frame:
                 self.tell("scene", frame)
         self.turns += 1
+        if self.transition == self.turns:
+            self.broker.schema = 11
         if self.replaying and self.turns >= self.tape_end:
             self.replaying = False
             self.broker.tape = None
@@ -536,6 +625,10 @@ class Game(SceneConversation):
 
     def view(self):
         choices = [dict(id=self.mask(i), kind=o.kind, label=o.label) for i, o in enumerate(self.available())]
+        if self.broker.schema >= 8 and self.expose_at != self.turns and any(
+                c["kind"] == "solve" for c in choices):
+            choices = [c for c in choices if c["kind"] != "solve"]
+            choices.append(dict(id=self.mask("theories"), kind="other", label="展开可提交的推断（含案情假设）"))
         review = [dict(time=e["time"], place=self.book.zones.get(e["at"], "途中"),
                        text=("当时未见 · " if "holmes" not in e["to"] else "") + e["text"]) for e in self.events
                   if self.done and e["kind"] in ("send", "read", "replan", "withdraw", "intend", "breach",

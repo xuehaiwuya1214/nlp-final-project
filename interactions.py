@@ -4,6 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 import re
 import pacing
+import openings
 import recipient
 
 from agents import Bid, Decision, Floor
@@ -172,13 +173,24 @@ class SceneConversation(Conversation):
         if not seen:
             return
         who = min(seen, key=lambda k: (self.floor.last[-4:].count(k), k != "watson", k))
+        offers = {}
+        if self.broker.responsive:
+            offers = {k: item for k in seen if (item := openings.opportunity(self, k))}
+            if offers:
+                who = min(offers)
         why = "你看见：" + seen[who] + "。只依据你能亲见的动作，确有独特疑问或顾虑才开口。"
-        d = self.people[who].decide(self.scene(who), why,
-                {"quiet": "暂不打扰", "ask": "对刚才的做法提出质疑或追问", "join": "主动补充一项亲历"},
+        options = {"quiet": "暂不打扰", "ask": "对刚才的做法提出质疑或追问", "join": "主动补充一项亲历"}
+        if offers:
+            self.flags["offered_" + who] = True
+            why += "你本人可以让人查看" + offers[who] + "。考虑自己求助的初衷，愿不愿意提醒他这件事？"
+            options["offer"] = "趁眼前的停顿，问他要不要亲眼看看" + offers[who] + "，暂不拿出"
+        d = self.people[who].decide(self.scene(who), why, options,
                 Decision("quiet"), kind="initiative")
         self.flags["next_bid"] = self.tick + 3
         self.log("bid", who, d.verb)
-        if d.verb != "quiet":
+        if d.verb == "offer":
+            openings.volunteer(self, who, d, why)
+        elif d.verb != "quiet":
             self.initiate(who, "holmes", d, why)
 
     def offer_aside(self, x):

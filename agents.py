@@ -10,7 +10,8 @@ from dataclasses import asdict, dataclass, field
 from casebook import Ledger
 from model import BudgetError, ModelError
 
-KERNELS = {"scenes": 4, "tuned": 5, "verified": 6, "current": 7}
+KERNELS = {"scenes": 4, "tuned": 5, "verified": 6, "unguided": 7, "prompted": 8,
+           "responsive": 9, "reflective": 10, "field": 11, "closing": 12, "current": 13}
 
 
 def short(value, size=100):
@@ -62,6 +63,22 @@ class Broker:
         # v3 tapes must consume exactly their original requests and actions.
         self.legacy = False
         self.schema = KERNELS["current"]
+
+    @property
+    def pursues(self):
+        return self.live and self.schema >= 11
+
+    @property
+    def reflective(self):
+        return self.live and self.schema >= 10
+
+    @property
+    def responsive(self):
+        return self.live and self.schema >= 9
+
+    @property
+    def guided(self):
+        return self.live and self.schema >= 8
 
     @property
     def verified(self):
@@ -215,6 +232,7 @@ class Decision:
     motive: str = ""
     condition: str = ""
     response: str = ""
+    thought: str = ""
 
 
 @dataclass
@@ -388,6 +406,26 @@ class Character:
             prompt += ("行动要能检验一个具体猜想。分清证人拒绝交代与证人承认事实。"
                        "证人能做的事须等他本人答复。若已有足够互证，请作决断，别为凑齐细节耽误时机。"
                        "走到尽头就回想去过的路，优先去尚有关键疑点的地点。不要向同伴重复打听双方都不知道的事。")
+        if self.broker.guided and kind == "detective":
+            prompt += (
+                "先回到委托人真正的难处。原件在眼前时把它和口述分开核实。不同证人的片段可比照，"
+                "如果一个人讲了过程但没让你看实物，明确说出请求。问及日常规矩，问清具体时段和例外。"
+                "同一件事的两个紧密相关的条件可以合在一句里问。听过的答案就不再问，只追缺少的一半。"
+                "若有一闪而过的疑点，衡量是否值得核实，自己作选择。尚未试过的具体检验胜过空谈。"
+                "别把动机猜测写成事实。可选中不列出结案答案，你会另有机会独立归纳。"
+            )
+            if "忽然想到，未必值得追究" in scene:
+                prompt += ("若正要沿着这个疑点行动，可以另填“念头”，用福尔摩斯自己的口吻写一句短短的内心疑问，"
+                           "借一项已知细节引出另一个问题。只用见过听过的东西，绝不预测结果、点出嫌疑或写下一步指令。"
+                           "不照抄提示，不与即将说的话重复。若并无触动就留空。")
+            if self.broker.responsive:
+                prompt += ("当事人主动提出可以看某物时，若与案情相关就把握这次机会。要看时仍须亲口请求或亲手查验。"
+                           "你可以暂时不同意谈话的方向。在各地奔走两次仍没新收获，就回到有具体待核问题的地点，"
+                           "不要为等信或闲谈耽误现场。见过的原件、现场、新证词应互相印证。")
+        if self.broker.guided and kind == "exchange" and self.who != "holmes":
+            prompt += ("遇到明确的取看、出示或带路请求，请按你的利害决定是否同意。愿意当场做时选择reply，"
+                       "填同意为true，答话说出允许之意，再由现场完成动作。只谈物件或有所顾虑时仍可保留。"
+                       "对方若问一件事紧密相连的两个条件，可以同时选两条相关的本人材料，别遗漏自己的限制条件。")
         raw = self.broker.call(self.who + "." + kind, prompt, packet,
                                accept=lambda x: str(x.get("选")) in choices)
         if raw is None:
@@ -399,7 +437,8 @@ class Character:
                         raw.get("态度") if raw.get("态度") in ("采信", "存疑", "不信") else "存疑",
                         short(raw.get("看法"), 64), short(raw.get("交往"), 32), raw.get("同意") is True,
                         short(raw.get("对象"), 20), short(raw.get("本幕目的"), 48),
-                        short(raw.get("让步条件"), 48), short(raw.get("回应"), 8))
+                        short(raw.get("让步条件"), 48), short(raw.get("回应"), 8),
+                        short(raw.get("念头"), 70) if self.broker.guided else "")
 
     def speak(self, scene, decision, question, default, *, revision=""):
         """A granted turn can express, qualify or withhold what was selected."""
@@ -432,6 +471,13 @@ class Character:
             packet["分辨转述"] = ("拒答没有承认任何事。引述别人要能指出本人当时的原话。"
                                "别人转述的说法可能有误，不要随声附和。"
                                "受人所托还未查验时别编结果，想实际派人、写信或动身就让出话轮。")
+        if self.broker.guided and len(selected) >= 2:
+            packet["说话分寸"] = ("若问题问的是同一件事的两个条件，且选出的材料恰能回答，可以在一句话里"
+                              "把二者交代明白。保持本人意愿和口吻，不补齐不知道的事。")
+        if self.broker.reflective and selected:
+            packet["贴合回忆"] = ("愿意答时，选一件亲历说完整。时间说清哪一段日子、每天从何时到何时，"
+                               "动作说清谁在哪儿做了什么。涉及规矩讲清条件，别把假设说成已经发生。"
+                               "没把握的地方仍可以保留。尽量用一句有本人脾气的短话。")
         raw = self.broker.call(self.who + ".speak",
             "你刚获得发言机会。用有生活气息的中文写你此刻会说的一两句话，像柯南·道尔笔下的英国人。"
             "带着自己的目的开口，主动补充、质疑、辩解或讨个说法。能用一件具体经历带出态度就不列举资料。"
@@ -465,6 +511,14 @@ class Character:
         packet = {"身份": self.name, "在场": scene, "已知": self.card["background"],
                   "开场": self.opening, "亲历": self.retrieve(question),
                   "允许披露的命题": chosen, "他人刚说": question, "原话": quote, "神态": gesture}
+        if self.broker.responsive:
+            from grounding import duration_facts
+            if derived := duration_facts(chosen.values()):
+                packet["可核算的时长（仅用于复核，不独立计证）"] = derived
+        if self.broker.reflective and chosen:
+            packet["逐条核对"] = ("原话可以用自然语序、代词、口语改写材料。含义全同但次序不同的，"
+                               "截取能涵盖整个意思的较长连续原话，必要时用整句。认真抄写原话，"
+                               "不准抄材料。必须核对谁做了什么、否定、关键细节和时间范围，不漏掉第二条。")
         if self.broker.interactive:
             packet["核验要求"] = ("逐一核查客观断言和问句预设，特别是‘没有遇见过’‘从未往来’等绝对否定、"
                               "凭空多出的人际关系、场景物件、具体时日。没有记录不等于已知没有，不能用常识补证。"
@@ -498,7 +552,41 @@ class Character:
             return short(raw.get("问题")) or "话中包含没有依据的事实", []
         if attributed and not supports_attribution(packet["亲历"], raw, self.name):
             return "找不到当事人明确承认的原话。只说自己看到的事实或请对方澄清。", []
-        return "", verified_spans(quote, raw["证词"], chosen)
+        spans = verified_spans(quote, raw["证词"], chosen)
+        if self.broker.reflective and chosen:
+            # Copying a paraphrase (or changing its word order) can invalidate
+            # an otherwise sound audit. A new reader selects from fixed quotes.
+            failed = {row.get("编号") for row in raw["证词"] if isinstance(row, dict)
+                      and isinstance(row.get("编号"), str)} - {k for k, _ in spans}
+            if self.broker.schema >= 12:
+                # Reordering is recoverable. An entirely absent quotation is not.
+                failed &= {row.get("编号") for row in raw["证词"] if isinstance(row, dict)
+                           and isinstance(row.get("编号"), str) and isinstance(row.get("片段"), str)
+                           and len(words(row["片段"]) & words(quote)) >= 2}
+            missing = {k: v for k, v in chosen.items() if k in failed}
+            if missing:
+                spans.extend(self.realign(quote, missing))
+        return "", spans
+
+    def realign(self, quote, missing):
+        if re.search("否认|绝非|并非|哪里|没说|不是说|或许|兴许|未必|可能|[？?]", quote):
+            return []
+        pieces = [p for p in re.split(r"(?<=[，。！？；])", quote) if p.strip()]
+        candidates = {str(i): s for i, s in enumerate(dict.fromkeys(
+            "".join(pieces[a:b]) for a in range(min(10, len(pieces)))
+            for b in range(a+1, min(10, len(pieces), a+4)+1)))}
+        review = self.broker.call(self.who + ".alignment",
+            "独立复核一段证言。只选说话人对给定命题完整肯定、含义相同的最短连续候选编号。"
+            "缺一项关键条件、主体、时段、地点或因果不同、否认、推测、反问、相似但不完整均不算。"
+            "不根据提问者或常识补全。每条可选择不匹配。"
+            '返回 {"匹配":[{"命题":"m编号","原话":"候选编号"}]}。没有匹配时返回空数组。',
+            {"说话人": self.name, "证言": quote, "命题": missing, "候选": candidates},
+            temp=0, limit=1200, accept=lambda r: isinstance(r.get("匹配"), list))
+        if not review:
+            return []
+        rows = [{"编号": r["命题"], "片段": candidates.get(str(r.get("原话")), "")}
+                for r in review["匹配"] if isinstance(r, dict) and isinstance(r.get("命题"), str)]
+        return verified_spans(quote, rows, missing)
 
 
 def verified_spans(quote, cited, chosen):

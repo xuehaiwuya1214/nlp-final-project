@@ -35,6 +35,11 @@ def play(case, client, run, steps, strategy="react", chars=0, kernel=None):
         if previous["strategy"] != strategy or previous["case"] != case or previous["schema"] not in KERNELS.values():
             raise ValueError("用不同的运行名开始新实验。")
         g.broker.schema = previous["schema"]
+        if "transition" in previous:
+            if previous["schema"] != 11 or not 0 < previous["transition"] <= previous["steps"]:
+                raise ValueError("续演起点不合法。")
+            g.transition = previous["transition"]
+            g.broker.schema = 6
         g.broker.tape = previous["calls"]
         g.broker.output.update(previous["calls"])
         g.broker.failures.extend(previous.get("failures", []))
@@ -48,6 +53,8 @@ def play(case, client, run, steps, strategy="react", chars=0, kernel=None):
         n = sum(len(re.sub(r"\s", "", x["text"])) for x in g.stage)
         trace = dict(case=case, steps=g.rev, strategy=strategy, schema=g.broker.schema,
                      calls=g.broker.output, failures=g.broker.failures)
+        if g.transition:
+            trace["transition"] = g.transition
         save(tape, trace)
         save(directory / "trace.json", dict(story=g.story, script=g.stage, events=g.events, notes=g.notes, flags=g.flags,
              completed_steps=g.rev, outcome=g.outcome, issues=g.problems, failures=g.broker.failures, chars=n,

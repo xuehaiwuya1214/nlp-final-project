@@ -1,0 +1,634 @@
+{
+  "clock": {
+    "claims": 90,
+    "blocked_before": 14,
+    "blocked_after": 11,
+    "changes": [
+      {
+        "run": "stage04",
+        "case": "league",
+        "step": 22,
+        "conversions": [
+          "由上述起止时刻可算出历时四个小时。",
+          "10点",
+          "14点"
+        ],
+        "statement": "ec63a4f46e78f262c69e0f8392afa3a37e07b2dc72390557acceb12c1b4b4a6f"
+      },
+      {
+        "run": "return3",
+        "case": "league",
+        "step": 33,
+        "conversions": [
+          "由上述起止时刻可算出历时四个小时。",
+          "10点",
+          "14点"
+        ],
+        "statement": "d7f5c11949f5ef8e887681de24e20167a1177f6109af50c7dc52259afca8fc69"
+      },
+      {
+        "run": "return3",
+        "case": "league",
+        "step": 36,
+        "conversions": [
+          "由上述起止时刻可算出历时四个小时。",
+          "10点",
+          "14点"
+        ],
+        "statement": "b9e97279cee83df232efc6ae526c49d7e8219e90aeeeec5d870f6822916a5ae5"
+      }
+    ]
+  },
+  "cold": {
+    "students": {
+      "case": "students",
+      "steps": 26,
+      "tick": 19,
+      "result": "调查中",
+      "outcome": "",
+      "correct": null,
+      "first_eligible": null,
+      "milestones": {
+        "10": {
+          "coverage": 0.666667,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "mud",
+                "track",
+                "practice"
+              ],
+              "total": 5
+            },
+            {
+              "index": 3,
+              "missing": [
+                "gloves"
+              ],
+              "total": 3
+            }
+          ],
+          "materials": 15,
+          "comparisons": 2
+        },
+        "20": {
+          "coverage": 0.8,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "practice"
+              ],
+              "total": 5
+            },
+            {
+              "index": 3,
+              "missing": [
+                "gloves"
+              ],
+              "total": 3
+            }
+          ],
+          "materials": 26,
+          "comparisons": 3
+        },
+        "26": {
+          "coverage": 0.8,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "practice"
+              ],
+              "total": 5
+            },
+            {
+              "index": 3,
+              "missing": [
+                "gloves"
+              ],
+              "total": 3
+            }
+          ],
+          "materials": 31,
+          "comparisons": 3
+        }
+      },
+      "final": {
+        "coverage": 0.8,
+        "eligible": false,
+        "paths": [
+          {
+            "index": 1,
+            "missing": [
+              "practice"
+            ],
+            "total": 5
+          },
+          {
+            "index": 3,
+            "missing": [
+              "gloves"
+            ],
+            "total": 3
+          }
+        ],
+        "materials": 31,
+        "comparisons": 3
+      },
+      "fresh_steps": [
+        1,
+        2,
+        5,
+        7,
+        9,
+        10,
+        12,
+        13,
+        15,
+        18,
+        24,
+        25
+      ],
+      "new_after_20": 2,
+      "events": {
+        "turns": 26,
+        "events": 262,
+        "actions": [
+          "proofs",
+          "pencil",
+          "deduce.pencil.unusual_width",
+          "court",
+          "window",
+          "deduce.window.height_limit",
+          "key",
+          "study",
+          "desk",
+          "carpet",
+          "bedroom",
+          "mud",
+          "casement",
+          "study",
+          "roster",
+          "court",
+          "field",
+          "track",
+          "say",
+          "deduce.pencil.blunt_edge",
+          "say",
+          "court",
+          "study",
+          "chair",
+          "return",
+          "probe.side_entrance"
+        ],
+        "longest_wait": 0,
+        "waits": 0,
+        "speech": 23,
+        "checked_spans": 12,
+        "decisions": 8,
+        "attempted_open_unresolved": 1,
+        "sent": 3,
+        "delivered": 3,
+        "opened": 3,
+        "rewrites": 0,
+        "withheld": 0,
+        "guards": 1,
+        "new_opportunities": 1,
+        "fieldwork": 0
+      },
+      "nudges": 10,
+      "taken": 6,
+      "reopened": 2,
+      "offers": 0,
+      "thoughts": 4,
+      "reviews": 5,
+      "deferred": 3,
+      "event_sha256": "9873a680882733cf3f28dba07f5c0baa58d56b68b03696036239b3b5a582e3ab",
+      "observations_sha256": "e08cff4e2eb97beed8f5d48502e011500a14b3008f5c23d3096274b8440cd1f7"
+    },
+    "league": {
+      "case": "league",
+      "steps": 26,
+      "tick": 18,
+      "result": "调查中",
+      "outcome": "",
+      "correct": null,
+      "first_eligible": null,
+      "milestones": {
+        "10": {
+          "coverage": 0.75,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "knees",
+                "paving",
+                "row"
+              ],
+              "total": 6
+            },
+            {
+              "index": 3,
+              "missing": [
+                "slabs"
+              ],
+              "total": 4
+            }
+          ],
+          "materials": 13,
+          "comparisons": 1
+        },
+        "20": {
+          "coverage": 0.75,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "knees",
+                "paving"
+              ],
+              "total": 6
+            },
+            {
+              "index": 3,
+              "missing": [
+                "slabs"
+              ],
+              "total": 4
+            }
+          ],
+          "materials": 15,
+          "comparisons": 2
+        },
+        "26": {
+          "coverage": 0.833333,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "knees"
+              ],
+              "total": 6
+            },
+            {
+              "index": 3,
+              "missing": [
+                "slabs"
+              ],
+              "total": 4
+            }
+          ],
+          "materials": 16,
+          "comparisons": 3
+        }
+      },
+      "final": {
+        "coverage": 0.833333,
+        "eligible": false,
+        "paths": [
+          {
+            "index": 1,
+            "missing": [
+              "knees"
+            ],
+            "total": 6
+          },
+          {
+            "index": 3,
+            "missing": [
+              "slabs"
+            ],
+            "total": 4
+          }
+        ],
+        "materials": 16,
+        "comparisons": 3
+      },
+      "fresh_steps": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        14,
+        18,
+        24
+      ],
+      "new_after_20": 1,
+      "events": {
+        "turns": 26,
+        "events": 239,
+        "actions": [
+          "cuff",
+          "notice",
+          "hours",
+          "say",
+          "deduce.cuff.writing_posture",
+          "description",
+          "say",
+          "ad",
+          "square",
+          "shop",
+          "probe.shopfront",
+          "square",
+          "street",
+          "row",
+          "deduce.row.adjacency",
+          "bank",
+          "say",
+          "gold",
+          "probe.corridor",
+          "slabs",
+          "gold",
+          "street",
+          "square",
+          "paving",
+          "deduce.paving.front_extent",
+          "shop"
+        ],
+        "longest_wait": 0,
+        "waits": 0,
+        "speech": 27,
+        "checked_spans": 9,
+        "decisions": 2,
+        "attempted_open_unresolved": 1,
+        "sent": 0,
+        "delivered": 0,
+        "opened": 0,
+        "rewrites": 5,
+        "withheld": 2,
+        "guards": 1,
+        "new_opportunities": 2,
+        "fieldwork": 0
+      },
+      "nudges": 9,
+      "taken": 7,
+      "reopened": 2,
+      "offers": 1,
+      "thoughts": 1,
+      "reviews": 4,
+      "deferred": 4,
+      "event_sha256": "cedb11789f0ac9d1862e8b5ebc52d06a3aebf8f27dcbf25ab317ba4c2218e6b6",
+      "observations_sha256": "aa989431100ac867cfc08409ce32bcce370f28f1104530a150e4eaacb96832d8",
+      "protection": {
+        "gold": "在库",
+        "arrested": false,
+        "action": "未布置"
+      }
+    },
+    "hound": {
+      "case": "hound",
+      "steps": 26,
+      "tick": 23,
+      "result": "调查中",
+      "outcome": "",
+      "correct": null,
+      "first_eligible": null,
+      "milestones": {
+        "10": {
+          "coverage": 0.0,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "scent",
+                "prints",
+                "path"
+              ],
+              "total": 3
+            },
+            {
+              "index": 2,
+              "missing": [
+                "family",
+                "likeness",
+                "paste",
+                "prints"
+              ],
+              "total": 4
+            }
+          ],
+          "materials": 10,
+          "comparisons": 2
+        },
+        "20": {
+          "coverage": 0.0,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "scent",
+                "prints",
+                "path"
+              ],
+              "total": 3
+            },
+            {
+              "index": 2,
+              "missing": [
+                "family",
+                "likeness",
+                "paste",
+                "prints"
+              ],
+              "total": 4
+            }
+          ],
+          "materials": 14,
+          "comparisons": 2
+        },
+        "26": {
+          "coverage": 0.333333,
+          "eligible": false,
+          "paths": [
+            {
+              "index": 1,
+              "missing": [
+                "scent",
+                "path"
+              ],
+              "total": 3
+            },
+            {
+              "index": 2,
+              "missing": [
+                "family",
+                "likeness",
+                "paste"
+              ],
+              "total": 4
+            }
+          ],
+          "materials": 19,
+          "comparisons": 2
+        }
+      },
+      "final": {
+        "coverage": 0.333333,
+        "eligible": false,
+        "paths": [
+          {
+            "index": 1,
+            "missing": [
+              "scent",
+              "path"
+            ],
+            "total": 3
+          },
+          {
+            "index": 2,
+            "missing": [
+              "family",
+              "likeness",
+              "paste"
+            ],
+            "total": 4
+          }
+        ],
+        "materials": 19,
+        "comparisons": 2
+      },
+      "fresh_steps": [
+        1,
+        3,
+        4,
+        7,
+        14,
+        17,
+        18,
+        24,
+        26
+      ],
+      "new_after_20": 2,
+      "events": {
+        "turns": 26,
+        "events": 275,
+        "actions": [
+          "boots",
+          "london",
+          "warning",
+          "article",
+          "L1",
+          "deduce.article.short_blade",
+          "ink",
+          "deduce.ink.hotel_desk",
+          "field.警告信的用字",
+          "field.军用地形图",
+          "report",
+          "wait",
+          "station",
+          "hall",
+          "doctor",
+          "gallery",
+          "candle",
+          "say",
+          "report",
+          "say",
+          "say",
+          "hall",
+          "moor",
+          "prints",
+          "merripit",
+          "path"
+        ],
+        "longest_wait": 1,
+        "waits": 1,
+        "speech": 29,
+        "checked_spans": 6,
+        "decisions": 10,
+        "attempted_open_unresolved": 4,
+        "sent": 4,
+        "delivered": 4,
+        "opened": 4,
+        "rewrites": 5,
+        "withheld": 1,
+        "guards": 0,
+        "new_opportunities": 1,
+        "fieldwork": 2
+      },
+      "nudges": 6,
+      "taken": 4,
+      "reopened": 0,
+      "offers": 0,
+      "thoughts": 0,
+      "reviews": 5,
+      "deferred": 0,
+      "event_sha256": "ab78afa40484a74f3dae340ca3c3e470407838824f39d7e7cf46d09d9b45ac26",
+      "observations_sha256": "51e974381730b7d638cacd80a799e7289d8f59bb52db0b78566fdae360ff8a6d"
+    }
+  },
+  "last_action": {
+    "return1-students": {
+      "skipped": false,
+      "original": "调查中",
+      "correct": true,
+      "result": "推断成立",
+      "checked": true
+    },
+    "return1-league": {
+      "skipped": false,
+      "original": "调查中",
+      "correct": null,
+      "result": "调查中",
+      "checked": false
+    },
+    "return1-hound": {
+      "skipped": false,
+      "original": "调查中",
+      "correct": null,
+      "result": "调查中",
+      "checked": false
+    },
+    "return2-students": {
+      "skipped": false,
+      "original": "调查中",
+      "correct": null,
+      "result": "调查中",
+      "checked": false
+    },
+    "return2-league": {
+      "skipped": true,
+      "result": "正确结案",
+      "step": 33
+    },
+    "return2-hound": {
+      "skipped": false,
+      "original": "时限已到",
+      "correct": null,
+      "result": "调查时限已到",
+      "checked": true
+    },
+    "return3-students": {
+      "skipped": false,
+      "original": "调查中",
+      "correct": null,
+      "result": "调查中",
+      "checked": true
+    },
+    "return3-league": {
+      "skipped": false,
+      "original": "调查中",
+      "correct": null,
+      "result": "调查中",
+      "checked": false
+    },
+    "return3-hound": {
+      "skipped": false,
+      "original": "调查中",
+      "correct": null,
+      "result": "调查中",
+      "checked": false
+    }
+  }
+}
