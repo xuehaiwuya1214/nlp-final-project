@@ -300,7 +300,9 @@ class World:
         self.emit("arrive", who, names + "到了" + self.place(dest) + "。", loc=dest, travelers=group)
         self.observe_visitors(dest, names + "到了。")
         if "holmes" in group:
-            self.emit("setting", "现场", self.places[dest]["arrival"], set(group), loc=dest)
+            revisiting = self.broker.paced and self.h.route.count(self.place(dest)) > 1
+            if not revisiting:
+                self.emit("setting", "现场", self.places[dest]["arrival"], set(group), loc=dest)
             self.new_opportunity(dest)
         if self.case == "hound" and "henry" in group:
             self.flags["danger"] = ("有伴" if "watson" in group else "独行") if dest == "moor" else "在庄"

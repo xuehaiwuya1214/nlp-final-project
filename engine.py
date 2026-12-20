@@ -8,6 +8,7 @@ from collections import Counter
 from pathlib import Path
 
 import affordances
+import pacing
 from agents import Broker
 from casebook import CASES, DATA, CaseBook, Entry, read_json
 from detective import Detective
@@ -17,7 +18,7 @@ from direction import Action, novel_terms
 
 ROOT = Path(__file__).resolve().parent
 RECORDINGS = ROOT / "recordings"
-PLAYABLE = ("trial02", "trial03", "trial04", "trial05", "trial06")
+PLAYABLE = ("trial02", "trial03", "trial04", "trial05", "trial06", "trial07", "trial08", "trial09")
 
 # A relevant atomic observation is required for consequential conclusions.
 NEEDED = {
@@ -57,8 +58,9 @@ class Game(SceneConversation):
         self.replaying = False
         self.problems = []
         if recording:
-            if recording.get("case") != case or recording.get("schema") not in (3, 4) or ask:
+            if recording.get("case") != case or recording.get("schema") not in (3, 4, 5) or ask:
                 raise ValueError("这份录制无法播放。")
+            self.broker.schema = recording["schema"]
             self.broker.legacy = recording["schema"] == 3
             self.replaying = True
             self.broker.tape = recording["calls"]
@@ -230,7 +232,13 @@ class Game(SceneConversation):
                 if (recent[-1] == self.h.loc and
                         any(a.kind in ("read", "ask", "inspect", "move") for a in alternatives)):
                     options = alternatives
-        a = self.detective.act(scene, self.data["brief"], self.notes, self.deadline - self.tick, options)
+            if self.broker.paced:
+                options = pacing.alternatives(self, options, state, pending)
+                if state.suggestion not in {o.label for o in options}:
+                    scene.pop("可考虑的下一步（可另选）", None)
+        allow_open = not self.broker.paced or pacing.open_slot(state, pending)
+        a = self.detective.act(scene, self.data["brief"], self.notes, self.deadline - self.tick, options,
+                               allow_open=allow_open)
         if a.kind == "say" and not a.text:
             options = [o for o in options if o.kind != "say"]
             self.detective.reject("刚才没有说出口，先查验别处。", self.clock())
@@ -258,17 +266,26 @@ class Game(SceneConversation):
         if a.text and a.kind in ("ask", "solve", "say", "assign"):
             allowed = self.h.grounded(self.scene()) + (a.label if a.kind != "say" else "")
             issue = draft_issue(self.case, a.text, allowed) if self.broker.interactive else ""
-            if novel_terms(a.text, allowed) or issue:
+            unseen = novel_terms(a.text, allowed)
+            if self.broker.paced and not issue and not unseen:
+                if a.kind in ("say", "ask") and pacing.repeated(self.h, a.text):
+                    issue = "同侦探刚说过的内容重复，转去核实。"
+                    self.log("repeat_blocked", "holmes", issue)
+                elif pacing.needs_verification(a):
+                    issue, _ = self.h.check_speech(self.scene(), "", a.text, "", list(self.h.personal))
+            if unseen or issue:
                 self.log("guard", "holmes", issue or "提问或结案包含未知专名。")
                 if self.broker.interactive:
                     self.detective.last_choice = None
-                    corrected = repair_action(self, a)
+                    corrected = repair_action(self, a) if not issue or not self.broker.paced else None
                     if corrected:
                         self.log("repair", "holmes", "核对并保留有依据的回应。")
                         return corrected
                     self.detective.reject("说法缺乏根据，未执行。换个可在现场核实的办法。", self.clock())
                     self.problems.append((self.turns + 1, "guard_failed"))
                     safe = [o for o in options if o.kind in ("read", "inspect", "move", "wait")]
+                    if self.broker.paced:
+                        safe = [o for o in safe if o.kind != "wait"] or safe
                     return self.detective.act(scene, self.data["brief"], self.notes, self.deadline-self.tick,
                                               safe, allow_open=False) if safe else Action("wait", "wait", "原地等候")
                 self.problems.append((self.turns + 1, "unseen_term"))

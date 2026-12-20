@@ -245,6 +245,9 @@ class SceneDirector:
             return ""
         body = [r["text"] for r in records]
         data = {"地点与时刻": scene, "已经发生": body, "文风": style}
+        if self.broker.paced:
+            data["叙述边界"] = ("依据刚发生的动作，最多写一个具体可见的停顿或姿态。不要添置物件、推断先前经历、"
+                             "改写人物位置或交接物品。光靠原记录就能读懂时请留空。")
         raw = self.broker.call("narrator",
             "为中文侦探小说写一句简短的过渡。借眼前具体物件、动作或神态，照应对方刚说的话或刚做的事。"
             "不要复述对话，不可替人物思考，不出现新证据、人物、物品、身体接触、新行动或事件结局。"

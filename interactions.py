@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 import re
+import pacing
 
 from agents import Bid, Decision, Floor
 from dialogue import Conversation, PHYSICAL, QUESTIONS
@@ -52,6 +53,9 @@ class SceneConversation(Conversation):
             self.log("response", "holmes", "暂不回答，转为行动", question=old["id"], answer="")
             return None
         line, _, _ = self.realize(Bid("holmes", "reply", target, self.tick, self.tick), d, prompt)
+        if self.broker.paced and (pacing.repeated(self.h, line) or line.endswith(("?", "？"))):
+            self.log("repeat_blocked", "holmes", "收尾时不再启动盘问。")
+            return None
         self.detective.last_choice = d
         return Action("say", "closing", "答复" + self.name(target), target, line, old["private"])
 
@@ -198,6 +202,9 @@ class SceneConversation(Conversation):
                 or ("holmes" not in here) != x.remote):
             return None, "地点改变"
         direct = x.floor.unanswered.get(e["id"])
+        if (self.broker.paced and not direct and len(x.lines) >= 2
+                and not self.live_request(x) and pacing.exhausted(e["text"])):
+            return None, "已说明所知限度"
         if not direct and (request := self.live_request(x)):
             direct = x.floor.unanswered[request[0]["id"]]
         if not direct and len(x.lines) == 1 and e["who"] == "holmes" and e["target"]:
@@ -239,6 +246,12 @@ class SceneConversation(Conversation):
             extra["先前请求的原话"] = old[0]["text"]
         if len(x.lines) >= 3:
             extra["收束"] = "不要再问已说不清的细节。已有办法查验时，简短回应或收束，让下一步由行动完成。"
+        if self.broker.paced:
+            extra["话题边界"] = ("提问中的假定不能算作亲历。核实说法后应让行动承接。"
+                             "能查物就不在原地猜地点、编发现。若对方已说不清，应改用别的办法。")
+            if len(x.lines) >= 3 and not request:
+                options.pop("ask")
+                extra["收束"] = "简短答复刚才所问。说明你能确定的事实或具体顾虑，说完即止，不追问。"
         d = p.decide(self.scene(bid.who), trigger, options, Decision("quiet"), kind="exchange", extra=extra)
         d.consent = d.consent and bool(request or bid.who == "watson" and topic)
         p.engage(d, self.tick, self.name(bid.to))
@@ -249,7 +262,8 @@ class SceneConversation(Conversation):
         if topic not in {"proofs", "roster"}:
             d.tokens = d.tokens[:2]
         line, gesture, spans = self.realize(bid, d, trigger)
-        if any(r["who"] == bid.who and resembles(r["text"], line) > 0.67 for r in x.lines):
+        if ((self.broker.paced and pacing.repeated(p, line)) or
+                any(r["who"] == bid.who and resembles(r["text"], line) > 0.67 for r in x.lines)):
             self.log("repeat_blocked", bid.who, "重复之前的话，停止。")
             return d, None
         ans = self.speak(bid.who, line, target=bid.to, private=x.private, gesture=gesture,

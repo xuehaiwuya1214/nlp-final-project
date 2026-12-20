@@ -30,8 +30,9 @@ def play(case, client, run, steps, strategy="react", chars=0):
     begin = time.monotonic()
     if tape.exists():
         previous = json.loads(tape.read_text(encoding="utf-8"))
-        if previous["strategy"] != strategy or previous["case"] != case or previous["schema"] != 4:
+        if previous["strategy"] != strategy or previous["case"] != case or previous["schema"] not in (4, 5):
             raise ValueError("用不同的运行名开始新实验。")
+        g.broker.schema = previous["schema"]
         g.broker.tape = previous["calls"]
         g.broker.output.update(previous["calls"])
         g.broker.failures.extend(previous.get("failures", []))
@@ -43,7 +44,7 @@ def play(case, client, run, steps, strategy="react", chars=0):
         start = len(g.story)
         g.step()
         n = sum(len(re.sub(r"\s", "", x["text"])) for x in g.stage)
-        trace = dict(case=case, steps=g.rev, strategy=strategy, schema=4,
+        trace = dict(case=case, steps=g.rev, strategy=strategy, schema=g.broker.schema,
                      calls=g.broker.output, failures=g.broker.failures)
         save(tape, trace)
         save(directory / "trace.json", dict(story=g.story, script=g.stage, events=g.events, notes=g.notes, flags=g.flags,
