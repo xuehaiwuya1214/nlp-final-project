@@ -15,6 +15,7 @@ from direction import Action, novel_terms
 
 ROOT = Path(__file__).resolve().parent
 RECORDINGS = ROOT / "recordings"
+PLAYABLE = ("trial02", "trial03")
 
 # A relevant atomic observation is required for consequential conclusions.
 NEEDED = {
@@ -34,9 +35,13 @@ def catalog():
 
 
 class Game(Conversation):
-    def __init__(self, case, *, ask=None, tag="demo", strategy="react", strict=False, recording=None):
+    def __init__(self, case, *, ask=None, tag="demo", strategy="react", strict=False, recording=None,
+                 playback="trial03"):
         if case not in CASES:
             raise ValueError("没有这份委托。")
+        if playback not in PLAYABLE:
+            raise ValueError("没有这次录制。")
+        self.playback = playback
         super().__init__(CaseBook(case), Broker(ask, tag, strict))
         self.id = secrets.token_hex(16)
         self.outcomes = read_json(DATA / "outcomes" / (case + ".json"))
@@ -406,14 +411,15 @@ class Game(Conversation):
         return copy.deepcopy(dict(id=self.id, rev=self.rev, case=self.case, title=self.data["title"],
             place=self.place(), image=self.places[self.h.loc]["image"], time=self.clock(),
             brief=self.data["brief"], online=bool(self.broker.client), replay=self.replaying,
-            canReplay=(RECORDINGS / f"{self.case}.json").is_file(), story=self.story,
+            canReplay=(RECORDINGS / self.playback / f"{self.case}.json").is_file(),
+            playback=self.playback, story=self.story,
             choices=choices, notes=self.notes, mail=[o for o in choices if o["kind"] == "read"],
             done=self.done, outcome=self.outcome, review=review, deadline=self.deadline,
             remaining=self.deadline-self.tick))
 
 
-def open_replay(case):
-    if case not in CASES or not (RECORDINGS / f"{case}.json").is_file():
+def open_replay(case, playback="trial03"):
+    if case not in CASES or playback not in PLAYABLE or not (RECORDINGS / playback / f"{case}.json").is_file():
         raise ValueError("没有可用的录制。")
-    tape = read_json(RECORDINGS / f"{case}.json")
-    return Game(case, strategy=tape["strategy"], recording=tape)
+    tape = read_json(RECORDINGS / playback / f"{case}.json")
+    return Game(case, strategy=tape["strategy"], recording=tape, playback=playback)

@@ -413,7 +413,8 @@ $("inbox").onclick = () => openBook(true);
 $("more").onclick = () => showPanel("actions");
 $("restart").onclick = $("replay").onclick = $("again").onclick = restart;
 $("watch").onclick = async () => {
-  const detail = "将新开一局，从头播放这起案件的录制，替换当前书签。暂停后可亲自行动，按离线演示规则继续调查。";
+  const round = game.playback === "trial02" ? "第 2 轮" : "第 3 轮复测";
+  const detail = "将从头播放" + round + "的 Qwen 录制，替换当前书签。暂停后可接手，按离线演示规则继续调查。";
   if (!await confirmAction("观看 Qwen 录制？", detail, "开始观看")) return;
   $("notebook").close();
   await openCase(game.case, { replay: true });

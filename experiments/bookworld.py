@@ -132,6 +132,16 @@ class Chat:
     def __init__(self, client, folder, tag):
         self.client, self.folder, self.tag = client, folder, tag
         self.step = 0
+        self.last_cache = None
+
+    def mark_invalid(self):
+        """Keep the rejected text for inspection without replaying it on resume."""
+        path = self.last_cache
+        if path is not None and path.is_file():
+            n = 1
+            while path.with_suffix(f".rejected-{n}").exists():
+                n += 1
+            path.rename(path.with_suffix(f".rejected-{n}"))
 
     def chat(self, text, temperature=0.6):
         if self.client is None:
@@ -141,6 +151,7 @@ class Chat:
             raise ModelError("per_case_limit")
         digest = hashlib.sha256(text.encode()).hexdigest()
         path = self.folder / "cache" / f"{self.step:04}_{digest}.json"
+        self.last_cache = path
         if path.is_file():
             return json.loads(path.read_text(encoding="utf-8"))["answer"]
         for i in range(2):
@@ -211,6 +222,17 @@ def read_scene(server):
     return rows
 
 
+def simulation(server, scenes):
+    try:
+        yield from server.simulate_generator(rounds=scenes, if_save=0, scene_mode=1, mode="free")
+    except ValueError as err:
+        # BookWorld retries some parse errors itself. An unhandled one would
+        # otherwise make the same cached invalid reply fail on every restart.
+        if str(err) == "No valid JSON found in the input string":
+            STATE.chat.mark_invalid()
+        raise
+
+
 def run_case(upstream, client, case, run, scenes, target_chars):
     book = CaseBook(case)
     tag = f"{run}/bookworld/{case}"
@@ -222,7 +244,7 @@ def run_case(upstream, client, case, run, scenes, target_chars):
               "locations", len(server.history_manager), "cold turns")
         return
     last = 0
-    for flag, _, detail, _ in server.simulate_generator(rounds=scenes, if_save=0, scene_mode=1, mode="free"):
+    for flag, _, detail, _ in simulation(server, scenes):
         if flag == "system" and "Simulation Started" in detail:
             cold_start(server, book)
             continue

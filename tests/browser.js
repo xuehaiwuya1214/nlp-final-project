@@ -2,12 +2,9 @@
 "use strict";
 const path = require("node:path");
 const fs = require("node:fs");
-const os = require("node:os");
 const {spawn} = require("node:child_process");
 const assert = require("node:assert/strict");
-let pw;
-try { pw = require("playwright"); }
-catch { pw = require(path.join(os.homedir(), ".cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright")); }
+const pw = require("playwright");
 const root = path.resolve(__dirname, "..");
 const out = path.join(root, "runs", "ui");
 fs.mkdirSync(out, {recursive: true});
@@ -76,7 +73,7 @@ async function test() {
       await page.locator("#proceed").click();
       await page.locator("#pause").click();
       const replay=await (await response).json();
-      assert(replay.replay && replay.rev===1 && !replay.online);
+      assert(replay.replay && replay.rev===1 && !replay.online && replay.playback==="trial03");
       await page.locator("#intent").waitFor();
       await page.locator("#book").click();
       const hint=next();

@@ -70,4 +70,4 @@ if __name__ == "__main__":
     with ThreadPoolExecutor(max_workers=3) as pool:
         list(pool.map(lambda c: play(c, caller, name, args.steps, args.strategy, args.chars), dict.fromkeys(args.cases)))
     if caller:
-        print(totals(caller.path, name + "/"))
+        print(totals(caller.path, name + "/baker/"))

@@ -1,12 +1,11 @@
 """Local-only BakerWorld demo. No user data is sent anywhere unless --online is supplied."""
 import argparse
 import json
-import mimetypes
 import threading
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit,parse_qs
-from engine import ROOT, Game, catalog, open_replay
+from engine import PLAYABLE, ROOT, Game, catalog, open_replay
 from model import Client, BudgetError, ModelError
 
 ASSETS = {"/web/"+n: ROOT/"web"/n for n in ("index.html","style.css","app.js","art.svg")}
@@ -19,15 +18,17 @@ ASSETS["/favicon.ico"]=ASSETS["/web/art.svg"]
 
 class Server(ThreadingHTTPServer):
     daemon_threads=True
-    def __init__(self,port,ask=None):
+    def __init__(self,port,ask=None,playback="trial03"):
         self.sessions={}
         self.guard=threading.Lock()
         self.ask=ask
+        self.playback=playback
         self.catalog=catalog()
         super().__init__(("127.0.0.1",port),Handler)
 
     def create(self,k,recording=False):
-        g=(open_replay(k) if recording else Game(k, ask=self.ask, tag="demo"))
+        g=(open_replay(k, self.playback) if recording else
+           Game(k, ask=self.ask, tag="demo", strict=bool(self.ask), playback=self.playback))
         with self.guard:
             if len(self.sessions)>=40:
                 self.sessions.pop(next(iter(self.sessions)))
@@ -120,10 +121,11 @@ if __name__=="__main__":
     parser.add_argument("--port",type=int,default=8765)
     parser.add_argument("--open",action="store_true")
     parser.add_argument("--online",action="store_true")
+    parser.add_argument("--playback", choices=PLAYABLE, default="trial03")
     parser.add_argument("--cap",type=float,default=10)
     opt=parser.parse_args()
     ask=Client(opt.cap) if opt.online else None
-    with Server(opt.port,ask) as srv:
+    with Server(opt.port,ask,opt.playback) as srv:
         address=f"http://127.0.0.1:{srv.server_port}/"
         print("BakerWorld",address,"online" if ask else "offline",flush=True)
         if opt.open:

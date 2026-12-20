@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>三案续写对照评阅 · 贝克街案卷</title>
+<style>
+:root{--ink:#202c29;--muted:#65665e;--edge:#d4cbb8;--paper:#f6f2e9;--green:#12564f;--red:#993c29;--serif:Georgia, "Songti SC",STSong,SimSun,"Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div,footer{width:min(1180px,92%);margin:auto}
+button,select{font:inherit;color:inherit;background:none;cursor:pointer;border:0}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c08728;outline-offset:2px}
+button,select,summary{touch-action:manipulation}
+button:hover,select:hover{background:#e9e4d7}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,big{font-family:var(--serif);font-weight:600}
+header{background:#102e2b;color:#fff6df;border-bottom:3px solid #b69762}
+header>div,.line,.tabs,.meta,.marks,.bands,.controls{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header>div{padding:23px 0 21px}
+header small{color:#ddbd86;font:12px Georgia,serif;letter-spacing:.19em}
+header p{font-size:13px;color:#e0ddcf}
+h1{font-size:clamp(27px,3vw,37px);line-height:1.5;letter-spacing:.055em;margin-top:4px}
+h2{font-size:23px;letter-spacing:.04em}
+select{border:1px solid var(--edge);background:#fffdf7;padding:7px 24px 7px 11px;border-radius:4px;max-width:100%}
+.controls{padding:23px 0 15px}
+.tabs{gap:0;justify-content:start;border:1px solid #acb2a8;border-radius:5px;padding:2px}
+.tabs button{padding:6px 22px;border-radius:3px;white-space:nowrap}
+.tabs button[aria-pressed=true]{background:var(--green);color:#fff}
+.meta{color:var(--muted);font-size:13px}
+.bands{gap:0;align-items:stretch;border-block:1px solid #96896f}
+.bands button,.bands .overall{padding:17px 12px;flex:1;min-width:0;text-align:left}
+.bands .overall{background:#e9e3d5}
+.bands button{position:relative;border-left:1px solid var(--edge)}
+.bands button[aria-pressed=true]{background:#fffcf5;box-shadow:inset 0 -4px var(--green)}
+.bands .label{display:block;font-family:var(--serif);font-weight:700;line-height:1.45}
+.pair{margin-top:5px;display:flex;align-items:baseline;gap:14px;line-height:1.2;font-size:32px;font-family:Georgia,serif;font-variant-numeric:lining-nums tabular-nums}
+.pair i{font-size:17px;color:#938b7a;font-style:normal}
+.a{color:var(--green)}
+.b{color:var(--red)}
+.a,.b{font-weight:600}
+small,.muted,footer{font-size:13px;color:var(--muted)}
+#caption{margin:10px 0 23px}
+summary{width:fit-content;cursor:pointer;font-size:14px;color:var(--green);font-weight:600}
+#opening{font:17px/1.9 var(--serif);border-left:2px solid #b69762;padding:0 20px;margin:12px 0 20px;white-space:pre-line}
+#opening p+p{margin-top:10px}
+.grid{display:grid;grid-template-columns:290px 1fr;gap:30px;margin:16px 0 24px}
+.side,.evidence,#evidenceCards article{min-width:0}
+.side{padding:14px 0;border-block:1px solid var(--edge)}
+.side>p{padding:0 12px 9px}
+#dims button,.head{display:grid;grid-template-columns:1fr 51px 51px;align-items:center;gap:5px;padding:10px;width:100%;text-align:left}
+.head{font-size:12px;padding-block:0 8px}
+#dims button{border-top:1px solid var(--edge);font-size:14px;min-height:51px}
+#dims button[aria-pressed=true]{background:#e2ebe1;box-shadow:inset 3px 0 var(--green)}
+#dims .bar{position:relative;font:bold 17px Georgia,serif;padding-bottom:7px}
+.bar:after{content:"";position:absolute;left:0;bottom:0;background:currentColor;width:var(--width);height:3px}
+#question{line-height:1.85;color:#454b44;margin:16px 12px 3px;font-size:14px}
+.marks{border-block:1px solid var(--edge);padding:11px 0}
+.marks .tabs{font-size:13px}
+.marks button{padding:5px 14px}
+#evidenceCards,#passages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#evidenceCards{padding:16px 0}
+#evidenceCards article{padding:18px 18px 22px;background:#fffdf8;border:1px solid #dcd4c2;border-top:3px solid currentColor}
+#evidenceCards p,#evidenceCards blockquote,.passage{color:var(--ink);font-weight:400;overflow-wrap:anywhere;white-space:pre-line}
+#evidenceCards p{font-size:14px;margin:13px 0 10px;min-height:46px}
+#evidenceCards blockquote{padding:10px 0 0;margin:0;border-top:1px dotted #beb49e;font:17px/1.85 var(--serif)}
+big{font-size:26px}
+h3{font-size:18px}
+#jump{color:var(--green);display:block;margin-bottom:6px;padding:5px 0;text-decoration:underline;text-underline-offset:5px}
+#all{padding:12px 0 8px;border-block:1px solid #96896f}
+#passages>div{min-width:0}
+#passages h3{margin:15px 0}
+.passage{padding:5px 14px 8px 38px;position:relative;margin:6px 0;font:17px/1.9 var(--serif)}
+.passage small{position:absolute;left:7px;top:11px;color:#797260;font:12px system-ui,sans-serif}
+.mark{background:#f6e3b4;box-shadow:inset 2px 0 #ad7a2f}
+footer{padding:20px 0 32px}
+footer p+p{margin-top:5px}
+@media(max-width:910px){
+ .grid{grid-template-columns:1fr;gap:16px}
+ #dims{display:grid;grid-template-columns:repeat(2,1fr);column-gap:16px}
+ .head{display:none}
+ .bands .label{font-size:14px}
+ .pair{font-size:26px}
+ .side{border-bottom:0;padding-bottom:0}
+}
+@media(max-width:660px){
+ header>div{gap:4px;padding:16px 0}
+ header p{font-size:12px}
+ main,header>div,footer{width:91%}
+ .controls{padding:15px 0 11px;gap:10px}
+ .meta{order:3;gap:8px}
+ .bands{display:grid;grid-template-columns:1fr 1fr}
+ .bands button,.bands .overall{padding:11px 10px}
+ .bands button:nth-of-type(2){border-left:0}
+ .bands button:nth-of-type(n+2){border-top:1px solid var(--edge)}
+ .tabs button{padding:5px 11px}
+ #caption{font-size:12px;margin-bottom:16px}
+ #dims button{grid-template-columns:1fr 30px 30px;font-size:13px;gap:3px;min-height:47px;padding:5px}
+ #dims .bar{font-size:14px}
+ #dims{column-gap:8px}
+ #evidenceCards,#passages{grid-template-columns:1fr;gap:12px}
+ #evidenceCards p{min-height:0}
+ #evidenceCards article{padding:12px 15px 15px}
+ #question{margin:10px 7px}
+ .grid{margin-bottom:15px}
+ .marks{gap:8px}
+ .marks button{padding:4px 7px}
+ select{font-size:14px;padding:6px}
+ h2{font-size:20px}
+}
+</style>
+</head>
+<body>
+<header><div>
+  <div><small>221B &nbsp; / &nbsp; BAKER STREET &nbsp; · &nbsp; 贝克街案卷</small><h1>三案续写对照评阅</h1></div>
+  <p>无玩家生成　Qwen3.8 Flash<br>换序盲评　DeepSeek V4.1 Flash</p>
+</div></header>
+<main>
+<section class="controls" aria-label="评阅设置">
+  <div class="tabs" id="track" role="group" aria-label="评分任务">
+    <button data-id="script">剧本</button><button data-id="dialogue">对白</button>
+  </div>
+  <div class="meta"><b class="a">■ 贝克街案卷</b><b class="b">■ BookWorld Free</b><span>满分 5</span></div>
+  <select id="run" aria-label="实验轮次">
+    <option value="trial03">03 · 独立复测</option>
+    <option value="trial02">02 · 调整后</option>
+    <option value="trial01">01 · 初次试跑</option>
+  </select>
+</section>
+<section class="bands" id="cases" aria-label="选择案件"></section>
+<p id="caption" class="muted"></p>
+<section class="line">
+  <h2 id="title"></h2>
+  <details><summary>共同开场 · 不计分</summary><div id="opening"></div></details>
+</section>
+<section class="grid">
+  <div class="side">
+    <p class="muted">选择维度，查看对应评语和原句</p>
+    <div class="head"><span>两次评阅均分</span><b class="a">贝克街</b><b class="b">BW</b></div>
+    <div id="dims"></div><p id="question"></p>
+  </div>
+  <div class="evidence">
+    <div class="marks">
+      <h2 id="dimTitle"></h2>
+      <div class="tabs" id="orders" role="group" aria-label="评委看到的顺序">
+        <button data-id="0">贝克街在前</button><button data-id="1">BookWorld 在前</button>
+      </div>
+    </div>
+    <p id="scope" class="muted" style="margin-top:12px"></p>
+    <div id="evidenceCards" aria-live="polite"></div>
+    <button id="jump">定位到评审原文 ↓</button>
+    <small>卡片保留该次评委的原评分、短评和引用。行号可核对，评委对原句的解释仍可能有误。</small>
+  </div>
+</section>
+<details id="all"><summary>查看两份完整送评片段</summary><div id="passages"></div></details>
+</main>
+<footer>
+  <p>每案每种方法各取一份续写。同案两个顺序等权，三案等权。前两轮共用同一份 BookWorld 文本，第三轮双方均重新生成。</p>
+  <p>本页独立于游戏，含案件细节。所有内容已内嵌，离线可用。</p>
+</footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const corpus=JSON.parse($("data").textContent);
+const methods=["baker","bookworld"], names=["贝克街案卷","BookWorld Free"];
+let run=$("run").value, which="students", track="script", key="KB", pos=0;
+function node(tag,txt,cls){
+  const item=document.createElement(tag);
+  if(txt!==undefined)item.textContent=txt;
+  if(cls)item.className=cls;
+  return item;
+}
+function choose(button,selected){button.setAttribute("aria-pressed",String(selected));}
+function pair(xs){
+  const span=node("span",undefined,"pair");
+  span.append(node("span",xs[0].toFixed(2),"a"),node("i","/"),node("span",xs[1].toFixed(2),"b"));
+  return span;
+}
+function points(row,method,d){
+  return row.scores["AB"[row.order.indexOf(method)]][d];
+}
+function current(){return corpus.runs[run].cases[which];}
+function review(){
+  const sample=current().samples[track], row=current().reviews[track][pos];
+  $("dimTitle").textContent=corpus.labels[key];
+  $("question").textContent=corpus.rubrics[track][key].split("。").slice(1).join("。");
+  for(const button of $("orders").children)choose(button,Number(button.dataset.id)===pos);
+  for(const button of $("dims").children)choose(button,button.dataset.key===key);
+  $("evidenceCards").replaceChildren();
+  $("passages").replaceChildren();
+  methods.forEach((m,i)=>{
+    const title=names[i], color=i?"b":"a", letter="AB"[row.order.indexOf(m)];
+    const [score,id,reason]=points(row,m,key);
+    const card=node("article",undefined,color), head=node("div",undefined,"line");
+    head.append(node("h3",title),node("big",score+" / 5"));
+    card.append(head,node("small","样本 "+letter+"　·　记录 "+id),node("p",reason),
+      node("blockquote",sample[m][Number(id)-1]));
+    $("evidenceCards").append(card);
+    const col=node("div");
+    col.append(node("h3",title,color));
+    sample[m].forEach((s,j)=>{
+      const p=node("p",s,"passage"+(j+1===Number(id)?" mark":""));
+      p.prepend(node("small",String(j+1).padStart(2,"0")));
+      col.append(p);
+    });
+    $("passages").append(col);
+  });
+}
+function render(){
+  const trial=corpus.runs[run], summary=trial.summary[track], data=current();
+  for(const button of $("track").children)choose(button,button.dataset.id===track);
+  const overall=node("div",undefined,"overall");
+  overall.append(node("span","三案均分","label"),pair(summary.overall));
+  $("cases").replaceChildren(overall);
+  for(const [id,sample] of Object.entries(trial.cases)){
+    const button=node("button");
+    button.dataset.id=id;
+    button.append(node("span",sample.name,"label"),pair(summary.cases[id]));
+    choose(button,id===which);
+    button.onclick=()=>{
+      which=id;render();
+      $("cases").querySelector('[data-id="'+id+'"]').focus({preventScroll:true});
+    };
+    $("cases").append(button);
+  }
+  const sample=data.samples[track];
+  const length=m=>sample[m].join("").replace(/\s+/g,"").length;
+  $("caption").textContent="上方为两次换序评阅的均分。点击案名切换样本。"+
+    (summary.changed_on_swap?"本轮有 "+summary.changed_on_swap+" 案在换序后胜负或平局发生变化。":
+    "本轮三案换序后，胜负或平局均保持不变。");
+  if(track==="dialogue"){
+    const [a,b]=summary.by_spoken_turn_count;
+    $("caption").textContent+=" 如改按发言条数加权，两侧均分为 "+a.toFixed(2)+" 和 "+b.toFixed(2)+"（补充分析）。";
+  }
+  $("scope").textContent=track==="script" ? "本次送评剧本 · 贝克街 "+length("baker")+" 字符，BookWorld "+length("bookworld")+" 字符。":
+    "双方各取前 "+sample.baker.length+" 条具名发言，省略动作、书信与旁白。"+(sample.baker.length<4?"对白很少，请结合剧本阅读。":"");
+  $("title").textContent="《"+data.name+"》";
+  $("opening").replaceChildren(...data.intro.map(t=>node("p",t)));
+  $("dims").replaceChildren();
+  for(const d of Object.keys(corpus.rubrics[track])){
+    const button=node("button");
+    button.dataset.key=d;
+    button.append(node("span",corpus.labels[d]));
+    const labels=[corpus.labels[d]];
+    methods.forEach((m,i)=>{
+      const value=data.reviews[track].reduce((total,row)=>total+points(row,m,d)[0],0)/2;
+      const n=node("span",value.toFixed(1),"bar "+(i?"b":"a"));
+      n.style.setProperty("--width",value*20+"%");
+      button.append(n);
+      labels.push(names[i]+" "+value);
+    });
+    button.setAttribute("aria-label",labels.join("，"));
+    button.onclick=()=>{key=d;review();};
+    $("dims").append(button);
+  }
+  review();
+}
+$("run").onchange=e=>{run=e.target.value;render();};
+for(const btn of $("track").children)btn.onclick=()=>{
+  if(track!==btn.dataset.id){
+    track=btn.dataset.id;key=track==="script"?"KB":"VO";render();
+  }
+};
+for(const btn of $("orders").children)btn.onclick=()=>{pos=Number(btn.dataset.id);review();};
+$("jump").onclick=()=>{
+  $("all").open=true;
+  const marks=Array.from($("passages").querySelectorAll(".mark"));
+  marks.sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top);
+  marks[0].scrollIntoView({block:"center"});
+};
+render();
+</script>
+</body>
+</html>

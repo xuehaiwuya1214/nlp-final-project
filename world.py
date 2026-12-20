@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import copy
 import heapq
-import itertools
 import re
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -50,7 +49,8 @@ class World:
         self.objects = copy.deepcopy(book.world["entities"])
         self.versions = defaultdict(int)
         self.tasks: list[Task] = []
-        self.serial = itertools.count(1)
+        # Turn rollback snapshots must be copyable on Python 3.14 and later.
+        self.serial = 0
         self.letters: dict[str, Letter] = {}
         self.wakes = defaultdict(list)
         self.opportunities: dict[str, Opportunity] = {}
@@ -220,7 +220,8 @@ class World:
     def schedule(self, delay, kind, who, *, version=None, priority=2, **data):
         if delay < 1:
             raise ValueError("任务必须在未来到期。")
-        task = Task(self.tick + delay, priority, next(self.serial), kind, who, data, version)
+        self.serial += 1
+        task = Task(self.tick + delay, priority, self.serial, kind, who, data, version)
         heapq.heappush(self.tasks, task)
         self.log("schedule", who, kind, due=task.tick, task=task.serial, plan=version)
         return task
