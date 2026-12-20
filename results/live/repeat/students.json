@@ -1,0 +1,45 @@
+{
+  "case": "students",
+  "model": "qwen3.8-flash",
+  "prefix": 16,
+  "outcome": "推断成立",
+  "total_actions": 1,
+  "total_outputs": 9,
+  "request_status": {
+    "ok": 9
+  },
+  "steps": [
+    {
+      "action_no": 17,
+      "controller": "agent",
+      "visible": [
+        "福尔摩斯提出一项处置意见，请吉尔克里斯特解释钉鞋，从书房的切口追到里间。",
+        "吉尔克里斯特向福尔摩斯低声道：“先生，我确实抄了题。听见苏姆斯回来，我抓起桌上的钉鞋躲进卧室，手套却落在窗边椅子上。”",
+        "福尔摩斯在案卷中写道：“写字台上那团黑泥底宽顶尖、里面是空的，他鞋底正有一排尖钉。我怀疑泥壳形状与钉尖拔出后留下的痕迹有关，但恐怕不能就此断定他拖行过试卷；您不妨先把他留在书房，请他解释这团泥从何而来。”",
+        "这份解释与案发前留下的痕迹相合。"
+      ],
+      "calls": [
+        "17.gilchrist.audit.1",
+        "17.gilchrist.exchange.1",
+        "17.gilchrist.speak.1",
+        "17.holmes.reflect.1",
+        "17.holmes.revise.1",
+        "17.review.account.1",
+        "17.review.account.2",
+        "17.review.intent.1",
+        "17.review.intent.2"
+      ],
+      "characters": [
+        {
+          "event": "E124",
+          "call": "17.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "先生，我确实抄了题。听见苏姆斯回来，我抓起桌上的钉鞋躲进卧室，手套却落在窗边椅子上。",
+          "excerpt": false
+        }
+      ]
+    }
+  ]
+}

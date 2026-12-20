@@ -12,6 +12,21 @@ from dialogue import Conversation, PHYSICAL, QUESTIONS
 from direction import Action, resembles
 
 
+def unconditional_permission(line):
+    """An independent question need not revoke an earlier permission.
+
+    This only resolves mixed speech acts. A positive model decision and
+    an actual request to the owner are still required for every transaction.
+    """
+    if re.search(r"除非|等你|等您|先说|说清楚再|若是|倘若|如果|只要|才(?:能|让|给)|不(?:许|给|能|行|可)|别动", line):
+        return False
+    for clause in re.findall(r"[^。！？?!]+[。！？?!]?", line):
+        if not re.search("[?？]", clause) and re.search(
+                r"尽管|我同意|当然可以|这就|愿意|给您看|拿去|您请|请(?:看|拿|跟|随|过目|翻)|跟我来|由您|依您", clause):
+            return True
+    return False
+
+
 @dataclass
 class Exchange:
     loc: str
@@ -21,6 +36,7 @@ class Exchange:
     lines: list[dict] = field(default_factory=list)
     audience: set[str] = field(default_factory=set)
     waiting: dict[Bid, Decision] = field(default_factory=dict)
+    declined: set[str] = field(default_factory=set)
 
     def add(self, e, question):
         self.lines.append(e)
@@ -89,6 +105,23 @@ class SceneConversation(Conversation):
                 return old, topic
         return None
 
+    def accepted_offer(self, who, line, private):
+        """Recover one concrete request from an adjacent offer. The owner still decides."""
+        if not re.fullmatch(r"(?:好[啊吧的]?|是的|当然|可以|正是|有劳您?了?|劳驾|请吧|请给我看(?:看)?|麻烦您了)"
+                            r"(?:[，, ]*(?:请吧|请给我看(?:看)?|有劳您?了?|麻烦您了|谢谢))?[。！!]?", line):
+            return ""
+        offer = openings.hear(self, self.available())
+        if not offer:
+            return ""
+        e, action = offer
+        last = next((r for r in reversed(self.events) if r["kind"] == "speech" and "holmes" in r["to"]), None)
+        if last is not e or e["step"] != self.turns or e["who"] != who or e["private"] != private:
+            return ""
+        obj, _, _, match = openings.OFFERS[who]
+        if self.objects[obj]["at"] not in (who, self.h.loc) or not re.search(match, e["text"]):
+            return ""
+        return "show_notice" if action.key == "notice" else action.key
+
     def converse(self, action):
         if not self.broker.interactive:
             return super().converse(action)
@@ -100,10 +133,22 @@ class SceneConversation(Conversation):
             return
         if topic in PHYSICAL and not self.request_matches(topic, line):
             topic = "say"
+        accepted = ""
+        if self.broker.unified and who:
+            accepted = self.accepted_offer(who, line, action.private)
+            if accepted:
+                topic = accepted
+            elif who == "watson" and self.window_request(line):
+                topic = "window_test"
+            elif topic in PHYSICAL and (self.book.tools.get(topic, {}).get("ask") != who or
+                    re.search(r"别拿|不要|不必|不用|看过|最后一次|看见过|曾经|出示过", line)):
+                # A question about who saw something in the past is not a
+                # request to hand it over now.
+                topic = "say"
         e = self.speak("holmes", line, target=who, private=action.private,
                        purpose="question" if who else "remark")
         self.acknowledge(e)
-        self.exchange(e, topic)
+        self.exchange(e, topic, accepted=bool(accepted))
 
     def background_exchange(self, who, cue="", *, letter=False):
         if not self.broker.interactive:
@@ -197,8 +242,11 @@ class SceneConversation(Conversation):
         """Retain one optional bid while a direct reply has priority. Re-evaluate it later."""
         e = x.lines[0]
         eligible = sorted(x.audience - {e["who"], e["target"]})
+        if self.broker.unified and self.player_turn:
+            eligible = [who for who in eligible if who != "holmes"]
         key = "aside_after_" + x.loc
-        if x.private or not eligible or self.broker.tick < self.flags.get(key, 0):
+        if (x.private or not eligible or self.broker.tick < self.flags.get(key, 0)
+                or self.broker.unified and x.remote):
             return
         who = min(eligible, key=lambda k: (x.floor.last[-5:].count(k), k))
         if self.people[who].plan.due > self.tick:
@@ -212,6 +260,8 @@ class SceneConversation(Conversation):
             b = Bid(who, "join", e["who"], self.tick, self.tick)
             x.waiting[b] = d
             self.log("bid_deferred", who, b.kind, after=e["id"])
+        elif self.broker.unified:
+            x.declined.add(who)
 
     def next_bid(self, x):
         e = x.lines[-1]
@@ -236,7 +286,7 @@ class SceneConversation(Conversation):
         # Don't solicit a response on the player's behalf. An NPC can still
         # react to what the player did in a public scene.
         possible = {k: self.name(k) for k in sorted(here) if x.include(k, here)
-                    and not (k == "holmes" and self.player_turn)}
+                    and not (k == "holmes" and self.player_turn) and k not in x.declined}
         if not possible:
             return None, "让出话轮"
         lines = [self.name(r["who"]) + "：" + r["text"] for r in x.lines]
@@ -262,6 +312,11 @@ class SceneConversation(Conversation):
                  "提示": "最后一个话轮只收束，不另起问题。旁听者不得冒充被问的人。"}
         if request:
             extra["先前请求的原话"] = old[0]["text"]
+        if self.broker.unified:
+            extra["交谈方式"] = "两人私语" if x.private else "在场者可听见"
+            extra["实际听众"] = [self.name(k) for k in sorted(x.audience - {bid.who})]
+            if x.private:
+                trigger = "私下交谈，只有你们二人能听到。" + trigger
         if len(x.lines) >= 3:
             extra["收束"] = "不要再问已说不清的细节。已有办法查验时，简短回应或收束，让下一步由行动完成。"
         if self.broker.paced:
@@ -296,11 +351,12 @@ class SceneConversation(Conversation):
                          spans=spans, purpose=d.verb)
         return d, ans
 
-    def exchange(self, e, topic, initiating=""):
+    def exchange(self, e, topic, initiating="", *, accepted=False):
         remote = "holmes" not in e["to"]
         x = Exchange(e["at"], Floor() if remote else self.floor, e["private"], remote)
         x.add(e, initiating == "ask" or topic not in ("", "say") or bool(re.search(r"[？?]$", e["text"])))
-        if e["who"] == "holmes" and topic in PHYSICAL and e["target"] and self.request_matches(topic, e["text"]):
+        if (e["who"] == "holmes" and topic in PHYSICAL and e["target"]
+                and (accepted or self.request_matches(topic, e["text"]))):
             for qid, (old, _) in list(self.requests.items()):
                 if old["target"] == e["target"]:
                     self.requests.pop(qid)
@@ -308,7 +364,12 @@ class SceneConversation(Conversation):
             self.requests[e["id"]] = (e, topic)
         self.offer_aside(x)
         reason = "话轮上限"
-        while len(x.lines) < self.VOICE_LIMIT:
+        limit = self.VOICE_LIMIT
+        if self.broker.unified:
+            # Keep off-stage exchanges to one adjacency pair. Any pending
+            # matter remains in the actors' memories for the next wake.
+            limit = 2 if remote else 4
+        while len(x.lines) < limit:
             if not remote and len(x.lines) % 2:
                 # Off-camera dialogue runs concurrently. A local exchange
                 # yields to due tasks, then checks both parties again.
@@ -338,7 +399,10 @@ class SceneConversation(Conversation):
                 reason = "沉默"
                 break
             counter = bool(re.search(r"[？?][’”」]?$", answer["text"])) or d.verb == "ask" and status in {"反问", "追问"}
-            if request and physical_topic in PHYSICAL and (not counter or d.verb == "decline"):
+            granted = (self.broker.unified and request and physical_topic in PHYSICAL and
+                       request[0]["target"] == winner.who and d.verb == "reply" and d.consent
+                       and unconditional_permission(answer["text"]))
+            if request and physical_topic in PHYSICAL and (granted or not counter or d.verb == "decline"):
                 qid = request[0]["id"]
                 self.requests.pop(qid, None)
                 x.floor.unanswered.pop(qid, None)
@@ -346,12 +410,15 @@ class SceneConversation(Conversation):
                 x.floor.close(winner)
             x.add(answer, counter)
             if physical_topic:
-                if counter or status in {"回避", "拒绝", "反问", "追问"}:
+                if not granted and (counter or status in {"回避", "拒绝", "反问", "追问"}):
                     d.consent = False
                 self.cooperate(physical_topic, winner.who, d, answer)
                 if (d.verb == "reply" and winner.who == "watson" and not counter
                         and status not in {"回避", "拒绝"}):
-                    self.delegate(current["text"], answer["text"], d)
+                    if not self.broker.unified:
+                        self.delegate(current["text"], answer["text"], d)
+                    elif physical_topic == "window_test" and request:
+                        self.delegate(request[0]["text"], answer["text"], d)
             if not counter and (d.verb == "decline" or status == "收束" or d.consent):
                 reason = "转为行动或明确表态"
                 break

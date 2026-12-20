@@ -37,6 +37,13 @@ def consider(game):
               "自己的足迹": game.h.route, "近期所做": detective.actions[-6:]}
     possible = []
     conversions = []
+    if game.broker.unified:
+        packet["陈述场合"] = ("在此地作判断，收件人若不在场就不必称呼。"
+                              "不用寒暄，不能与别处的人隔空说话。若是守候后才作判断，交代下一步怎样核实。")
+        packet["写进案卷的次序"] = ("先用一句话说清你建议谁去哪里做什么，再写两项互相印证的发现和一个有保留的判断。"
+                                   "最多引用四条记录。优先能互相解释的异地实物和独立证词。挑最关键的，不要串讲全案。"
+                                   "哪怕你有把握，也不能替嫌疑人编造每个动作。未知的过程只作为假设。"
+                                   "暂不决断时陈述填空，复查只填一项问题的编号。")
     if game.broker.schema >= 12:
         conversions = clock_equivalents(game.h.ledger.entries)
         if conversions:
@@ -70,7 +77,7 @@ def consider(game):
         game.log("revisit", "holmes", q.text, {"holmes"}, recalled=q.key, place=q.place)
     ids = raw.get("依据")
     cited = list(dict.fromkeys(str(i) for i in ids if str(i) in packet["取证记录"])) if isinstance(ids, list) else []
-    claim = short(raw.get("陈述"), 160)
+    claim = short(raw.get("陈述"), 240 if game.broker.unified else 160)
     context = str([game.h.opening, notes]) + (str(conversions) if conversions else "")
     game.log("reflect", "holmes", "复核手记", {"holmes"}, decide=raw["决断"], citations=cited)
     if not raw["决断"]:
@@ -154,6 +161,10 @@ def check_account(broker, case, claim, opening, notes, conversions, *, initial=F
             "第二句用‘我怀疑’或‘恐怕’引出风险假设，给出与之前相同的预防或核对建议。"
             "不要把建议写成事实。省略全部进出路线、时间推算、工具归属。不写材料编号和小标题。"
             "允许疑犯有别的解释。措辞像在同委托人交谈。")}
+        if broker.unified:
+            extra["修改次序"] = ("先保留原决定要核查的人、地点和行动。原先若断言某人有罪，"
+                               "可以改成请同一人解释疑点。只引用与此有关的两件确切事实。"
+                               "不要另起一个调查方向，无法支持就暂缓。")
         revised = broker.call("holmes.revise",
             "你是福尔摩斯。撤回有疑问的细节，尤其不要编出完整作案经过。保持原来的处置和对象，"
             "对委托人用两句话说清两条独立观察和一个可检验的解释。用推测语气，"

@@ -6,7 +6,7 @@ import re
 
 from agents import Character, Decision
 from direction import Action
-from play_letter import BurnedLetter
+from .play_letter import BurnedLetter
 
 
 def invitation_text(body):

@@ -1,8 +1,4 @@
-"""Player-facing actions over the same case books, clocks and evidence ledgers.
-
-The original experiments and every recorded action keep their original rules.
-An interactive game uses this adapter from the outset or from a manual handoff.
-"""
+"""Historical scripted game used only to reproduce the archived offline routes."""
 from __future__ import annotations
 
 from dataclasses import replace
@@ -12,8 +8,8 @@ import recipient
 from casebook import DATA, read_json
 from direction import Action
 from engine import Game, KERNELS, PLAYABLE, RECORDINGS
-from play_scenes import PlayScenes
-from play_voice import Voices
+from .play_scenes import PlayScenes
+from .play_voice import Voices
 import play_input
 
 

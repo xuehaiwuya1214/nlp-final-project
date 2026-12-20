@@ -278,6 +278,8 @@ class SceneDirector:
         if not raw:
             return ""
         value = short(raw["旁白"], 68)
+        if self.broker.unified and re.search("拿出|掏出|取出|出示|举起|掀开|塞进|递给|接过|交出|锁上|柜门|推开|信封|说道|道[：:]|提问", value):
+            return ""
         if self.broker.verified and (len(value) < 8 or not value.endswith(("。", "！", "？", "……"))
                                      or len(value) > 55):
             # Ignore incomplete clauses, including a sentence split across

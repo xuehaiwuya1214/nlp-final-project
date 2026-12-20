@@ -4,9 +4,11 @@ from __future__ import annotations
 import heapq
 import re
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import replace
 
-from agents import Decision
+from agents import Bid, Decision
 from direction import novel_terms
+from grounding import draft_issue
 from world import World
 
 
@@ -71,12 +73,18 @@ class Timeline(World):
                 self.schedule(1, "report_test", who)
         elif kind == "report_test":
             if self.people[who].loc == "study":
+                if self.broker.unified:
+                    return self.report_measurement(who)
                 line = "站在窗下，我得踮起脚才看得全那张桌面。"
                 if self.h.loc == "study":
                     self.speak(who, line, target="holmes", purpose="report")
                 else:
                     self.send(who, "holmes", line)
         elif kind == "wake":
+            if self.broker.unified and who == "barrymore" and self.hour() == 18:
+                tomorrow = 24 * 60 // self.book.world["minutes_per_tick"]
+                if self.tick + tomorrow < self.deadline:
+                    self.schedule(tomorrow, "wake", who, task="又到傍晚。按眼下情形重新考虑家中的托付。")
             self.wakes[who].append(data["task"])
         elif kind == "deliver":
             self.deliver(data["mail"])
@@ -89,7 +97,19 @@ class Timeline(World):
         elif kind == "breach":
             self.breach()
         elif kind == "go_out":
-            self.depart_hall()
+            if self.broker.unified:
+                self.depart_excursion(data["visit"])
+            else:
+                self.depart_hall()
+        elif kind == "prepare_outing":
+            self.prepare_outing()
+        elif kind == "outing_leg":
+            if self.people[who].loc == data["origin"]:
+                group = [k for k in data["companions"] if k in self.present(data["origin"])]
+                self.move(who, data["dest"], 1, group)
+        elif kind == "receive_guest":
+            if {"stapleton", "henry"} <= self.present("merripit"):
+                self.consult_henry("stapleton", "新邻居应邀到了门前。按你的打算决定是否与他交谈。")
         elif kind == "homeward":
             if self.people["henry"].loc == "moor":
                 companions = ["watson"] if self.people["watson"].loc == "moor" else []
@@ -105,6 +125,42 @@ class Timeline(World):
                 self.emit("withdraw", who, "苏姆斯把一封退考申请夹进了登记簿。")
         else:
             raise ValueError("未知的到期任务。")
+
+    def report_measurement(self, who):
+        """The window test produces a private observation, not a line of dialogue."""
+        p = self.people[who]
+        nearby = "holmes" in self.present(p.loc)
+        options = {"wait": "暂不汇报", "report": "当面说明试看的结果" if nearby else "写信说明试看的结果"}
+        cue = "刚从格窗外试看过书房。根据自己实际看到的情形，决定是否向福尔摩斯汇报。"
+        d = p.decide(self.scene(who), cue, options, Decision("wait"), kind="dispatch")
+        self.log("decision", who, d.verb, trigger=cue, basis=d.basis)
+        if d.verb == "wait":
+            return
+        if not nearby:
+            return self.dispatch(who, d)
+        p.engage(d, self.tick, self.h.name)
+        bid = Bid(who, "report", "holmes", self.tick, self.tick)
+        line, gesture, spans = self.realize(bid, d, cue)
+        if line:
+            self.speak(who, line, target="holmes", purpose="report", gesture=gesture, spans=spans)
+
+    def draft_letter(self, who, recipient, decision):
+        """Only a draft made by the sender can be mailed. Never repair it with a stock message."""
+        p = self.people[who]
+        scene = self.scene(who)
+        context = p.grounded(scene)
+        draft = decision
+        for _ in range(2):
+            body = p.letter(scene, self.name(recipient), draft)
+            issue = draft_issue(self.case, body, context) if body else "没有正文。"
+            if novel_terms(body, context):
+                issue = "信中有未曾听闻的专名。"
+            if not issue:
+                return body
+            self.log("guard", who, issue)
+            draft = replace(decision, goal=decision.goal + " 上一稿作废。" + issue + "只写自己能确认的情况。", quote="")
+        self.log("withheld", who, "两次拟信均未通过核验，未寄出。")
+        return ""
 
     def menus(self, who):
         """Return local capabilities and a deterministic policy for demonstrations."""
@@ -138,6 +194,8 @@ class Timeline(World):
             if self.flags["risk"] in ("已出发", "作罢", "到场"):
                 return options, fallback
             options = {"abort": "暂停今晚尚未开始的行动", "proceed": "按原定时刻继续，不提前出发"}
+            if self.broker.unified:
+                options["proceed"] = "按原定时刻穿过通道，在没有阻拦的情况下取走金币"
             warning = next((o for o in reversed(p.obs) if o.channel == "拆信"), None)
             alarm = warning and (guard_claim(warning.text) == "肯定" or "当心" in warning.text)
             if alarm or (not warning and self.flags["risk"] == "暂缓"):
@@ -150,6 +208,9 @@ class Timeline(World):
         elif who == "henry":
             if p.loc == "hall" and not self.flags.get("henry_due"):
                 options.update(out="穿上外套，两格后出门去荒原", stay="留在庄园等候")
+                if self.broker.unified:
+                    options["out"] = ("根据已拆的请帖，次日下午四点经荒原赴梅里琵之约，稍作停留后原路返回"
+                                      if self.visit_due() else "两小时后去荒原散步，稍作停留后原路返回")
                 fallback = Decision("out")
         elif who == "watson" and self.case == "hound":
             options["report"] = "把本人已知的新情况写信报告福尔摩斯，再安排照看"
@@ -169,6 +230,8 @@ class Timeline(World):
                 fallback = Decision("signal")
         elif who == "stapleton":
             options.update(invite="寄一封简短的邀请信给亨利", stay="留在家中，暂不露面")
+            if self.broker.unified:
+                options["invite"] = "寄信邀请亨利明日傍晚到梅里琵做客，何时动身由他自己决定"
             fallback = Decision("invite", quote="若有闲暇，盼您到梅里琵来。")
         elif who == "bannister":
             options.update(answer="给来信人回一封短信")
@@ -227,14 +290,20 @@ class Timeline(World):
             return
         if who == "ross" and self.flags["risk"] in ("已出发", "到场", "作罢"):
             return
-        plan = p.adopt(d, self.tick)
         if op in ("warn", "withdraw", "consult", "forward", "invite", "report", "answer"):
             recipient = {"warn": "ross", "withdraw": "soames", "consult": "bannister", "answer": "gilchrist",
                          "forward": "holmes", "invite": "henry", "report": "holmes"}[op]
-            body = p.letter(self.scene(who), self.name(recipient), d)
-            if body and novel_terms(body, p.grounded(self.scene(who))):
-                self.log("guard", who, "信件含未曾得知的专名。")
-                body = ""
+            if self.broker.unified:
+                body = self.draft_letter(who, recipient, d)
+                if not body:
+                    return
+                p.adopt(d, self.tick)
+            else:
+                p.adopt(d, self.tick)
+                body = p.letter(self.scene(who), self.name(recipient), d)
+                if body and novel_terms(body, p.grounded(self.scene(who))):
+                    self.log("guard", who, "信件含未曾得知的专名。")
+                    body = ""
             if not body:
                 if op == "report":
                     detail = next((o for o in reversed(p.obs)
@@ -252,10 +321,14 @@ class Timeline(World):
                 self.flags["clerk_sent"] = True
             if op == "report":
                 self.flags["reported"] = True
-            self.send(who, recipient, body, 2)
+            code = self.send(who, recipient, body, 2)
+            if self.broker.unified and op == "invite":
+                self.flags["invitation"] = code
             if op == "report" and p.loc == "hall" and self.flags.get("henry_due", 0) > self.tick:
                 self.schedule(1, "wake", who, task="信已寄出，重新安排照看爵士。")
-        elif op == "register":
+            return
+        plan = p.adopt(d, self.tick)
+        if op == "register":
             self.schedule(1, "publish", who, version=plan.version)
         elif op == "recheck":
             self.emit("check", who, "苏姆斯试了试存放校样的锁。锁扣纹丝不动。")
@@ -279,6 +352,13 @@ class Timeline(World):
         elif op == "check":
             self.emit("check", who, "梅里韦瑟取出了那串长钥匙，挨道检查门锁。")
         elif op == "out":
+            if self.broker.unified:
+                visit = self.visit_due()
+                plan.due = visit or self.tick + 2
+                self.flags["henry_due"] = plan.due
+                self.schedule(plan.due - self.tick - 1, "prepare_outing", who, version=plan.version)
+                self.schedule(plan.due - self.tick, "go_out", who, version=plan.version, visit=bool(visit))
+                return
             self.flags["henry_due"] = self.tick + 2
             plan.due = self.tick + 2
             self.emit("intend", who, "亨利爵士取下外套，朝门外望了一眼。")
@@ -329,9 +409,66 @@ class Timeline(World):
             self.flags["arrested"] = True
             self.emit("arrest", "现场", "守夜的人一齐上前，截住了刚钻出地面的人。", loc="vault")
         else:
+            if self.broker.unified and self.present("vault") - {"ross"}:
+                # The theft was planned for an empty vault. A bystander
+                # changes what Ross can see, even without a formal ambush.
+                p = self.people["ross"]
+                cue = "揭开石板时发现地库里有人。决定是否还要冒险。"
+                d = p.decide(self.scene("ross"), cue, {"retreat": "沿通道折返", "take": "冒险取走金币"},
+                             Decision("wait"), kind="dispatch")
+                self.log("decision", "ross", d.verb, trigger=cue, basis=d.basis)
+                p.adopt(d, self.tick)
+                if d.verb == "retreat":
+                    self.emit("retreat", "ross", "罗斯猛地缩回石板底下。")
+                    p.loc = "cellar"
+                    self.flags["risk"] = "作罢"
+                    return
             self.flags["gold"] = "失窃"
             self.change("bullion", state="removed", at="ross")
             self.emit("theft", "ross", "罗斯撬开了箱盖，将金币装袋。")
+
+    def visit_due(self):
+        """A sealed envelope cannot change Henry's plans. The moor crossing takes two hours."""
+        letter = self.letters.get(self.flags.get("invitation"))
+        if not letter or letter.opened is None:
+            return None
+        due = letter.sent + (24 + 16 - (self.data["start_hour"] + letter.sent) % 24)
+        return due if self.tick + 2 <= due and due + 5 <= self.deadline else None
+
+    def prepare_outing(self):
+        if self.people["henry"].loc != "hall":
+            return
+        self.emit("intend", "henry", "亨利爵士取下外套，朝门外望了一眼。")
+        if "watson" not in self.present("hall"):
+            return
+        cue = "你见爵士取下外套，考虑要不要同他商量接下来的安排。"
+        self.consult_henry("watson", cue)
+        if self.flags.get("henry_due"):
+            self.wakes["watson"].append("爵士准备出门，考虑是否按先前的约定同行。")
+
+    def consult_henry(self, who, cue):
+        """Keep negotiations in the same conversation loop even if Holmes is present."""
+        p = self.people[who]
+        options = {"ask": "向亨利本人确认一件事", "join": "主动说出自己的想法", "quiet": "暂不开口"}
+        d = p.decide(self.scene(who), cue, options, Decision("quiet"), kind="initiative")
+        self.log("bid", who, d.verb)
+        if d.verb != "quiet":
+            self.initiate(who, "henry", d, cue)
+
+    def depart_excursion(self, visit):
+        """Commit the route chosen by Henry. Watson joins only on his own escort decision."""
+        self.flags.pop("henry_due", None)
+        if self.people["henry"].loc != "hall":
+            return
+        escort = self.flags["escort"] == "准备陪同" and "watson" in self.present("hall")
+        group = ["watson"] if escort else []
+        self.flags["danger"] = "有伴" if escort else "独行"
+        self.move("henry", "moor", 1, group)
+        if visit:
+            self.schedule(1, "outing_leg", "henry", origin="moor", dest="merripit", companions=group)
+            self.schedule(2, "receive_guest", "stapleton")
+            self.schedule(3, "outing_leg", "henry", origin="merripit", dest="moor", companions=group)
+        self.schedule(4 if visit else 3, "outing_leg", "henry", origin="moor", dest="hall", companions=group)
 
     def depart_hall(self):
         if self.people["henry"].loc != "hall":

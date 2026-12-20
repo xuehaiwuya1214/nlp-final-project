@@ -1,0 +1,108 @@
+{
+  "case": "league",
+  "model": "qwen3.8-flash",
+  "prefix": 19,
+  "outcome": "推断成立",
+  "total_actions": 3,
+  "total_outputs": 29,
+  "request_status": {
+    "ok": 29
+  },
+  "steps": [
+    {
+      "action_no": 20,
+      "controller": "agent",
+      "visible": [
+        "福尔摩斯：“华生，你瞧这面墙——当铺的背面正对银行地基。我先前敲的是正面，回声短而实，说明底下是实心。现在换这一侧试试。”",
+        "华生：“这声音确实空洞，不像实心砖石。”"
+      ],
+      "calls": [
+        "20.holmes.audit.1",
+        "20.holmes.detective.1",
+        "20.holmes.exchange.1",
+        "20.watson.audit.1",
+        "20.watson.exchange.1",
+        "20.watson.speak.1",
+        "20.world.floor.1",
+        "20.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E133",
+          "call": "20.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "这声音确实空洞，不像实心砖石。",
+          "excerpt": true
+        }
+      ]
+    },
+    {
+      "action_no": 21,
+      "controller": "agent",
+      "visible": [
+        "福尔摩斯：“华生，你方才听到的空洞感，再往左移两尺试试——我要知道这面墙底下空了多宽。”",
+        "华生：“往左两尺，回声竟比方才更短促沉闷。这底下怕不是空穴，倒像是堆满了实心的货物。”",
+        "福尔摩斯：“华生，别急着下结论。若真是实心货物，回声该是短促清脆；这般沉闷，倒像是隔着一层厚土或木板。再往右移半尺敲一下，我要听听这空洞究竟有多宽。”",
+        "华生：“右移半尺，回声反倒比左边那处更短促清脆。这底下既非厚土也非货物，倒像是空荡荡的通道。”",
+        "报童走了。"
+      ],
+      "calls": [
+        "21.clerk.dispatch.1",
+        "21.holmes.audit.1",
+        "21.holmes.audit.2",
+        "21.holmes.detective.1",
+        "21.holmes.exchange.1",
+        "21.holmes.speak.1",
+        "21.watson.audit.1",
+        "21.watson.audit.2",
+        "21.watson.exchange.1",
+        "21.watson.exchange.2",
+        "21.watson.speak.1",
+        "21.watson.speak.2",
+        "21.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E141",
+          "call": "21.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "往左两尺，回声竟比方才更短促沉闷。这底下怕不是空穴，倒像是堆满了实心的货物。",
+          "excerpt": false
+        },
+        {
+          "event": "E145",
+          "call": "21.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "右移半尺，回声反倒比左边那处更短促清脆。这底下既非厚土也非货物，倒像是空荡荡的通道。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 22,
+      "controller": "agent",
+      "visible": [
+        "福尔摩斯作出决定，请警方守住当铺，另派人在背街分行的地库守夜。",
+        "福尔摩斯在案卷中写道：“威尔逊先生，您那位伙计的长裤两膝磨得很薄，布面皱得厉害；而科堡分行紧挨着您当铺背后。我怀疑这两件事之间恐怕有关联，但隧道是否真的通了、今晚是否动手，我说不准。建议华生即刻去分行地库守一守，顺便请斯波尔丁解释一下他膝上的痕迹从何而来。”",
+        "这份解释与案发前留下的痕迹相合。清点的结果是金币无缺，守卫未能当场拿到人。"
+      ],
+      "calls": [
+        "22.holmes.reflect.1",
+        "22.holmes.revise.1",
+        "22.merryweather.dispatch.1",
+        "22.review.account.1",
+        "22.review.account.2",
+        "22.review.intent.1",
+        "22.review.intent.2",
+        "22.ross.dispatch.1"
+      ],
+      "characters": []
+    }
+  ]
+}

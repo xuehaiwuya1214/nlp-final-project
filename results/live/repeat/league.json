@@ -1,0 +1,83 @@
+{
+  "case": "league",
+  "model": "qwen3.8-flash",
+  "prefix": 19,
+  "outcome": "推断成立",
+  "total_actions": 3,
+  "total_outputs": 25,
+  "request_status": {
+    "ok": 25
+  },
+  "steps": [
+    {
+      "action_no": 20,
+      "controller": "agent",
+      "visible": [
+        "福尔摩斯：“华生，你站在这儿朝当铺背面望一望——那面墙和银行之间有没有一条窄巷，或者只是墙贴墙？”",
+        "华生没有答话。"
+      ],
+      "calls": [
+        "20.holmes.detective.1",
+        "20.holmes.detective.2",
+        "20.watson.audit.1",
+        "20.watson.audit.2",
+        "20.watson.exchange.1",
+        "20.watson.speak.1",
+        "20.watson.speak.2",
+        "20.world.interpret.1",
+        "20.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 21,
+      "controller": "agent",
+      "visible": [
+        "福尔摩斯：“华生，别管我方才问的——你只需告诉我，从这条街看过去，那当铺的后墙跟银行的侧墙之间，是挨得严丝合缝，还是留了条能过人的缝？”",
+        "华生：“我刚才只盯着那扇窗，没留意墙根。这当铺和银行是背靠背挨着，还是中间真夹着条窄巷，我现在说不准，得凑近了看才敢下结论。”",
+        "报童走了。"
+      ],
+      "calls": [
+        "21.clerk.dispatch.1",
+        "21.holmes.audit.1",
+        "21.holmes.detective.1",
+        "21.watson.audit.1",
+        "21.watson.exchange.1",
+        "21.watson.speak.1",
+        "21.watson.speak.2",
+        "21.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E145",
+          "call": "21.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "我刚才只盯着那扇窗，没留意墙根。这当铺和银行是背靠背挨着，还是中间真夹着条窄巷，我现在说不准，得凑近了看才敢下结论。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 22,
+      "controller": "agent",
+      "visible": [
+        "福尔摩斯作出决定，请警方守住当铺，另派人在背街分行的地库守夜。",
+        "福尔摩斯在案卷中写道：“威尔逊先生，您那位伙计长裤两膝磨得薄、布面皱得厉害，膝头还沾满污渍。我怀疑他在地窖里朝某个方向挖了坑道，恐怕今晚银行金库会有动静——请梅里韦瑟带人守住。”",
+        "这份解释与案发前留下的痕迹相合。守夜的人在地库截住了从地下钻出来的来客，金币仍在箱里。"
+      ],
+      "calls": [
+        "22.holmes.reflect.1",
+        "22.holmes.revise.1",
+        "22.merryweather.dispatch.1",
+        "22.review.account.1",
+        "22.review.account.2",
+        "22.review.intent.1",
+        "22.review.intent.2",
+        "22.ross.dispatch.1"
+      ],
+      "characters": []
+    }
+  ]
+}

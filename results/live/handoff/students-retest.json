@@ -1,0 +1,89 @@
+{
+  "case": "students",
+  "model": "qwen3.8-flash",
+  "prefix": 16,
+  "outcome": "推断成立",
+  "total_actions": 3,
+  "total_outputs": 12,
+  "request_status": {
+    "ok": 12
+  },
+  "steps": [
+    {
+      "action_no": 17,
+      "controller": "player",
+      "visible": [
+        "福尔摩斯向吉尔克里斯特低声道：“运动场的黑泥同我在卧室帘子后找到的一样。您肯不肯把下午的事讲清楚？”",
+        "吉尔克里斯特向福尔摩斯低声道：“既然黑泥对上了，我也不再遮掩。练完跳远回房，见桌上摊着校样且门未锁，一时糊涂便进去抄题。”"
+      ],
+      "calls": [
+        "17.bannister.dispatch.1",
+        "17.gilchrist.audit.1",
+        "17.gilchrist.audit.2",
+        "17.gilchrist.exchange.1",
+        "17.gilchrist.speak.1",
+        "17.gilchrist.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E129",
+          "call": "17.gilchrist.speak.2",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "既然黑泥对上了，我也不再遮掩。练完跳远回房，见桌上摊着校样且门未锁，一时糊涂便进去抄题。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 18,
+      "controller": "player",
+      "visible": [
+        "福尔摩斯向吉尔克里斯特低声道：“我想知道，听见脚步声时，你把鞋子拿到了什么地方？”",
+        "吉尔克里斯特向福尔摩斯低声道：“听见脚步声，我抓起桌上的钉鞋躲进卧室。手套却落在窗边椅子上，这细节或许能说明并非预谋。”"
+      ],
+      "calls": [
+        "18.gilchrist.audit.1",
+        "18.gilchrist.exchange.1",
+        "18.gilchrist.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E135",
+          "call": "18.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "听见脚步声，我抓起桌上的钉鞋躲进卧室。手套却落在窗边椅子上，这细节或许能说明并非预谋。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 19,
+      "controller": "player",
+      "visible": [
+        "福尔摩斯提出一项处置意见，请吉尔克里斯特解释钉鞋，从书房的切口追到里间。",
+        "吉尔克里斯特向福尔摩斯低声道：“您问这双鞋？我确实提着它回了卧室，可手套偏偏落在书房窗边椅子上。先生，若是蓄意作弊，谁会把最要紧的证物丢在案发地？”",
+        "这份解释与案发前留下的痕迹相合。"
+      ],
+      "calls": [
+        "19.gilchrist.audit.1",
+        "19.gilchrist.exchange.1",
+        "19.gilchrist.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E142",
+          "call": "19.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "您问这双鞋？我确实提着它回了卧室，可手套偏偏落在书房窗边椅子上。先生，若是蓄意作弊，谁会把最要紧的证物丢在案发地？",
+          "excerpt": false
+        }
+      ]
+    }
+  ]
+}

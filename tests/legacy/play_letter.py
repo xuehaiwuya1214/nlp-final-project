@@ -1,4 +1,4 @@
-"""The burned letter. Each witness knows a different part of the appointment."""
+"""Archived scripted branches for the burned-letter regression tests."""
 import re
 
 from agents import Character

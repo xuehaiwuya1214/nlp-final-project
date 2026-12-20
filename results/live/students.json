@@ -1,0 +1,450 @@
+{
+  "case": "students",
+  "title": "三个学生",
+  "model": "qwen3.8-flash",
+  "thinking": "live",
+  "outcome": "推断成立",
+  "total_actions": 18,
+  "total_outputs": 51,
+  "request_status": {
+    "ok": 51
+  },
+  "prologue": [
+    "华生手记\n那年我们暂住在大学城的图书馆附近。一天傍晚，圣卢克学院的苏姆斯先生闯进我们的客厅。福尔摩斯从一堆古文书中抬起头来。\n苏姆斯：“明早就考希腊文。有人动过试卷的校样！”\n福尔摩斯：“那您何不去找警察？”\n苏姆斯：“万万不可！一闹开，整个学院的名声都完了。”",
+    "苏姆斯把手伸进口袋，摸出一把钥匙。\n苏姆斯：“四点半，我把三条校样叠在写字台上，去朋友那儿喝茶。回来时，门上插着一把钥匙。可我自己的好端端地揣在兜里。再一看，三条校样已经散了！”\n福尔摩斯：“您就这么跑出来了？”\n苏姆斯：“不，来找您之前，我先把校样锁了起来。”",
+    "赶到学院，天正擦黑。石阶通往楼上三名考生的住处。福尔摩斯却停在楼下那扇长格窗前，踮起脚往里望。\n苏姆斯：“书房这扇窗只能开一小格，人一定是从门进来的。”\n福尔摩斯：“哦？我倒想知道，从这儿能看清些什么。”\n苏姆斯打开橡木外门，又推开一道蒙着绿呢的内门。我们站在了书房门槛上。",
+    "书房正中是一张红皮面写字台，窗下另有一张小桌。两桌之间留着一条窄道，尽头那扇门通往卧室。格窗外，石院的暮色正一点点漫上来。"
+  ],
+  "steps": [
+    {
+      "action_no": 1,
+      "controller": "player",
+      "input": "苏姆斯先生，能否请您取出三条校样，照您回到书房时各自的位置摆一摆？",
+      "place": "学院书房",
+      "clock": "18:06",
+      "elapsed_ms": 10942,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，能否请您取出三条校样，照您回到书房时各自的位置摆一摆？”",
+        "苏姆斯：“当然可以。请留意，我回来时第一条在地上，第二条在窗边小桌上，第三条仍叠在写字台上。这位置分毫不差。”",
+        "苏姆斯打开锁，取出三张校样给众人过目。",
+        "苏姆斯把出示过的三条校样重新锁好。"
+      ],
+      "calls": [
+        "1.soames.audit.1",
+        "1.soames.exchange.1",
+        "1.soames.speak.1",
+        "1.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E5",
+          "call": "1.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "当然可以。请留意，我回来时第一条在地上，第二条在窗边小桌上，第三条仍叠在写字台上。这位置分毫不差。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 2,
+      "controller": "player",
+      "input": "仔细查看红皮写字台的割痕",
+      "place": "学院书房",
+      "clock": "18:15",
+      "elapsed_ms": 3951,
+      "visible": [
+        "福尔摩斯让灯光斜照写字台的红皮面。",
+        "灯影掠过红皮面，照出一道约三英寸长的割痕。起初只是一线，越往卧室门的方向越深，尽头的皮子竟豁了个洞。旁边有一小团黑泥，底宽顶尖。福尔摩斯把它翻过来，里面是空的，泥里嵌着些锯末似的细屑。",
+        "福尔摩斯将泥团翻回原处，指尖在豁口边缘轻轻摩挲了一下。"
+      ],
+      "calls": [
+        "2.narrator.1",
+        "2.watson.initiative.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 3,
+      "controller": "player",
+      "input": "看看窗下的铅笔屑",
+      "place": "学院书房",
+      "clock": "18:24",
+      "elapsed_ms": 25,
+      "visible": [
+        "福尔摩斯俯身细看窗下小桌的边缝。",
+        "窗边小桌上留着一截断掉的软铅笔尖。深蓝漆的笔屑上留着银字 NN，字母后面是一段空白。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 4,
+      "controller": "player",
+      "input": "苏姆斯先生，您认识这支笔吗？上面的 NN 会不会是您姓名的缩写？",
+      "place": "学院书房",
+      "clock": "18:29",
+      "elapsed_ms": 11347,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，您认识这支笔吗？上面的 NN 会不会是您姓名的缩写？”",
+        "苏姆斯：“NN？我姓苏姆斯，那缩写与我无干。这笔绝非我的，且除印刷所外，连班尼斯特都不知今日会送卷。”"
+      ],
+      "calls": [
+        "4.soames.audit.1",
+        "4.soames.exchange.1",
+        "4.soames.speak.1",
+        "4.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E28",
+          "call": "4.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "NN？我姓苏姆斯，那缩写与我无干。这笔绝非我的，且除印刷所外，连班尼斯特都不知今日会送卷。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 5,
+      "controller": "player",
+      "input": "去卧室",
+      "place": "苏姆斯的卧室",
+      "clock": "18:33",
+      "elapsed_ms": 2225,
+      "visible": [
+        "福尔摩斯和华生动身前往苏姆斯的卧室。",
+        "卧室里，长帘子垂到地板边。床和衣柜分列两侧，铅条嵌成的窗格外露出石院的一角。"
+      ],
+      "calls": [
+        "5.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 6,
+      "controller": "player",
+      "input": "撩起帘子查查地上有没有泥",
+      "place": "苏姆斯的卧室",
+      "clock": "18:42",
+      "elapsed_ms": 16,
+      "visible": [
+        "福尔摩斯撩开衣帘，细查脚下的地板。",
+        "帘子一掀，几件衣服跟着晃了晃，后面并没有人。福尔摩斯蹲下身去。帘脚边的地板上，粘着一小团塔尖似的黑泥。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 7,
+      "controller": "player",
+      "input": "回书房",
+      "place": "学院书房",
+      "clock": "18:46",
+      "elapsed_ms": 2581,
+      "visible": [
+        "福尔摩斯和华生动身前往学院书房。"
+      ],
+      "calls": [
+        "7.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 8,
+      "controller": "player",
+      "input": "去石院",
+      "place": "学院石院",
+      "clock": "18:50",
+      "elapsed_ms": 3789,
+      "visible": [
+        "福尔摩斯和华生动身前往学院石院。",
+        "石院四周的墙上爬着地衣。拱门下的石阶已经磨得凹了下去，书房上方三层楼各有一扇亮着灯的窗。院门另一头，一条小路通向运动场。",
+        "守门人正锁紧石院侧门。"
+      ],
+      "calls": [
+        "8.watson.travel.1",
+        "8.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 9,
+      "controller": "player",
+      "input": "班尼斯特，门上的钥匙是您留下的吗？当时您手里拿着什么？",
+      "place": "学院石院",
+      "clock": "18:56",
+      "elapsed_ms": 11518,
+      "visible": [
+        "福尔摩斯：“班尼斯特，门上的钥匙是您留下的吗？当时您手里拿着什么？”",
+        "班尼斯特：“是我留下的，先生。当时我手里端着茶盘，一心只想着赶紧送进去，竟忘了拔钥匙，这疏忽实在不该。”"
+      ],
+      "calls": [
+        "9.bannister.audit.1",
+        "9.bannister.exchange.1",
+        "9.bannister.speak.1",
+        "9.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E58",
+          "call": "9.bannister.speak.1",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "text": "是我留下的，先生。当时我手里端着茶盘，一心只想着赶紧送进去，竟忘了拔钥匙，这疏忽实在不该。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 10,
+      "controller": "player",
+      "input": "班尼斯特先生，窗边那把椅子远得多，您为什么偏偏坐在那里？",
+      "place": "学院石院",
+      "clock": "19:01",
+      "elapsed_ms": 24398,
+      "visible": [
+        "福尔摩斯：“班尼斯特先生，窗边那把椅子远得多，您为什么偏偏坐在那里？”",
+        "班尼斯特：“先生，我那时头晕得厉害，坐哪把椅子都一样。”"
+      ],
+      "calls": [
+        "10.bannister.audit.1",
+        "10.bannister.exchange.1",
+        "10.bannister.speak.1",
+        "10.watson.audit.1",
+        "10.watson.audit.2",
+        "10.watson.exchange.1",
+        "10.watson.speak.1",
+        "10.watson.speak.2",
+        "10.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E64",
+          "call": "10.bannister.speak.1",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "text": "先生，我那时头晕得厉害，坐哪把椅子都一样。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 11,
+      "controller": "player",
+      "input": "私下问班尼斯特：他走了以后，您和藏在里间的人说了些什么？",
+      "place": "学院石院",
+      "clock": "19:07",
+      "elapsed_ms": 14031,
+      "visible": [
+        "福尔摩斯向班尼斯特低声道：“他走了以后，您和藏在里间的人说了些什么？”",
+        "班尼斯特向福尔摩斯低声道：“唉，先生。少爷确从里间出来与我讲了实情，可我劝过他之后便没再开口，其余的话我实在不敢妄言。”"
+      ],
+      "calls": [
+        "11.bannister.audit.1",
+        "11.bannister.audit.2",
+        "11.bannister.exchange.1",
+        "11.bannister.speak.1",
+        "11.bannister.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E75",
+          "call": "11.bannister.speak.2",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": true,
+          "text": "唉，先生。少爷确从里间出来与我讲了实情，可我劝过他之后便没再开口，其余的话我实在不敢妄言。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 12,
+      "controller": "player",
+      "input": "去运动场",
+      "place": "学院运动场",
+      "clock": "19:19",
+      "elapsed_ms": 6195,
+      "visible": [
+        "福尔摩斯和华生动身前往学院运动场。",
+        "院墙外是一大片草地。跑道尽头有一方跳远坑，暮色里，坑底的泥土比四围的草皮深了好几分。",
+        "看场人正锁上铁栅门。"
+      ],
+      "calls": [
+        "12.watson.initiative.1",
+        "12.watson.travel.1",
+        "12.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 13,
+      "controller": "player",
+      "input": "查验跳远坑的泥土",
+      "place": "学院运动场",
+      "clock": "19:37",
+      "elapsed_ms": 5135,
+      "visible": [
+        "福尔摩斯在跳远坑边取一撮土。",
+        "跳远坑里铺的是极黏的黑土，上面撒着一层碎树皮似的细屑。福尔摩斯拿一根尖棍往土里一戳。裹上来的泥剥下来一看，尖顶，中空。",
+        "福尔摩斯捏着那截中空泥尖，在坑沿蹭了蹭指尖的湿土。"
+      ],
+      "calls": [
+        "13.gilchrist.dispatch.1",
+        "13.gilchrist.letter.1",
+        "13.narrator.1"
+      ],
+      "characters": [
+        {
+          "event": "E96",
+          "call": "13.gilchrist.letter.1",
+          "actor": "gilchrist",
+          "kind": "letter",
+          "private": false,
+          "text": "班尼斯特先生，我已对您讲了实情。此刻我仍想补充：练完跳远后，我借钥匙进屋抄题，又慌忙抓起钉鞋躲进卧室。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 14,
+      "controller": "player",
+      "input": "回石院",
+      "place": "学院石院",
+      "clock": "19:49",
+      "elapsed_ms": 2135,
+      "visible": [
+        "福尔摩斯和华生动身前往学院石院。"
+      ],
+      "calls": [
+        "14.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 15,
+      "controller": "player",
+      "input": "去一楼",
+      "place": "楼上第一间",
+      "clock": "19:53",
+      "elapsed_ms": 2414,
+      "visible": [
+        "福尔摩斯和华生动身前往楼上第一间。",
+        "石阶第一处转弯，吉尔克里斯特的房门嵌在一道低矮的木拱里。门楣上还留着中世纪的雕花，边角已磨得发亮。"
+      ],
+      "calls": [
+        "15.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 16,
+      "controller": "player",
+      "input": "吉尔克里斯特，您下午在哪练习？能把您的鞋底翻过来给我看看吗？",
+      "place": "楼上第一间",
+      "clock": "19:59",
+      "elapsed_ms": 10875,
+      "visible": [
+        "福尔摩斯：“吉尔克里斯特，您下午在哪练习？能把您的鞋底翻过来给我看看吗？”",
+        "吉尔克里斯特：“下午我在运动场练跳远。鞋就提在手上带回来的，您尽管翻过来看，钉子上没沾别的东西。”",
+        "吉尔克里斯特身材高挑。",
+        "翻过来的鞋底上能看见一排尖钉。"
+      ],
+      "calls": [
+        "16.gilchrist.audit.1",
+        "16.gilchrist.exchange.1",
+        "16.gilchrist.speak.1",
+        "16.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E113",
+          "call": "16.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": false,
+          "text": "下午我在运动场练跳远。鞋就提在手上带回来的，您尽管翻过来看，钉子上没沾别的东西。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 17,
+      "controller": "player",
+      "input": "私下问吉尔克里斯特：运动场的黑泥同我在卧室帘子后找到的一样。您肯不肯把下午的事讲清楚？",
+      "place": "楼上第一间",
+      "clock": "20:04",
+      "elapsed_ms": 10956,
+      "visible": [
+        "福尔摩斯向吉尔克里斯特低声道：“运动场的黑泥同我在卧室帘子后找到的一样。您肯不肯把下午的事讲清楚？”",
+        "吉尔克里斯特向福尔摩斯低声道：“既然您已瞧见那黑泥，我便不再遮掩。是我借钥匙抄了题，只求您看在班尼斯特先生受惊的份上，容我私下补救。”"
+      ],
+      "calls": [
+        "17.bannister.dispatch.1",
+        "17.gilchrist.audit.1",
+        "17.gilchrist.exchange.1",
+        "17.gilchrist.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E128",
+          "call": "17.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "既然您已瞧见那黑泥，我便不再遮掩。是我借钥匙抄了题，只求您看在班尼斯特先生受惊的份上，容我私下补救。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": null,
+      "controller": "interface",
+      "input": "@展开可提交",
+      "place": "楼上第一间",
+      "clock": "20:04",
+      "elapsed_ms": 29,
+      "visible": [
+        "可在「行动与结案」里对照不同推断。继续调查后，选项会重新收起。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 18,
+      "controller": "player",
+      "input": "@解释钉鞋",
+      "place": "楼上第一间",
+      "clock": "20:04",
+      "elapsed_ms": 8357,
+      "visible": [
+        "福尔摩斯提出一项处置意见，请吉尔克里斯特解释钉鞋，从书房的切口追到里间。",
+        "吉尔克里斯特向福尔摩斯低声道：“既然您从书房追到里间，我便不再遮掩。这双钉鞋确是我练完跳远后提在手上的，至于帘子后的黑泥，那是运动场的土，我绝无踏入卧室半步。”",
+        "福尔摩斯作出决定，请吉尔克里斯特解释钉鞋，从书房的切口追到里间。",
+        "这份解释与案发前留下的痕迹相合。"
+      ],
+      "calls": [
+        "18.gilchrist.audit.1",
+        "18.gilchrist.exchange.1",
+        "18.gilchrist.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E135",
+          "call": "18.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "既然您从书房追到里间，我便不再遮掩。这双钉鞋确是我练完跳远后提在手上的，至于帘子后的黑泥，那是运动场的土，我绝无踏入卧室半步。",
+          "excerpt": false
+        }
+      ]
+    }
+  ]
+}

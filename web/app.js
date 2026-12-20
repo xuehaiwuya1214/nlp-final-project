@@ -4,6 +4,7 @@ const $ = id => document.getElementById(id);
 const story = $("story");
 const intent = $("intent");
 let catalog = [];
+let online = false;
 let game = null;
 let busy = false;
 let running = false;
@@ -54,7 +55,7 @@ function explain(error) {
 // Only opaque session ids are kept between visits. A tab remembers which book is open.
 const saved = new Map();
 function bookmark(key, value) {
-  const storageKey = "baker-world-v3." + key;
+  const storageKey = "baker-world-v4." + key;
   if (value !== undefined) saved.set(key, value);
   try {
     const storage = key === "open" ? sessionStorage : localStorage;
@@ -65,6 +66,8 @@ function bookmark(key, value) {
     return saved.get(key); // Storage may be unavailable in a private window.
   }
 }
+
+const shelf = (id, replay = !online) => (replay ? "archive/" : "live/") + id;
 
 let picture = "baker";
 function scene(image, time = "") {
@@ -99,7 +102,7 @@ function displayCases() {
     button.id = "case-" + item.id;
     const copy = element("span", "case-copy");
     copy.append(element("strong", "", item.title), element("small", "", item.lead));
-    const link = element("span", "open", bookmark(item.id) ? "续读" : "");
+    const link = element("span", "open", bookmark(shelf(item.id)) ? "续读" : "");
     link.append(icon("arrow"));
     button.append(icon(item.id, "cut"), copy, link);
     button.onclick = () => openCase(item.id);
@@ -126,11 +129,17 @@ async function loadCases() {
   $("retry").hidden = true;
   $("desk-status").textContent = "正在翻开案卷…";
   try {
-    catalog = (await request("cases")).cases;
+    ({ cases: catalog, online } = await request("cases"));
+    $("welcome").textContent = online ? "你是福尔摩斯。其余角色由千问实时扮演。" : "历史回放 · 选择一桩委托观看千问录制。";
     $("desk-status").textContent = "";
     displayCases();
-    const id = bookmark("open");
-    if (id && bookmark(id) && catalog.some(item => item.id === id)) await openCase(id);
+    const key = bookmark("open");
+    if (key && bookmark(key)) {
+      const [mode, id] = key.split("/");
+      if (catalog.some(item => item.id === id) && (online || mode === "archive")) {
+        await openCase(id, { replay: mode === "archive" });
+      }
+    }
   } catch (error) {
     $("desk-status").textContent = explain(error);
     $("retry").hidden = false;
@@ -140,7 +149,7 @@ async function loadCases() {
 function setBusy(value) {
   busy = value;
   intent.readOnly = value;
-  const buttons = document.querySelectorAll("#cases button, .toolbar button, #manual button, #ending button");
+  const buttons = document.querySelectorAll("#cases button, .toolbar button, #manual button, #ending button, #archive button, #delegate");
   for (const button of buttons) button.disabled = value;
 }
 
@@ -152,16 +161,17 @@ function status(text = "", error = false) {
 }
 
 const recover = id => request("state?id=" + encodeURIComponent(id));
-async function openCase(id, { restart = false, replay = false } = {}) {
+async function openCase(id, { restart = false, replay = !online } = {}) {
   if (busy) return;
-  const session = restart || replay ? null : bookmark(id);
+  const key = shelf(id, replay);
+  const session = restart ? null : bookmark(key);
   setBusy(true);
   status("正在翻开案卷…");
   $("desk-status").textContent = session ? "正在续读…" : "正在开卷…";
   try {
-    const view = session ? await recover(session) : await request("start", replay ? { case: id, replay } : { case: id });
-    bookmark(id, view.id);
-    bookmark("open", id);
+    const view = session ? await recover(session) : await request("start", { case: id, replay });
+    bookmark(key, view.id);
+    bookmark("open", key);
     document.body.classList.add("playing");
     document.title = view.title + " · 贝克街案卷";
     $("desk").hidden = true;
@@ -173,14 +183,13 @@ async function openCase(id, { restart = false, replay = false } = {}) {
     ($("title").offsetWidth ? $("title") : $("place")).focus({ preventScroll: true });
   } catch (error) {
     if (session && [404, 410].includes(error.status)) {
-      bookmark(id, null);
+      bookmark(key, null);
       home("上次的进度已失效，请重新选择委托。");
     } else if (game) status(explain(error), true);
     else $("desk-status").textContent = explain(error);
   } finally {
     setBusy(false);
   }
-  if (replay && game?.replay && !game.done) beginContinuous();
 }
 
 function passage(item, previous) {
@@ -220,6 +229,13 @@ function updateLatest() {
   $("next-page").textContent = readingHistory() ? "回到最新" : "继续阅读";
 }
 
+function controls() {
+  const manual = !!game && !game.done && !running;
+  $("manual").hidden = $("delegate").hidden = !manual || game.replay;
+  $("archive").hidden = !manual || !game.replay;
+  $("automatic").hidden = !running;
+}
+
 function render(view, initial = false, follow = true) {
   const start = initial ? 0 : game.story.length;
   game = view;
@@ -227,7 +243,7 @@ function render(view, initial = false, follow = true) {
   scene(game.image, game.time);
   $("place").textContent = game.place;
   $("time").textContent = game.time;
-  $("left").textContent = game.done ? "" : "余 " + game.timeLeft;
+  $("left").textContent = game.done || !game.timeLeft ? "" : "余 " + game.timeLeft;
   $("left").classList.toggle("urgent", game.remainingMinutes <= 90);
   const company = game.company?.join("、");
   $("company").hidden = !company || game.done;
@@ -237,12 +253,14 @@ function render(view, initial = false, follow = true) {
   $("inbox").hidden = !game.mail.length || game.done;
   $("unread").textContent = game.mail.length;
   $("inbox").setAttribute("aria-label", game.mail.length + " 封未读来信");
-  $("manual").hidden = game.done || running;
-  $("recording-hint").hidden = !game.replay;
-  $("automatic").hidden = !running;
+  controls();
+  if (game.replay) $("recording-hint").textContent = "历史回放 · " + game.turn + " / " + game.tapeLength;
   $("ending").hidden = !game.done;
-  if (game.done) $("outcome").textContent = game.outcome || "调查结束";
-  else displayChoices();
+  if (game.done) {
+    $("outcome").textContent = game.outcome || "调查结束";
+    $("replay").textContent = $("again").textContent = game.replay ? "重新观看" : "重新调查";
+    $("review").hidden = game.replay && !game.review.length;
+  } else if (!game.replay) displayChoices();
 
   if (initial) story.replaceChildren();
   for (let i = start; i < game.story.length; i++) {
@@ -316,19 +334,36 @@ function showPanel(id) {
 function openBook(inbox = false) {
   pause();
   $("case-name").textContent = [game.title, game.chapter].filter(Boolean).join(" · ");
-  $("intro").textContent = game.intro;
+  $("intro").textContent = game.intro || "";
   $("brief").textContent = game.brief;
-  $("remaining").textContent = "已行动 " + game.turn + " 次" + (game.done ? "。" :
+  $("remaining").textContent = "已行动 " + game.turn + " 次" + (game.done || !game.timeLeft ? "。" :
     "，还剩 " + game.timeLeft + "。路程和问话各自耗时，记下推测和请求提示不耗时。");
-  $("mode").textContent = game.replay ? "Qwen 录制 " + game.turn + " / " + game.tapeLength :
-    game.online ? "Qwen 在线" : "离线调查";
-  $("field-guide").textContent = (game.replay ? "暂停后可以亲自接手。录制保留了当时模型的原话。" :
-    game.online ? "在线模式由模型生成角色回应。" : "离线模式可用日常说法询问和行动，连续调查按预设路线演示。") +
-    "每次做一件事。可用“我怀疑……”记下推测，也可低声单独问话。";
+  $("mode").textContent = game.replay ? "历史回放 · " + game.turn + " / " + game.tapeLength : "千问 · 在线调查";
+  $("model-run").hidden = game.replay || !Number.isInteger(game.calls);
+  if (!$("model-run").hidden) {
+    $("model-counts").textContent = "本局已记录 " + game.calls + " 次模型返回";
+    $("model-voices").textContent = game.calls ?
+      "其中 " + game.voiceDrafts + " 次为福尔摩斯以外的角色拟写对白，包含重写与场外交谈。总数还包括决策、核对证词等调用。" :
+      "开场取自整理好的案情。这里会统计调查开始后，已完成回合中模型成功返回的结果。";
+    const spoken = game.heardLines || [];
+    $("model-control").textContent = "福尔摩斯由你操作 " + (game.turn - game.delegatedTurns) +
+      " 步，委托千问 " + game.delegatedTurns + " 步。开场后亲耳听见的角色对白共 " + spoken.length + " 句。";
+    $("model-lines").replaceChildren(...spoken.slice().reverse().map(line => {
+      const row = element("div", "note");
+      row.append(element("small", "", "第 " + line.turn + " 步 · " + line.speaker + " · 千问生成"),
+        element("p", "", line.text));
+      return row;
+    }));
+  }
+  $("field-guide").textContent = game.replay ?
+    "这里播放的是早期实验保存的千问输出，仅供观看。" + (online ? "返回书桌可继续实时调查。" : "启动时输入百炼密钥即可实时调查。") :
+    "由你决定福尔摩斯的行动，或交给千问自主调查。其余角色始终由模型扮演。你可以低声单独问话，也可以用“我怀疑……”记下推测。在线调查会把相关对话发至百炼，按量计费。";
   $("watch").hidden = !game.canReplay || game.replay;
+  $("hint").hidden = game.replay;
+  $("restart").textContent = game.replay ? "从头观看" : "从头调查";
   $("step-label").textContent = game.replay ? "观看一步" : "自动一步";
-  $("auto-label").textContent = game.replay ? "继续观看" : "连续调查";
-  $("field-guide").hidden = game.done;
+  $("auto-label").textContent = game.replay ? "继续观看" : "自主调查";
+  $("field-guide").hidden = game.done && !game.replay;
   $("guidance").hidden = game.done;
   $("letters").replaceChildren();
   if (game.mail.length && !game.done) {
@@ -359,17 +394,18 @@ function confirmAction(title, detail, label) {
 }
 
 async function restart() {
-  if (!await confirmAction("从头调查？", "重新开始后，这一案的书签会移到新进度。", "重新开始")) return;
+  if (!await confirmAction(game.replay ? "从头观看？" : "从头调查？", "重新开始后，这一案的书签会移到新进度。", "重新开始")) return;
   document.querySelector("dialog[open]")?.close();
-  await openCase(game.case, { restart: true });
+  await openCase(game.case, { restart: true, replay: game.replay });
 }
 
-function beginContinuous() {
+async function beginContinuous() {
+  if (busy || running || !game || game.done) return;
+  if (!game.replay && !await confirmAction("委托福尔摩斯自主调查？", "千问将连续决定福尔摩斯的行动并扮演其他角色，按量计费。你可以随时暂停，在当前回合结束后接手。", "开始调查")) return;
   running = true;
-  $("running-label").textContent = game.replay ? "正在播放 Qwen 录制…" : game.online ? "福尔摩斯正在自主调查…" : "正在演示调查路线…";
+  $("running-label").textContent = game.replay ? "正在播放历史录制…" : "福尔摩斯正在自主调查…";
   $("pause-label").textContent = game.replay ? "暂停观看" : "暂停并接手";
-  $("automatic").hidden = false;
-  $("manual").hidden = true;
+  controls();
   $("pause").focus();
   step({ action: "auto" });
 }
@@ -378,10 +414,35 @@ function pause() {
   const atEnd = !moreToRead();
   clearTimeout(timer);
   running = false;
-  $("automatic").hidden = true;
-  $("manual").hidden = !!game?.done;
+  controls();
   // Switching controls changes the height of the reading area.
   if (atEnd) story.scrollTop = story.scrollHeight;
+}
+
+function monitorTurn(view) {
+  if (view.replay) return () => {};
+  const started = performance.now();
+  const delegated = running;
+  const initial = $("running-label").textContent;
+  let stopped = false;
+  async function update() {
+    let label;
+    try {
+      label = (await request("progress?id=" + encodeURIComponent(view.id))).stage;
+    } catch { /* Progress is optional. The step response is authoritative. */ }
+    if (stopped || game !== view || (delegated && !running)) return;
+    const seconds = Math.floor((performance.now() - started) / 1000);
+    const message = (label || "正在调查") + " · " + seconds + " 秒";
+    if (delegated) $("running-label").textContent = message;
+    else status(message);
+    poll = setTimeout(update, 2000);
+  }
+  let poll = setTimeout(update, 3000);
+  return () => {
+    stopped = true;
+    clearTimeout(poll);
+    if (delegated) $("running-label").textContent = initial;
+  };
 }
 
 async function step(command) {
@@ -391,12 +452,11 @@ async function step(command) {
   setBusy(true);
   status();
   const waiting = !running && setTimeout(() => status("正在调查…"), 250);
+  const stopMonitoring = monitorTurn(game);
   try {
     const view = await request("step", { id: game.id, rev: game.rev, ...command });
     if (command.text) intent.value = "";
-    const tookOver = game.replay && !view.replay && !view.done;
-    if (tookOver) pause();
-    status(tookOver ? "你已接手，接下来按离线演示规则调查。" : "");
+    status();
     const reviewing = !running && !view.done && !game.choices.some(item => item.kind === "solve")
       && view.choices.some(item => item.kind === "solve");
     render(view, false, follow && (!running || !readingHistory()));
@@ -416,10 +476,11 @@ async function step(command) {
       } catch (failure) { error = failure; }
     }
     if ([404, 410].includes(error.status)) {
-      bookmark(game.case, null);
+      bookmark(shelf(game.case, game.replay), null);
       home("本次进度已失效，请重新选择委托。");
     } else status(explain(error), true);
   } finally {
+    stopMonitoring();
     clearTimeout(waiting);
     setBusy(false);
     if (game && !running && document.activeElement === document.body) {
@@ -433,9 +494,11 @@ $("back").onclick = () => home();
 $("book").onclick = () => openBook();
 $("inbox").onclick = () => openBook(true);
 $("more").onclick = () => showPanel("actions");
+$("delegate").onclick = $("play-replay").onclick = beginContinuous;
+$("next-replay").onclick = () => step({ action: "auto" });
 $("restart").onclick = $("replay").onclick = $("again").onclick = restart;
 $("watch").onclick = async () => {
-  const detail = "从头播放《" + game.title + "》的 Qwen 调查录制，替换当前书签。录制可能停在调查途中。暂停后可亲自接手，按离线规则继续。";
+  const detail = "观看《" + game.title + "》的历史实验录制。回放仅供观看，可能停在调查途中。返回书桌可继续这次实时调查。";
   if (!await confirmAction("观看 Qwen 录制？", detail, "开始观看")) return;
   $("notebook").close();
   await openCase(game.case, { replay: true });
@@ -481,7 +544,7 @@ intent.addEventListener("compositionstart", () => { composing = true; });
 intent.addEventListener("compositionend", () => { composing = false; });
 $("command").onsubmit = event => {
   event.preventDefault();
-  if (busy || composing || running) return;
+  if (busy || composing || running || game?.replay) return;
   const text = intent.value.trim();
   if (text) step({ text });
   else {

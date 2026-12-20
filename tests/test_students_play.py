@@ -34,7 +34,7 @@ class StudentDataTests(unittest.TestCase):
 
 class StudentPlayerTests(unittest.TestCase):
     def setUp(self):
-        from play import PlayerGame
+        from tests.legacy.play import PlayerGame
         self.game = PlayerGame("students")
 
     def say(self, text):

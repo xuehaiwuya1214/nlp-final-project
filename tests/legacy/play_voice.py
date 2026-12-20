@@ -1,4 +1,4 @@
-"""Link the player's question to a limited set of firsthand utterances.
+"""Archived rule-based replies for the original offline route tests.
 
 Offline wording lives beside the book. Each acted statement is checked against
 the speaker's own local token. Online roles keep the original memories and

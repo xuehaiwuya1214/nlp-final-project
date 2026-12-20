@@ -62,6 +62,8 @@ class Broker:
         self.tape = None
         # v3 tapes must consume exactly their original requests and actions.
         self.legacy = False
+        self.unified = False
+        self.human = False
         self.schema = KERNELS["current"]
 
     @property
@@ -98,6 +100,10 @@ class Broker:
         return self.client is not None or self.tape is not None
 
     def call(self, role, instruction, packet, *, accept=lambda d: True, temp=0.6, limit=1600):
+        if self.unified and not self.live:
+            raise ModelError("no_live_client")
+        if self.unified and self.human and role.startswith("holmes."):
+            raise ModelError("human_controls_holmes")
         if not self.live:
             return None
         with self.lock:
@@ -111,7 +117,10 @@ class Broker:
             if data is not None and (not isinstance(data, dict) or not accept(data)):
                 raise ValueError("录制中有无效字段。")
             return copy.deepcopy(data)
-        for trial in range(2):
+        # A second invalid selection may be a stale number from another
+        # room. Let the detective choose once from the current menu alone.
+        menu_retry = self.unified and role == "holmes.detective" and packet.get("可选")
+        for trial in range(3 if menu_retry else 2):
             try:
                 data = self.client(instruction, packet, f"{self.tag}/{key}/{trial}",
                                    temp=temp, limit=limit + 512 * trial)
@@ -125,7 +134,7 @@ class Broker:
             except ModelError as exc:
                 with self.lock:
                     self.failures.append((key, str(exc)))
-                if str(exc).startswith(("http_401", "http_403")):
+                if str(exc).startswith(("http_401", "http_403", "http_400_data_inspection_failed")):
                     raise
                 if (self.schema >= 7 and role == "holmes.detective" and not trial
                         and str(exc) == "schema" and packet.get("可选")):
@@ -135,7 +144,14 @@ class Broker:
                                     "只在本次有效操作中选择，用键填入“选”，不能用描述代替。")
                     packet = {**packet, "本次有效操作": packet["可选"]}
                     temp = 0.1
-                if trial and self.strict:
+                if trial == 1 and menu_retry and str(exc) == "schema":
+                    packet = {"本人": packet.get("本人"), "眼下": packet.get("眼下"),
+                              "个人记录": packet.get("个人记录", [])[-4:], "可选": packet["可选"]}
+                    instruction = ('你是福尔摩斯。根据眼下的情形从可选中挑一个行动。'
+                                   '只返回 {"选":"可选中的键","原话":"提问时写你自己的问题，否则留空"}。')
+                    temp = 0.1
+                    continue
+                if trial and (self.strict or self.unified):
                     raise
         self.output[key] = None
         return None
@@ -262,6 +278,7 @@ class Character:
         self.inbox = {}
         self.history = []
         self.spoken = set()
+        self.said_to = {}
         self.route = [self.card["place"]]
         self.intent = None
 
@@ -312,6 +329,12 @@ class Character:
                 "个人判断（可能有误）": [asdict(b) for b in self.beliefs[-4:]],
                 "交往": {k: v[-3:] for k, v in self.relations.items()},
                 "计划": asdict(self.plan), "近期行动": self.history[-5:]}
+        if self.broker.unified:
+            # Keep physical findings outside the dialogue retrieval window.
+            # An old suggestion, even if repeated, never becomes an observation.
+            packet["本人已查验或目击"] = list(dict.fromkeys(
+                row.text for row in self.ledger.entries if row.channel == "亲历"))[-18:]
+            packet["本人的比对推断"] = [row.text for row in self.obs if row.channel == "推断"][-4:]
         if self.broker.interactive:
             if self.intent and self.intent.location == self.loc:
                 packet["本幕私下动机（不是事实）"] = asdict(self.intent)
@@ -426,6 +449,18 @@ class Character:
             prompt += ("遇到明确的取看、出示或带路请求，请按你的利害决定是否同意。愿意当场做时选择reply，"
                        "填同意为true，答话说出允许之意，再由现场完成动作。只谈物件或有所顾虑时仍可保留。"
                        "对方若问一件事紧密相连的两个条件，可以同时选两条相关的本人材料，别遗漏自己的限制条件。")
+        if self.broker.unified and kind == "exchange":
+            prompt += ("讨论如何查验时，先看本人已查验或目击的记录。刚商定去做的事情还没发生，"
+                       "不得凭对方一句话就说出查验结果，旧的判断也要按新发现更新。")
+            prompt += ("依据实际听众决定回答到什么程度。若谈话触及不愿公开的事，可以约对方单谈。"
+                       "别把别人问的事当成已证实的事实，也不要让旁人的追问盖过当事人。"
+                       "被点名时，哪怕认为对方猜错了，也尽量让他明白你的立场。"
+                       "请求仅限本轮所列动作。还没决定是否允许时请勿在话里先答应。")
+            prompt += ("请按问题找出最直接的个人记忆，答话需要的每个事实均要选入资料。"
+                       "当问到具体原因、例外或后果时，优先回答这一点。无依据时可以承认不知，不能编一个细节搪塞。"
+                       "旁听者若没有亲身经历或自己的利害，不替别人追问无关枝节。"
+                       "有人向你询问一件物品的来历时，先核对你是否认识它。不能因它出现在你的屋里就说是你的，"
+                       "也不能因为你是最后在场的人就编出一段经历。你可以礼貌地纠正问话人的预设。")
         raw = self.broker.call(self.who + "." + kind, prompt, packet,
                                accept=lambda x: str(x.get("选")) in choices)
         if raw is None:
@@ -440,7 +475,7 @@ class Character:
                         short(raw.get("让步条件"), 48), short(raw.get("回应"), 8),
                         short(raw.get("念头"), 70) if self.broker.guided else "")
 
-    def speak(self, scene, decision, question, default, *, revision=""):
+    def speak(self, scene, decision, question, default, *, revision="", listener=""):
         """A granted turn can express, qualify or withhold what was selected."""
         selected = {k: self.personal[k]["text"] for k in decision.tokens}
         packet = self.view(scene, question)
@@ -478,6 +513,23 @@ class Character:
             packet["贴合回忆"] = ("愿意答时，选一件亲历说完整。时间说清哪一段日子、每天从何时到何时，"
                                "动作说清谁在哪儿做了什么。涉及规矩讲清条件，别把假设说成已经发生。"
                                "没把握的地方仍可以保留。尽量用一句有本人脾气的短话。")
+        if self.broker.unified:
+            if listener and self.said_to.get(listener):
+                packet["我此前对这位听者说过"] = self.said_to[listener][-4:]
+                packet["前后相承"] = ("先前承认的事，勿在同一人面前无故改口。可以保持沉默或有理由地更正。"
+                                      "不重复刚才的开头，不向新听众复述私下谈话。")
+            packet["此刻"] = ("先回答对方最想知道的一点。只说你选定的细节和亲历，"
+                              "不补编动机、颜色、数量、警卫布置或身体动作。叙述两件事时不要改变它们的先后。"
+                              "不复述问题，不必每次都叫对方的名字。动作留空。"
+                              "没有依据就让对方知道你不清楚，拒绝可以很短。"
+                              "若获准展示物品，只表达愿意配合，不预先描述未查验的东西。")
+            if revision:
+                packet["改写"] = ("上一版不能发表。针对需改正之处，舍弃无从核实的部分，只说你能确定的事。"
+                                  "没有把握的数字和过去经历，不妨直言不清楚，别退回到几分钟前已说过的话。")
+            if decision.consent:
+                packet["回应动作"] = ("既已决定配合，直接表示允许或带路。此句不附加问题或条件。"
+                                    "不要描述展示结果，由现场观察确定。")
+            packet["查验边界"] = ("刚提出查验时，事情尚未发生。没有实际目击记录就不能说已经看见、听见或测出了什么。")
         raw = self.broker.call(self.who + ".speak",
             "你刚获得发言机会。用有生活气息的中文写你此刻会说的一两句话，像柯南·道尔笔下的英国人。"
             "带着自己的目的开口，主动补充、质疑、辩解或讨个说法。能用一件具体经历带出态度就不列举资料。"
@@ -505,7 +557,7 @@ class Character:
             accept=lambda r: isinstance(r.get("正文"), str) and 4 <= len(r["正文"]) <= 140)
         return short(raw["正文"], 140) if raw else d.quote
 
-    def check_speech(self, scene, question, quote, gesture, tokens):
+    def check_speech(self, scene, question, quote, gesture, tokens, *, listener="", intent=None):
         """An independent call verifies direction, time, polarity and actual spoken fragments."""
         chosen = {k: self.personal[k]["text"] for k in tokens if k in self.personal}
         packet = {"身份": self.name, "在场": scene, "已知": self.card["background"],
@@ -528,6 +580,33 @@ class Character:
                                 "不能自称看到了刚被要求检查的东西。地理关系、色泽、数目、外貌和过去对话要逐项有据。"
                                 "合理推测须明确留有不确定性，不能以已经查实的口气下结论。")
         attributed = self.broker.verified and attributes_claim(quote)
+        if self.broker.unified:
+            # A report of a conversation in one's prehistory can be backed
+            # by a personal memory. A fresh admission still needs a live source.
+            past_report = (not re.search("承认|答应|招认|坦白|刚才|方才", quote)
+                           and any(re.search(r"对我说|告诉我|跟我说|向我讲", fact)
+                                   and len(words(fact) & words(quote)) >= 4 for fact in chosen.values()))
+            attributed = attributed and not past_report
+            packet["目击记录"] = [r.text for r in self.ledger.entries if r.channel == "亲历"][-18:]
+            packet["查验进度"] = ("仅仅说想做、同意做、叫别人做，都没有真的做。声称当场看到或听到检验结果，"
+                                  "须有相应目击记录。对话中暗示的结果不能充当记录。")
+            packet["对话记录（只能说明有人这样说，不能作为物证）"] = [
+                r for r in packet["亲历"] if r["channel"] in ("低语", "原话")]
+            if intent:
+                packet["本轮表达意图（不能当作证据）"] = [intent.verb, intent.goal, intent.response]
+            if listener and self.said_to.get(listener):
+                packet["本人曾对同一听者说过"] = self.said_to[listener][-4:]
+            packet["核对改口"] = ("检查后半句的否定是否和本人的已知经历、刚才的承认或表达意图相反。"
+                                  "除非明确选择了已有的掩饰说法，或交代了更正原因，否则判越界。"
+                                  "可以拒答。证词编号要逐个检查，不能把不同事实挂在同一个编号上。")
+            packet["事实核验"] = ("逐句寻找依据。仅核准资料中实际含有的细节，"
+                                  "引述旧事可用本人选定的回忆。选中一条真事不代表句子后半段也有依据。"
+                                  "对时间、地点、物主、钱款用途、颜色、人数、行动是否执行逐项核实。"
+                                  "确认一部分正确但其余为编造时，判为越界并在问题里指出多余部分。"
+                                  "别人提出问题时举的例子不构成目击。对方提出请求，可同意、拒绝、提出条件。")
+            packet["核对重点"] = ("先检查最不可信的一句，找不到来源就拒绝整段。"
+                               "当别人只问他是否认识某物时，他若声称物主是自己、物品是自己损坏或使用的，"
+                               "必须有明确的个人记忆。反问或推测里提到的事情不可当作承认。")
         if self.broker.verified:
             packet["亲历"] = [r for r in self.retrieve(question + " " + quote, 16)
                             if r["channel"] not in ("推测", "行动未执行", "收到信封")]
@@ -566,6 +645,8 @@ class Character:
             missing = {k: v for k, v in chosen.items() if k in failed}
             if missing:
                 spans.extend(self.realign(quote, missing))
+        if self.broker.unified:
+            spans = asserted_spans(quote, spans)
         return "", spans
 
     def realign(self, quote, missing):
@@ -587,6 +668,26 @@ class Character:
         rows = [{"编号": r["命题"], "片段": candidates.get(str(r.get("原话")), "")}
                 for r in review["匹配"] if isinstance(r, dict) and isinstance(r.get("命题"), str)]
         return verified_spans(quote, rows, missing)
+
+
+def asserted_spans(quote, spans):
+    """A witness can ask 'you think I did it?' without admitting anything.
+
+    Require an affirmative occurrence in one or more complete, non-interrogative
+    clauses. Keep an independent statement even if followed by a question.
+    """
+    sentences = list(re.finditer(r"[^。！？?!；]+[。！？?!；]*", quote))
+    kept = []
+    for token, span in spans:
+        for hit in re.finditer(re.escape(span), quote):
+            parts = [m.group() for m in sentences if m.start() < hit.end() and m.end() > hit.start()]
+            if not parts or any(re.search(r"[？?]|^(?:难道|莫非|你凭什么|您凭什么)", s.strip()) for s in parts):
+                continue
+            if re.fullmatch(r"(?:是的?|正是|就是|确实|没错|当然|对)[，。！ ]*(?:这样|那只|这个|那件事)?[。！ ]*", span):
+                continue
+            kept.append((token, span))
+            break
+    return kept
 
 
 def verified_spans(quote, cited, chosen):

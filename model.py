@@ -18,7 +18,7 @@ ENDPOINT = "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
 ACTOR = "qwen3.8-flash"
 JUDGE = "deepseek-v4.1-flash-1017"
 PRICES = {ACTOR: (0.8, 2.7), JUDGE: (2.0, 8.0), "deepseek-v4.1-flash": (2.0, 8.0)}
-MAX_CAP = 40.0
+MAX_CAP = 45.0
 
 
 class ModelError(Exception):
@@ -94,10 +94,18 @@ class Client:
                  thinking=None):
         price_in, price_out = PRICES[model]
         think = self.thinking if thinking is None else thinking
+        live_audit = think == "live" and ".audit." in tag
+        if think == "live":
+            # Reserve reasoning time for decisions with durable consequences.
+            # Other calls (wording, floor, gestures) stay responsive.
+            think = any(kind in tag for kind in (".detective.", ".reflect.", ".verdict.",
+                                                ".review.account.", ".holmes.revise."))
+            if live_audit:
+                think = True
         body = dict(model=model, messages=messages, temperature=temp,
                     enable_thinking=think, max_completion_tokens=limit)
         if think and model == ACTOR:
-            body["thinking_budget"] = 512
+            body["thinking_budget"] = 256 if live_audit else 512
         if json_mode:
             body["response_format"] = {"type": "json_object"}
         payload = encode(body).encode()

@@ -1,0 +1,1280 @@
+{
+  "case": "students",
+  "title": "三个学生",
+  "model": "qwen3.8-flash",
+  "thinking": "live",
+  "outcome": "",
+  "total_actions": 40,
+  "total_outputs": 309,
+  "request_status": {
+    "ok": 312
+  },
+  "prologue": [
+    "华生手记\n那年我们暂住在大学城的图书馆附近。一天傍晚，圣卢克学院的苏姆斯先生闯进我们的客厅。福尔摩斯从一堆古文书中抬起头来。\n苏姆斯：“明早就考希腊文。有人动过试卷的校样！”\n福尔摩斯：“那您何不去找警察？”\n苏姆斯：“万万不可！一闹开，整个学院的名声都完了。”",
+    "苏姆斯把手伸进口袋，摸出一把钥匙。\n苏姆斯：“四点半，我把三条校样叠在写字台上，去朋友那儿喝茶。回来时，门上插着一把钥匙。可我自己的好端端地揣在兜里。再一看，三条校样已经散了！”\n福尔摩斯：“您就这么跑出来了？”\n苏姆斯：“不，来找您之前，我先把校样锁了起来。”",
+    "赶到学院，天正擦黑。石阶通往楼上三名考生的住处。福尔摩斯却停在楼下那扇长格窗前，踮起脚往里望。\n苏姆斯：“书房这扇窗只能开一小格，人一定是从门进来的。”\n福尔摩斯：“哦？我倒想知道，从这儿能看清些什么。”\n苏姆斯打开橡木外门，又推开一道蒙着绿呢的内门。我们站在了书房门槛上。",
+    "红皮面的写字台摆在屋子当中，窗下另有一张小桌。桌旁一道门通往里间。苏姆斯回头望了一眼石院：“我的仆人班尼斯特在外头候着。”"
+  ],
+  "steps": [
+    {
+      "action_no": 1,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "18:10",
+      "elapsed_ms": 16713,
+      "visible": [
+        "福尔摩斯俯身查看门口的地毯。",
+        "这一天的天气一直很干燥。入口的地毯上辨不出清晰的鞋印。",
+        "苏姆斯：“您正盯着那块地毯瞧，可校样此刻已锁在写字台抽屉里。若您肯屈尊查验那把钥匙和里面的纸张，或许能省去不少无谓的猜测。”",
+        "福尔摩斯直起腰，指尖拂过地毯边缘的流苏，未再言语。"
+      ],
+      "calls": [
+        "1.holmes.detective.1",
+        "1.narrator.1",
+        "1.soames.audit.1",
+        "1.soames.initiative.1",
+        "1.soames.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E8",
+          "call": "1.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "您正盯着那块地毯瞧，可校样此刻已锁在写字台抽屉里。若您肯屈尊查验那把钥匙和里面的纸张，或许能省去不少无谓的猜测。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 2,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "18:15",
+      "elapsed_ms": 18668,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，劳您把抽屉打开，照您回来时看到的样子摆回去——哪条在上、哪条偏了，都照原样来。”",
+        "苏姆斯：“照您吩咐，我把第一条捡回地上，第二条搁在窗边小桌，第三条仍留在写字台。这乱糟糟的模样，便是我四点半回来时亲眼所见的样子。”"
+      ],
+      "calls": [
+        "2.holmes.detective.1",
+        "2.holmes.exchange.1",
+        "2.soames.audit.1",
+        "2.soames.exchange.1",
+        "2.soames.speak.1",
+        "2.watson.initiative.1",
+        "2.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E12",
+          "call": "2.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "照您吩咐，我把第一条捡回地上，第二条搁在窗边小桌，第三条仍留在写字台。这乱糟糟的模样，便是我四点半回来时亲眼所见的样子。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 3,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "18:21",
+      "elapsed_ms": 17117,
+      "visible": [
+        "福尔摩斯：“班尼斯特那晚坐在哪儿？是窗边那张椅子吗？”",
+        "苏姆斯：“没错，就在那儿。我走时他仍坐在那张椅子上，没挪过窝。您若觉得这位置能看见什么，不妨问问他当时是否听见了动静。”",
+        "门边就有椅子。要坐到窗下那一把，得经过好几把才行。福尔摩斯往椅面上瞥了一眼，什么也没有。"
+      ],
+      "calls": [
+        "3.holmes.detective.1",
+        "3.holmes.exchange.1",
+        "3.soames.audit.1",
+        "3.soames.exchange.1",
+        "3.soames.speak.1",
+        "3.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E20",
+          "call": "3.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "没错，就在那儿。我走时他仍坐在那张椅子上，没挪过窝。您若觉得这位置能看见什么，不妨问问他当时是否听见了动静。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 4,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "18:30",
+      "elapsed_ms": 14277,
+      "visible": [
+        "福尔摩斯俯身细看窗下小桌的边缝。",
+        "窗边小桌上留着一截断掉的软铅笔尖。深蓝漆的笔屑上留着银字 NN，字母后面是一段空白。"
+      ],
+      "calls": [
+        "4.holmes.detective.1",
+        "4.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 5,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "18:39",
+      "elapsed_ms": 9176,
+      "visible": [
+        "福尔摩斯把窗下小桌侧向灯光，找一找笔迹的压痕。",
+        "福尔摩斯把小桌斜向电灯。亮光从漆面的一头慢慢滑到另一头，连半个字的压痕也没显出来。"
+      ],
+      "calls": [
+        "5.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 6,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "18:46",
+      "elapsed_ms": 50235,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，您回来时门上插着的那把钥匙——您可认得它是谁的？”",
+        "苏姆斯：“据我所知，外门只有一把配钥匙，门上插着的正是班尼斯特那一把。”",
+        "福尔摩斯：“您说“据我所知”，这便留了余地。那把钥匙此刻在何处？是仍插在门上，还是已被班尼斯特先生收回口袋？”",
+        "苏姆斯：“您问得极准。我回来时门上插着那把钥匙，可随后我便锁好校样离开了书房，并未亲手拔下它。至于此刻它是仍插在门上，还是已被班尼斯特收回口袋，这确是我离开后发生的事，我无法作答。”"
+      ],
+      "calls": [
+        "6.holmes.audit.1",
+        "6.holmes.detective.1",
+        "6.holmes.exchange.1",
+        "6.holmes.speak.1",
+        "6.soames.audit.1",
+        "6.soames.audit.2",
+        "6.soames.audit.3",
+        "6.soames.exchange.1",
+        "6.soames.exchange.2",
+        "6.soames.speak.1",
+        "6.soames.speak.2",
+        "6.soames.speak.3",
+        "6.watson.initiative.1",
+        "6.world.floor.1",
+        "6.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E40",
+          "call": "6.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "据我所知，外门只有一把配钥匙，门上插着的正是班尼斯特那一把。",
+          "excerpt": false
+        },
+        {
+          "event": "E45",
+          "call": "6.soames.speak.3",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "您问得极准。我回来时门上插着那把钥匙，可随后我便锁好校样离开了书房，并未亲手拔下它。至于此刻它是仍插在门上，还是已被班尼斯特收回口袋，这确是我离开后发生的事，我无法作答。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 7,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "18:55",
+      "elapsed_ms": 8947,
+      "visible": [
+        "一个念头忽然闪过福尔摩斯的脑海。NN后面空了那么长——是刻字的人只刻了两个字母就停了，还是第三个字母被磨掉了？",
+        "福尔摩斯从笔屑的弧度估量笔杆有多粗。",
+        "留下木屑的铅笔可能比常用的铅笔粗。"
+      ],
+      "calls": [
+        "7.holmes.detective.1",
+        "7.review.question.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 8,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:02",
+      "elapsed_ms": 31389,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，您回来时见到班尼斯特——他当时神色如何？”",
+        "苏姆斯：“他见校样散乱，脸色煞白险些昏倒。我给他倒了少许白兰地才缓过劲来，这般惊恐断非做贼心虚之态。”",
+        "福尔摩斯：“您说惊恐非做贼心虚，这倒提醒了我。他缓过劲来之后，可曾提及自己是何时离开书房的？”",
+        "苏姆斯：“我第二次出门去寻您时，他仍坐在窗边小桌旁的椅子上。至于他究竟何时离去的，我实在无从知晓。”"
+      ],
+      "calls": [
+        "8.holmes.audit.1",
+        "8.holmes.detective.1",
+        "8.holmes.exchange.1",
+        "8.holmes.speak.1",
+        "8.soames.audit.1",
+        "8.soames.audit.2",
+        "8.soames.exchange.1",
+        "8.soames.exchange.2",
+        "8.soames.speak.1",
+        "8.soames.speak.2",
+        "8.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E57",
+          "call": "8.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "他见校样散乱，脸色煞白险些昏倒。我给他倒了少许白兰地才缓过劲来，这般惊恐断非做贼心虚之态。",
+          "excerpt": false
+        },
+        {
+          "event": "E61",
+          "call": "8.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "我第二次出门去寻您时，他仍坐在窗边小桌旁的椅子上。至于他究竟何时离去的，我实在无从知晓。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 9,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:07",
+      "elapsed_ms": 23890,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，劳您把灯移到写字台那侧——我想让光贴着红皮面走一遍。小桌上什么也没显出来，可校样原本叠在那儿，若有人伏案抄写，皮面上总该留下些压痕。”",
+        "苏姆斯依言将灯移至写字台那侧，福尔摩斯俯身凑近红皮面，指尖悬停未触。"
+      ],
+      "calls": [
+        "9.holmes.audit.1",
+        "9.holmes.detective.1",
+        "9.narrator.1",
+        "9.soames.exchange.1",
+        "9.watson.initiative.1",
+        "9.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 10,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:16",
+      "elapsed_ms": 14824,
+      "visible": [
+        "福尔摩斯让灯光斜照写字台的红皮面。",
+        "灯影掠过红皮面，照出一道约三英寸长的割痕。起初只是一线，越往卧室门的方向越深，尽头的皮子竟豁了个洞。旁边有一小团黑泥，底宽顶尖。福尔摩斯把它翻过来，里面是空的，泥里嵌着些锯末似的细屑。"
+      ],
+      "calls": [
+        "10.holmes.detective.1",
+        "10.watson.initiative.1",
+        "10.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 11,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:22",
+      "elapsed_ms": 28164,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，劳您把三条校样取出来，照您四点半回来时亲眼所见的样子，一条一条摆回原处——第一条在地上，第二条在窗边小桌，第三条留在写字台。我想比对一下写字台上那道割口和划痕的走向，看看抄写的人当时站在哪一侧。”",
+        "苏姆斯：“我依言将第一条拾回地面，第二条置于窗边小桌，第三条仍留在写字台。这乱糟糟的模样，便是我四点半回来时亲眼所见的样子。”",
+        "苏姆斯打开锁，取出三张校样给众人过目。",
+        "苏姆斯把出示过的三条校样重新锁好。"
+      ],
+      "calls": [
+        "11.gilchrist.dispatch.1",
+        "11.holmes.detective.1",
+        "11.holmes.reflect.1",
+        "11.review.intent.1",
+        "11.soames.audit.1",
+        "11.soames.exchange.1",
+        "11.soames.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E85",
+          "call": "11.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "我依言将第一条拾回地面，第二条置于窗边小桌，第三条仍留在写字台。这乱糟糟的模样，便是我四点半回来时亲眼所见的样子。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 12,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:31",
+      "elapsed_ms": 16123,
+      "visible": [
+        "福尔摩斯看看笔屑的削面，判断刀口是否锋利。",
+        "削这支笔时用的刀刃可能很钝。"
+      ],
+      "calls": [
+        "12.holmes.detective.1",
+        "12.holmes.detective.2"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 13,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:37",
+      "elapsed_ms": 49181,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，您桌上那截断铅笔的笔屑上刻着NN，后面还有空位——这像是某位制造商的标记，还是某个人的姓名缩写？您认得这支笔吗？”",
+        "苏姆斯：“那标记并非什么制造商的暗号，而是我姓名的缩写。从收到校样到出门赴约，我只接待过一位来问考试细节的学生拉斯，这支笔断在我自己手里。”",
+        "福尔摩斯：“既是您亲手折断，那便好办了。请确切告诉我，断笔是在接待拉斯之前还是之后？这决定了铅笔屑是否可能沾上他的衣袖。”",
+        "苏姆斯：“断在接待拉斯之后。那孩子走后，我独自校对至四点半，笔尖是在那时折断的，绝非交谈期间所致。”"
+      ],
+      "calls": [
+        "13.holmes.audit.1",
+        "13.holmes.audit.2",
+        "13.holmes.detective.1",
+        "13.holmes.exchange.1",
+        "13.holmes.speak.1",
+        "13.soames.audit.1",
+        "13.soames.audit.2",
+        "13.soames.exchange.1",
+        "13.soames.exchange.2",
+        "13.soames.speak.1",
+        "13.soames.speak.2",
+        "13.watson.initiative.1",
+        "13.world.floor.1",
+        "13.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E103",
+          "call": "13.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "那标记并非什么制造商的暗号，而是我姓名的缩写。从收到校样到出门赴约，我只接待过一位来问考试细节的学生拉斯，这支笔断在我自己手里。",
+          "excerpt": false
+        },
+        {
+          "event": "E107",
+          "call": "13.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "断在接待拉斯之后。那孩子走后，我独自校对至四点半，笔尖是在那时折断的，绝非交谈期间所致。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 14,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:43",
+      "elapsed_ms": 51238,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，您说四点半独自校对时笔尖折断——那是在写字台前？可这截断笔和笔屑分明在窗边小桌上。谁把它挪过去的？”",
+        "苏姆斯：“您只盯着写字台，却忘了我平日校样都爱在窗边小桌上做，光线好；那笔断在那儿，正是我习惯使然，并非有人挪动。”",
+        "福尔摩斯：“光线好？我六英尺的身高，得踮脚才能看清桌面。您坐着校对时，视线真能越过窗框落在纸上？”",
+        "苏姆斯：“您只盯着窗框，却忘了我平日校样都爱在窗边小桌上做。第二条散落的校样正在那儿，光线虽斜，但坐得久了，视线自然能落准纸面。”"
+      ],
+      "calls": [
+        "14.holmes.audit.1",
+        "14.holmes.audit.2",
+        "14.holmes.detective.1",
+        "14.holmes.exchange.1",
+        "14.holmes.intention.1",
+        "14.holmes.reflect.1",
+        "14.holmes.speak.1",
+        "14.review.intent.1",
+        "14.soames.audit.1",
+        "14.soames.audit.2",
+        "14.soames.exchange.1",
+        "14.soames.exchange.2",
+        "14.soames.speak.1",
+        "14.soames.speak.2",
+        "14.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E118",
+          "call": "14.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "您只盯着写字台，却忘了我平日校样都爱在窗边小桌上做，光线好；那笔断在那儿，正是我习惯使然，并非有人挪动。",
+          "excerpt": false
+        },
+        {
+          "event": "E122",
+          "call": "14.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "您只盯着窗框，却忘了我平日校样都爱在窗边小桌上做。第二条散落的校样正在那儿，光线虽斜，但坐得久了，视线自然能落准纸面。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 15,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:52",
+      "elapsed_ms": 15467,
+      "visible": [
+        "福尔摩斯俯身到小桌前，透过格窗朝院里望。",
+        "从小桌前一抬头，便能望见横穿院子的人。至于苏姆斯回屋时是否打这儿经过，光看窗外可说不准。"
+      ],
+      "calls": [
+        "15.holmes.detective.1",
+        "15.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 16,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "19:59",
+      "elapsed_ms": 44483,
+      "visible": [
+        "福尔摩斯：“苏姆斯先生，您从朋友家回来时，是穿过石院进的门，还是绕了别的路？”",
+        "苏姆斯：“我回来走的是侧门。石院正门那扇橡木外门一直锁着，若是从那儿进，非得有钥匙不可，可我自己的钥匙好端端揣在兜里。”",
+        "福尔摩斯：“侧门若真绕开院子，那抄写者从窗边小桌抬头时，便绝不可能瞧见您回屋。可您刚才说钥匙好端端揣在兜里——这是否意味着，只有持正门钥匙的人才能进书房？”",
+        "苏姆斯：“据我所知，外门只有一把配钥匙，门上插着的正是班尼斯特那一把。”"
+      ],
+      "calls": [
+        "16.holmes.audit.1",
+        "16.holmes.detective.1",
+        "16.holmes.detective.2",
+        "16.holmes.exchange.1",
+        "16.holmes.intention.1",
+        "16.holmes.speak.1",
+        "16.soames.audit.1",
+        "16.soames.audit.2",
+        "16.soames.exchange.1",
+        "16.soames.exchange.2",
+        "16.soames.speak.1",
+        "16.soames.speak.2",
+        "16.watson.initiative.1",
+        "16.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E135",
+          "call": "16.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "我回来走的是侧门。石院正门那扇橡木外门一直锁着，若是从那儿进，非得有钥匙不可，可我自己的钥匙好端端揣在兜里。",
+          "excerpt": false
+        },
+        {
+          "event": "E139",
+          "call": "16.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "据我所知，外门只有一把配钥匙，门上插着的正是班尼斯特那一把。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 17,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "20:03",
+      "elapsed_ms": 24269,
+      "visible": [
+        "福尔摩斯和华生动身前往学院石院。",
+        "拱门底下的石阶叫几代人的靴底磨得当中低，两边高。书房上头，三扇窗子排着队，一层一扇，全亮着灯。穿过院门，有条小路通向运动场。\n仆人班尼斯特候在拱门下。他个子矮，头发花白，一张圆脸上毫无血色，手指不停地绞着衣角。",
+        "校工提着油壶匆匆穿过石院。"
+      ],
+      "calls": [
+        "17.holmes.detective.1",
+        "17.holmes.reflect.1",
+        "17.review.intent.1",
+        "17.watson.initiative.1",
+        "17.watson.travel.1",
+        "17.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 18,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "20:09",
+      "elapsed_ms": 21749,
+      "visible": [
+        "福尔摩斯暗忖，那把插在门上的钥匙，究竟是谁留下的？",
+        "福尔摩斯：“班尼斯特先生，您那把外门钥匙——苏姆斯教授走时并未拔下它。您后来可曾亲手取回，还是由旁人替您收的？”",
+        "班尼斯特：“先生，确是我忘了。当时端着茶盘，本想回来拔走留在门上的钥匙，后来竟疏忽了，绝非旁人替我收的。”",
+        "班尼斯特垂下眼，茶盘边缘磕在石阶上，发出一声脆响。"
+      ],
+      "calls": [
+        "18.bannister.audit.1",
+        "18.bannister.exchange.1",
+        "18.bannister.speak.1",
+        "18.holmes.detective.1",
+        "18.holmes.intention.1",
+        "18.narrator.1",
+        "18.review.question.1",
+        "18.watson.initiative.1",
+        "18.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E161",
+          "call": "18.bannister.speak.1",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "text": "先生，确是我忘了。当时端着茶盘，本想回来拔走留在门上的钥匙，后来竟疏忽了，绝非旁人替我收的。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 19,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "20:16",
+      "elapsed_ms": 30243,
+      "visible": [
+        "福尔摩斯：“您当时端着茶盘——后来头晕时，人是靠在窗边那张小桌旁，还是站在别处？”",
+        "班尼斯特：“先生，我那时头晕得厉害，坐哪把椅子都一样。您问这个做什么？”",
+        "福尔摩斯：“椅子确实无所谓，可您当时若正对着那扇格窗，苏姆斯教授进门时您便该瞧见。头晕得厉害，反倒让您漏掉了最要紧的一眼？”",
+        "班尼斯特：“先生，您说得对。当时天旋地转，我确实没瞧见教授进门，这疏忽全在我一人身上。”"
+      ],
+      "calls": [
+        "19.bannister.audit.1",
+        "19.bannister.audit.2",
+        "19.bannister.exchange.1",
+        "19.bannister.exchange.2",
+        "19.bannister.speak.1",
+        "19.bannister.speak.2",
+        "19.holmes.audit.1",
+        "19.holmes.detective.1",
+        "19.holmes.exchange.1",
+        "19.holmes.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E168",
+          "call": "19.bannister.speak.1",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "text": "先生，我那时头晕得厉害，坐哪把椅子都一样。您问这个做什么？",
+          "excerpt": false
+        },
+        {
+          "event": "E172",
+          "call": "19.bannister.speak.2",
+          "actor": "bannister",
+          "kind": "speak",
+          "private": false,
+          "text": "先生，您说得对。当时天旋地转，我确实没瞧见教授进门，这疏忽全在我一人身上。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 20,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院运动场",
+      "clock": "20:28",
+      "elapsed_ms": 23368,
+      "visible": [
+        "福尔摩斯转念一想，那泥团里的锯末，真能由运动场的土质解释吗？",
+        "福尔摩斯和华生动身前往学院运动场。",
+        "院墙在身后合拢，脚底的石板换成了草皮。跑道尽头露出一方颜色很深的地面，木耙斜搁在边上。",
+        "看场人正锁上铁门。"
+      ],
+      "calls": [
+        "20.holmes.intention.1",
+        "20.holmes.reflect.1",
+        "20.review.intent.1",
+        "20.review.question.1",
+        "20.watson.travel.1",
+        "20.world.offer.1",
+        "20.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 21,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院运动场",
+      "clock": "20:46",
+      "elapsed_ms": 7475,
+      "visible": [
+        "福尔摩斯在跳远坑边取一撮土。",
+        "跳远坑里铺的是极黏的黑土，上面撒着一层碎树皮似的细屑。福尔摩斯拿一根尖棍往土里一戳。裹上来的泥剥下来一看，尖顶，中空。"
+      ],
+      "calls": [
+        "21.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 22,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院运动场",
+      "clock": "20:52",
+      "elapsed_ms": 39356,
+      "visible": [
+        "福尔摩斯：“华生，你瞧这团泥——底宽顶尖，里头空着，跟书房写字台上那坨一模一样。连嵌在里面的锯末都对得上。这说明什么？”",
+        "华生：“底宽顶尖说明这团泥是脱模留下的，而非踩出来的。既然锯末都对得上，那抄写的人必定在这儿蹲过，或者把什么东西搁在地上待了很久。”",
+        "福尔摩斯：“脱模逻辑确凿。但这锯末若是从书房带出的，为何偏偏沾在运动场的黑土上？去查查那间屋子的地板缝隙，看有没有同源的木屑残留。”"
+      ],
+      "calls": [
+        "22.holmes.audit.1",
+        "22.holmes.audit.2",
+        "22.holmes.detective.1",
+        "22.holmes.exchange.1",
+        "22.holmes.speak.1",
+        "22.watson.audit.1",
+        "22.watson.audit.2",
+        "22.watson.exchange.1",
+        "22.watson.speak.1",
+        "22.watson.speak.2",
+        "22.world.floor.1",
+        "22.world.floor.2"
+      ],
+      "characters": [
+        {
+          "event": "E200",
+          "call": "22.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "底宽顶尖说明这团泥是脱模留下的，而非踩出来的。既然锯末都对得上，那抄写的人必定在这儿蹲过，或者把什么东西搁在地上待了很久。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 23,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院运动场",
+      "clock": "20:58",
+      "elapsed_ms": 54174,
+      "visible": [
+        "福尔摩斯：“华生，锯末不会自己长腿跑到坑里去。楼上那三个孩子的房间，咱们挨个看看——谁的桌上有刀屑，谁就蹲过那个跳远坑。”",
+        "华生：“挨个看倒不难，只是苏姆斯先生那把钥匙的事还没理清。若真是从门进的，这刀屑会不会是后来故意撒上去的？”",
+        "福尔摩斯：“撒屑？那得先有锯末。我刚才在坑边抽出的泥团里嵌着新鲜木屑，若是事后撒的，黑土早该盖住了。别管钥匙，先看楼上谁的桌上有刀痕。”",
+        "华生：“行，听你的。但我得提醒一句，苏姆斯先生说过那扇窗只能开一小格，若是有人从那儿递东西进来，这锯末的来路恐怕比刀痕更值得琢磨。”"
+      ],
+      "calls": [
+        "23.holmes.audit.1",
+        "23.holmes.audit.2",
+        "23.holmes.detective.1",
+        "23.holmes.exchange.1",
+        "23.holmes.reflect.1",
+        "23.holmes.speak.1",
+        "23.review.intent.1",
+        "23.watson.audit.1",
+        "23.watson.audit.2",
+        "23.watson.exchange.1",
+        "23.watson.exchange.2",
+        "23.watson.speak.1",
+        "23.watson.speak.2",
+        "23.world.floor.1",
+        "23.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E210",
+          "call": "23.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "挨个看倒不难，只是苏姆斯先生那把钥匙的事还没理清。若真是从门进的，这刀屑会不会是后来故意撒上去的？",
+          "excerpt": false
+        },
+        {
+          "event": "E214",
+          "call": "23.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "行，听你的。但我得提醒一句，苏姆斯先生说过那扇窗只能开一小格，若是有人从那儿递东西进来，这锯末的来路恐怕比刀痕更值得琢磨。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 24,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "21:10",
+      "elapsed_ms": 21332,
+      "visible": [
+        "福尔摩斯和华生动身前往学院石院。"
+      ],
+      "calls": [
+        "24.bannister.initiative.1",
+        "24.holmes.detective.1",
+        "24.watson.travel.1",
+        "24.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 25,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "21:19",
+      "elapsed_ms": 4558,
+      "visible": [
+        "一个念头忽然闪过福尔摩斯的脑海。窗格狭小，若视线受阻，这窥探的假设岂非空中楼阁？",
+        "福尔摩斯从院子里试看格窗内的桌面。",
+        "身高六英尺的福尔摩斯也得踮脚伸颈，才勉强看清写字台面。"
+      ],
+      "calls": [
+        "25.holmes.intention.1",
+        "25.narrator.1",
+        "25.review.question.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 26,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "21:28",
+      "elapsed_ms": 30405,
+      "visible": [
+        "福尔摩斯估一估，多高的人才能从窗外看清桌面。",
+        "身量普通的人从窗前走过，很难认清桌上摊着什么。"
+      ],
+      "calls": [
+        "26.holmes.detective.1",
+        "26.holmes.detective.2",
+        "26.holmes.reflect.1",
+        "26.holmes.revise.1",
+        "26.review.account.1",
+        "26.review.intent.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 27,
+      "controller": "agent",
+      "input": "+",
+      "place": "楼上第一间",
+      "clock": "21:32",
+      "elapsed_ms": 26214,
+      "visible": [
+        "福尔摩斯和华生动身前往楼上第一间。",
+        "门楣低矮，开门的金发青年得略低一低头，才能从门框底下往外看。门牌上写着吉尔克里斯特。\n屋里还保留着中世纪的木构。福尔摩斯对这间屋子的兴致似乎比对屋主还大，连随身的速写本也掏了出来。"
+      ],
+      "calls": [
+        "27.holmes.detective.1",
+        "27.holmes.detective.2",
+        "27.holmes.intention.1",
+        "27.watson.travel.1",
+        "27.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 28,
+      "controller": "agent",
+      "input": "+",
+      "place": "楼上第一间",
+      "clock": "21:39",
+      "elapsed_ms": 40686,
+      "visible": [
+        "福尔摩斯：“吉尔克里斯特先生，您练什么项目？能否让我看看您今天下午穿的鞋？”",
+        "吉尔克里斯特：“练的是跳远。鞋就在我手里，下午在运动场用完后一直提着带回来的，您要看吗？”",
+        "吉尔克里斯特身材高挑。",
+        "福尔摩斯：“提着带回来的？这倒省了我下楼取鞋的工夫。请递过来，我要看看鞋底缝隙里有没有混着黑土和木屑。”",
+        "吉尔克里斯特：“鞋在这儿。您尽管看，里头除了跳远用的黑土，绝没有别的脏东西。只求您查完后，能容我私下跟您说两句。”",
+        "翻过来的鞋底上能看见一排尖钉。"
+      ],
+      "calls": [
+        "28.gilchrist.audit.1",
+        "28.gilchrist.audit.2",
+        "28.gilchrist.exchange.1",
+        "28.gilchrist.exchange.2",
+        "28.gilchrist.speak.1",
+        "28.gilchrist.speak.2",
+        "28.holmes.audit.1",
+        "28.holmes.audit.2",
+        "28.holmes.detective.1",
+        "28.holmes.exchange.1",
+        "28.holmes.speak.1",
+        "28.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E257",
+          "call": "28.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": false,
+          "text": "练的是跳远。鞋就在我手里，下午在运动场用完后一直提着带回来的，您要看吗？",
+          "excerpt": false
+        },
+        {
+          "event": "E262",
+          "call": "28.gilchrist.speak.2",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": false,
+          "text": "鞋在这儿。您尽管看，里头除了跳远用的黑土，绝没有别的脏东西。只求您查完后，能容我私下跟您说两句。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 29,
+      "controller": "agent",
+      "input": "+",
+      "place": "楼上第一间",
+      "clock": "21:45",
+      "elapsed_ms": 30853,
+      "visible": [
+        "福尔摩斯暗忖，那截铅笔尖与刀痕的吻合度，真能排除旁人吗？",
+        "福尔摩斯：“吉尔克里斯特先生，您既然说想私下谈，我暂且不打扰。不过借您一支笔和一把小刀用一用——我想在门楣上比个记号，量量这门槛究竟低到什么程度。”",
+        "吉尔克里斯特：“东西都在桌上，您尽管取用。只是这门槛的高度，真能替我洗清那晚抄题的嫌疑么？”",
+        "福尔摩斯没有答话。"
+      ],
+      "calls": [
+        "29.gilchrist.audit.1",
+        "29.gilchrist.exchange.1",
+        "29.gilchrist.speak.1",
+        "29.holmes.detective.1",
+        "29.holmes.exchange.1",
+        "29.holmes.intention.1",
+        "29.holmes.reflect.1",
+        "29.review.intent.1",
+        "29.review.question.1"
+      ],
+      "characters": [
+        {
+          "event": "E274",
+          "call": "29.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": false,
+          "text": "东西都在桌上，您尽管取用。只是这门槛的高度，真能替我洗清那晚抄题的嫌疑么？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 30,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "21:49",
+      "elapsed_ms": 18804,
+      "visible": [
+        "福尔摩斯和华生动身前往学院石院。"
+      ],
+      "calls": [
+        "30.holmes.detective.1",
+        "30.watson.travel.1",
+        "30.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 31,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院石院",
+      "clock": "21:54",
+      "elapsed_ms": 28290,
+      "visible": [
+        "福尔摩斯：“华生，跟我上去量那道门楣——吉尔克里斯特借了刀，正好在门框上比一道印子。”",
+        "华生：“你只顾着比划门楣，倒没留意他刚才那句‘洗清嫌疑’？我这就上去量。”"
+      ],
+      "calls": [
+        "31.bannister.initiative.1",
+        "31.holmes.audit.1",
+        "31.holmes.detective.1",
+        "31.watson.audit.1",
+        "31.watson.audit.2",
+        "31.watson.exchange.1",
+        "31.watson.speak.1",
+        "31.watson.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E291",
+          "call": "31.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "你只顾着比划门楣，倒没留意他刚才那句‘洗清嫌疑’？我这就上去量。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 32,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "21:58",
+      "elapsed_ms": 19346,
+      "visible": [
+        "福尔摩斯和华生动身前往学院书房。"
+      ],
+      "calls": [
+        "32.holmes.detective.1",
+        "32.holmes.detective.2",
+        "32.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 33,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "22:05",
+      "elapsed_ms": 36678,
+      "visible": [
+        "福尔摩斯转念一想，若考生身高不足，根本够不着台面，那泥团从何而来？",
+        "福尔摩斯：“苏姆斯先生，楼上那三位应考的人，各有多高？您平日在院里可曾留意过？”",
+        "苏姆斯：“要说留意，我依稀记得吉尔克里斯特个头最高，麦克拉伦居中，拉斯最矮。这虽是平日印象，但若有人需踮脚或弯腰才能凑近窗边小桌抄写，这身量差异便是个现成的线索。”",
+        "福尔摩斯：“您说这是平日印象，可这‘依稀’二字经不起推敲。若真有人踮脚抄写，留下的痕迹该比记忆更诚实。您确定没记错谁最矮？”",
+        "苏姆斯：“痕迹固然诚实，可记忆也有它的准头。我估摸麦克拉伦约莫五英尺六英寸，这身量在三人里居中，既不至于矮到需踮脚，也不至于高得必须弯腰，您不妨拿这个数去比对窗边的压痕。”"
+      ],
+      "calls": [
+        "33.holmes.audit.1",
+        "33.holmes.detective.1",
+        "33.holmes.exchange.1",
+        "33.holmes.intention.1",
+        "33.holmes.speak.1",
+        "33.review.question.1",
+        "33.soames.audit.1",
+        "33.soames.audit.2",
+        "33.soames.exchange.1",
+        "33.soames.exchange.2",
+        "33.soames.speak.1",
+        "33.soames.speak.2",
+        "33.watson.initiative.1",
+        "33.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E306",
+          "call": "33.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "要说留意，我依稀记得吉尔克里斯特个头最高，麦克拉伦居中，拉斯最矮。这虽是平日印象，但若有人需踮脚或弯腰才能凑近窗边小桌抄写，这身量差异便是个现成的线索。",
+          "excerpt": false
+        },
+        {
+          "event": "E310",
+          "call": "33.soames.speak.2",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "痕迹固然诚实，可记忆也有它的准头。我估摸麦克拉伦约莫五英尺六英寸，这身量在三人里居中，既不至于矮到需踮脚，也不至于高得必须弯腰，您不妨拿这个数去比对窗边的压痕。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 34,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "22:12",
+      "elapsed_ms": 57466,
+      "visible": [
+        "福尔摩斯：“五英尺六寸——比我矮了整整六英寸。我踮脚才勉强瞧见台面，他站着连桌角都望不到。那么麦克拉伦和那位最矮的考生，从窗外抄写便不成立了。剩下吉尔克里斯特，您说他个头最高——他究竟比您高多少，您可有准数？”",
+        "苏姆斯：“要说准数，我实在不敢打包票。只记得他站在讲台前时，头顶几乎要碰到灯罩边缘，比我高出大半个头。这仅是平日印象，未必能作定论。”",
+        "福尔摩斯：“灯罩离地几尺？您这‘大半个头’太含糊。若吉尔克里斯特真高过六英尺，踮脚便非必需，那窗边的压痕又该算在谁头上？”",
+        "苏姆斯：“灯罩高度我确实没量过，不敢乱报数。至于那压痕归谁，单凭记忆定不了案，还得劳您亲自去窗边小桌比对实物。”"
+      ],
+      "calls": [
+        "34.holmes.audit.1",
+        "34.holmes.detective.1",
+        "34.holmes.exchange.1",
+        "34.holmes.reflect.1",
+        "34.holmes.speak.1",
+        "34.review.intent.1",
+        "34.soames.audit.1",
+        "34.soames.audit.2",
+        "34.soames.audit.3",
+        "34.soames.exchange.1",
+        "34.soames.exchange.2",
+        "34.soames.speak.1",
+        "34.soames.speak.2",
+        "34.soames.speak.3",
+        "34.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E318",
+          "call": "34.soames.speak.1",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "要说准数，我实在不敢打包票。只记得他站在讲台前时，头顶几乎要碰到灯罩边缘，比我高出大半个头。这仅是平日印象，未必能作定论。",
+          "excerpt": false
+        },
+        {
+          "event": "E323",
+          "call": "34.soames.speak.3",
+          "actor": "soames",
+          "kind": "speak",
+          "private": false,
+          "text": "灯罩高度我确实没量过，不敢乱报数。至于那压痕归谁，单凭记忆定不了案，还得劳您亲自去窗边小桌比对实物。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 35,
+      "controller": "agent",
+      "input": "+",
+      "place": "学院书房",
+      "clock": "22:23",
+      "elapsed_ms": 59133,
+      "visible": [
+        "福尔摩斯从窗下的小桌朝外望，核对苏姆斯说的那条归路。",
+        "坐在小桌旁，正能看见横穿院子的人。可要是苏姆斯果真从侧门回来，这扇窗便帮不上忙了。",
+        "华生：“你盯着那条归路看了许久，究竟瞧出了什么？别只说核对过，我想知道这视线死角到底排除了谁。”",
+        "福尔摩斯：“谁也没排除。坐在这儿只能看见横穿院子的人，若苏姆斯是从侧门回来的，这扇窗便是瞎的。”",
+        "华生：“既然这扇窗是瞎的，苏姆斯先生刚才那句‘门上插着钥匙’便更可疑。若他真从侧门回来，那把多出来的钥匙究竟是谁留下的？”",
+        "福尔摩斯：“你搞错了源头。那钥匙并非苏姆斯遗留，而是班尼斯特端着茶盘时疏忽忘拔的。既然只是仆人的一时健忘，便谈不上外人留下的可疑线索。”"
+      ],
+      "calls": [
+        "35.holmes.audit.1",
+        "35.holmes.audit.2",
+        "35.holmes.audit.3",
+        "35.holmes.detective.1",
+        "35.holmes.exchange.1",
+        "35.holmes.exchange.2",
+        "35.holmes.intention.1",
+        "35.holmes.speak.1",
+        "35.holmes.speak.2",
+        "35.holmes.speak.3",
+        "35.watson.audit.1",
+        "35.watson.audit.2",
+        "35.watson.exchange.1",
+        "35.watson.initiative.1",
+        "35.watson.speak.1",
+        "35.watson.speak.2",
+        "35.world.floor.1",
+        "35.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E333",
+          "call": "35.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "你盯着那条归路看了许久，究竟瞧出了什么？别只说核对过，我想知道这视线死角到底排除了谁。",
+          "excerpt": false
+        },
+        {
+          "event": "E336",
+          "call": "35.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "既然这扇窗是瞎的，苏姆斯先生刚才那句‘门上插着钥匙’便更可疑。若他真从侧门回来，那把多出来的钥匙究竟是谁留下的？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 36,
+      "controller": "agent",
+      "input": "+",
+      "place": "苏姆斯的卧室",
+      "clock": "22:27",
+      "elapsed_ms": 11326,
+      "visible": [
+        "福尔摩斯和华生动身前往苏姆斯的卧室。",
+        "里间比书房暗得多。床很低，一条长帘子几乎垂到地板上，隔着铅条嵌成的窗格，能看见院子的一角。"
+      ],
+      "calls": [
+        "36.holmes.detective.1",
+        "36.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 37,
+      "controller": "agent",
+      "input": "+",
+      "place": "苏姆斯的卧室",
+      "clock": "22:36",
+      "elapsed_ms": 3431,
+      "visible": [
+        "一个念头忽然闪过福尔摩斯的脑海。若划痕源于书桌，为何未延伸至卧室地板？这是否意味着它并非在此处形成？",
+        "福尔摩斯撩开衣帘，细查脚下的地板。",
+        "帘子一掀，几件衣服跟着晃了晃，后面并没有人。福尔摩斯蹲下身去。帘脚边的地板上，粘着一小团塔尖似的黑泥。",
+        "福尔摩斯指尖悬在那团黑泥上方，未触即止。"
+      ],
+      "calls": [
+        "37.holmes.intention.1",
+        "37.narrator.1",
+        "37.review.question.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 38,
+      "controller": "agent",
+      "input": "+",
+      "place": "苏姆斯的卧室",
+      "clock": "22:45",
+      "elapsed_ms": 33033,
+      "visible": [
+        "福尔摩斯试一试里间的窗扇。",
+        "卧室三扇铅框格窗中有一扇装着铰链。活动窗扇敞开后的空隙容得下一名成年人。卧室窗朝着院子的夹角，从院子对面看有一部分被墙遮住。"
+      ],
+      "calls": [
+        "38.holmes.audit.1",
+        "38.holmes.detective.1",
+        "38.holmes.detective.2",
+        "38.holmes.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 39,
+      "controller": "agent",
+      "input": "+",
+      "place": "苏姆斯的卧室",
+      "clock": "22:50",
+      "elapsed_ms": 58521,
+      "visible": [
+        "福尔摩斯：“华生，替我照一下这扇窗的内侧——我看看有没有插销或搭扣。”",
+        "华生：“好，我这就举灯。不过刚才在书房，苏姆斯说窗扇只能开一小格，这卧室的窗子若是同制式，插销怕也是锈死的。”"
+      ],
+      "calls": [
+        "39.holmes.audit.1",
+        "39.holmes.audit.2",
+        "39.holmes.audit.3",
+        "39.holmes.detective.1",
+        "39.holmes.exchange.1",
+        "39.holmes.reflect.1",
+        "39.holmes.revise.1",
+        "39.holmes.speak.1",
+        "39.holmes.speak.2",
+        "39.review.account.1",
+        "39.review.account.2",
+        "39.review.intent.1",
+        "39.watson.audit.1",
+        "39.watson.exchange.1",
+        "39.watson.speak.1",
+        "39.world.floor.1",
+        "39.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E374",
+          "call": "39.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "好，我这就举灯。不过刚才在书房，苏姆斯说窗扇只能开一小格，这卧室的窗子若是同制式，插销怕也是锈死的。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 40,
+      "controller": "agent",
+      "input": "+",
+      "place": "苏姆斯的卧室",
+      "clock": "22:56",
+      "elapsed_ms": 29547,
+      "visible": [
+        "福尔摩斯：“你记岔了，华生——书房那扇只能开一指宽，这扇的铰链我亲手试过，推开后能容一个成年人侧身进来。别管锈不锈，先替我把灯举到窗框内侧，我看看有没有搭扣。”",
+        "华生：“既然能容人侧身，那苏姆斯关于窗扇的解释便站不住脚了。灯已举到窗框内侧，你且看这搭扣是否完好，莫要再让锈迹误导了判断。”",
+        "福尔摩斯：“别急着给苏姆斯定罪。搭扣完好，铰链也无撬痕，这扇窗是被人从里面推开的。既然能容人侧身，那黑泥便不是从院角蹭来的。”"
+      ],
+      "calls": [
+        "40.holmes.audit.1",
+        "40.holmes.audit.2",
+        "40.holmes.detective.1",
+        "40.holmes.exchange.1",
+        "40.holmes.speak.1",
+        "40.watson.audit.1",
+        "40.watson.exchange.1",
+        "40.watson.speak.1",
+        "40.world.floor.1",
+        "40.world.floor.2",
+        "40.world.interpret.1"
+      ],
+      "characters": [
+        {
+          "event": "E385",
+          "call": "40.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "既然能容人侧身，那苏姆斯关于窗扇的解释便站不住脚了。灯已举到窗框内侧，你且看这搭扣是否完好，莫要再让锈迹误导了判断。",
+          "excerpt": false
+        }
+      ]
+    }
+  ]
+}

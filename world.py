@@ -7,8 +7,8 @@ import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 
-from agents import Character, Floor, Plan
-from direction import Opportunity, SceneDirector, WorldAgent
+from agents import Character, Floor, Plan, short
+from direction import Opportunity, SceneDirector, WorldAgent, novel_terms
 
 
 @dataclass(order=True)
@@ -162,6 +162,9 @@ class World:
                      purpose=purpose, gesture=gesture, spans=list(spans))
         for k in sorted(heard):
             p = self.people[k]
+            if self.broker.unified and k != who:
+                self.people[who].said_to.setdefault(k, []).append(
+                    {"时间": self.clock(), "方式": "私下" if private else "当众", "原话": line})
             p.see(self.clock(), self.name(who), "低语" if private else "原话", line)
             p.ledger.speech(e["id"], who, heard, line, tuple(spans))
         name = self.name(who)
@@ -317,7 +320,8 @@ class World:
                 self.emit("setting", "现场", self.places[dest]["arrival"], set(group), loc=dest)
             self.new_opportunity(dest)
         if self.case == "hound" and "henry" in group:
-            self.flags["danger"] = ("有伴" if "watson" in group else "独行") if dest == "moor" else "在庄"
+            outside = dest == "moor" or self.broker.unified and dest == "merripit"
+            self.flags["danger"] = ("有伴" if "watson" in group else "独行") if outside else "在庄"
             if "watson" in group and dest == "moor":
                 self.schedule(1, "wake", "watson", task="已陪爵士到达，考虑把亲见的情况报告伦敦。")
 
@@ -384,17 +388,49 @@ class World:
             if o.at == loc and o.accepted and o.kind == "留意" and self.tick < o.expires:
                 o.notes.append((self.tick, text))
 
+    def visitor_report(self, o):
+        """A temporary witness has just one local memory, with no access to the case."""
+        present = self.h.loc == o.at
+        field = "原话" if present else "正文"
+        key = "visitor." + o.id
+        seen = [text for _, text in o.notes]
+        packet = {"身份": o.who, "地点": self.place(o.at), "留意期间亲眼所见的来往": seen,
+                  "方式": "当面汇报" if present else "留一封便条"}
+        answer = self.broker.call(key + (".speak" if present else ".letter"),
+            "你受托短暂留意来往的人，现要离开。决定是否告诉委托人观察结果。"
+            "只可谈亲眼看到的来往，没人经过时可说明观察期间的情况。不能猜身份、去向或来意。"
+            f'以自己的口吻写一句话，返回 {{"{field}":"一句话，不汇报时留空"}}。',
+            packet, accept=lambda r: isinstance(r.get(field), str) and len(r[field]) <= 140)
+        line = short(answer[field], 140)
+        if not line or novel_terms(line, str(seen)):
+            return ""
+        check = self.broker.call(key + ".audit",
+            '逐项核实这句话是否仅报告所见。没有记录时只可说在留意期间没看见来往。'
+            '捏造或弄反人物、时间、地点、方向均不通过。只返回 {"通过":true或false}。',
+            {**packet, "待核": line}, temp=0, accept=lambda r: isinstance(r.get("通过"), bool))
+        return line if check["通过"] else ""
+
     def expire(self, code):
         o = self.opportunities[code]
         if o.accepted and o.kind == "留意":
-            desc = "".join(t for _, t in o.notes) or "我留神的这段工夫，没看见有人经过。"
-            self.log("report", o.who, desc, at=o.at, opportunity=code)
-            if self.h.loc == o.at:
-                self.emit("temp_speech", o.who, o.who + "说：“" + desc + "”", loc=o.at)
-                self.note("证词", desc, o.who)
+            trace = {}
+            if self.broker.unified:
+                desc = self.visitor_report(o)
+                if desc:
+                    kind, field = ("speak", "原话") if self.h.loc == o.at else ("letter", "正文")
+                    trace["source_call"] = self._source("visitor." + o.id, kind, field, desc)
             else:
-                # A temporary witness may report only her recorded observations.
-                key = f"L{len(self.letters)+1}"
-                self.letters[key] = Letter(o.who, "holmes", desc, self.tick, self.tick + 1)
-                self.schedule(1, "deliver", "holmes", priority=0, mail=key)
+                desc = "".join(t for _, t in o.notes) or "我留神的这段工夫，没看见有人经过。"
+            if not desc:
+                self.log("withheld", o.who, "本次未留下报告。", at=o.at, opportunity=code)
+            else:
+                self.log("report", o.who, desc, at=o.at, opportunity=code, **trace)
+                if self.h.loc == o.at:
+                    self.emit("temp_speech", o.who, o.who + "说：“" + desc + "”", loc=o.at, **trace)
+                    self.note("证词", desc, o.who)
+                else:
+                    # A temporary witness may report only her recorded observations.
+                    key = f"L{len(self.letters)+1}"
+                    self.letters[key] = Letter(o.who, "holmes", desc, self.tick, self.tick + 1)
+                    self.schedule(1, "deliver", "holmes", priority=0, mail=key)
         self.emit("depart", o.who, o.who + "走了。", loc=o.at, opportunity=code)

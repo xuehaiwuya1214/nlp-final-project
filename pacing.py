@@ -38,6 +38,14 @@ def alternatives(game, options, state, pending):
     recent = state.actions[-2:]
     ways = [a for a in options if a.kind == "move"]
     practical = [a for a in options if a.kind in ("inspect", "move", "solve", "read", "assign")]
+    if game.broker.unified and ways and len(state.actions) >= 5:
+        # A prolonged interview should invite a cross-check. Preserve all
+        # direct requests and physical observations, but defer incidental
+        # detail and general conversation until the next visit.
+        focused = [a for a in options if a.kind in ("move", "read", "solve")
+                   or a.kind in ("ask", "inspect") and a.key in game.book.tools and not game.attempts[a.key]]
+        if focused:
+            return focused
     if recent and recent[-1] in {"say", "ask"} and any(
             exhausted(e["text"]) for e in statements if e["who"] != "holmes") and practical:
         return practical

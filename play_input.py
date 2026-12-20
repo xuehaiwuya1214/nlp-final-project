@@ -50,9 +50,9 @@ TERMS = {
     "field.军用地形图": "军用地图|军用地形图|地图|地形图", "prints": "脚印|白木门|脚步|足迹|足印|小门|烟灰|雪茄|遗体",
     "warning": "警告信|警告函|恐吓信|匿名信|信封", "boots": "失靴|丢靴|丢鞋|两次|新靴|旧靴|棕靴",
     "sponsor": "怎么知道|如何知道|谁告诉|谁介绍|谁让|谁推荐|谁拿|谁给|怎么得知|谁发现",
-    "cellar": "空下来|爱好|平时|平常|雇来|怎么雇|如何雇|地窖|摄影|拍照|照相",
+    "cellar": "空下来|爱好|最爱|平日|平时|平常|雇来|怎么雇|如何雇|地窖|摄影|拍照|照相",
     "description": "相貌|长相|样貌|外貌|特征|身材", "pay": "发钱|工资|工钱|发薪|领钱|谁付|谁来检查",
-    "hours": "能离开|离开办公室|上班|下班|工时|几点|抄书|规矩|坐班|办公时间|中途|离开吗",
+    "hours": "能离开|离开办公室|上班|下班|工时|几点|抄书|规矩|坐班|办公时间|中途|离开吗|离开一回|离开片刻",
     "notice": "纸板|告示|通告|解散通知", "directions": "河岸街|怎么走|问路|敲门",
     "paving": "石板|铺路|手杖|敲击|敲敲|探路|人行道", "knees": "裤膝|膝盖|膝部|裤腿|裤子|双膝",
     "row": "商铺|店名|隔壁|紧邻|相邻|挨着|排列|顺序|建筑|店铺|门面",
@@ -87,7 +87,7 @@ SITUATION = {
     "transfer":"移交|交给警察|交给警方|交给巡警", "hide":"埋伏|藏在|躲在|蹲守|木箱后|躲到|守候|设伏|藏身|藏到|石屋安顿|留下暗号",
     "get_watson":"请华生下来|叫华生|找华生|让华生下来", "protect":"劝亨利|劝爵士|要亨利留下|让亨利留下",
     "ambush":"守候|伏击|埋伏|守在|伏在|守着|等亨利|接应亨利|等爵士", "wait_dark":"等到天黑|等天黑|等到晚上|等入夜",
-    "visit_later":"等天亮|等到天亮|等到早晨|等到明早|等到早上|天亮再来|明早再来|天亮后再", "wait_light":"等天亮|等到天亮|等到清晨",
+    "visit_later":"等天亮|等到天亮|等到早晨|等到明早|等到早上|天亮再来|明早再来|天亮后再", "wait_light":"等到?(?:天亮|清晨|明早|早晨|早上|七点)",
     "carry_lamp":"提灯|点灯|点亮|照明|手提灯|马灯|油灯|灯笼", "listen_again":"盯梢|等候|等着|守候|等一等|跟踪|跟着|回应|观察窗外|守在|灯光",
 }
 TOPIC = {
@@ -346,7 +346,8 @@ def interpret(g, text, options):
     best, selected = max(scores, key=lambda p: p[0], default=(0, None))
     if best > 0:
         if selected.kind == "ask" or selected.target:
-            utterance = player_line(raw, body, named) if named or direct or QUESTION.search(raw) or private else ""
+            utterance = player_line(raw, body, named) if (named or direct or QUESTION.search(raw) or private
+                      or g.broker.unified and re.search("您|你|请|劳驾|有劳|是的|不错|[？?]", raw)) else ""
             return replace(selected, text=utterance, private=private)
         return selected
     if named:

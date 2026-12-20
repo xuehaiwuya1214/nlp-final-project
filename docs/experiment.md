@@ -1,4 +1,6 @@
-# 实验设置与复现
+# 历史无人实验与复现
+
+本页记录统一实时内核上线前的实验。生成端使用 [Game](../engine.py) 并按每批参数采样，`--kernel` 是历史实验程序的选项。当前演示的玩家调查和自主调查都使用 [LiveGame](../live.py)，运行说明见[项目首页](../README.md)。
 
 实验比较多智能体系统从相同案情出发生成短剧本和对白的能力。我们把福尔摩斯也交给智能体，全程不输入玩家指令，不给出原著后续提纲。各系统生成之后，由不同模型匿名换序评阅。[多轮交互](../results/scenes/README.md)、[节奏调整](../results/tuned/README.md)和[转述及异地查证](../results/verified/README.md)均对照旧版与 BookWorld Free，[历史结果](../results/README.md)保留升级前的三轮实验。
 
@@ -32,9 +34,9 @@ python -B -X utf8 -m experiments.endurance --series verified3 --check
 
 如只需检查已提交的全部材料，在项目根目录执行 `python -B -X utf8 -m experiments` 即可。它会验证历史阅读页、三批评测与十五条延长记录，并打印各版本分差和第三批的材料收集情况。
 
-**点名复测。** 我们在第三批生成结束后发现一条明确点名第三人的问句仍然传给了上一位发言者。当前默认策略 `current` 在第三版基础上修复了这项调度，同时在侦探误填操作编号时强调当前可用编号。运行 `python -B -X utf8 -m experiments.address_check --check` 可以重放相同前缀，核对接话人、入库权限和新增三次调用的结果。这次单场景补测独立于主表，主表仍采用三批的原始录制。
+**点名复测。** 我们在第三批生成结束后发现一条明确点名第三人的问句仍然传给了上一位发言者。实验程序的默认策略 `current` 在第三版基础上修复了这项调度，同时在侦探误填操作编号时强调当前可用编号。运行 `python -B -X utf8 -m experiments.address_check --check` 可以重放相同前缀，核对接话人、入库权限和新增三次调用的结果。这次单场景补测独立于主表，主表仍采用三批的原始录制。
 
-**接手复测。** 当前内核还修正了证词齐全时误收起实物查验请求的问题。运行 `python -B -X utf8 -m unittest tests.test_continuation`，会在重放九条第三版延长记录后，按测试给出的固定路线接手。测试使用离线角色，检查系统能否正常执行各项操作以及在调查时限内结案。在线侦探从未看到这些路径。
+**接手复测。** 后续版本还修正了证词齐全时误收起实物查验请求的问题。运行 `python -B -X utf8 -m unittest tests.test_continuation`，会在重放九条第三版延长记录后，按测试给出的固定路线接手。测试使用离线角色，检查系统能否正常执行各项操作以及在调查时限内结案。在线侦探从未看到这些路径。
 
 需要重新采样时，可使用下列命令。生成程序的 `--kernel` 还接受 `scenes`、`tuned`、`verified`，分别对应第一、第二、第三版。运行名应互不相同。样本和评委缓存保存在本地 runs 目录。每一组评阅只依赖项目内的第三轮冻结对照和新生成的记录，无需另行下载 BookWorld。
 
@@ -87,7 +89,7 @@ python -B -X utf8 -m experiments.reader --check
 
 最后一行会复算每轮的前缀、等量对白和评委输入指纹，检查 [CSV](../results/scores.csv) 与 [JSON](../results/summary.json) 汇总，使用第二、三轮的 6 份录制重放引擎并核对事件摘要及 SHA-256，运行 20 项确定性检查，最后验证[交互评阅页](../results/index.html)与数据一致。第一轮由早期内核生成，保留当时剧本和评分。复查该轮角色行为可按 Git 版本 `e4792e7` 阅读当时实现。
 
-前端测试额外需要 Node.js、Playwright 和 Chrome。在仓库根目录运行 `npm install --no-save --package-lock=false playwright`，再运行 `node tests/browser.js` 和 `node tests/reader.js`。前者会启动临时本机服务，后者在断网的浏览器上下文中核对每一条分数、引用与原句。截图保存在 `runs/ui/`。
+前端测试额外需要 Node.js、Playwright 和 Chrome。在仓库根目录运行 `npm install --no-save --package-lock=false playwright`，再运行 `node tests/browser.js` 和 `node tests/reader.js`。前者用测试替身检查实时入口、暂停接手、调用失败回滚和真实录制的只读回放，后者在断网的浏览器上下文中核对每一条分数、引用与原句。截图保存在 `runs/ui/`。
 
 ## 自行重跑一组新样本
 
@@ -104,7 +106,7 @@ python -B -X utf8 -m experiments.bookworld --source runs/BookWorld --run layout
 最后一行只核对初始人物、地点与三段开场。以下三条带 `--online` 的命令才访问模型。可预先设置环境变量 `DASHSCOPE_API_KEY`，也可按终端提示隐藏输入。演示密钥不随项目分发。
 
 ```sh
-python -B -X utf8 -m experiments.baker --online --run my01 --cap 12 --strategy react --steps 26 --chars 1500
+python -B -X utf8 -m experiments.baker --online --kernel current --run my01 --cap 12 --strategy react --steps 26 --chars 1500
 python -B -X utf8 -m experiments.bookworld --online --run my01 --cap 12 --source runs/BookWorld --rounds 6 --chars 1500
 python -B -X utf8 -m experiments.judge --run my01
 python -B -X utf8 -m experiments.judge --online --run my01 --cap 12
@@ -115,7 +117,7 @@ python -B -X utf8 -m experiments.archive --run my01
 
 - 开始独立实验时给四个阶段换用同一个新运行名。发生中断时使用原名并加 `--cases league` 等参数，仅恢复相应案件。角色端从已提交主行动重放。基线端按序号与提示指纹复用成功记录。评委端拒绝把旧评分套在新输入上。
 - 如需比较侦探规划，在不同运行名下将 `--strategy react` 改成 `--strategy plan`。该变体未纳入本报告的主表。
-- `--cap 12` 以人民币设置本地账本的累计上限，多个命令共享 `runs/usage.sqlite`。每次先预留额度，再按返回 token 数和 [model.py](../model.py) 中的配置估算费用。没有返回用量的请求继续保留预留额。实际扣费以服务商为准。默认离线演示、观看录制和复核已发布结果均不产生模型费用。
+- `--cap 12` 以人民币设置本地账本的累计上限，多个命令共享 `runs/usage.sqlite`。每次先预留额度，再按返回 token 数和 [model.py](../model.py) 中的配置估算费用。没有返回用量的请求继续保留预留额。实际扣费以服务商为准。只读回放和复核已发布结果均不产生模型费用。
 
 ## 运行记录
 

@@ -1,0 +1,1011 @@
+{
+  "case": "hound",
+  "title": "巴斯克维尔的猎犬",
+  "model": "qwen3.8-flash",
+  "thinking": "live",
+  "outcome": "",
+  "total_actions": 40,
+  "total_outputs": 190,
+  "request_status": {
+    "ok": 199,
+    "http_400_data_inspection_failed": 2
+  },
+  "prologue": [
+    "华生手记\n我忘不了莫蒂默医生在贝克街念那篇猎犬传说时尖细的嗓音。可一提到紫杉夹道上的足印，他却几乎是在耳语。那是查尔斯爵士死去的当晚，他亲眼瞧见的。\n我受托陪亨利爵士到德文郡去，接管他伯父留下的庄园。临上火车，福尔摩斯把我拉到站台一旁。\n福尔摩斯：“华生，我要是说了我疑心谁，你往后写给我的信里，就尽是那位先生了。”\n华生：“那么，你要我写些什么呢？”\n福尔摩斯：“写你亲眼看见的事，越琐碎越好。尤其是亨利爵士跟左邻右舍的来往，还有他伯父临死那晚的情形。”",
+    "我上了车，莫蒂默医生把他那条长耳小狗抱到膝上，给我让出个位子。亨利爵士还伏在车窗上。\n福尔摩斯：“爵士，答应我，千万别一个人出门。哦，还有一件事。您那只旧黑靴找着了吗？”\n亨利爵士：“棕的那只倒是回来了。黑的，先生，怕是永远也找不着啦。”",
+    "汽笛响了。火车沿着月台慢慢滑了出去。\n福尔摩斯：“爵士，别忘了莫蒂默医生念过的那份手稿！天黑以后，千万别穿过荒原！”\n我把头探出窗外。直到月台远得快看不清了，那个瘦高的身影还站在原处，目送我们远去。",
+    "铁轨在月台尽头并成细细的两线。一个脚夫推着满车皮箱从跟前过去，报摊上的晚报给穿堂风吹得翻起了页。"
+  ],
+  "steps": [
+    {
+      "action_no": 1,
+      "controller": "agent",
+      "input": "+",
+      "place": "帕丁顿站台",
+      "clock": "14:09",
+      "elapsed_ms": 10355,
+      "visible": [
+        "福尔摩斯回想旅馆里两次丢靴的先后。",
+        "手记上写着，“我在旅馆见亨利从柜子底下找回了先丢的棕靴。”",
+        "手记上写着，“发车前我问过亨利，他说另一只旧黑靴仍未找回。”"
+      ],
+      "calls": [
+        "1.holmes.detective.1",
+        "1.narrator.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 2,
+      "controller": "agent",
+      "input": "+",
+      "place": "帕丁顿站台",
+      "clock": "14:18",
+      "elapsed_ms": 8981,
+      "visible": [
+        "福尔摩斯取出亨利收到的剪字信，看看信封和正文。",
+        "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。信上写着“若还珍惜自己的性命和神志，就离荒原远些。”拼贴的印刷字中，只有“荒原”一词用墨水写成。"
+      ],
+      "calls": [
+        "2.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 3,
+      "controller": "agent",
+      "input": "+",
+      "place": "帕丁顿站台",
+      "clock": "14:27",
+      "elapsed_ms": 14045,
+      "visible": [
+        "福尔摩斯在报摊前逐张翻看报纸的日期和社论栏。",
+        "风把报页吹得直翻，福尔摩斯用手掌压住报头。要辨清信上那几个字的出处，还得找寄信时的旧报逐字比过。摊上这几份不足为凭。"
+      ],
+      "calls": [
+        "3.holmes.detective.1",
+        "3.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 4,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "14:47",
+      "elapsed_ms": 13477,
+      "visible": [
+        "福尔摩斯动身前往伦敦贝克街。",
+        "贝克街的起居室里还散着烟草味。桌上的军用地形图摊得太开，一角垂到了福尔摩斯惯坐的扶手椅上。"
+      ],
+      "calls": [
+        "4.holmes.detective.1",
+        "4.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 5,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "14:56",
+      "elapsed_ms": 9315,
+      "visible": [
+        "福尔摩斯从旧报里找出信上剪下的字句。",
+        "信上的印刷词都能在那期《泰晤士报》的保护关税社论中找到。“keep away”和“from the”各剪成一整块，在报上也各自相连。“keep away”这块纸的切边留下两次落剪的接痕。"
+      ],
+      "calls": [
+        "5.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 6,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "15:05",
+      "elapsed_ms": 7398,
+      "visible": [
+        "福尔摩斯从纸片上的接痕估量剪刀的刃口。",
+        "剪刀的刃口可能很短。"
+      ],
+      "calls": [
+        "6.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 7,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "15:14",
+      "elapsed_ms": 14479,
+      "visible": [
+        "福尔摩斯看看卡特赖特在各家旅馆打听到了什么。",
+        "福尔摩斯摊开一张电报纸。小卡特赖特奉他的吩咐，挨家去翻旅馆的废纸篓。二十三家都跑遍了，那张剪去一行行字的《泰晤士报》还是没找到。"
+      ],
+      "calls": [
+        "7.holmes.detective.1",
+        "7.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 8,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "15:23",
+      "elapsed_ms": 14884,
+      "visible": [
+        "福尔摩斯拿放大镜细看信封上的笔迹。",
+        "地址的笔画断墨三次，同一个词里还有两处溅点。贴着剪字的信纸有一丝白茉莉香。"
+      ],
+      "calls": [
+        "8.holmes.detective.1",
+        "8.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 9,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "15:32",
+      "elapsed_ms": 12783,
+      "visible": [
+        "福尔摩斯比一比地址上几处断墨和溅点。",
+        "这行字可能出自旅馆公用写字台上缺墨的旧笔。"
+      ],
+      "calls": [
+        "9.holmes.detective.1",
+        "9.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 10,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "15:41",
+      "elapsed_ms": 22234,
+      "visible": [
+        "福尔摩斯查验信纸的气味。",
+        "纸上那点白茉莉的气味仍能辨认。手边没有可作对照的样品，仅凭香味无法确定是谁寄的。"
+      ],
+      "calls": [
+        "10.holmes.detective.1",
+        "10.holmes.reflect.1",
+        "10.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 11,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "15:50",
+      "elapsed_ms": 15289,
+      "visible": [
+        "福尔摩斯翻出写着巴里摩尔姓名的那封电报。",
+        "庄园的管家巴里摩尔也蓄着一把黑胡子。福尔摩斯曾嘱咐格林彭邮局把一封电报交到管家本人手上。亨利后来的电报上只有一行字，“刚听说巴里摩尔在庄园。”福尔摩斯用铅笔在“听说”两字下面画了道线。"
+      ],
+      "calls": [
+        "11.holmes.detective.1",
+        "11.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 12,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "15:55",
+      "elapsed_ms": 15731,
+      "visible": [
+        "福尔摩斯封好一封信，交人带走。"
+      ],
+      "calls": [
+        "12.holmes.detective.1",
+        "12.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 13,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "16:04",
+      "elapsed_ms": 33085,
+      "visible": [
+        "福尔摩斯摊开军用地形图，核对庄园四周的地势。",
+        "巴斯克维尔庄园落在图幅正中，周围是树林。林缘一线右手就是荒原。五英里内仅散着几处人家，格林彭村在一旁，图上没有标出紫杉夹道的名字。"
+      ],
+      "calls": [
+        "13.henry.dispatch.1",
+        "13.holmes.detective.1",
+        "13.mortimer.alignment.1",
+        "13.mortimer.audit.1",
+        "13.mortimer.exchange.1",
+        "13.mortimer.speak.1",
+        "13.watson.audit.1",
+        "13.watson.dispatch.1",
+        "13.watson.initiative.1",
+        "13.watson.letter.1",
+        "13.watson.speak.1",
+        "13.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E80",
+          "call": "13.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "莫蒂默医生，您当时说那犬印大得惊人。我想确知它离紫杉夹道有多远？毕竟福尔摩斯叮嘱我留意现场细节，这关乎亨利爵士的安全。",
+          "excerpt": false
+        },
+        {
+          "event": "E82",
+          "call": "13.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "离紫杉夹道约二十码。",
+          "excerpt": true
+        },
+        {
+          "event": "E88",
+          "call": "13.watson.letter.1",
+          "actor": "watson",
+          "kind": "letter",
+          "private": false,
+          "text": "莫蒂默医生亲口告知，查尔斯爵士倒地处附近的犬印距紫杉夹道约二十码。此系其转述而非我亲眼所见，特此说明以辨来源。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 14,
+      "controller": "agent",
+      "input": "+",
+      "place": "伦敦贝克街",
+      "clock": "16:13",
+      "elapsed_ms": 9679,
+      "visible": [
+        "福尔摩斯顺着图上的村庄，找出附近几处人家。",
+        "格林彭村的几幢小屋挤在一处，莫蒂默医生就住在那里。再往外，福尔摩斯的铅笔在一所孤零零的房子上停了一停。博物学家斯台普顿大概就住在那儿。按图上的比例尺量去，普林斯敦监狱在十四英里外。"
+      ],
+      "calls": [
+        "14.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 15,
+      "controller": "agent",
+      "input": "+",
+      "place": "帕丁顿站台",
+      "clock": "16:33",
+      "elapsed_ms": 42254,
+      "visible": [
+        "福尔摩斯动身前往帕丁顿站台。"
+      ],
+      "calls": [
+        "15.holmes.detective.1",
+        "15.holmes.detective.2",
+        "15.holmes.reflect.1",
+        "15.world.interpret.1",
+        "15.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 16,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "19:34",
+      "elapsed_ms": 35359,
+      "visible": [
+        "福尔摩斯动身前往巴斯克维尔庄园。",
+        "巴斯克维尔家的野猪头纹章刻在门柱顶上。穿过橡树夹道，便是爬满常春藤的正门。大厅里，几根熏黑的橡木大梁高悬在壁炉上方。",
+        "听差端茶入厅，目光低垂。",
+        "亨利爵士：“诸位先生，既然您大驾光临，那只失踪的旧黑靴倒有个新说法。左脚这只还在，您要不要亲自过目？”"
+      ],
+      "calls": [
+        "16.barrymore.dispatch.1",
+        "16.henry.audit.1",
+        "16.henry.initiative.1",
+        "16.henry.speak.1",
+        "16.holmes.detective.1",
+        "16.mortimer.audit.1",
+        "16.mortimer.exchange.1",
+        "16.mortimer.speak.1",
+        "16.watson.audit.1",
+        "16.watson.dispatch.1",
+        "16.watson.dispatch.2",
+        "16.watson.initiative.1",
+        "16.watson.letter.1",
+        "16.watson.speak.1",
+        "16.world.offer.1"
+      ],
+      "characters": [
+        {
+          "event": "E111",
+          "call": "16.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "莫蒂默医生，巴里摩尔夫妇此刻当真都在庄园？我方才只顾着核对犬印，倒忘了亲眼去见见这管家。您若是见过他，便告诉我他在何处；若没有，咱们这就去找人确认。",
+          "excerpt": false
+        },
+        {
+          "event": "E112",
+          "call": "16.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "巴里摩尔夫妇确在庄园，就在楼下厅堂。这一家替巴斯克维尔做事已历四代，据我所知，他们品行端正，大可放心。",
+          "excerpt": false
+        },
+        {
+          "event": "E121",
+          "call": "16.watson.letter.1",
+          "actor": "watson",
+          "kind": "letter",
+          "private": false,
+          "text": "巴里摩尔夫妇确在楼下厅堂，此系莫蒂默医生转述，我尚未亲眼核实。他称该家四代服务且品行端正，可放心。",
+          "excerpt": false
+        },
+        {
+          "event": "E129",
+          "call": "16.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "text": "诸位先生，既然您大驾光临，那只失踪的旧黑靴倒有个新说法。左脚这只还在，您要不要亲自过目？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 17,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "19:40",
+      "elapsed_ms": 17528,
+      "visible": [
+        "福尔摩斯：“爵士，劳您把那只左脚黑靴取来。我想看看靴筒里头有没有什么标记或磨损。”",
+        "亨利爵士：“靴筒里倒没藏什么秘密，只是左脚这只一直在我手边，从未离身。您既然要查磨损，便请过目，看看这旧皮子能告诉您些什么。”",
+        "亨利从行李中取出一只旧黑靴，左脚的。福尔摩斯把靴筒翻向灯光，里面烫着一行小字，“迈耶斯，多伦多”。",
+        "福尔摩斯拇指抵住靴筒边缘，指腹在那行烫印上停了一瞬。"
+      ],
+      "calls": [
+        "17.henry.audit.1",
+        "17.henry.exchange.1",
+        "17.henry.speak.1",
+        "17.holmes.detective.1",
+        "17.mortimer.initiative.1",
+        "17.narrator.1"
+      ],
+      "characters": [
+        {
+          "event": "E133",
+          "call": "17.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "text": "靴筒里倒没藏什么秘密，只是左脚这只一直在我手边，从未离身。您既然要查磨损，便请过目，看看这旧皮子能告诉您些什么。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 18,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "19:47",
+      "elapsed_ms": 44045,
+      "visible": [
+        "福尔摩斯：“莫蒂默医生，您在贝克街念手稿时提到紫杉夹道上的足印，当时几乎是在耳语。那晚您亲眼看到的足印，是人的还是别的什么？”",
+        "莫蒂默医生：“您猜得不错，那绝非人迹。我在离尸体约二十码处看见了硕大的犬印，这件事我没在验尸庭上提过。”",
+        "福尔摩斯：“二十码外，那印子比猎犬的还大？您既没在庭上提，也没在信里写全，是怕吓着爵士，还是怕惊动那位养狗的邻居？”",
+        "莫蒂默医生：“您用“怕”这个字，便外行了。我诊治查尔斯爵士多年，深知他心脏之脆弱；那印子虽大，却非死因，我岂敢拿医学判断去迎合乡野怪谈？”"
+      ],
+      "calls": [
+        "18.holmes.audit.1",
+        "18.holmes.detective.1",
+        "18.holmes.exchange.1",
+        "18.holmes.intention.1",
+        "18.holmes.reflect.1",
+        "18.holmes.speak.1",
+        "18.mortimer.audit.1",
+        "18.mortimer.audit.2",
+        "18.mortimer.exchange.1",
+        "18.mortimer.exchange.2",
+        "18.mortimer.speak.1",
+        "18.mortimer.speak.2",
+        "18.review.question.1",
+        "18.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E145",
+          "call": "18.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "您猜得不错，那绝非人迹。我在离尸体约二十码处看见了硕大的犬印，这件事我没在验尸庭上提过。",
+          "excerpt": false
+        },
+        {
+          "event": "E149",
+          "call": "18.mortimer.speak.2",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "您用“怕”这个字，便外行了。我诊治查尔斯爵士多年，深知他心脏之脆弱；那印子虽大，却非死因，我岂敢拿医学判断去迎合乡野怪谈？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 19,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "19:52",
+      "elapsed_ms": 7092,
+      "visible": [
+        "福尔摩斯：“您既拿医学判断挡了怪谈，那便该解释另一桩反常。发车前亨利爵士断言黑靴永远找不着，如今这只左脚旧靴却完好无损地摆在屋里。”"
+      ],
+      "calls": [
+        "19.holmes.audit.1",
+        "19.holmes.exchange.1",
+        "19.holmes.speak.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 20,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "20:01",
+      "elapsed_ms": 9424,
+      "visible": [
+        "一个念头忽然闪过福尔摩斯的脑海。那幅画像里的目光，是否真如传闻般死死盯着荒原？",
+        "福尔摩斯端详餐厅里戴宽檐帽的骑士像。",
+        "餐厅那幅羽饰宽帽骑士像背面写着雨果·巴斯克维尔和一六四七年。帽檐和长鬈发之间是一张严峻的脸，眼神冷峻，薄唇紧抿。",
+        "一封署着华生名字的信送到福尔摩斯手中。",
+        "一封署着华生名字的信送到福尔摩斯手中。"
+      ],
+      "calls": [
+        "20.holmes.intention.1",
+        "20.review.question.1",
+        "20.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 21,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "20:04",
+      "elapsed_ms": 14481,
+      "visible": [
+        "福尔摩斯拆开华生的来信。信上写道：“巴里摩尔夫妇确在楼下厅堂，此系莫蒂默医生转述，我尚未亲眼核实。他称该家四代服务且品行端正，可放心。”"
+      ],
+      "calls": [
+        "21.holmes.detective.1",
+        "21.holmes.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 22,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "20:07",
+      "elapsed_ms": 2212,
+      "visible": [
+        "福尔摩斯暗忖，若寄信人就在庄园，那茉莉香与邮戳的矛盾该如何解释？",
+        "福尔摩斯拆开华生的来信。信上写道：“莫蒂默医生亲口告知，查尔斯爵士倒地处附近的犬印距紫杉夹道约二十码。此系其转述而非我亲眼所见，特此说明以辨来源。”"
+      ],
+      "calls": [
+        "22.holmes.intention.1",
+        "22.review.question.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 23,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "20:14",
+      "elapsed_ms": 38351,
+      "visible": [
+        "福尔摩斯：“爵士，您伯父那幅像上，拿望远镜的是哪一位？是雨果本人，还是旁人？”",
+        "亨利爵士：“是巴斯克维尔海军少将，曾在西印度群岛随罗德尼服役。您盯着那幅画看时，可曾留意过雨果本人的脸？”",
+        "福尔摩斯：“留意过。那张脸与雨果的凶名并不相称，倒像个精明的管家。至于那副望远镜，我此刻只认得它属于一位少将，而非那个一六四七年的罪人。”",
+        "莫蒂默医生：“您说那张脸像管家，倒叫我想起罗杰。据我所知，他终身未婚便死在美洲，乡间却传他相貌酷似雨果，这闲话至今未断。”"
+      ],
+      "calls": [
+        "23.henry.audit.1",
+        "23.henry.exchange.1",
+        "23.henry.speak.1",
+        "23.holmes.audit.1",
+        "23.holmes.detective.1",
+        "23.holmes.exchange.1",
+        "23.holmes.speak.1",
+        "23.mortimer.audit.1",
+        "23.mortimer.exchange.1",
+        "23.mortimer.speak.1",
+        "23.watson.initiative.1",
+        "23.world.floor.1",
+        "23.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E183",
+          "call": "23.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "text": "是巴斯克维尔海军少将，曾在西印度群岛随罗德尼服役。您盯着那幅画看时，可曾留意过雨果本人的脸？",
+          "excerpt": false
+        },
+        {
+          "event": "E187",
+          "call": "23.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "您说那张脸像管家，倒叫我想起罗杰。据我所知，他终身未婚便死在美洲，乡间却传他相貌酷似雨果，这闲话至今未断。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 24,
+      "controller": "agent",
+      "input": "+",
+      "place": "巴斯克维尔庄园",
+      "clock": "20:21",
+      "elapsed_ms": 51674,
+      "visible": [
+        "福尔摩斯：“莫蒂默，您方才提到罗杰——他在这一家的排行里占哪一位？爵位是从他这一支还是旁支传下来的？”",
+        "莫蒂默医生：“罗杰居末，查尔斯才是长兄。爵位由长支一脉相承，旁支断无继承之理，这点我敢以医生名誉担保。”",
+        "福尔摩斯：“您以名誉担保长支继承，这倒省了我查教区记录的功夫。但罗杰既居末且死在美洲，他当真没留下任何子嗣？若旁支有后，爵位断绝之说便站不住脚。”",
+        "莫蒂默医生：“据我所知，罗杰终身未婚便死在海外。爵位严格依长支传承，旁支断无继承之理，这点我敢以医生名誉担保。”"
+      ],
+      "calls": [
+        "24.holmes.audit.1",
+        "24.holmes.audit.2",
+        "24.holmes.detective.1",
+        "24.holmes.exchange.1",
+        "24.holmes.intention.1",
+        "24.holmes.reflect.1",
+        "24.holmes.speak.1",
+        "24.mortimer.alignment.1",
+        "24.mortimer.audit.1",
+        "24.mortimer.audit.2",
+        "24.mortimer.exchange.1",
+        "24.mortimer.exchange.2",
+        "24.mortimer.speak.1",
+        "24.mortimer.speak.2",
+        "24.review.question.1",
+        "24.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E196",
+          "call": "24.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "罗杰居末，查尔斯才是长兄。爵位由长支一脉相承，旁支断无继承之理，这点我敢以医生名誉担保。",
+          "excerpt": false
+        },
+        {
+          "event": "E200",
+          "call": "24.mortimer.speak.2",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "据我所知，罗杰终身未婚便死在海外。爵位严格依长支传承，旁支断无继承之理，这点我敢以医生名誉担保。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 25,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "20:46",
+      "elapsed_ms": 17228,
+      "visible": [
+        "福尔摩斯动身前往紫杉夹道外的荒原。",
+        "两堵修剪齐整的紫杉篱夹着一道沙砾路，路尽头是座快塌的凉亭。半途有一扇白木小门，门那边，整片荒原直铺到山脊下。"
+      ],
+      "calls": [
+        "25.holmes.detective.1",
+        "25.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 26,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:04",
+      "elapsed_ms": 5234,
+      "visible": [
+        "福尔摩斯对照医生的记述，重走查尔斯最后走过的路。",
+        "白木门在紫杉夹道的半途，门外便是荒原。福尔摩斯摊开医生的记录。查尔斯的雪茄在这里落了两次灰。再往前，只有前掌的印子，一直通向远离宅子的夹道尽头。他用指甲顺着路沿划了一道，医生标出的犬印同小门恰好在一侧。"
+      ],
+      "calls": [
+        "26.holmes.intention.1",
+        "26.review.question.1",
+        "26.stapleton.dispatch.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 27,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:13",
+      "elapsed_ms": 18415,
+      "visible": [
+        "福尔摩斯从小门走到凉亭，回头辨一辨方向。",
+        "夹道尽头，那座旧凉亭的木头已经朽了。从这里回望，白木门在半路上，宅子还在更远的那一头。倘若查尔斯爵士是在呼救，他怎么偏往最难得到救援的地方去呢？"
+      ],
+      "calls": [
+        "27.holmes.detective.1",
+        "27.holmes.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 28,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:20",
+      "elapsed_ms": 39250,
+      "visible": [
+        "福尔摩斯：“小姐，您在这荒原上住得久了——一个人若夜里受了惊，会往凉亭那头跑，还是往宅子跑？”",
+        "斯台普顿小姐：“往凉亭跑。但天黑透了，格林彭泥沼的小路全凭细杆作记号，您若真受了惊，怕是连那几根杆子都辨不清，只能陷进烂泥里。”",
+        "福尔摩斯：“您说杆子辨不清，可那晚查尔斯爵士的足迹偏偏只留前掌，一路朝凉亭去。若是慌不择路陷进泥沼，这细碎的印子又是怎么踩得这般稳当？”",
+        "斯台普顿小姐：“您把稳当误作惊慌了。查尔斯爵士生前常走这条去梅里琵的路，熟稔每一寸泥沼，那脚印自是轻快利落，绝非慌乱所致。”"
+      ],
+      "calls": [
+        "28.beryl.audit.1",
+        "28.beryl.audit.2",
+        "28.beryl.exchange.1",
+        "28.beryl.exchange.2",
+        "28.beryl.speak.1",
+        "28.beryl.speak.2",
+        "28.holmes.audit.1",
+        "28.holmes.detective.1",
+        "28.holmes.exchange.1",
+        "28.holmes.speak.1",
+        "28.world.floor.1",
+        "28.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E229",
+          "call": "28.beryl.speak.1",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "text": "往凉亭跑。但天黑透了，格林彭泥沼的小路全凭细杆作记号，您若真受了惊，怕是连那几根杆子都辨不清，只能陷进烂泥里。",
+          "excerpt": false
+        },
+        {
+          "event": "E233",
+          "call": "28.beryl.speak.2",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "text": "您把稳当误作惊慌了。查尔斯爵士生前常走这条去梅里琵的路，熟稔每一寸泥沼，那脚印自是轻快利落，绝非慌乱所致。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 29,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:25",
+      "elapsed_ms": 21518,
+      "visible": [
+        "福尔摩斯：“常走这条路去梅里琵——那晚他是要去您家，还是只经过？您兄长可曾与他有约？”"
+      ],
+      "calls": [
+        "29.beryl.initiative.1",
+        "29.holmes.audit.1",
+        "29.holmes.detective.1",
+        "29.holmes.reflect.1",
+        "29.world.interpret.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 30,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:34",
+      "elapsed_ms": 15263,
+      "visible": [
+        "福尔摩斯在风口停一停，听听荒原上的动静。",
+        "一声低吟在荒原上渐渐涨成深沉的怒吼，又低回成断续的呜咽。声音仿佛从四下传来，单凭这一次听不出确切方位。"
+      ],
+      "calls": [
+        "30.holmes.detective.1",
+        "30.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 31,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:39",
+      "elapsed_ms": 58082,
+      "visible": [
+        "福尔摩斯：“小姐，这荒原上夜里常有这等动静么？”",
+        "斯台普顿小姐：“动静？这荒原入夜只有风声。您若真关心那声响，不如先看看脚边的兰花——如今过了看花最好的时节，夜里风大，别为了听个响儿踩坏了根基。”"
+      ],
+      "calls": [
+        "31.beryl.audit.1",
+        "31.beryl.audit.2",
+        "31.beryl.exchange.1",
+        "31.beryl.speak.1",
+        "31.beryl.speak.2",
+        "31.holmes.audit.1",
+        "31.holmes.audit.2",
+        "31.holmes.audit.3",
+        "31.holmes.detective.1",
+        "31.holmes.exchange.1",
+        "31.holmes.reflect.1",
+        "31.holmes.speak.1",
+        "31.holmes.speak.2",
+        "31.world.floor.1",
+        "31.world.floor.2",
+        "31.world.interpret.1"
+      ],
+      "characters": [
+        {
+          "event": "E253",
+          "call": "31.beryl.speak.2",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "text": "动静？这荒原入夜只有风声。您若真关心那声响，不如先看看脚边的兰花——如今过了看花最好的时节，夜里风大，别为了听个响儿踩坏了根基。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 32,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:46",
+      "elapsed_ms": 40641,
+      "visible": [
+        "福尔摩斯：“您在这荒原上住了这么久，从前可曾听过？”",
+        "斯台普顿小姐：“风声？那是荒原的呼吸，日夜不停。您若只当它是寻常动静，恐怕要错过真正该留意的信号——快回宅子去，别在这儿耗着。”",
+        "福尔摩斯：“您方才说那是荒原的呼吸，可查尔斯爵士死前丢的那只黑靴，至今也没找回来。您口中的‘信号’，究竟是指风声里的异动，还是指这双靴子带来的麻烦？”",
+        "斯台普顿小姐：“靴子丢了就是丢了，我不知它去了哪儿。您把风声和物件硬扯在一处，倒不如担心这夜风太急，吹得兰花根基不稳。”"
+      ],
+      "calls": [
+        "32.beryl.audit.1",
+        "32.beryl.audit.2",
+        "32.beryl.exchange.1",
+        "32.beryl.exchange.2",
+        "32.beryl.speak.1",
+        "32.beryl.speak.2",
+        "32.holmes.audit.1",
+        "32.holmes.detective.1",
+        "32.holmes.exchange.1",
+        "32.holmes.reflect.1",
+        "32.holmes.speak.1",
+        "32.world.floor.1",
+        "32.world.interpret.1"
+      ],
+      "characters": [
+        {
+          "event": "E266",
+          "call": "32.beryl.speak.1",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "text": "风声？那是荒原的呼吸，日夜不停。您若只当它是寻常动静，恐怕要错过真正该留意的信号——快回宅子去，别在这儿耗着。",
+          "excerpt": false
+        },
+        {
+          "event": "E270",
+          "call": "32.beryl.speak.2",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "text": "靴子丢了就是丢了，我不知它去了哪儿。您把风声和物件硬扯在一处，倒不如担心这夜风太急，吹得兰花根基不稳。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 33,
+      "controller": "agent",
+      "input": "+",
+      "place": "山脊石屋",
+      "clock": "22:11",
+      "elapsed_ms": 14375,
+      "visible": [
+        "福尔摩斯动身前往山脊石屋。",
+        "一条几乎认不出的细径穿过乱石，尽头是残缺的门洞。山坡上散落着一圈圈灰白石墙。"
+      ],
+      "calls": [
+        "33.holmes.detective.1",
+        "33.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 34,
+      "controller": "agent",
+      "input": "+",
+      "place": "山脊石屋",
+      "clock": "22:20",
+      "elapsed_ms": 10561,
+      "visible": [
+        "福尔摩斯从石屋门口辨认荒原上的几处地标。",
+        "庄园的双塔和格林彭村的一缕炊烟都看得清。两者之间有座小山，恰好遮住梅里琵。"
+      ],
+      "calls": [
+        "34.holmes.detective.1",
+        "34.narrator.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 35,
+      "controller": "agent",
+      "input": "+",
+      "place": "山脊石屋",
+      "clock": "23:00",
+      "elapsed_ms": 21973,
+      "visible": [
+        "福尔摩斯停下脚步，静听了一会儿。"
+      ],
+      "calls": [
+        "35.holmes.detective.1",
+        "35.holmes.reflect.1",
+        "35.world.interpret.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 36,
+      "controller": "agent",
+      "input": "+",
+      "place": "山脊石屋",
+      "clock": "23:09",
+      "elapsed_ms": 12422,
+      "visible": [
+        "福尔摩斯进石屋查看石床和炉膛。",
+        "几块粗石围出了炉膛。墙根一块平石很长，足供一个人躺卧。"
+      ],
+      "calls": [
+        "36.holmes.detective.1",
+        "36.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 37,
+      "controller": "agent",
+      "input": "+",
+      "place": "山脊石屋",
+      "clock": "23:14",
+      "elapsed_ms": 27791,
+      "visible": [
+        "福尔摩斯封好一封信，交人带走。"
+      ],
+      "calls": [
+        "37.holmes.detective.1",
+        "37.holmes.detective.2",
+        "37.holmes.reflect.1",
+        "37.world.interpret.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 38,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "23:39",
+      "elapsed_ms": 14475,
+      "visible": [
+        "福尔摩斯动身前往紫杉夹道外的荒原。"
+      ],
+      "calls": [
+        "38.beryl.initiative.1",
+        "38.holmes.detective.1",
+        "38.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 39,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "23:45",
+      "elapsed_ms": 13752,
+      "visible": [
+        "福尔摩斯向斯台普顿小姐低声道：“小姐，伦敦那封拼贴信——您可曾听兄长提起过？”",
+        "斯台普顿小姐向福尔摩斯低声道：“拼贴信？我从未听兄长提起过这等字眼。您若执意追问，莫怪我此刻便转身离去，免得旁人瞧见我们深夜在此纠缠。”"
+      ],
+      "calls": [
+        "39.beryl.audit.1",
+        "39.beryl.exchange.1",
+        "39.beryl.speak.1",
+        "39.holmes.detective.1"
+      ],
+      "characters": [
+        {
+          "event": "E312",
+          "call": "39.beryl.speak.1",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": true,
+          "text": "拼贴信？我从未听兄长提起过这等字眼。您若执意追问，莫怪我此刻便转身离去，免得旁人瞧见我们深夜在此纠缠。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 40,
+      "controller": "agent",
+      "input": "+",
+      "place": "紫杉夹道外的荒原",
+      "clock": "23:54",
+      "elapsed_ms": 9516,
+      "visible": [
+        "福尔摩斯复查当夜小门的门锁和高度。",
+        "医生的记述上写得分明，那晚小门关着，还上了挂锁。福尔摩斯把手杖贴着门柱竖起来，门高约四英尺。门两侧的紫杉篱却比人高出许多。"
+      ],
+      "calls": [
+        "40.holmes.detective.1"
+      ],
+      "characters": []
+    }
+  ]
+}

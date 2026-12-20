@@ -93,6 +93,70 @@ def draft_issue(case, line, context):
     return ""
 
 
+def leading_question_issue(actor, question, line):
+    """A proposed alternative does not give a witness a new memory."""
+    if "还是" not in question or not re.search(r"[？?]", question):
+        return ""
+    options = re.findall(r"(?:是|还是)([^，。？！、?！]{5,28}?)(?=，?还是|[，。？！?])", question)
+    if not options:
+        return ""
+    # Exclude the latest question and all other reported speech. A direct
+    # recollection, including one from before the prologue, is admissible.
+    independent = " ".join([*actor.opening, *actor.card["background"],
+                            *(r["text"] for r in actor.personal.values()),
+                            *(e.text for e in actor.ledger.entries if e.channel == "亲历")])
+    for clause in re.findall(r"[^。！？?!；]+[。！？?!；]*", line):
+        if re.search(r"不清楚|说不准|不敢|不能确定|没看清|记不|您说|你说|若是|[？?]", clause):
+            continue
+        for option in options:
+            if option in clause and option not in independent:
+                return "对方给出的选择并非你的亲历。只说自己记得的部分，不确定时不必二选一。"
+    return ""
+
+
+def trace_issue(case, actor, line):
+    """Check claims about changed objects against this observer's own evidence.
+
+    Questions and proposals can refer to an untested outcome. Describing a
+    new sound as an observation, for example, needs an actual measurement.
+    """
+    seen = {e.material for e in actor.ledger.entries if e.channel == "亲历"}
+    for sentence in re.findall(r"[^。！？?!；]+[。！？?!；]*", line):
+        if re.search(r"[？?]|若是|若有|若真|假如|倘若|如果|是否|或许|可能|不知|据说|您说|你说", sentence):
+            continue
+        if case == "league" and re.search(r"声音|回声|回响|声响|敲起来|敲上去|听起来", sentence):
+            if (re.search("空洞|空响|空荡|发空|空心|空落|空鼓|空旷", sentence)
+                    and "slabs.hollow_sound" not in seen):
+                return "并未亲耳听到这种空响。对方提出的查验还没实施，不能先报告结果。"
+            if re.search(r"左移|右移|往左|往右|比方才|比左边|比右边|换了.{0,5}位置", sentence):
+                return "没有先后移动位置并查验的记录，不可报告声音的变化。"
+        if case == "hound" and "scent.right_stamp" in seen and re.search(
+                r"(?:丢失|失踪|旧黑|那只|右脚).{0,6}(?:靴|鞋).{0,10}(?:仍|依然|至今|还).{0,4}(?:不明|不知|没找|未找|不见)", sentence):
+            return "核对你自己最近找到的那只靴子，区别原来的失踪和如今的发现。"
+    return ""
+
+
+def live_issue(case, who, line, sources):
+    """Some contradictions are easy to detect even if a fluent draft fools an audit."""
+    if re.search(r"作为.{0,5}(?:模型|人工智能|AI)|系统提示|知识库|候选动作|材料编号|任务目标|记忆编号|\b[mr]\d+\b", line, re.I):
+        return "只用本人的口吻答话。"
+    for q in re.findall(r"[两二三四五六七八九十百千\d]+(?:名|个|位|组|把|支)(?:守卫|警员|伙计|巡警|警察|卫兵|枪|手下)", line):
+        if q not in sources:
+            return "没有依据说明具体人数或武器。不要猜测安排。"
+    if case == "students":
+        if who == "gilchrist" and re.search(
+                r"(?:未曾|从未|没(?:有)?|绝无|不曾)[^。！？，?]{0,5}(?:进|入|去|躲|藏|踏)[^。！？，?]{0,6}(?:卧室|里间)(?![^。！]{0,10}[？?])", line):
+            return "这句否定与本人经历相反。不愿说明可以保留，别无故否认本人已知的去向。"
+        if who == "soames" and re.search("赴茶.{0,6}前.{0,15}坐|四点半.{0,16}坐|两条.{0,4}散在桌", line):
+            return "不要把赴茶前与求助前混为一谈。逐项核对位置，只叙述你确定的那一项。"
+        if re.search(r"红土|红泥|黄泥|黄土", line) and not re.search(r"红土|红泥|黄泥|黄土", sources):
+            return "没有依据描述土的颜色，留待现场查验。"
+    if case == "hound" and who == "henry" and re.search(
+            r"(?:丢了|失踪|遗失|被偷|失窃)[^。！？?]{0,10}(?:靴|鞋)(?![^。！？?]{0,12}(?:另|剩))[^。！？?]{0,14}(?:留|带|在手|拿出)|脚伸进.{0,6}(?:看|瞧)", line):
+        return "区分缺失和仍持有的物件，不要想象检查过程。"
+    return ""
+
+
 def grounded_clauses(line: str, context: str) -> str:
     """Return an intact, contiguous part of a draft that passes the name gate.
 

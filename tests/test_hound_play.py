@@ -4,7 +4,7 @@ import unittest
 
 from casebook import DATA
 from experiments.players import enter, routes, run
-from play import PlayerGame, player_replay
+from tests.legacy.play import PlayerGame, player_replay
 
 
 class PlayerTests(unittest.TestCase):

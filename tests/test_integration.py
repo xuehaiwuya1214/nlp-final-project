@@ -219,13 +219,63 @@ class LocalHTTP(unittest.TestCase):
 
     def test_stale_action_and_synchronization(self):
         _, initial = self.request("/api/start", {"case": "league"})
-        data = {"id": initial["id"], "rev": 0, "action": initial["choices"][0]["id"]}
+        self.assertTrue(initial["replay"])
+        self.assertEqual(initial["choices"], [])
+        data = {"id": initial["id"], "rev": 0, "action": "auto"}
         self.assertEqual(self.request("/api/step", {**data, "action": "solve"})[0], 400)
         self.assertEqual(self.request("/api/step", {**data, "text": "我说，你好"})[0], 400)
         status, accepted = self.request("/api/step", data)
         self.assertEqual(status, 200)
         self.assertEqual(self.request("/api/step", data)[0], 409)
         self.assertEqual(self.request("/api/state?id=" + data["id"]), (200, accepted))
+
+    def test_archive_only_accepts_playback_until_the_last_step(self):
+        self.assertEqual(self.request("/api/start", {"case": "league", "replay": False})[0], 400)
+        self.srv.ask = lambda *a, **kw: self.fail("Archive tried to call a model")
+        _, view = self.request("/api/start", {"case": "hound", "replay": True})
+        for i in range(view["tapeLength"] + 1):
+            with self.subTest(turn=i):
+                self.assertTrue(view["replay"])
+                self.assertFalse(view["online"])
+                self.assertEqual(view["turn"], i)
+                self.assertEqual(view["choices"], [])
+                self.assertEqual(view["mail"], [])
+                data = {"id": view["id"], "rev": view["rev"]}
+                for command in ({"action": "hint"}, {"action": f"t{i}-0"}, {"text": "我怀疑……"}):
+                    self.assertEqual(self.request("/api/step", {**data, **command})[0], 400)
+                status, advance = self.request("/api/step", {**data, "action": "auto"})
+                if i == view["tapeLength"]:
+                    self.assertTrue(view["done"])
+                    self.assertEqual(status, 400)
+                    self.assertNotIn("接手", view["story"][-1]["text"])
+                else:
+                    self.assertEqual(status, 200)
+                    view = advance
+
+    def test_progress_exposes_only_a_generic_stage_while_the_turn_is_locked(self):
+        arrived, release = threading.Event(), threading.Event()
+
+        def delayed(*args, **kwargs):
+            arrived.set()
+            release.wait(timeout=3)
+            raise ModelError("network")
+
+        self.srv.ask = delayed
+        _, view = self.request("/api/start", {"case": "league"})
+        url = "/api/progress?id=" + view["id"]
+        results = []
+        cmd = {"id": view["id"], "rev": 0, "action": "auto"}
+        worker = threading.Thread(target=lambda: results.append(self.request("/api/step", cmd)))
+        worker.start()
+        try:
+            self.assertTrue(arrived.wait(timeout=2))
+            self.assertEqual(self.request(url), (200, {"stage": "角色正在决定行动"}))
+        finally:
+            release.set()
+            worker.join(timeout=4)
+        self.assertEqual(results[0][0], 503)
+        self.assertEqual(self.request(url), (200, {"stage": ""}))
+        self.assertEqual(self.request("/api/state?id=" + view["id"]), (200, view))
 
     def test_live_demo_never_silently_changes_policy(self):
         def unavailable(*args, **kwargs):

@@ -23,7 +23,7 @@
 | 猎犬 | 站台（warning、boots）→ 庄园（查 portrait，等两格，亨利回来后问 owner）→ 荒原（prints）→ 梅里琵宅邸（path）→ 泥沼（kennel、scent、核对厂记） | 丢而复得的是没穿过的棕靴，留在废矿路上的是穿过的黑靴 |
 | 猎犬 | 站台 → 庄园（family、portrait）→ 荒原（prints）→ 梅里琵宅邸（path、likeness、比对面孔）→ 泥沼（kennel、paste） | 画像引出家世疑点，系链和发光膏剂另行解释怪犬的传说 |
 
-以上路径按离线演示策略逐步执行，见[六条路线的回归测试](../../tests/test_integration.py)。在线角色可以拒绝配合或改变出发时间。
+这些路径用于[历史规则回归测试](../../tests/test_integration.py)，核对给定操作的可达性。实时调查不加载固定路线，角色可以拒绝配合或改变出发时间。
 
 ## 会随人物决定改变的细节
 

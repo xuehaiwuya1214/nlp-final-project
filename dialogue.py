@@ -48,7 +48,8 @@ QUESTIONS = {
 
 PHYSICAL = {"proofs": "取出校样演示后上锁", "borrow": "借出笔和刀", "compare": "借出笔和刀",
             "owner": "出示余下的靴子", "practice": "翻出运动鞋给来客看", "slabs": "带来客下到地库听回声",
-            "directions": "开门指路后把门虚掩"}
+            "directions": "开门指路后把门虚掩", "window_test": "亲自去窗外试看书桌，随后回来",
+            "show_notice": "将刚才提起的告示给福尔摩斯过目"}
 
 
 class Conversation(Timeline):
@@ -147,6 +148,8 @@ class Conversation(Timeline):
     def realize(self, bid, intent, question):
         p = self.people[bid.who]
         scene = self.scene(bid.who)
+        recipient = {"listener": bid.to} if self.broker.unified else {}
+        audit = dict(recipient, intent=intent) if self.broker.unified else {}
         context = p.grounded(scene)
         default = "".join(p.personal[i]["text"] for i in intent.tokens)
         if not default:
@@ -155,7 +158,7 @@ class Conversation(Timeline):
                        "请看吧，先生。" if intent.consent else "先生，您说的是哪一件事？")
         reason = ""
         for attempt in range(2):
-            line, gesture = p.speak(scene, intent, question, default, revision=reason)
+            line, gesture = p.speak(scene, intent, question, default, revision=reason, **recipient)
             if self.broker.interactive:
                 line = fresh_line(p, line)
                 permitted = str([p.opening, p.card["background"], [p.personal[k]["text"] for k in intent.tokens],
@@ -163,6 +166,10 @@ class Conversation(Timeline):
                 if self.broker.responsive:
                     permitted += str(duration_facts(p.personal[k]["text"] for k in intent.tokens))
                 reason = draft_issue(self.case, line, permitted)
+                if self.broker.unified:
+                    from grounding import leading_question_issue, live_issue, trace_issue
+                    reason = (reason or leading_question_issue(p, question, line)
+                              or trace_issue(self.case, p, line) or live_issue(self.case, p.who, line, permitted))
                 if reason:
                     self.log("rewrite", p.who, reason)
                     continue
@@ -180,7 +187,7 @@ class Conversation(Timeline):
                 if self.broker.interactive:
                     kept = grounded_clauses(line, context)
                     if kept and (attempt or line.startswith(kept)):
-                        issue, spans = p.check_speech(scene, question, kept, "", intent.tokens)
+                        issue, spans = p.check_speech(scene, question, kept, "", intent.tokens, **audit)
                         if not issue:
                             self.log("repair", p.who, "仅保留已重新核过的完整话语。")
                             intent.consent = False
@@ -188,7 +195,7 @@ class Conversation(Timeline):
                     reason = ("有未曾听说的名词。优先把选定材料里能回答主问题的那一项用原来的称呼说清楚。"
                               "不要增加同类事物的比喻或额外人物做比较。")
             else:
-                reason, spans = p.check_speech(scene, question, line, gesture, intent.tokens)
+                reason, spans = p.check_speech(scene, question, line, gesture, intent.tokens, **audit)
                 if not reason:
                     return line, gesture, spans
             self.log("rewrite", p.who, reason)
@@ -286,13 +293,33 @@ class Conversation(Timeline):
         self.floor.submit(bid)
         self.pending_speech[bid] = (intent, trigger, "", False)
 
+    def window_request(self, question):
+        """Only an explicit request for a new trip, never a question about the past."""
+        if self.case != "students" or self.h.loc != "study" or "watson" not in self.present("study"):
+            return False
+        if ("窗" not in question or re.search(
+                r"不必|不用|不要|别去|无需|不许|不劳|假如|如果|刚才|先前|曾经|试过|试了|为何|为什么|"
+                r"看见了|看到过|是不是|看见什么|去过|让别人|能否请人", question)):
+            return False
+        if any(self.name(k).split("·")[-1] in question for k in self.people if k not in ("holmes", "watson")):
+            return False
+        return bool(re.search(
+            r"(?:请|劳驾|麻烦|有劳|愿意|可否|能否|能不能|帮我|替我|你|您|^)"
+            r"[^，。！？?]{0,5}(?:去|到|往|走出)[^，。！？?]{0,5}(?:窗外|窗下|院子|石院)"
+            r".{0,10}(?:看看|试|踮脚|瞧|望|观察|查看|核实)", question))
+
     def delegate(self, question, line, intent):
-        if (self.case == "students" and self.h.loc == "study" and "窗" in question
-                and re.search("看看|试|踮脚|瞧|望|看清", question)
-                and (intent.consent or re.search("我去|就去|这就|试试|我来", line))
-                and not re.search("不去|办不到|别去|不想|无法", line)):
-            self.move("watson", "court", 1)
-            self.schedule(1, "measure", "watson", priority=3)
+        if self.broker.unified:
+            if (not intent.consent or intent.verb != "reply" or not self.window_request(question)
+                    or re.search("不去|办不到|别去|不想|无法|没法|不能|不便|不行|不愿|不肯|若是|除非", line)):
+                return
+        elif not (self.case == "students" and self.h.loc == "study" and "窗" in question
+                  and re.search("看看|试|踮脚|瞧|望|看清", question)
+                  and (intent.consent or re.search("我去|就去|这就|试试|我来", line))
+                  and not re.search("不去|办不到|别去|不想|无法", line)):
+            return
+        self.move("watson", "court", 1)
+        self.schedule(1, "measure", "watson", priority=3)
 
     def cooperate(self, topic, who, intent, event):
         """Consent is not testimony. The transaction checks presence, state and access again."""
@@ -312,7 +339,12 @@ class Conversation(Timeline):
         if not intent.consent or intent.verb != "reply" or re.search(
                 "不能|不许|不方便|不肯|办不到|不借|恕难|无权|说不好|没带|不行", event["text"]):
             return
-        if topic == "proofs" and self.objects["proofs"]["state"] == "locked":
+        if self.broker.unified and re.search(r"没法|无法|不便|不给|不愿|拒绝|除非|若是|先说|等.{0,12}再", event["text"]):
+            return
+        if (topic == "show_notice" and who == "wilson" and self.h.loc == "baker"
+                and self.objects["notice"]["at"] == who):
+            self.examine(self.book.parts("notice", "observe", "event"))
+        elif topic == "proofs" and self.objects["proofs"]["state"] == "locked":
             self.change("proofs", state="displayed")
             self.emit("display", who, "苏姆斯打开锁，取出三张校样给众人过目。")
             self.change("proofs", state="locked")
@@ -328,7 +360,8 @@ class Conversation(Timeline):
             self.flags["ajar"] = True
         elif topic == "slabs" and self.h.loc == "bank" and who == "merryweather":
             group = {"holmes", who}
-            if "watson" in self.present("bank"):
+            if "watson" in self.present("bank") and (
+                    not self.broker.unified or self.willing_to_join("watson", "vault")):
                 group.add("watson")
             for k in sorted(group):
                 self.people[k].loc = "vault"

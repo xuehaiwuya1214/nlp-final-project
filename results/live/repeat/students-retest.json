@@ -1,0 +1,91 @@
+{
+  "case": "students",
+  "model": "qwen3.8-flash",
+  "prefix": 16,
+  "outcome": "推断成立",
+  "total_actions": 3,
+  "total_outputs": 14,
+  "request_status": {
+    "ok": 14
+  },
+  "steps": [
+    {
+      "action_no": 17,
+      "controller": "player",
+      "visible": [
+        "福尔摩斯向吉尔克里斯特低声道：“运动场的黑泥同我在卧室帘子后找到的一样。您肯不肯把下午的事讲清楚？”",
+        "吉尔克里斯特向福尔摩斯低声道：“既然您已瞧见帘后的泥迹，我便不再遮掩。回学院时见门上插着钥匙、桌上摊着校样，我鬼迷心窍进屋抄题，听见苏姆斯回来才慌忙躲进卧室。”"
+      ],
+      "calls": [
+        "17.bannister.dispatch.1",
+        "17.gilchrist.audit.1",
+        "17.gilchrist.audit.2",
+        "17.gilchrist.exchange.1",
+        "17.gilchrist.speak.1",
+        "17.gilchrist.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E129",
+          "call": "17.gilchrist.speak.2",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "既然您已瞧见帘后的泥迹，我便不再遮掩。回学院时见门上插着钥匙、桌上摊着校样，我鬼迷心窍进屋抄题，听见苏姆斯回来才慌忙躲进卧室。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 18,
+      "controller": "player",
+      "visible": [
+        "福尔摩斯向吉尔克里斯特低声道：“我想知道，听见脚步声时，你把鞋子拿到了什么地方？”",
+        "吉尔克里斯特向福尔摩斯低声道：“就在手边。听见动静，我抓起桌上的钉鞋躲进卧室，手套却落在了窗边的椅子上。”"
+      ],
+      "calls": [
+        "18.gilchrist.audit.1",
+        "18.gilchrist.exchange.1",
+        "18.gilchrist.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E135",
+          "call": "18.gilchrist.speak.1",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "就在手边。听见动静，我抓起桌上的钉鞋躲进卧室，手套却落在了窗边的椅子上。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 19,
+      "controller": "player",
+      "visible": [
+        "福尔摩斯提出一项处置意见，请吉尔克里斯特解释钉鞋，从书房的切口追到里间。",
+        "吉尔克里斯特向福尔摩斯低声道：“鞋就在手边，我抓起它躲进卧室时并未细看。您若从切口追到里间，请自行查验，我绝不阻拦。”",
+        "这份解释与案发前留下的痕迹相合。"
+      ],
+      "calls": [
+        "19.gilchrist.audit.1",
+        "19.gilchrist.audit.2",
+        "19.gilchrist.exchange.1",
+        "19.gilchrist.speak.1",
+        "19.gilchrist.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E143",
+          "call": "19.gilchrist.speak.2",
+          "actor": "gilchrist",
+          "kind": "speak",
+          "private": true,
+          "text": "鞋就在手边，我抓起它躲进卧室时并未细看。您若从切口追到里间，请自行查验，我绝不阻拦。",
+          "excerpt": false
+        }
+      ]
+    }
+  ]
+}

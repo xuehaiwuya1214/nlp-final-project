@@ -138,7 +138,8 @@ class Game(SceneConversation):
                     # either. Their knowledge is not a receipt for the act.
                     observed = set(self.book.parts(key, "observe", "event"))
                     full = bool(observed) and observed <= known
-                if key in topics and (full or self.attempts[key] >= 2 or key in ("borrow", "compare", "door", "slabs")):
+                incomplete = self.broker.unified and not NEEDED.get(key, set()) <= known
+                if not incomplete and key in topics and (full or self.attempts[key] >= 2 or key in ("borrow", "compare", "door", "slabs")):
                     continue
                 a = Action("ask", key, ("再问一次 · " if self.attempts[key] else "") + row["label"], target)
                 (followups if self.attempts[key] else actions).append(a)
@@ -239,6 +240,9 @@ class Game(SceneConversation):
             state = self.director.enter(self.h.loc, self.tick)
             self.director.advise(self.world_agent, state, options,
                                  [(r.source, r.channel, r.text) for r in self.h.obs[-8:]])
+            if self.broker.unified and len(state.actions) >= 4:
+                scene["调查节奏"] = ("已在这里做了多次调查。单一来源的说法即便重复也不能互相印证。"
+                                     "考虑去别处找独立证人或物证。还有急需亲眼核实的东西才继续留在现场。")
             pending = self.outstanding()
             scene["待回应"] = [self.name(e["who"]) + "：" + e["text"] for e in pending]
             scene["本幕进展"] = state.change
@@ -334,6 +338,9 @@ class Game(SceneConversation):
         if a.text and a.kind in ("ask", "solve", "say", "assign"):
             allowed = self.h.grounded(self.scene()) + (a.label if a.kind != "say" else "")
             issue = draft_issue(self.case, a.text, allowed) if self.broker.interactive else ""
+            if self.broker.unified:
+                from grounding import trace_issue
+                issue = issue or trace_issue(self.case, self.h, a.text)
             unseen = novel_terms(a.text, allowed)
             if self.broker.paced and not issue and not unseen:
                 if a.kind in ("say", "ask") and pacing.repeated(self.h, a.text):
@@ -456,6 +463,9 @@ class Game(SceneConversation):
             raise ValueError("请说明下一步行动。")
         return duration
 
+    def announce_conclusion(self, goal):
+        self.emit("conclusion", "holmes", "福尔摩斯作出决定，" + goal["label"] + "。", {"holmes"}, style="action")
+
     def finish(self, a=None):
         if a is None:
             self.outcome = "调查时限已到"
@@ -466,8 +476,10 @@ class Game(SceneConversation):
             if not self.supported(goal):
                 raise ValueError("目前的材料还不足以提交这份结论。")
             self.solved = goal["correct"]
-            self.emit("conclusion", "holmes", "福尔摩斯作出决定，" + goal["label"] + "。", {"holmes"}, style="action")
-            if a.text:
+            self.announce_conclusion(goal)
+            if a.text and self.broker.unified:
+                self.emit("memo", "holmes", "福尔摩斯在案卷中写道：“" + a.text + "”", {"holmes"}, style="action")
+            elif a.text:
                 self.speak("holmes", a.text, purpose="conclusion")
             self.outcome = "推断成立" if self.solved else "推断有误"
             text = "这份解释与案发前留下的痕迹相合。" if self.solved else "这份说法没能解释案发前留下的全部痕迹。"
@@ -526,6 +538,7 @@ class Game(SceneConversation):
             # saw. Further player actions use the current eligibility rules.
             self.broker.schema = KERNELS["current"]
         self.player_turn = action != "auto" or bool(text.strip())
+        self.broker.human = self.player_turn
         self.broker.tick = self.turns + 1
         if self.transition and self.turns < self.transition and not self.player_turn:
             # Shadow memory has no influence on the original prefix.
@@ -587,7 +600,9 @@ class Game(SceneConversation):
                 self.h.engage(d, self.tick)
             if not state.focus or a.kind in ("ask", "say"):
                 state.focus = a.label
-        self.log("act", "holmes", a.label, {"holmes"}, action=a.key, tool=a.kind)
+        enacted = self.log("act", "holmes", a.label, {"holmes"}, action=a.key, tool=a.kind)
+        if self.broker.unified:
+            enacted["controller"] = "player" if self.player_turn else "agent"
         self.detective.commit(a, self.tick)
         self.attempts[a.key] += 1
         duration = self.execute(a)
@@ -607,6 +622,8 @@ class Game(SceneConversation):
             self.finish()
         if (not self.done and a.kind in ("ask", "say", "inspect", "other")
                 and self.tick >= self.flags.get("frame_after", 0)
+                and not (self.broker.unified and (self.outstanding() or any(
+                    e["kind"] in {"speech", "silence"} for e in self.events[before:])))
                 and len(self.story[start:]) <= 3):
             style = self.book.style_cues("watson", narration=True)
             if getattr(self, "playing", False):

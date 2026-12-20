@@ -8,7 +8,7 @@ import re
 from dialogue import QUESTIONS, PHYSICAL
 from direction import Action
 from play_input import REFUSE
-from play_moor import MoorStory
+from .play_moor import MoorStory
 
 
 _VISITORS = {

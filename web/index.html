@@ -21,7 +21,7 @@
           <svg aria-hidden="true"><use href="/web/art.svg#flourish"/></svg>
         </div>
         <h1>贝克街案卷</h1>
-        <p>你是福尔摩斯。选一桩委托开始调查。</p>
+        <p id="welcome"></p>
       </header>
       <nav id="cases" aria-label="选择委托"></nav>
       <div class="desk-status">
@@ -53,12 +53,17 @@
       </div>
       <div class="controls">
         <div class="ruling">
+          <button id="delegate" hidden><svg><use href="/web/art.svg#play"/></svg>自主调查</button>
           <button id="latest" hidden><span id="next-page"></span><svg><use href="/web/art.svg#down"/></svg></button>
           <i></i>
         </div>
         <div id="turn-status" role="status"></div>
+        <div id="archive" hidden>
+          <span id="recording-hint"></span>
+          <button id="next-replay"><svg><use href="/web/art.svg#step"/></svg>下一步</button>
+          <button id="play-replay"><svg><use href="/web/art.svg#play"/></svg>播放</button>
+        </div>
         <div id="manual">
-          <p id="recording-hint" hidden>录制已暂停。可在案卷中续看，亲自行动后将按离线演示规则接手。</p>
           <div class="suggestions">
             <div id="quick"></div>
             <button id="more" aria-haspopup="dialog"><span id="more-label">全部行动</span><svg><use href="/web/art.svg#up"/></svg></button>
@@ -107,6 +112,12 @@
         <span id="mode"></span>
         <button id="watch" hidden><svg><use href="/web/art.svg#play"/></svg>观看 Qwen 录制</button>
       </div>
+      <details id="model-run" hidden>
+        <summary id="model-counts"></summary>
+        <p id="model-voices"></p>
+        <p id="model-control"></p>
+        <div id="model-lines"></div>
+      </details>
       <div id="letters"></div>
       <div id="guidance">
         <button id="hint"><svg><use href="/web/art.svg#hint"/></svg>请求提示</button>

@@ -1,7 +1,7 @@
 """Exercise the public player controls, including the moment a theft is still preventable."""
 import unittest
 
-from play import PlayerGame
+from tests.legacy.play import PlayerGame
 
 
 class LeaguePlay(unittest.TestCase):

@@ -1,0 +1,1091 @@
+{
+  "case": "hound",
+  "title": "巴斯克维尔的猎犬",
+  "model": "qwen3.8-flash",
+  "thinking": "live",
+  "outcome": "推断成立",
+  "total_actions": 53,
+  "total_outputs": 89,
+  "request_status": {
+    "ok": 89
+  },
+  "prologue": [
+    "华生手记\n我忘不了莫蒂默医生在贝克街念那篇猎犬传说时尖细的嗓音。可一提到紫杉夹道上的足印，他却几乎是在耳语。那是查尔斯爵士死去的当晚，他亲眼瞧见的。\n我受托陪亨利爵士到德文郡去，接管他伯父留下的庄园。临上火车，福尔摩斯把我拉到站台一旁。\n福尔摩斯：“华生，我要是说了我疑心谁，你往后写给我的信里，就尽是那位先生了。”\n华生：“那么，你要我写些什么呢？”\n福尔摩斯：“写你亲眼看见的事，越琐碎越好。尤其是亨利爵士跟左邻右舍的来往，还有他伯父临死那晚的情形。”",
+    "我上了车，莫蒂默医生把他那条长耳小狗抱到膝上，给我让出个位子。亨利爵士还伏在车窗上。\n福尔摩斯：“爵士，答应我，千万别一个人出门。哦，还有一件事。您那只旧黑靴找着了吗？”\n亨利爵士：“棕的那只倒是回来了。黑的，先生，怕是永远也找不着啦。”",
+    "汽笛响了。火车沿着月台慢慢滑了出去。\n福尔摩斯：“爵士，别忘了莫蒂默医生念过的那份手稿！天黑以后，千万别穿过荒原！”\n我把头探出窗外。直到月台远得快看不清了，那个瘦高的身影还站在原处，目送我们远去。",
+    "拱顶下还积着一层白汽。铁轨在月台尽头并成细细的两线，报摊上，一沓晚报让穿堂风吹得直翻页。"
+  ],
+  "steps": [
+    {
+      "action_no": 1,
+      "controller": "player",
+      "input": "取出警告信，看看信封和正文",
+      "place": "帕丁顿站台",
+      "clock": "14:09",
+      "elapsed_ms": 2558,
+      "visible": [
+        "福尔摩斯取出亨利收到的剪字信，看看信封和正文。",
+        "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。信上写着“若还珍惜自己的性命和神志，就离荒原远些。”拼贴的印刷字中，只有“荒原”一词用墨水写成。"
+      ],
+      "calls": [
+        "1.narrator.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 2,
+      "controller": "player",
+      "input": "回想旅馆里丢靴的先后",
+      "place": "帕丁顿站台",
+      "clock": "14:18",
+      "elapsed_ms": 35,
+      "visible": [
+        "福尔摩斯回想旅馆里两次丢靴的先后。",
+        "手记上写着，“我在旅馆见亨利从柜子底下找回了先丢的棕靴。”",
+        "手记上写着，“发车前我问过亨利，他说另一只旧黑靴仍未找回。”"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 3,
+      "controller": "player",
+      "input": "写信给华生：请向医生核实他究竟在白木门旁看见过什么。",
+      "place": "帕丁顿站台",
+      "clock": "14:23",
+      "elapsed_ms": 15,
+      "visible": [
+        "福尔摩斯封好一封信，交人带走。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 4,
+      "controller": "player",
+      "input": "回到贝克街",
+      "place": "伦敦贝克街",
+      "clock": "14:43",
+      "elapsed_ms": 16,
+      "visible": [
+        "福尔摩斯动身前往伦敦贝克街。",
+        "贝克街的起居室里还散着烟草味。壁炉旁的桌上摊着一幅军用地形图，一角垂在扶手椅上。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 5,
+      "controller": "player",
+      "input": "看看警告信的笔迹",
+      "place": "伦敦贝克街",
+      "clock": "14:52",
+      "elapsed_ms": 14,
+      "visible": [
+        "福尔摩斯拿放大镜细看信封上的笔迹。",
+        "地址的笔画断墨三次，同一个词里还有两处溅点。贴着剪字的信纸有一丝白茉莉香。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 6,
+      "controller": "player",
+      "input": "对照泰晤士报上的社论",
+      "place": "伦敦贝克街",
+      "clock": "15:01",
+      "elapsed_ms": 15,
+      "visible": [
+        "福尔摩斯从旧报里找出信上剪下的字句。",
+        "信上的印刷词都能在那期《泰晤士报》的保护关税社论中找到。“keep away”和“from the”各剪成一整块，在报上也各自相连。“keep away”这块纸的切边留下两次落剪的接痕。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 7,
+      "controller": "player",
+      "input": "返回帕丁顿站台",
+      "place": "帕丁顿站台",
+      "clock": "15:21",
+      "elapsed_ms": 28,
+      "visible": [
+        "福尔摩斯动身前往帕丁顿站台。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 8,
+      "controller": "player",
+      "input": "坐火车去庄园",
+      "place": "巴斯克维尔庄园",
+      "clock": "18:22",
+      "elapsed_ms": 41577,
+      "visible": [
+        "福尔摩斯动身前往巴斯克维尔庄园。",
+        "巴斯克维尔家的野猪头纹章刻在门柱顶上。橡树夹道尽头，常春藤爬满了正门。大厅里，几根熏黑的橡木大梁高悬在壁炉上方。",
+        "马夫在廊下擦拭马鞍，低头不语。",
+        "亨利爵士：“您特意赶来，是为了那只失踪的旧黑靴？我这儿还留着没丢的那只左脚，随时给您过目。”"
+      ],
+      "calls": [
+        "8.barrymore.dispatch.1",
+        "8.henry.audit.1",
+        "8.henry.dispatch.1",
+        "8.henry.initiative.1",
+        "8.henry.speak.1",
+        "8.mortimer.audit.1",
+        "8.mortimer.exchange.1",
+        "8.mortimer.speak.1",
+        "8.watson.audit.1",
+        "8.watson.audit.2",
+        "8.watson.dispatch.1",
+        "8.watson.dispatch.2",
+        "8.watson.initiative.1",
+        "8.watson.speak.1",
+        "8.watson.speak.2",
+        "8.world.offer.1"
+      ],
+      "characters": [
+        {
+          "event": "E52",
+          "call": "8.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "莫蒂默医生，福尔摩斯让我记下琐碎见闻。您当时在紫杉道亲眼瞧见那犬印时，它究竟比寻常猎犬大出多少？我得把这点写进报告里。",
+          "excerpt": false
+        },
+        {
+          "event": "E53",
+          "call": "8.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": false,
+          "text": "您得把报告写得私密些，毕竟那印子比寻常猎犬大出许多，我离尸体二十码处瞧见的，验尸庭上我可没提过。",
+          "excerpt": false
+        },
+        {
+          "event": "E72",
+          "call": "8.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "text": "您特意赶来，是为了那只失踪的旧黑靴？我这儿还留着没丢的那只左脚，随时给您过目。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 9,
+      "controller": "player",
+      "input": "是的，请把剩下的靴子给我看看，尤其是靴筒内的厂记。",
+      "place": "巴斯克维尔庄园",
+      "clock": "18:27",
+      "elapsed_ms": 12072,
+      "visible": [
+        "福尔摩斯：“是的，请把剩下的靴子给我看看，尤其是靴筒内的厂记。”",
+        "亨利爵士：“既然您执意要瞧这靴筒里的厂记，我这就让人取来。不过福尔摩斯先生，您千里迢迢赶来巴斯克维尔，难道就只为了验一只旧鞋？”",
+        "亨利从行李中取出一只旧黑靴，左脚的。福尔摩斯把靴筒翻向灯光，里面烫着一行小字，“迈耶斯，多伦多”。"
+      ],
+      "calls": [
+        "9.henry.audit.1",
+        "9.henry.exchange.1",
+        "9.henry.speak.1",
+        "9.mortimer.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E76",
+          "call": "9.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "text": "既然您执意要瞧这靴筒里的厂记，我这就让人取来。不过福尔摩斯先生，您千里迢迢赶来巴斯克维尔，难道就只为了验一只旧鞋？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 10,
+      "controller": "player",
+      "input": "私下问莫蒂默医生：在查尔斯爵士的尸身附近，您亲眼看到的是怎样的足迹？",
+      "place": "巴斯克维尔庄园",
+      "clock": "18:33",
+      "elapsed_ms": 7851,
+      "visible": [
+        "福尔摩斯向莫蒂默医生低声道：“在查尔斯爵士的尸身附近，您亲眼看到的是怎样的足迹？”",
+        "莫蒂默医生向福尔摩斯低声道：“离尸体二十码处，那印子比寻常猎犬大出许多。我在验尸庭上略去了这点，只当是乡间传闻，怕给迷信背书。”"
+      ],
+      "calls": [
+        "10.mortimer.audit.1",
+        "10.mortimer.exchange.1",
+        "10.mortimer.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E84",
+          "call": "10.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": true,
+          "text": "离尸体二十码处，那印子比寻常猎犬大出许多。我在验尸庭上略去了这点，只当是乡间传闻，怕给迷信背书。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 11,
+      "controller": "player",
+      "input": "去西回廊",
+      "place": "庄园西回廊",
+      "clock": "18:38",
+      "elapsed_ms": 21,
+      "visible": [
+        "福尔摩斯动身前往庄园西回廊。",
+        "两道楼梯在大厅上方的栏杆旁会合。西首那排房间连件家具都没有，光板地上脚步声格外响。最末一扇窗嵌得很深。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 12,
+      "controller": "player",
+      "input": "查看窗台的蜡烛",
+      "place": "庄园西回廊",
+      "clock": "18:47",
+      "elapsed_ms": 1673,
+      "visible": [
+        "福尔摩斯逐扇比较回廊尽头的窗子。",
+        "唯独西首空房的窗子正对两棵树间的缺口，能望见近处的荒原。靠玻璃的窗台上凝着几滴蜡。",
+        "福尔摩斯指尖悬在窗台那几滴蜡上方，没有落下。"
+      ],
+      "calls": [
+        "12.narrator.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 13,
+      "controller": "player",
+      "input": "私下问巴里摩尔：去世前一天，爵士收到过从什么地方寄来的信？",
+      "place": "庄园西回廊",
+      "clock": "18:53",
+      "elapsed_ms": 8074,
+      "visible": [
+        "福尔摩斯向巴里摩尔低声道：“去世前一天，爵士收到过从什么地方寄来的信？”",
+        "巴里摩尔向福尔摩斯低声道：“先生，爵士去世那天早晨只收到一封信，是从科姆特雷西寄来的。至于信里写了什么，我实在不敢妄加揣测。”"
+      ],
+      "calls": [
+        "13.barrymore.audit.1",
+        "13.barrymore.exchange.1",
+        "13.barrymore.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E100",
+          "call": "13.barrymore.speak.1",
+          "actor": "barrymore",
+          "kind": "speak",
+          "private": true,
+          "text": "先生，爵士去世那天早晨只收到一封信，是从科姆特雷西寄来的。至于信里写了什么，我实在不敢妄加揣测。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 14,
+      "controller": "player",
+      "input": "去庄园大厅",
+      "place": "巴斯克维尔庄园",
+      "clock": "18:58",
+      "elapsed_ms": 23,
+      "visible": [
+        "福尔摩斯动身前往巴斯克维尔庄园。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 15,
+      "controller": "player",
+      "input": "去荒原",
+      "place": "紫杉夹道外的荒原",
+      "clock": "19:23",
+      "elapsed_ms": 19,
+      "visible": [
+        "福尔摩斯动身前往紫杉夹道外的荒原。",
+        "两堵修剪齐整的紫杉篱夹着一道沙砾路，尽头是座倾颓的凉亭。半途有一扇白木小门，门外的荒原一直铺到山脊下。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 16,
+      "controller": "player",
+      "input": "查看紫杉夹道上的足迹",
+      "place": "紫杉夹道外的荒原",
+      "clock": "19:41",
+      "elapsed_ms": 22,
+      "visible": [
+        "福尔摩斯对照医生的记述，重走查尔斯最后走过的路。",
+        "白木门在紫杉夹道的半途，门外便是荒原。福尔摩斯摊开医生的记录。查尔斯的雪茄在这里落了两次灰。再往前，只有前掌的印子，一直通向远离宅子的夹道尽头。他用指甲顺着路沿划了一道，医生标出的犬印同小门恰好在一侧。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 17,
+      "controller": "player",
+      "input": "斯台普顿小姐，我是福尔摩斯，您担心亨利爵士在这里的安全吗？",
+      "place": "紫杉夹道外的荒原",
+      "clock": "19:46",
+      "elapsed_ms": 8184,
+      "visible": [
+        "福尔摩斯：“斯台普顿小姐，我是福尔摩斯，您担心亨利爵士在这里的安全吗？”",
+        "斯台普顿小姐：“您既然知道我的顾虑，那便该明白我此刻站在这里有多冒险。这荒原上的风声能传多远？”"
+      ],
+      "calls": [
+        "17.beryl.audit.1",
+        "17.beryl.exchange.1",
+        "17.beryl.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E122",
+          "call": "17.beryl.speak.1",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": false,
+          "text": "您既然知道我的顾虑，那便该明白我此刻站在这里有多冒险。这荒原上的风声能传多远？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 18,
+      "controller": "player",
+      "input": "私下问贝丽尔：拼成那封警告信的人，就是您吧？",
+      "place": "紫杉夹道外的荒原",
+      "clock": "19:51",
+      "elapsed_ms": 14089,
+      "visible": [
+        "福尔摩斯向斯台普顿小姐低声道：“拼成那封警告信的人，就是您吧？”",
+        "斯台普顿小姐向福尔摩斯低声道：“是我拼的。既然您压低了声音，那便请再低些。这荒原上的风声虽紧，却未必比不过某些人的耳朵。”"
+      ],
+      "calls": [
+        "18.beryl.audit.1",
+        "18.beryl.audit.2",
+        "18.beryl.exchange.1",
+        "18.beryl.speak.1",
+        "18.beryl.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E129",
+          "call": "18.beryl.speak.2",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": true,
+          "text": "是我拼的。既然您压低了声音，那便请再低些。这荒原上的风声虽紧，却未必比不过某些人的耳朵。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 19,
+      "controller": "player",
+      "input": "私下问贝丽尔：既然那封信是您寄的，怎样才能保护亨利？我会替您保密。",
+      "place": "紫杉夹道外的荒原",
+      "clock": "19:56",
+      "elapsed_ms": 8413,
+      "visible": [
+        "福尔摩斯向斯台普顿小姐低声道：“既然那封信是您寄的，怎样才能保护亨利？我会替您保密。”",
+        "斯台普顿小姐向福尔摩斯低声道：“请再低些。格林彭泥沼的小路全靠细杆作记号，浓雾一来便辨不清方向，千万别让亨利爵士独自踏入那片险地。”"
+      ],
+      "calls": [
+        "19.beryl.audit.1",
+        "19.beryl.exchange.1",
+        "19.beryl.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E135",
+          "call": "19.beryl.speak.1",
+          "actor": "beryl",
+          "kind": "speak",
+          "private": true,
+          "text": "请再低些。格林彭泥沼的小路全靠细杆作记号，浓雾一来便辨不清方向，千万别让亨利爵士独自踏入那片险地。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 20,
+      "controller": "player",
+      "input": "去科姆特雷西",
+      "place": "科姆特雷西镇",
+      "clock": "20:41",
+      "elapsed_ms": 24,
+      "visible": [
+        "福尔摩斯动身前往科姆特雷西镇。",
+        "马车穿过镇中心，在一幢楼前停下。楼上一间小客厅兼作打字行，临窗的桌上摆着一台打字机。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 21,
+      "controller": "player",
+      "input": "莱昂斯太太，听说查尔斯爵士打算帮助您，是出于什么缘故？",
+      "place": "科姆特雷西镇",
+      "clock": "20:47",
+      "elapsed_ms": 9134,
+      "visible": [
+        "福尔摩斯：“莱昂斯太太，听说查尔斯爵士打算帮助您，是出于什么缘故？”",
+        "劳拉·莱昂斯：“您用“听说”二字，倒显得像是茶余饭后的闲谈。是斯台普顿先生让查尔斯爵士知道了我的困境，仅此而已。”"
+      ],
+      "calls": [
+        "21.laura.audit.1",
+        "21.laura.exchange.1",
+        "21.laura.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E146",
+          "call": "21.laura.speak.1",
+          "actor": "laura",
+          "kind": "speak",
+          "private": false,
+          "text": "您用“听说”二字，倒显得像是茶余饭后的闲谈。是斯台普顿先生让查尔斯爵士知道了我的困境，仅此而已。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 22,
+      "controller": "player",
+      "input": "私下问劳拉：可否告诉我，您在信里约他何时何地见面？",
+      "place": "科姆特雷西镇",
+      "clock": "20:52",
+      "elapsed_ms": 8216,
+      "visible": [
+        "福尔摩斯向劳拉·莱昂斯低声道：“可否告诉我，您在信里约他何时何地见面？”",
+        "劳拉·莱昂斯向福尔摩斯低声道：“地点是小门边。至于时刻，那是我与爵士之间的私约，您若真为查案而来，该明白有些细节一旦泄露，反倒会毁了当事人的名誉。”"
+      ],
+      "calls": [
+        "22.laura.audit.1",
+        "22.laura.exchange.1",
+        "22.laura.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E152",
+          "call": "22.laura.speak.1",
+          "actor": "laura",
+          "kind": "speak",
+          "private": true,
+          "text": "地点是小门边。至于时刻，那是我与爵士之间的私约，您若真为查案而来，该明白有些细节一旦泄露，反倒会毁了当事人的名誉。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 23,
+      "controller": "player",
+      "input": "私下问劳拉：您后来赴约了吗？",
+      "place": "科姆特雷西镇",
+      "clock": "20:57",
+      "elapsed_ms": 9823,
+      "visible": [
+        "福尔摩斯向劳拉·莱昂斯低声道：“您后来赴约了吗？”",
+        "劳拉·莱昂斯向福尔摩斯低声道：“没有。那晚我压根没去小门边，所以您别指望从我嘴里听到关于爵士死因的任何目击证词，这与我无关。”"
+      ],
+      "calls": [
+        "23.laura.audit.1",
+        "23.laura.exchange.1",
+        "23.laura.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E158",
+          "call": "23.laura.speak.1",
+          "actor": "laura",
+          "kind": "speak",
+          "private": true,
+          "text": "没有。那晚我压根没去小门边，所以您别指望从我嘴里听到关于爵士死因的任何目击证词，这与我无关。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 24,
+      "controller": "player",
+      "input": "回荒原",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:42",
+      "elapsed_ms": 7220,
+      "visible": [
+        "福尔摩斯动身前往紫杉夹道外的荒原。"
+      ],
+      "calls": [
+        "24.beryl.initiative.1",
+        "24.stapleton.dispatch.1",
+        "24.stapleton.letter.1"
+      ],
+      "characters": [
+        {
+          "event": "E169",
+          "call": "24.stapleton.letter.1",
+          "actor": "stapleton",
+          "kind": "letter",
+          "private": false,
+          "text": "亨利爵士，您若对荒原好奇，我乐意指点一二。但泥沼暗藏杀机，我曾亲眼见马匹深陷其中，万望切勿独自涉险。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 25,
+      "controller": "player",
+      "input": "听听风里的动静",
+      "place": "紫杉夹道外的荒原",
+      "clock": "21:51",
+      "elapsed_ms": 1355,
+      "visible": [
+        "福尔摩斯在风口停一停，听听荒原上的动静。",
+        "一声低吟在荒原上渐渐涨成深沉的怒吼，又低回成断续的呜咽。声音仿佛从四下传来，单凭这一次听不出确切方位。"
+      ],
+      "calls": [
+        "25.narrator.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 26,
+      "controller": "player",
+      "input": "去梅里琵",
+      "place": "梅里琵宅邸",
+      "clock": "22:16",
+      "elapsed_ms": 30,
+      "visible": [
+        "福尔摩斯动身前往梅里琵宅邸。",
+        "梅里琵原是间旧农舍，果园里的树让风压弯了腰。屋内几间宽敞的客厅陈设雅致，窗外，灰白的花岗石散布在荒原上。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 27,
+      "controller": "player",
+      "input": "斯台普顿先生，这泥沼连本地人也不敢独闯。您自己可曾找出一条能通往深处的路？",
+      "place": "梅里琵宅邸",
+      "clock": "22:22",
+      "elapsed_ms": 7658,
+      "visible": [
+        "福尔摩斯：“斯台普顿先生，这泥沼连本地人也不敢独闯。您自己可曾找出一条能通往深处的路？”",
+        "斯台普顿：“我确曾探出过一两条能深入格林彭泥沼的隐径，全凭一串难记的地标认路。走错一步便可能陷进去，连本地人也不敢独闯，您若执意要试，我可不敢作保。”"
+      ],
+      "calls": [
+        "27.stapleton.audit.1",
+        "27.stapleton.exchange.1",
+        "27.stapleton.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E185",
+          "call": "27.stapleton.speak.1",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "text": "我确曾探出过一两条能深入格林彭泥沼的隐径，全凭一串难记的地标认路。走错一步便可能陷进去，连本地人也不敢独闯，您若执意要试，我可不敢作保。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 28,
+      "controller": "player",
+      "input": "斯台普顿先生，荒原上那阵长啸怎样解释？",
+      "place": "梅里琵宅邸",
+      "clock": "22:28",
+      "elapsed_ms": 7390,
+      "visible": [
+        "福尔摩斯：“斯台普顿先生，荒原上那阵长啸怎样解释？”",
+        "斯台普顿：“您问那长啸？依我看，不过是沼泽里泥浆下沉或水位上涨发出的怪响。这荒原上的声音多得很，不必都往邪门处想。”"
+      ],
+      "calls": [
+        "28.stapleton.audit.1",
+        "28.stapleton.exchange.1",
+        "28.stapleton.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E191",
+          "call": "28.stapleton.speak.1",
+          "actor": "stapleton",
+          "kind": "speak",
+          "private": false,
+          "text": "您问那长啸？依我看，不过是沼泽里泥浆下沉或水位上涨发出的怪响。这荒原上的声音多得很，不必都往邪门处想。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 29,
+      "controller": "player",
+      "input": "去泥沼",
+      "place": "格林彭泥沼",
+      "clock": "23:08",
+      "elapsed_ms": 1996,
+      "visible": [
+        "福尔摩斯动身前往格林彭泥沼。",
+        "脚下的硬地越往前越窄，伸到草甸里便断了。风过处，远近的草尖一齐倒伏。有一小片草皮，在风住了以后还一起一落。"
+      ],
+      "calls": [
+        "29.henry.dispatch.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 30,
+      "controller": "player",
+      "input": "检查废矿",
+      "place": "格林彭泥沼",
+      "clock": "23:26",
+      "elapsed_ms": 35,
+      "visible": [
+        "福尔摩斯沿草间的细杆寻找废矿。",
+        "福尔摩斯提灯照向脚边。细杆在泥沼草丛间断续排开，标出一条曲折的路径。岛上留有一座大转轮和一口被碎石填去一半的矿井。一间矿工旧屋的铁环上还挂着沉重的链子。铁链旁的地上散着许多啃过的骨头。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 31,
+      "controller": "player",
+      "input": "看看路标下的棉花草",
+      "place": "格林彭泥沼",
+      "clock": "23:35",
+      "elapsed_ms": 36,
+      "visible": [
+        "福尔摩斯拨开路标旁的棉花草，看看下面有什么。",
+        "一根路标底下，棉花草里卡着一只沾满泥浆的旧黑靴。福尔摩斯提起来看了看，是右脚的。擦去里面的湿泥，一行字露了出来，“迈耶斯，多伦多”。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 32,
+      "controller": "player",
+      "input": "@把矿屋里的小铁罐",
+      "place": "格林彭泥沼",
+      "clock": "23:44",
+      "elapsed_ms": 57,
+      "visible": [
+        "福尔摩斯把矿屋里的小铁罐移到背光处。",
+        "罐子里盛着一团黏膏，凑近了几乎闻不出气味。福尔摩斯用手一遮光，罐沿竟浮出淡蓝的一圈。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 33,
+      "controller": "agent",
+      "input": "+",
+      "place": "格林彭泥沼",
+      "clock": "23:53",
+      "elapsed_ms": 18992,
+      "visible": [
+        "一个念头忽然闪过福尔摩斯的脑海。这右脚靴与亨利那只左脚旧靴，真能凑成一双吗？",
+        "福尔摩斯把刚找到的靴子和亨利那只逐项比对。",
+        "两只旧黑靴的厂记相同、左右相配，很可能原是一双。"
+      ],
+      "calls": [
+        "33.holmes.intention.1",
+        "33.holmes.reflect.1",
+        "33.review.intent.1",
+        "33.review.question.1",
+        "33.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 34,
+      "controller": "player",
+      "input": "去荒原",
+      "place": "紫杉夹道外的荒原",
+      "clock": "翌日 00:33",
+      "elapsed_ms": 4371,
+      "visible": [
+        "福尔摩斯动身前往紫杉夹道外的荒原。"
+      ],
+      "calls": [
+        "34.beryl.initiative.1",
+        "34.henry.dispatch.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 35,
+      "controller": "player",
+      "input": "从白木门走到凉亭看看方向",
+      "place": "紫杉夹道外的荒原",
+      "clock": "翌日 00:42",
+      "elapsed_ms": 1506,
+      "visible": [
+        "福尔摩斯从小门走到凉亭，回头辨一辨方向。",
+        "凉亭的木头已经朽了。从这里回望，白木小门在夹道半途，庄园正屋在更远的另一头。"
+      ],
+      "calls": [
+        "35.narrator.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 36,
+      "controller": "player",
+      "input": "去山脊石屋",
+      "place": "山脊石屋",
+      "clock": "翌日 01:07",
+      "elapsed_ms": 38,
+      "visible": [
+        "福尔摩斯动身前往山脊石屋。",
+        "一条几乎认不出的细径穿过乱石，尽头是残缺的门洞。山坡上散落着一圈圈灰白石墙。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 37,
+      "controller": "player",
+      "input": "回荒原",
+      "place": "紫杉夹道外的荒原",
+      "clock": "翌日 01:32",
+      "elapsed_ms": 40,
+      "visible": [
+        "福尔摩斯动身前往紫杉夹道外的荒原。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 38,
+      "controller": "player",
+      "input": "回庄园",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 01:57",
+      "elapsed_ms": 33,
+      "visible": [
+        "福尔摩斯动身前往巴斯克维尔庄园。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 39,
+      "controller": "player",
+      "input": "亨利爵士，您先前让我查验过剩下的旧靴。那只丢失的也找到了，您愿意留在庄园里，暂时不独自踏上荒原吗？",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 02:02",
+      "elapsed_ms": 12103,
+      "visible": [
+        "福尔摩斯：“亨利爵士，您先前让我查验过剩下的旧靴。那只丢失的也找到了，您愿意留在庄园里，暂时不独自踏上荒原吗？”",
+        "亨利爵士：“诸位先生，您说那只黑靴找回来了？可我在伦敦明明讲过，它怕是永远也找不着啦。这双鞋到底在谁手里？”"
+      ],
+      "calls": [
+        "39.henry.audit.1",
+        "39.henry.exchange.1",
+        "39.henry.speak.1",
+        "39.mortimer.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E262",
+          "call": "39.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": false,
+          "text": "诸位先生，您说那只黑靴找回来了？可我在伦敦明明讲过，它怕是永远也找不着啦。这双鞋到底在谁手里？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 40,
+      "controller": "player",
+      "input": "去西回廊",
+      "place": "庄园西回廊",
+      "clock": "翌日 02:07",
+      "elapsed_ms": 56,
+      "visible": [
+        "福尔摩斯动身前往庄园西回廊。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 41,
+      "controller": "player",
+      "input": "私下问巴里摩尔：您上回说过那封从镇上寄来的信。有没有留下能认出写信人的只言片语？",
+      "place": "庄园西回廊",
+      "clock": "翌日 02:13",
+      "elapsed_ms": 8591,
+      "visible": [
+        "福尔摩斯向巴里摩尔低声道：“您上回说过那封从镇上寄来的信。有没有留下能认出写信人的只言片语？”",
+        "巴里摩尔向福尔摩斯低声道：“先生，那信末尾签的两个字母是 L. L.。除此之外，我确实不敢妄加揣测，怕惹出是非来。”"
+      ],
+      "calls": [
+        "41.barrymore.audit.1",
+        "41.barrymore.exchange.1",
+        "41.barrymore.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E272",
+          "call": "41.barrymore.speak.1",
+          "actor": "barrymore",
+          "kind": "speak",
+          "private": true,
+          "text": "先生，那信末尾签的两个字母是 L. L.。除此之外，我确实不敢妄加揣测，怕惹出是非来。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 42,
+      "controller": "player",
+      "input": "回庄园大厅",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 02:18",
+      "elapsed_ms": 53,
+      "visible": [
+        "福尔摩斯动身前往巴斯克维尔庄园。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 43,
+      "controller": "player",
+      "input": "私下问莫蒂默医生：您还记得那晚那道印迹吗？我想再确认，您究竟有没有在验尸庭上提起它？",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 02:24",
+      "elapsed_ms": 8691,
+      "visible": [
+        "福尔摩斯向莫蒂默医生低声道：“您还记得那晚那道印迹吗？我想再确认，您究竟有没有在验尸庭上提起它？”",
+        "莫蒂默医生向福尔摩斯低声道：“没有，我一个字也没提。那印子比寻常猎犬大出许多，离尸体约莫二十码。我担心给迷信背书，才在庭上略过。”"
+      ],
+      "calls": [
+        "43.mortimer.audit.1",
+        "43.mortimer.exchange.1",
+        "43.mortimer.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E282",
+          "call": "43.mortimer.speak.1",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": true,
+          "text": "没有，我一个字也没提。那印子比寻常猎犬大出许多，离尸体约莫二十码。我担心给迷信背书，才在庭上略过。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 44,
+      "controller": "player",
+      "input": "私下问莫蒂默医生：查尔斯爵士收到的那封信，落款是L.L.。您能想起这是谁的姓名缩写吗？",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 02:30",
+      "elapsed_ms": 14859,
+      "visible": [
+        "福尔摩斯向莫蒂默医生低声道：“查尔斯爵士收到的那封信，落款是L.L.。您能想起这是谁的姓名缩写吗？”",
+        "莫蒂默医生向福尔摩斯低声道：“莱昂斯太太，住在科姆特雷西。至于她与此事有无牵连，我手头并无确凿证据，不敢妄断。”"
+      ],
+      "calls": [
+        "44.mortimer.audit.1",
+        "44.mortimer.audit.2",
+        "44.mortimer.exchange.1",
+        "44.mortimer.speak.1",
+        "44.mortimer.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E289",
+          "call": "44.mortimer.speak.2",
+          "actor": "mortimer",
+          "kind": "speak",
+          "private": true,
+          "text": "莱昂斯太太，住在科姆特雷西。至于她与此事有无牵连，我手头并无确凿证据，不敢妄断。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 45,
+      "controller": "player",
+      "input": "等一会儿",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 03:00",
+      "elapsed_ms": 59,
+      "visible": [
+        "福尔摩斯停下脚步，静听了一会儿。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 46,
+      "controller": "player",
+      "input": "等一会儿",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 04:00",
+      "elapsed_ms": 63,
+      "visible": [
+        "福尔摩斯停下脚步，静听了一会儿。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 47,
+      "controller": "player",
+      "input": "等一会儿",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 05:00",
+      "elapsed_ms": 65,
+      "visible": [
+        "福尔摩斯停下脚步，静听了一会儿。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 48,
+      "controller": "player",
+      "input": "等一会儿",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 06:00",
+      "elapsed_ms": 36,
+      "visible": [
+        "福尔摩斯停下脚步，静听了一会儿。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 49,
+      "controller": "player",
+      "input": "等一会儿",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 07:00",
+      "elapsed_ms": 50,
+      "visible": [
+        "福尔摩斯停下脚步，静听了一会儿。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 50,
+      "controller": "player",
+      "input": "去科姆特雷西",
+      "place": "科姆特雷西镇",
+      "clock": "翌日 07:45",
+      "elapsed_ms": 2232,
+      "visible": [
+        "福尔摩斯动身前往科姆特雷西镇。"
+      ],
+      "calls": [
+        "50.laura.initiative.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 51,
+      "controller": "player",
+      "input": "私下问劳拉：昨晚您告诉我，您没有去小门。是谁劝您放弃了和查尔斯爵士的约会？",
+      "place": "科姆特雷西镇",
+      "clock": "翌日 07:51",
+      "elapsed_ms": 8258,
+      "visible": [
+        "福尔摩斯向劳拉·莱昂斯低声道：“昨晚您告诉我，您没有去小门。是谁劝您放弃了和查尔斯爵士的约会？”",
+        "劳拉·莱昂斯向福尔摩斯低声道：“为了摆脱那桩不幸的婚姻，我需要筹一笔费用。另有人答应帮忙，我才没有去见查尔斯爵士。”"
+      ],
+      "calls": [
+        "51.laura.audit.1",
+        "51.laura.exchange.1",
+        "51.laura.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E315",
+          "call": "51.laura.speak.1",
+          "actor": "laura",
+          "kind": "speak",
+          "private": true,
+          "text": "为了摆脱那桩不幸的婚姻，我需要筹一笔费用。另有人答应帮忙，我才没有去见查尔斯爵士。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 52,
+      "controller": "player",
+      "input": "回庄园",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 08:36",
+      "elapsed_ms": 61,
+      "visible": [
+        "福尔摩斯动身前往巴斯克维尔庄园。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": null,
+      "controller": "interface",
+      "input": "@展开可提交",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 08:36",
+      "elapsed_ms": 48,
+      "visible": [
+        "可在「行动与结案」里对照不同推断。继续调查后，选项会重新收起。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 53,
+      "controller": "player",
+      "input": "@循旧靴",
+      "place": "巴斯克维尔庄园",
+      "clock": "翌日 08:36",
+      "elapsed_ms": 9232,
+      "visible": [
+        "福尔摩斯提出一项处置意见，请亨利留在宅内，循旧靴和矿屋追查斯台普顿的猎犬。",
+        "亨利爵士向福尔摩斯低声道：“您说循旧靴查猎犬，可那丢的黑靴在伦敦便没了影。我手里这只左脚旧靴从未离身，您究竟从哪双鞋上闻出了狗味？”",
+        "福尔摩斯作出决定，请亨利留在宅内，循旧靴和矿屋追查斯台普顿的猎犬。",
+        "这份解释与案发前留下的痕迹相合。结案时亨利爵士在庄园里。"
+      ],
+      "calls": [
+        "53.henry.audit.1",
+        "53.henry.exchange.1",
+        "53.henry.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E326",
+          "call": "53.henry.speak.1",
+          "actor": "henry",
+          "kind": "speak",
+          "private": true,
+          "text": "您说循旧靴查猎犬，可那丢的黑靴在伦敦便没了影。我手里这只左脚旧靴从未离身，您究竟从哪双鞋上闻出了狗味？",
+          "excerpt": false
+        }
+      ]
+    }
+  ]
+}

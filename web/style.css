@@ -250,13 +250,16 @@ svg {
 .entry.letter time { color: #7f4c2d; }
 .entry.ending { color: #ffeabe; }
 #latest { color: var(--gold); min-height: 40px; padding-inline: 10px; font-size: 15px; }
-#latest:not([hidden]) + i { display: none; }
+#delegate { color: var(--gold); min-height: 40px; padding-inline: 4px; font-size: 15px; }
+#delegate:enabled:hover, #archive button:enabled:hover { color: white; }
+#latest:not([hidden]) + i, #delegate:not([hidden]) ~ i { display: none; }
+#delegate:not([hidden]) + #latest { margin-left: 14px; }
 .ruling { display: flex; align-items: center; gap: 5px; height: max(38px, 4.5vh); }
 .ruling::before, .ruling::after { content: ""; height: 1px; background-color: var(--rule); flex: 1; }
 .ruling i { background: transparent; border: 1px solid var(--gold); width: 7px; height: 7px; }
 #turn-status:not(:empty) { color: var(--gold); padding-bottom: 10px; }
 #turn-status.error { color: #ffb596; }
-.suggestions, #quick, #command, #automatic, #ending { display: flex; align-items: center; gap: 12px; }
+.suggestions, #quick, #command, #automatic, #ending, #archive { display: flex; align-items: center; gap: 12px; }
 #quick { min-width: 0; align-items: stretch; }
 #quick button, #more, #replay {
   width: auto;
@@ -304,7 +307,9 @@ svg {
 }
 #submit:enabled:hover, #pause:hover, #review:hover { background-color: #f3d49f; }
 #running-label, #ending span { color: var(--gold); margin-right: auto; font-size: 1.12em; }
-#recording-hint { color: #e3cfaa; font-size: 15px; margin-bottom: 12px; }
+#archive { color: var(--gold); flex-wrap: wrap; }
+#archive button { min-height: 44px; }
+#recording-hint { color: #e3cfaa; font-size: 15px; margin-right: auto; }
 
 /* The casebook and the list of available actions */
 dialog {
@@ -373,6 +378,11 @@ dialog p { line-height: 1.85; white-space: pre-line; }
 #remaining { margin-top: 8px; }
 .edition { margin-top: 6px; }
 #watch { color: var(--gold); font-weight: 600; }
+#model-run { color: #735839; font-size: 15px; margin-block: 6px; }
+#model-run summary { cursor: pointer; color: var(--gold); padding-block: 5px; }
+#model-lines { max-height: min(32vh, 300px); overflow-y: auto; }
+#model-lines:empty { display: none; }
+#model-lines .note { margin-block: 6px; }
 #guidance { margin: 14px 0 18px; border-block: 1px solid var(--rule); padding-block: 10px; }
 #guidance button { gap: 6px; font-size: 15px; }
 #guidance svg { color: var(--gold); }
@@ -464,6 +474,8 @@ dialog p { line-height: 1.85; white-space: pre-line; }
   #story { font-size: 17px; letter-spacing: .03em; width: calc(100% + 12px); padding-right: 12px; line-height: 1.85; }
   .entry.letter { padding: 1em; }
   .controls:has(#manual:not([hidden])) .ruling { margin-right: 110px; }
+  #latest, #delegate { padding-inline: 0; font-size: 14px; gap: .25em; }
+  #archive { font-size: 15px; }
   #quick, .suggestions { gap: 8px; font-size: 15px; }
   #quick { width: 100%; }
   #quick button { flex: 1; padding-inline: .65em; }
@@ -488,6 +500,7 @@ dialog p { line-height: 1.85; white-space: pre-line; }
   #guidance button { flex-direction: column; font-size: 14px; }
 }
 @media (max-width: 370px) {
+  #delegate svg { display: none; }
   :root { --edge: 14px; }
   .cover { width: 90%; }
   .case { gap: 3%; }

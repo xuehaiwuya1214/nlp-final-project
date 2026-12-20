@@ -1,0 +1,483 @@
+{
+  "case": "league",
+  "title": "红发会",
+  "model": "qwen3.8-flash",
+  "thinking": "live",
+  "outcome": "推断成立",
+  "total_actions": 20,
+  "total_outputs": 63,
+  "request_status": {
+    "ok": 63
+  },
+  "prologue": [
+    "华生手记\n那年秋天的一个星期六，我到贝克街拜访福尔摩斯。他正同一位上了年纪的胖先生谈得起劲。那位先生面色红润，头发却比脸膛红得多。我道了声歉，正打算退出去，福尔摩斯一把将我拉进了屋。\n福尔摩斯：“华生，再巧不过了！威尔逊先生，劳您从头再讲一遍。我这位朋友还没听见开头，我自己也生怕漏掉什么。”",
+    "客人挺了挺胸，从大衣内袋里摸出一份皱巴巴的旧报，在膝头上铺平。\n杰贝兹·威尔逊：“我在萨克斯·科堡广场开了家小当铺。早先雇得起两个伙计，如今供一个都吃力。您瞧这儿，红发会！就凭我这头头发，每礼拜给我四镑，干的活儿呢，抄《大英百科全书》！”\n福尔摩斯：“那么，您抄到哪儿了？”",
+    "威尔逊：“八个礼拜，快摆满一架子了。眼看就要抄到 B 字头，今早上楼一瞧，门锁着，正中间钉着这么一块牌子。”\n他把一块白硬纸板反扣在报上。我忍不住瞧了一眼福尔摩斯。\n威尔逊：“您二位可别笑。这上头说红发会解散了。我那每礼拜四镑的进项，难道就这么没了？”",
+    "炉旁的扶手椅上搭着一件褪了色的大衣，丝绒领口已经起了皱。茶几上，旧报的一角从那块白硬纸板底下露了出来。"
+  ],
+  "steps": [
+    {
+      "action_no": 1,
+      "controller": "player",
+      "input": "威尔逊先生，您每天上工的时刻是从几点到几点？抄书期间可以中途离开吗？",
+      "place": "贝克街起居室",
+      "clock": "11:06",
+      "elapsed_ms": 11647,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，您每天上工的时刻是从几点到几点？抄书期间可以中途离开吗？”",
+        "杰贝兹·威尔逊：“一连八个礼拜，我每天上午十点到，下午两点走。罗斯对我说过，中途哪怕因病离开一回，这份差事也就永远丢了。”"
+      ],
+      "calls": [
+        "1.watson.initiative.1",
+        "1.wilson.audit.1",
+        "1.wilson.exchange.1",
+        "1.wilson.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E7",
+          "call": "1.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "一连八个礼拜，我每天上午十点到，下午两点走。罗斯对我说过，中途哪怕因病离开一回，这份差事也就永远丢了。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 2,
+      "controller": "player",
+      "input": "把白硬纸板翻过来读一读",
+      "place": "贝克街起居室",
+      "clock": "11:15",
+      "elapsed_ms": 13434,
+      "visible": [
+        "福尔摩斯把白硬纸板翻过来读一读。",
+        "白硬纸板上写着红发会解散，落款一八九〇年十月九日。"
+      ],
+      "calls": [
+        "2.narrator.1",
+        "2.wilson.audit.1",
+        "2.wilson.initiative.1",
+        "2.wilson.speak.1",
+        "2.wilson.speak.2"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 3,
+      "controller": "player",
+      "input": "威尔逊先生，您提到的那位伙计，工钱怎么算？他一空下来最爱做些什么？",
+      "place": "贝克街起居室",
+      "clock": "11:22",
+      "elapsed_ms": 26827,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，您提到的那位伙计，工钱怎么算？他一空下来最爱做些什么？”",
+        "杰贝兹·威尔逊：“他只要半份工钱，手脚倒麻利。空下来就摆弄相机，拍完照准往地窖钻，我也懒得管他。”",
+        "华生：“您说懒得管他，可那地窖里究竟堆着什么？一个伙计总往那儿钻，难道只是为了洗照片？”",
+        "杰贝兹·威尔逊：“医生，您这话问得倒轻巧。我若真进去瞧过一眼，这八个礼拜的抄书钱还能拿得安稳？我只见他摆弄完相机就往地窖钻，里头堆的是照片还是别的，我可没那闲工夫去查。”"
+      ],
+      "calls": [
+        "3.watson.audit.1",
+        "3.watson.exchange.1",
+        "3.watson.speak.1",
+        "3.wilson.alignment.1",
+        "3.wilson.audit.1",
+        "3.wilson.audit.2",
+        "3.wilson.exchange.1",
+        "3.wilson.exchange.2",
+        "3.wilson.speak.1",
+        "3.wilson.speak.2",
+        "3.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E21",
+          "call": "3.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "他只要半份工钱，手脚倒麻利。空下来就摆弄相机，拍完照准往地窖钻，我也懒得管他。",
+          "excerpt": false
+        },
+        {
+          "event": "E23",
+          "call": "3.watson.speak.1",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "您说懒得管他，可那地窖里究竟堆着什么？一个伙计总往那儿钻，难道只是为了洗照片？",
+          "excerpt": false
+        },
+        {
+          "event": "E25",
+          "call": "3.wilson.speak.2",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "医生，您这话问得倒轻巧。我若真进去瞧过一眼，这八个礼拜的抄书钱还能拿得安稳？我只见他摆弄完相机就往地窖钻，里头堆的是照片还是别的，我可没那闲工夫去查。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 4,
+      "controller": "player",
+      "input": "去广场",
+      "place": "萨克斯·科堡广场",
+      "clock": "11:47",
+      "elapsed_ms": 3731,
+      "visible": [
+        "福尔摩斯和华生动身前往萨克斯·科堡广场。",
+        "广场四周是两层高的旧砖房。铁栏杆围着一小片荒草和几丛褪了色的月桂。街角的褐色招牌上，杰贝兹·威尔逊的名字漆成白字，下面垂着三只金球。"
+      ],
+      "calls": [
+        "4.watson.travel.1",
+        "4.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 5,
+      "controller": "player",
+      "input": "敲敲当铺前的石板",
+      "place": "萨克斯·科堡广场",
+      "clock": "11:56",
+      "elapsed_ms": 14,
+      "visible": [
+        "福尔摩斯用手杖敲敲当铺前的人行道。",
+        "杖头敲在当铺正面的石板上，几处回声都短而实。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 6,
+      "controller": "player",
+      "input": "去当铺",
+      "place": "当铺门前",
+      "clock": "12:00",
+      "elapsed_ms": 2265,
+      "visible": [
+        "福尔摩斯和华生动身前往当铺门前。",
+        "三只金球底下，一级石阶的边缘磨得发白。隔着店门的玻璃，只看得见柜台的一角，再往里便是一片昏暗。"
+      ],
+      "calls": [
+        "6.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 7,
+      "controller": "player",
+      "input": "斯波尔丁先生，打扰您了，请问从这儿到河岸街该怎么走？",
+      "place": "当铺门前",
+      "clock": "12:06",
+      "elapsed_ms": 12478,
+      "visible": [
+        "福尔摩斯：“斯波尔丁先生，打扰您了，请问从这儿到河岸街该怎么走？”",
+        "文森特·斯波尔丁：“河岸街？顺着走，第三个路口向右，第四个向左。您请便，我得照看铺子。”",
+        "一名脸刮得很干净的年轻人打开店门招呼来客。店门合拢时还留着一线窄缝。"
+      ],
+      "calls": [
+        "7.clerk.audit.1",
+        "7.clerk.dispatch.1",
+        "7.clerk.exchange.1",
+        "7.clerk.speak.1",
+        "7.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E47",
+          "call": "7.clerk.speak.1",
+          "actor": "clerk",
+          "kind": "speak",
+          "private": false,
+          "text": "河岸街？顺着走，第三个路口向右，第四个向左。您请便，我得照看铺子。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 8,
+      "controller": "player",
+      "input": "观察伙计的裤膝",
+      "place": "当铺门前",
+      "clock": "12:15",
+      "elapsed_ms": 3641,
+      "visible": [
+        "福尔摩斯仔细看看当铺伙计的穿戴。",
+        "那年轻人的裤子一到膝头便皱成一团。两膝的布都磨得很薄，上头沾满了污渍。"
+      ],
+      "calls": [
+        "8.narrator.1",
+        "8.watson.initiative.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 9,
+      "controller": "player",
+      "input": "回广场",
+      "place": "萨克斯·科堡广场",
+      "clock": "12:19",
+      "elapsed_ms": 2197,
+      "visible": [
+        "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+      ],
+      "calls": [
+        "9.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 10,
+      "controller": "player",
+      "input": "去背街",
+      "place": "广场背街",
+      "clock": "12:23",
+      "elapsed_ms": 4179,
+      "visible": [
+        "福尔摩斯和华生动身前往广场背街。",
+        "绕过街角，马车的辘辘声盖过了人声。车轮一排挨着一排，行人贴着店窗穿行。高大的商号把方才那几排旧砖屋挡在了背后。",
+        "报童甩着湿报纸跑过街角。"
+      ],
+      "calls": [
+        "10.watson.travel.1",
+        "10.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 11,
+      "controller": "player",
+      "input": "看看商铺的排列",
+      "place": "广场背街",
+      "clock": "12:32",
+      "elapsed_ms": 17,
+      "visible": [
+        "福尔摩斯沿街逐一认清店家的招牌。",
+        "从街角依次是莫蒂默烟草店、小报摊、都市郊区银行科堡分行、素食馆和麦克法兰马车厂。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 12,
+      "controller": "player",
+      "input": "去银行",
+      "place": "都市郊区银行科堡分行",
+      "clock": "12:36",
+      "elapsed_ms": 3359,
+      "visible": [
+        "福尔摩斯和华生动身前往都市郊区银行科堡分行。",
+        "厚门一合，街上的喧声就远了。靠墙一条窄廊，尽头是一扇沉重的铁门。梅里韦瑟的办公桌上搁着一串长钥匙。"
+      ],
+      "calls": [
+        "12.watson.travel.1",
+        "12.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 13,
+      "controller": "player",
+      "input": "梅里韦瑟先生，贵行有一批格外贵重的存货，是吗？",
+      "place": "都市郊区银行科堡分行",
+      "clock": "12:42",
+      "elapsed_ms": 10406,
+      "visible": [
+        "福尔摩斯：“梅里韦瑟先生，贵行有一批格外贵重的存货，是吗？”",
+        "梅里韦瑟：“您问得这般直白，倒叫我为难。毕竟董事们已收到过几次警告，说有人惦记那批法国金币。”"
+      ],
+      "calls": [
+        "13.merryweather.audit.1",
+        "13.merryweather.exchange.1",
+        "13.merryweather.speak.1",
+        "13.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E85",
+          "call": "13.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "text": "您问得这般直白，倒叫我为难。毕竟董事们已收到过几次警告，说有人惦记那批法国金币。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 14,
+      "controller": "player",
+      "input": "梅里韦瑟先生，我怀疑有人从隔壁当铺挖掘，您能带我们下地库，听听脚下石板的回声吗？",
+      "place": "都市郊区银行科堡分行",
+      "clock": "12:48",
+      "elapsed_ms": 15168,
+      "visible": [
+        "福尔摩斯：“梅里韦瑟先生，我怀疑有人从隔壁当铺挖掘，您能带我们下地库，听听脚下石板的回声吗？”",
+        "梅里韦瑟：“您说怀疑，可我手里没见着警方的搜查令。除非有位可信的警官出面担保，否则我不能拿董事们的声誉去赌那几块石板的回声。”"
+      ],
+      "calls": [
+        "14.merryweather.audit.1",
+        "14.merryweather.audit.2",
+        "14.merryweather.exchange.1",
+        "14.merryweather.speak.1",
+        "14.merryweather.speak.2"
+      ],
+      "characters": [
+        {
+          "event": "E92",
+          "call": "14.merryweather.speak.2",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "text": "您说怀疑，可我手里没见着警方的搜查令。除非有位可信的警官出面担保，否则我不能拿董事们的声誉去赌那几块石板的回声。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 15,
+      "controller": "player",
+      "input": "梅里韦瑟先生，您安排了几名守卫？倘若今晚那人不来呢？",
+      "place": "都市郊区银行科堡分行",
+      "clock": "12:53",
+      "elapsed_ms": 7377,
+      "visible": [
+        "福尔摩斯：“梅里韦瑟先生，您安排了几名守卫？倘若今晚那人不来呢？”",
+        "梅里韦瑟：“守卫的事不必细说，倒要问问您，若是那人今晚不来，您这‘倘若’二字，打算怎么向董事们交代？”"
+      ],
+      "calls": [
+        "15.merryweather.audit.1",
+        "15.merryweather.exchange.1",
+        "15.merryweather.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E98",
+          "call": "15.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "text": "守卫的事不必细说，倒要问问您，若是那人今晚不来，您这‘倘若’二字，打算怎么向董事们交代？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 16,
+      "controller": "player",
+      "input": "梅里韦瑟先生，若我猜错了，便由我亲自向董事交代。您亲自拿钥匙，领我到地库查验一回，我保证不动一只箱子。",
+      "place": "都市郊区银行科堡分行",
+      "clock": "12:59",
+      "elapsed_ms": 12773,
+      "visible": [
+        "福尔摩斯：“梅里韦瑟先生，若我猜错了，便由我亲自向董事交代。您亲自拿钥匙，领我到地库查验一回，我保证不动一只箱子。”",
+        "梅里韦瑟：“您肯亲自去董事面前领罪，这份担当我记下了。但毕竟不是警方的搜查令，单凭您一句话就开库门，万一出了岔子，我这把老骨头可担不起董事会的责难。”"
+      ],
+      "calls": [
+        "16.merryweather.alignment.1",
+        "16.merryweather.audit.1",
+        "16.merryweather.exchange.1",
+        "16.merryweather.speak.1",
+        "16.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E105",
+          "call": "16.merryweather.speak.1",
+          "actor": "merryweather",
+          "kind": "speak",
+          "private": false,
+          "text": "您肯亲自去董事面前领罪，这份担当我记下了。但毕竟不是警方的搜查令，单凭您一句话就开库门，万一出了岔子，我这把老骨头可担不起董事会的责难。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 17,
+      "controller": "agent",
+      "input": "+",
+      "place": "广场背街",
+      "clock": "13:03",
+      "elapsed_ms": 32992,
+      "visible": [
+        "福尔摩斯和华生动身前往广场背街。"
+      ],
+      "calls": [
+        "17.holmes.detective.1",
+        "17.holmes.intention.1",
+        "17.holmes.reflect.1",
+        "17.holmes.revise.1",
+        "17.review.account.1",
+        "17.review.intent.1",
+        "17.watson.travel.1",
+        "17.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 18,
+      "controller": "player",
+      "input": "@比照两条街",
+      "place": "广场背街",
+      "clock": "13:12",
+      "elapsed_ms": 56,
+      "visible": [
+        "福尔摩斯比照两条街上各家铺面的位置。",
+        "科堡分行背后紧挨着威尔逊的当铺。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 19,
+      "controller": "player",
+      "input": "@回想杖头",
+      "place": "广场背街",
+      "clock": "13:21",
+      "elapsed_ms": 25,
+      "visible": [
+        "福尔摩斯回想杖头敲在石板上的声音。",
+        "地窖不大像是伸到了当铺正面的人行道下。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": null,
+      "controller": "interface",
+      "input": "@展开可提交",
+      "place": "广场背街",
+      "clock": "13:21",
+      "elapsed_ms": 33,
+      "visible": [
+        "可在「行动与结案」里对照不同推断。继续调查后，选项会重新收起。"
+      ],
+      "calls": [],
+      "characters": []
+    },
+    {
+      "action_no": 20,
+      "controller": "player",
+      "input": "@另派人在背街",
+      "place": "广场背街",
+      "clock": "21:00",
+      "elapsed_ms": 6030,
+      "visible": [
+        "福尔摩斯作出决定，请警方守住当铺，另派人在背街分行的地库守夜。",
+        "报童走了。",
+        "这份解释与案发前留下的痕迹相合。清点的结果是金币无缺，守卫未能当场拿到人。"
+      ],
+      "calls": [
+        "20.clerk.dispatch.1",
+        "20.merryweather.dispatch.1",
+        "20.ross.dispatch.1"
+      ],
+      "characters": []
+    }
+  ]
+}

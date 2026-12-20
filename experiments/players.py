@@ -1,4 +1,4 @@
-"""Replay player inputs through public views. No paid model and no privileged moves."""
+"""Reproduce historical scripted UI routes. These tests do not exercise LiveGame."""
 from __future__ import annotations
 
 from collections import Counter
@@ -8,7 +8,7 @@ import random
 import re
 import sys
 
-from play import PlayerGame
+from tests.legacy.play import PlayerGame
 
 ROUTES = Path(__file__).with_name("player-routes.json")
 OUT = ROUTES.parents[1] / "results" / "play"
@@ -114,6 +114,7 @@ def random_walks():
 
 
 def main():
+    print("归档测试 · 旧版预写台词与固定路线，模型调用为零，仅检查历史行为。")
     rows = []
     export = "--export" in sys.argv
     docs = {}
