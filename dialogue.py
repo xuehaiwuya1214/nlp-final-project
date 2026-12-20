@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from agents import Bid, Decision, words
 from direction import novel_terms
+from grounding import draft_issue, fresh_line, grounded_clauses
 from schedules import Timeline
 
 # Prompts for the human interface and deterministic fallback only. An autonomous
@@ -153,8 +154,18 @@ class Conversation(Timeline):
                        "请随我来。" if intent.consent and bid.who == "merryweather" else
                        "请看吧，先生。" if intent.consent else "先生，您说的是哪一件事？")
         reason = ""
-        for _ in range(2):
+        for attempt in range(2):
             line, gesture = p.speak(scene, intent, question, default, revision=reason)
+            if self.broker.interactive:
+                line = fresh_line(p, line)
+                permitted = str([p.opening, p.card["background"], [p.personal[k]["text"] for k in intent.tokens],
+                                 [o.text for o in p.obs if o.channel not in {"推测", "推断", "行动未执行"}]])
+                reason = draft_issue(self.case, line, permitted)
+                if reason:
+                    self.log("rewrite", p.who, reason)
+                    continue
+            if self.broker.interactive and re.search("手|掌|指尖|握|搓|衣|杖|钥匙|帽|怀表|门|茶|桌|椅|碰|抚|摸", gesture):
+                gesture = ""
             if re.search("放|取|纸|开门|箱|信封|翻|摊|递|物|交给|推|刀|鞋|锁|拿|扔|交出|说出|写|微微|似乎|语气|像是", gesture):
                 gesture = ""
             if self.case == "league" and re.search(
@@ -162,12 +173,24 @@ class Conversation(Timeline):
                 reason = "请根据本人记忆核对雇佣关系，分清差事的经理和当铺店员。"
             elif novel_terms(line + gesture, context):
                 reason = "出现未听过的人或物。"
+                if self.broker.interactive:
+                    kept = grounded_clauses(line, context)
+                    if kept and (attempt or line.startswith(kept)):
+                        issue, spans = p.check_speech(scene, question, kept, "", intent.tokens)
+                        if not issue:
+                            self.log("repair", p.who, "仅保留已重新核过的完整话语。")
+                            intent.consent = False
+                            return kept, "", spans
+                    reason = ("有未曾听说的名词。优先把选定材料里能回答主问题的那一项用原来的称呼说清楚。"
+                              "不要增加同类事物的比喻或额外人物做比较。")
             else:
                 reason, spans = p.check_speech(scene, question, line, gesture, intent.tokens)
                 if not reason:
                     return line, gesture, spans
             self.log("rewrite", p.who, reason)
         self.log("withheld", p.who, "两次表达均未通过核验。")
+        if self.broker.interactive:
+            intent.consent = False
         return "这件事，我眼下还说不好。", "", []
 
     def converse(self, action):

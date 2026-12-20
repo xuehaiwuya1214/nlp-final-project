@@ -55,6 +55,7 @@ class World:
         self.wakes = defaultdict(list)
         self.opportunities: dict[str, Opportunity] = {}
         self.tick = 0
+        self.minute_offset = 0
         self.rev = 0
         self.transit = {}
         self.story, self.notes, self.events, self.stage = [], [], [], []
@@ -83,10 +84,10 @@ class World:
         return self.book.zones.get(loc or self.h.loc, "途中")
 
     def hour(self):
-        return (self.data["start_hour"] + self.tick * self.book.world["minutes_per_tick"] // 60) % 24
+        return (self.data["start_hour"] + (self.tick * self.book.world["minutes_per_tick"] + self.minute_offset) // 60) % 24
 
     def clock(self):
-        minutes = self.data["start_hour"] * 60 + self.tick * self.book.world["minutes_per_tick"]
+        minutes = self.data["start_hour"] * 60 + self.tick * self.book.world["minutes_per_tick"] + self.minute_offset
         days, today = divmod(minutes, 1440)
         return (["", "翌日 ", "第三日 "][min(days, 2)] + f"{today//60:02d}:{today%60:02d}")
 
@@ -109,6 +110,11 @@ class World:
 
     def stage_line(self, kind, text, loc):
         """A separate reader's script. The player and role prompts never read it."""
+        if (self.broker.interactive and kind == "dialogue" and loc != self.h.loc
+                and (not self.stage or self.stage[-1]["place"] != self.place(loc))):
+            # A reader can follow a cut to Watson. Nobody in London hears it.
+            self.stage.append(dict(step=self.broker.tick, time=self.clock(), place=self.place(loc),
+                                   kind="scene", text=self.place(loc) + "，" + self.clock() + "。"))
         self.stage.append(dict(step=self.broker.tick, time=self.clock(), place=self.place(loc),
                                kind=kind, text=text.strip()))
 
@@ -279,6 +285,7 @@ class World:
                   travelers=group, destination=dest)
         self.observe_visitors(loc, names + "离开了。")
         for k in group:
+            self.people[k].intent = None
             self.people[k].loc = None
             self.transit[k] = (loc, dest, self.tick + duration)
         self.schedule(duration, "arrive", who, priority=0, group=group, dest=dest)

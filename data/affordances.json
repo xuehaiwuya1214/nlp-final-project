@@ -1,0 +1,95 @@
+{
+  "students": {
+    "study": [
+      {
+        "anchor": "小桌",
+        "aliases": ["窗外", "向外", "院子", "院门", "庭院", "侧门", "石院"],
+        "checks": [
+          {
+            "id": "side_entrance",
+            "requires": ["return.side_entrance"],
+            "label": "从窗下的小桌朝外望，核对苏姆斯说的那条归路",
+            "observation": "坐在小桌旁，正能看见横穿院子的人。",
+            "limit": "可要是苏姆斯果真从侧门回来，这扇窗便帮不上忙了。",
+            "refs": ["S-041", "S-047", "S-048"],
+            "adapted": false
+          },
+          {
+            "id": "courtyard",
+            "requires": [],
+            "label": "俯身到小桌前，透过格窗朝院里望",
+            "observation": "从小桌前一抬头，便能望见横穿院子的人。",
+            "limit": "至于苏姆斯回屋时是否打这儿经过，光看窗外可说不准。",
+            "refs": ["S-041", "S-047"],
+            "adapted": false
+          }
+        ]
+      }
+    ]
+  },
+  "league": {
+    "shop": [
+      {
+        "anchor": "玻璃",
+        "aliases": ["店内", "店里", "铺内", "铺里", "柜台", "玻璃"],
+        "checks": [
+          {
+            "id": "shopfront",
+            "requires": [],
+            "label": "侧过身子，隔着门上的玻璃往铺里看",
+            "observation": "玻璃后面露出半截柜台。",
+            "limit": "再往里就黑了，站在这级台阶上看不清后头的情形。",
+            "refs": ["R-138", "R-140"],
+            "adapted": true
+          }
+        ]
+      }
+    ],
+    "bank": [
+      {
+        "anchor": "铁门",
+        "aliases": ["铁门", "窄廊", "走廊", "通道"],
+        "checks": [
+          {
+            "id": "corridor",
+            "requires": [],
+            "label": "在窄廊口停步，打量那扇铁门",
+            "observation": "一条窄廊直通尽头，厚重的铁门挡住了视线。",
+            "limit": "门那边虽有脚步声，却听不出是谁。",
+            "refs": ["R-174"],
+            "adapted": true
+          }
+        ]
+      }
+    ]
+  },
+  "hound": {
+    "station": [
+      {
+        "anchor": "报摊",
+        "aliases": ["报摊", "报纸", "报刊", "社论", "各报", "报头", "新闻纸"],
+        "held": ["warning"],
+        "checks": [
+          {
+            "id": "parallel_columns",
+            "requires": ["article.editorial", "article.joined_words"],
+            "label": "翻看报摊上各报的社论，核对那两组相连的字",
+            "observation": "在那期《泰晤士报》上，两组字各自连在一起。",
+            "limit": "单凭摊头这几份报，仍不能排除别家也用过同样的字句。",
+            "refs": ["H04-021", "H04-022", "H04-028", "H04-030", "H06-020"],
+            "adapted": true
+          },
+          {
+            "id": "newsstand",
+            "requires": [],
+            "label": "在报摊前逐张翻看报纸的日期和社论栏",
+            "observation": "风把报页吹得直翻，福尔摩斯用手掌压住报头。",
+            "limit": "要辨清信上那几个字的出处，还得找寄信时的旧报逐字比过。摊上这几份不足为凭。",
+            "refs": ["H04-012", "H04-019", "H04-021", "H06-020"],
+            "adapted": true
+          }
+        ]
+      }
+    ]
+  }
+}

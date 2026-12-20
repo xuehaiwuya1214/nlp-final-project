@@ -87,6 +87,6 @@ class Detective:
         d = self.actor.decide(scene, trigger, choices, Decision("0"), kind="detective", extra=scope)
         chosen = options[int(d.verb)]
         self.last_choice = d
-        if chosen.kind in ("free", "ask", "solve") or chosen.key == "report":
+        if chosen.kind in ("free", "ask", "say", "solve") or chosen.key == "report":
             chosen = replace(chosen, text=d.quote)
         return chosen

@@ -7,15 +7,17 @@ import secrets
 from collections import Counter
 from pathlib import Path
 
+import affordances
 from agents import Broker
 from casebook import CASES, DATA, CaseBook, Entry, read_json
 from detective import Detective
-from dialogue import Conversation
+from interactions import SceneConversation
+from grounding import draft_issue, repair_action
 from direction import Action, novel_terms
 
 ROOT = Path(__file__).resolve().parent
 RECORDINGS = ROOT / "recordings"
-PLAYABLE = ("trial02", "trial03")
+PLAYABLE = ("trial02", "trial03", "trial04", "trial05", "trial06")
 
 # A relevant atomic observation is required for consequential conclusions.
 NEEDED = {
@@ -34,7 +36,7 @@ def catalog():
             for row in (read_json(DATA / "cases" / (c + ".json")) for c in CASES)]
 
 
-class Game(Conversation):
+class Game(SceneConversation):
     def __init__(self, case, *, ask=None, tag="demo", strategy="react", strict=False, recording=None,
                  playback="trial03"):
         if case not in CASES:
@@ -46,6 +48,7 @@ class Game(Conversation):
         self.id = secrets.token_hex(16)
         self.outcomes = read_json(DATA / "outcomes" / (case + ".json"))
         self.pending_speech = {}
+        self.requests = {}
         self.detective = Detective(self.h, self.broker, case, strategy)
         self.attempts = Counter()
         self.solved = None
@@ -54,8 +57,9 @@ class Game(Conversation):
         self.replaying = False
         self.problems = []
         if recording:
-            if recording.get("case") != case or recording.get("schema") != 3 or ask:
+            if recording.get("case") != case or recording.get("schema") not in (3, 4) or ask:
                 raise ValueError("这份录制无法播放。")
+            self.broker.legacy = recording["schema"] == 3
             self.replaying = True
             self.broker.tape = recording["calls"]
             self.tape_end = recording["steps"]
@@ -127,6 +131,8 @@ class Game(Conversation):
         for item in self.local_checks():
             if item["object"] == "军用地形图" and not self.attempts["field.军用地形图"]:
                 actions.append(Action("inspect", "field.军用地形图", "摊开军用地形图，核对庄园四周的地势"))
+        if not self.broker.legacy:
+            actions.extend(affordances.choices(self))
         for dest in self.places[self.h.loc]["links"]:
             actions.append(Action("move", dest, "去" + self.place(dest)))
         actions.extend(followups)
@@ -157,6 +163,8 @@ class Game(Conversation):
         aliases = {k: v["aliases"] for k, v in self.book.tools.items()}
         special = re.match("^(我说|低声|我怀疑|我猜|我推测|我认为|推测|我问|告诉|问)", text)
         if not special:
+            if not self.broker.legacy and (probe := affordances.match(text, options)):
+                return probe
             for item in self.local_checks():
                 if (any(k in text for k in item["aliases"]) and not any(
                         name.split("·")[-1] in text for k, name in people.items() if k != "holmes")):
@@ -183,22 +191,86 @@ class Game(Conversation):
         scene["现场还能核对"] = [x["object"] for x in self.local_checks()
                                   if not self.attempts["field." + x["object"]]]
         scene["可操作的环境"] = list(self.verbs().values())
+        if self.broker.interactive:
+            pending = self.outstanding()
+            if pending and pending[-1]["step"] == self.broker.tick - 1:
+                if reply := self.pick_up(pending[-1]):
+                    return reply
+            state = self.director.enter(self.h.loc, self.tick)
+            self.director.advise(self.world_agent, state, options,
+                                 [(r.source, r.channel, r.text) for r in self.h.obs[-8:]])
+            pending = self.outstanding()
+            scene["待回应"] = [self.name(e["who"]) + "：" + e["text"] for e in pending]
+            scene["本幕进展"] = state.change
+            scene["目前关注"] = state.focus
+            scene["可考虑的下一步（可另选）"] = state.suggestion
+            if state.suggestion:
+                self.log("redirect", "导演", state.suggestion, {"holmes"}, stalled=state.stalled)
+            # A social move need not match a pre-authored clue, even after
+            # the last tool for this witness has been exhausted.
+            if recent.count("say") < 2:
+                for who in sorted(self.present(self.h.loc) - {"holmes"}):
+                    if (not any(a.target == who for a in options) and
+                            (not state.actions or state.actions[-1] != "say")) or any(e["who"] == who for e in pending):
+                        options.append(Action("say", "say", "接着眼下的事向" + self.name(who) +
+                                              "说一句话，填原话，不执行实物操作", who))
+            if (not pending and len(state.actions) >= 2 and
+                    all(k in ("ask", "say") for k in state.actions[-2:])):
+                # A witness can still volunteer a correction after an inspection.
+                # The autonomous detective has investigated the same scene for
+                # two consecutive interviews. Verify something before a third.
+                alternatives = [a for a in options if a.kind in ("read", "inspect", "move", "solve")]
+                if alternatives:
+                    options = alternatives
+            # Avoid an immediate return to a just-abandoned location when
+            # another productive branch exists. Never hide the only exit.
+            if len(history) >= 2 and len(self.h.route) >= 2:
+                last = self.h.route[-2]
+                alternatives = [a for a in options if a.kind != "move" or self.place(a.key) != last]
+                if (recent[-1] == self.h.loc and
+                        any(a.kind in ("read", "ask", "inspect", "move") for a in alternatives)):
+                    options = alternatives
         a = self.detective.act(scene, self.data["brief"], self.notes, self.deadline - self.tick, options)
+        if a.kind == "say" and not a.text:
+            options = [o for o in options if o.kind != "say"]
+            self.detective.reject("刚才没有说出口，先查验别处。", self.clock())
+            a = self.detective.act(scene, self.data["brief"], self.notes, self.deadline-self.tick,
+                                   options, allow_open=False)
         if a.kind == "free":
             original = a
+            if self.broker.interactive:
+                options = [o for o in options if o.kind != "say"]
             a = self.parse(a.text, options) if a.text else None
-            if not a or a.kind == "note" or (a.key in recent and
+            if not a or a.kind == "note" or (
+                    self.broker.interactive and a.key.startswith("field.") and self.attempts[a.key]) or (a.key in recent and
                     (a.key in {"wait", "report"} or a.key.startswith("field."))):
                 self.log("clarify", "holmes", original.text, {"holmes"})
                 self.problems.append((self.turns + 1, "open_action_unresolved"))
                 self.detective.reject("刚才的做法在这里不可行，没有获得新消息。换一个可以查验的方向。", self.clock())
-                options = [o for o in options if o.key not in ("wait", "report")] or options
-                a = self.detective.act(self.scene(), self.data["brief"], self.notes,
+                if not self.broker.interactive:
+                    options = [o for o in options if o.key not in ("wait", "report")] or options
+                else:
+                    # A free proposal is allowed to fail, but it does not
+                    # produce evidence or force the detective to travel.
+                    scene["尚未执行"] = original.text
+                a = self.detective.act(scene if self.broker.interactive else self.scene(), self.data["brief"], self.notes,
                                        self.deadline - self.tick, options, allow_open=False)
         if a.text and a.kind in ("ask", "solve", "say", "assign"):
             allowed = self.h.grounded(self.scene()) + (a.label if a.kind != "say" else "")
-            if novel_terms(a.text, allowed):
-                self.log("guard", "holmes", "提问或结案包含未知专名。")
+            issue = draft_issue(self.case, a.text, allowed) if self.broker.interactive else ""
+            if novel_terms(a.text, allowed) or issue:
+                self.log("guard", "holmes", issue or "提问或结案包含未知专名。")
+                if self.broker.interactive:
+                    self.detective.last_choice = None
+                    corrected = repair_action(self, a)
+                    if corrected:
+                        self.log("repair", "holmes", "核对并保留有依据的回应。")
+                        return corrected
+                    self.detective.reject("说法缺乏根据，未执行。换个可在现场核实的办法。", self.clock())
+                    self.problems.append((self.turns + 1, "guard_failed"))
+                    safe = [o for o in options if o.kind in ("read", "inspect", "move", "wait")]
+                    return self.detective.act(scene, self.data["brief"], self.notes, self.deadline-self.tick,
+                                              safe, allow_open=False) if safe else Action("wait", "wait", "原地等候")
                 self.problems.append((self.turns + 1, "unseen_term"))
                 self.detective.reject("这项说法尚未查明，请依据自己掌握的材料提问。", self.clock())
                 if a.kind == "say":
@@ -215,6 +287,8 @@ class Game(Conversation):
         return a
 
     def inspect(self, a):
+        if a.key.startswith("probe."):
+            return affordances.execute(self, a)
         key, loc = a.key, self.h.loc
         private = key.startswith("deduce.") or key == "boots"
         self.emit("inspect", "holmes", "福尔摩斯" + a.label + "。", {"holmes"} if private else None, style="action")
@@ -272,6 +346,8 @@ class Game(Conversation):
             self.move("holmes", a.key, duration, companions)
         elif a.kind in ("ask", "say"):
             self.converse(a)
+            if self.broker.interactive:
+                duration = 0  # the local exchange has already advanced the clock
         elif a.kind == "inspect":
             self.inspect(a)
         elif a.kind == "wait":
@@ -349,6 +425,7 @@ class Game(Conversation):
             self.replaying = False
             self.broker.tape = None
         options = self.available()
+        self.player_turn = action != "auto" or bool(text.strip())
         self.broker.tick = self.turns + 1
         if action == "hint":
             item = next((a for a in options if a.kind in ("inspect", "ask", "read")), options[0])
@@ -374,14 +451,31 @@ class Game(Conversation):
             self.rev += 1
             return
         start = len(self.story)
+        before = len(self.events)
+        known = self.known()
+        if self.broker.interactive:
+            state = self.director.enter(self.h.loc, self.tick)
+            d = self.detective.last_choice
+            if d and not self.player_turn:
+                self.h.engage(d, self.tick)
+            if not state.focus or a.kind in ("ask", "say"):
+                state.focus = a.label
         self.log("act", "holmes", a.label, {"holmes"}, action=a.key, tool=a.kind)
         self.detective.commit(a, self.tick)
         self.attempts[a.key] += 1
         duration = self.execute(a)
         self.advance(duration)
         self.floor.valid(self.present(self.h.loc), self.tick)
+        if self.broker.interactive:
+            self.requests = {k: v for k, v in self.requests.items()
+                             if k in self.floor.unanswered and self.broker.tick - v[0]["step"] < 2
+                             and v[0]["at"] == self.h.loc}
         if not self.done and a.kind in ("move", "inspect"):
             self.invite_initiative(a)
+        if self.broker.interactive and not self.done:
+            state = self.director.observe(self.h.loc, self.tick, a, self.events[before:], self.known() - known)
+            self.log("scene_progress", "导演", state.change, {"holmes"}, stalled=state.stalled,
+                     started=state.start, actions=len(state.actions))
         if not self.done and self.tick >= self.deadline:
             self.finish()
         if (not self.done and a.kind in ("ask", "say", "inspect", "other")

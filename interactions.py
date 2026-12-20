@@ -1,0 +1,320 @@
+"""A local exchange is nested in an action. Only committed speech crosses minds."""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+import re
+
+from agents import Bid, Decision, Floor
+from dialogue import Conversation, PHYSICAL, QUESTIONS
+from direction import Action, resembles
+
+
+@dataclass
+class Exchange:
+    loc: str
+    floor: Floor
+    private: bool
+    remote: bool
+    lines: list[dict] = field(default_factory=list)
+    audience: set[str] = field(default_factory=set)
+    waiting: dict[Bid, Decision] = field(default_factory=dict)
+
+    def add(self, e, question):
+        self.lines.append(e)
+        self.audience = set(e["to"]) if len(self.lines) == 1 else self.audience.intersection(e["to"])
+        if e["target"] and question:
+            self.floor.ask(e["target"], e["tick"], e["id"], sender=e["who"])
+
+    def include(self, who, here):
+        return who in self.audience and who in here and who != self.lines[-1]["who"]
+
+
+class SceneConversation(Conversation):
+    """The v3 path stays available for the published recording and offline demo."""
+    VOICE_LIMIT = 6  # including the initiating utterance
+    player_turn = False
+
+    def outstanding(self):
+        """Only questions actually addressed to this detective at this location."""
+        self.floor.valid(self.present(self.h.loc), self.tick)
+        ids = {k for k, b in self.floor.unanswered.items() if b.who == "holmes"}
+        return [e for e in self.events if e["id"] in ids and e["at"] == self.h.loc]
+
+    def pick_up(self, old):
+        """One chance to close the last question after a cap, never a second loop."""
+        target = old["who"]
+        prompt = self.name(target) + "最后问：" + old["text"]
+        d = self.h.decide(self.scene(), prompt,
+                          {"reply": "用一句话回答，或礼貌解释为何不便说", "quiet": "有意保留，让行动回答"},
+                          Decision("quiet"), kind="exchange", extra={"提示": "简短收尾，不再追问。"})
+        self.floor.unanswered.pop(old["id"], None)
+        if d.verb == "quiet":
+            self.log("response", "holmes", "暂不回答，转为行动", question=old["id"], answer="")
+            return None
+        line, _, _ = self.realize(Bid("holmes", "reply", target, self.tick, self.tick), d, prompt)
+        self.detective.last_choice = d
+        return Action("say", "closing", "答复" + self.name(target), target, line, old["private"])
+
+    def acknowledge(self, event):
+        # A player or new action can pick up a counter-question after a pause.
+        if event["who"] != "holmes":
+            return
+        if re.fullmatch(r"[^。！？?]+[？?]", event["text"]):
+            return
+        for old in reversed(self.outstanding()):
+            if old["who"] == event["target"] and old["private"] == event["private"]:
+                self.floor.unanswered.pop(old["id"], None)
+                self.log("response", "holmes", "恢复先前交谈", question=old["id"], answer=event["id"])
+                break
+
+    def live_request(self, x):
+        """A counter-question may postpone, but cannot grant, physical access."""
+        e = x.lines[-1]
+        if e["who"] != "holmes" or x.remote:
+            return None
+        for qid, (old, topic) in reversed(self.requests.items()):
+            if (qid in x.floor.unanswered and old["at"] == x.loc and
+                    old["target"] == e["target"] and old["private"] == x.private and
+                    old["target"] in self.present(x.loc) and e["step"] - old["step"] <= 1):
+                if qid != e["id"] and re.fullmatch(r"[^。！？?]+[？?]", e["text"]):
+                    return None
+                return old, topic
+        return None
+
+    def converse(self, action):
+        if not self.broker.interactive:
+            return super().converse(action)
+        who, topic = action.target, action.key
+        line = action.text or QUESTIONS.get(topic, action.label)
+        if topic == "closing":
+            self.speak("holmes", line, target=who, private=action.private, purpose="reply")
+            self.elapse_minutes(1)
+            return
+        if topic in PHYSICAL and not self.request_matches(topic, line):
+            topic = "say"
+        e = self.speak("holmes", line, target=who, private=action.private,
+                       purpose="question" if who else "remark")
+        self.acknowledge(e)
+        self.exchange(e, topic)
+
+    def background_exchange(self, who, cue=""):
+        if not self.broker.interactive:
+            return super().background_exchange(who)
+        p = self.people[who]
+        here = self.present(p.loc)
+        if len(here) < 2 or "holmes" in here or who not in here:
+            return
+        if cue and "henry" not in here:
+            return
+        options = {k: "同" + self.name(k) + "核实一个与你当前职责有关的疑点" for k in sorted(here - {who})}
+        options["quiet"] = "场合不合适或没有要紧事，不打扰同伴"
+        why = ("选一件你亲闻的反常现象，找同伴核对其亲见的细节。选择说话时打算里要指出具体的根据。"
+               "别泛泛查问邻里名单，不向当事人透露别人的隐私。")
+        if cue:
+            why = cue
+            options = {k: v for k, v in options.items() if k in {"henry", "quiet"}}
+        d = p.decide(self.scene(who), why, options, Decision("quiet"), kind="initiative")
+        if d.verb != "quiet":
+            target, d.verb = d.verb, "ask"
+            self.initiate(who, target, d, why)
+
+    def revisit_commitment(self, x):
+        """Only the owner can revise an impending, versioned departure."""
+        if self.case != "hound" or self.flags.get("henry_due", 0) <= self.tick:
+            return
+        p = self.people["henry"]
+        heard = [r for r in x.lines if "henry" in r["to"] and r["who"] != "henry"]
+        if p.plan.action != "out" or not heard or p.loc != "hall" or x.loc != p.loc:
+            return
+        d = p.decide(self.scene("henry"), "刚才的谈话结束了。履行自己刚作出的明确承诺。你原本打算出门，现在仍要去吗？",
+                     {"keep": "照原定时间出门", "stay": "取消刚才的外出安排，留在庄里"},
+                     Decision("keep"), kind="reconsider")
+        self.log("reconsider", "henry", d.verb, heard=[r["id"] for r in heard])
+        if d.verb == "stay":
+            p.adopt(d, self.tick)
+            self.flags.pop("henry_due", None)
+            self.emit("replan", "henry", "亨利爵士把外套挂了回去，暂且打消了出门的念头。")
+
+    def initiate(self, who, target, d, trigger):
+        p = self.people[who]
+        p.engage(d, self.tick, self.name(target))
+        trigger += " 现在主动向" + self.name(target) + "开口。"
+        line, gesture, spans = self.realize(Bid(who, d.verb, target, self.tick, self.tick), d, trigger)
+        e = self.speak(who, line, target=target, gesture=gesture, spans=spans, purpose="initiative")
+        self.exchange(e, "", initiating=d.verb)
+
+    def invite_initiative(self, action):
+        if not self.broker.interactive:
+            return super().invite_initiative(action)
+        if self.tick >= self.deadline or self.tick < self.flags.get("next_bid", 0) or self.outstanding():
+            return
+        # Invite reactions only to actions actually perceived. A silent private
+        # inspection or the detective's deduction is never a public cue.
+        seen = {}
+        for e in reversed(self.events):
+            if e["step"] != self.broker.tick:
+                break
+            if e["kind"] not in {"inspect", "arrive", "object", "display", "test", "intend"}:
+                continue
+            for k in sorted(self.present(self.h.loc).intersection(e["to"]) - {"holmes"}):
+                if len(e["to"]) > 1 and self.people[k].plan.due <= self.tick:
+                    seen.setdefault(k, e["text"])
+        if not seen:
+            return
+        who = min(seen, key=lambda k: (self.floor.last[-4:].count(k), k != "watson", k))
+        why = "你看见：" + seen[who] + "。只依据你能亲见的动作，确有独特疑问或顾虑才开口。"
+        d = self.people[who].decide(self.scene(who), why,
+                {"quiet": "暂不打扰", "ask": "对刚才的做法提出质疑或追问", "join": "主动补充一项亲历"},
+                Decision("quiet"), kind="initiative")
+        self.flags["next_bid"] = self.tick + 3
+        self.log("bid", who, d.verb)
+        if d.verb != "quiet":
+            self.initiate(who, "holmes", d, why)
+
+    def offer_aside(self, x):
+        """Retain one optional bid while a direct reply has priority. Re-evaluate it later."""
+        e = x.lines[0]
+        eligible = sorted(x.audience - {e["who"], e["target"]})
+        key = "aside_after_" + x.loc
+        if x.private or not eligible or self.broker.tick < self.flags.get(key, 0):
+            return
+        who = min(eligible, key=lambda k: (x.floor.last[-5:].count(k), k))
+        if self.people[who].plan.due > self.tick:
+            return
+        trigger = self.name(e["who"]) + "刚说：" + e["text"]
+        d = self.people[who].decide(self.scene(who), trigger,
+              {"quiet": "专心听，不必发言", "join": "有切身利益或独特的亲历，待对方答后再开口"},
+              Decision("quiet"), kind="initiative")
+        self.flags[key] = self.broker.tick + 3
+        if d.verb == "join":
+            b = Bid(who, "join", e["who"], self.tick, self.tick)
+            x.waiting[b] = d
+            self.log("bid_deferred", who, b.kind, after=e["id"])
+
+    def next_bid(self, x):
+        e = x.lines[-1]
+        here = self.present(x.loc)
+        if (e["who"] not in here or e["target"] and e["target"] not in here
+                or ("holmes" not in here) != x.remote):
+            return None, "地点改变"
+        direct = x.floor.unanswered.get(e["id"])
+        if not direct and (request := self.live_request(x)):
+            direct = x.floor.unanswered[request[0]["id"]]
+        if not direct and len(x.lines) == 1 and e["who"] == "holmes" and e["target"]:
+            direct = Bid(e["target"], "reply", e["who"], self.tick, self.tick)
+        if direct and x.include(direct.who, here):
+            if direct.who == "holmes" and self.player_turn:
+                return None, "交还玩家"
+            return direct, "点名"
+        if len(x.lines) >= 4:
+            return None, "告一段落"
+        # Don't solicit a response on the player's behalf. An NPC can still
+        # react to what the player did in a public scene.
+        possible = {k: self.name(k) for k in sorted(here) if x.include(k, here)
+                    and not (k == "holmes" and self.player_turn)}
+        if not possible:
+            return None, "让出话轮"
+        lines = [self.name(r["who"]) + "：" + r["text"] for r in x.lines]
+        nxt = self.world_agent.next_voice(self.place(x.loc), lines, possible,
+                                          [b.who for b in x.waiting if b.who in possible])
+        if nxt not in possible:
+            return None, "导演收束"
+        return Bid(nxt, "join", e["who"], self.tick, self.tick), "接话"
+
+    def respond(self, x, bid, topic):
+        e = x.lines[-1]
+        p = self.people[bid.who]
+        options = {"reply": "回应对方，可只说一部分", "ask": "紧扣对方刚说的事追问或反问",
+                   "decline": "明确拒绝或回避", "quiet": "无须再说或决定沉默"}
+        pending = next((b for b in x.waiting if b.who == bid.who), None)
+        prior = x.waiting.pop(pending).goal if pending else ""
+        old = self.live_request(x)
+        request = PHYSICAL.get(topic, "") if old and old[0]["target"] == bid.who else ""
+        trigger = self.name(e["who"]) + "对" + (self.name(e["target"]) or "在场众人") + "说：" + e["text"]
+        extra = {"正在与谁交谈": self.name(bid.to), "是否点名": bool(bid.question),
+                 "当面希望你配合的动作": request or "无", "此前想说（先确认是否仍有必要）": prior,
+                 "尚余话轮": self.VOICE_LIMIT - len(x.lines),
+                 "提示": "最后一个话轮只收束，不另起问题。旁听者不得冒充被问的人。"}
+        if request:
+            extra["先前请求的原话"] = old[0]["text"]
+        if len(x.lines) >= 3:
+            extra["收束"] = "不要再问已说不清的细节。已有办法查验时，简短回应或收束，让下一步由行动完成。"
+        d = p.decide(self.scene(bid.who), trigger, options, Decision("quiet"), kind="exchange", extra=extra)
+        d.consent = d.consent and bool(request or bid.who == "watson" and topic)
+        p.engage(d, self.tick, self.name(bid.to))
+        if d.verb == "quiet":
+            return d, None
+        # Widen only for an explicit enumeration or demonstration. Actual
+        # evidence still requires the selected token AND an audited text span.
+        if topic not in {"proofs", "roster"}:
+            d.tokens = d.tokens[:2]
+        line, gesture, spans = self.realize(bid, d, trigger)
+        if any(r["who"] == bid.who and resembles(r["text"], line) > 0.67 for r in x.lines):
+            self.log("repeat_blocked", bid.who, "重复之前的话，停止。")
+            return d, None
+        ans = self.speak(bid.who, line, target=bid.to, private=x.private, gesture=gesture,
+                         spans=spans, purpose=d.verb)
+        return d, ans
+
+    def exchange(self, e, topic, initiating=""):
+        remote = "holmes" not in e["to"]
+        x = Exchange(e["at"], Floor() if remote else self.floor, e["private"], remote)
+        x.add(e, initiating == "ask" or topic not in ("", "say") or bool(re.search(r"[？?]$", e["text"])))
+        if e["who"] == "holmes" and topic in PHYSICAL and e["target"] and self.request_matches(topic, e["text"]):
+            for qid, (old, _) in list(self.requests.items()):
+                if old["target"] == e["target"]:
+                    self.requests.pop(qid)
+                    x.floor.unanswered.pop(qid, None)
+            self.requests[e["id"]] = (e, topic)
+        self.offer_aside(x)
+        reason = "话轮上限"
+        while len(x.lines) < self.VOICE_LIMIT:
+            if not remote and len(x.lines) % 2:
+                # Off-camera dialogue runs concurrently. A local exchange
+                # yields to due tasks, then checks both parties again.
+                self.elapse_minutes(1)
+                if self.tick >= self.deadline:
+                    reason = "时限"
+                    break
+            bid, why = self.next_bid(x)
+            if not bid:
+                reason = why
+                break
+            x.floor.submit(bid)
+            winner = x.floor.pick(self.present(x.loc), self.tick)
+            current = x.lines[-1]
+            physical_topic = topic if len(x.lines) == 1 and winner.question and e["who"] == "holmes" else ""
+            request = self.live_request(x)
+            if request and request[0]["target"] == winner.who:
+                physical_topic = request[1]
+            d, answer = self.respond(x, winner, physical_topic)
+            status = d.response if d.response in {"作答", "部分回答", "回避", "拒绝", "反问", "追问", "补充", "收束"} else d.verb
+            self.log("response", winner.who, status if answer else "沉默", question=current["id"],
+                     answer=answer["id"] if answer else "", selection=why, at=x.loc)
+            if not answer:
+                if winner.question:
+                    self.emit("silence", winner.who, self.name(winner.who) + "没有答话。", set(current["to"]))
+                x.floor.close(winner)
+                reason = "沉默"
+                break
+            counter = bool(re.search(r"[？?][’”」]?$", answer["text"])) or d.verb == "ask" and status in {"反问", "追问"}
+            if request and physical_topic in PHYSICAL and (not counter or d.verb == "decline"):
+                qid = request[0]["id"]
+                self.requests.pop(qid, None)
+                x.floor.unanswered.pop(qid, None)
+            if not counter or (status not in {"部分回答", "回避", "反问"} and not request):
+                x.floor.close(winner)
+            x.add(answer, counter)
+            if physical_topic:
+                if counter or status in {"回避", "拒绝", "反问", "追问"}:
+                    d.consent = False
+                self.cooperate(physical_topic, winner.who, d, answer)
+                if (d.verb == "reply" and winner.who == "watson" and not counter
+                        and status not in {"回避", "拒绝"}):
+                    self.delegate(current["text"], answer["text"], d)
+            if not counter and (d.verb == "decline" or status == "收束" or d.consent):
+                reason = "转为行动或明确表态"
+                break
+        self.log("exchange_end", "导演", reason, at=x.loc, start=e["id"], turns=len(x.lines),
+                 pending=[r["id"] for r in x.lines if r["id"] in x.floor.unanswered])
+        self.revisit_commitment(x)

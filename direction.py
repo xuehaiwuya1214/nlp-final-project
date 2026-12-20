@@ -54,6 +54,33 @@ class WorldAgent:
     def __init__(self, broker):
         self.broker = broker
 
+    def next_voice(self, place, lines, candidates, deferred):
+        """The director only sees the exchange the candidates actually heard."""
+        if not candidates:
+            return ""
+        packet = {"所在": place, "刚才的公开交谈": lines, "可接话的人": candidates,
+                  "等着发言的人": deferred, "结束": "stop"}
+        raw = self.broker.call("world.floor",
+            "作为舞台导演只决定话轮归属。若刚有值得追究的矛盾、未尽之意或切身风险，让最有理由回应的人接住。"
+            "留出一次有针对性的追问。旁听者有切身关系才插话。感谢、重复解释、已谈清或应去查验时选stop。"
+            '只返回 {"下一个":"可接话的人中的键或stop"}，不替任何人写动机或台词。',
+            packet, temp=0.25, accept=lambda r: str(r.get("下一个")) in {*candidates, "stop"})
+        return str(raw["下一个"]) if raw else "stop"
+
+    def redirect(self, place, observations, choices, stalled):
+        """Offer a single *existing* capability, never generate a new fact or force its use."""
+        labels = {str(i): a.label for i, a in enumerate(choices)}
+        if not labels:
+            return ""
+        raw = self.broker.call("world.reflect",
+            "评估侦探亲历的最近一幕。若对方提出条件，先留给侦探回应。若口供有疑点，建议一项能印证它的行动。"
+            "物证有了新发现，应给有关的人一次反应机会。已经走入死路就转到尚未调查的现场。"
+            "一次只建议一个方向，勿为赶进度泄密或无故催信。没有合适的选择就留空。"
+            '返回 {"建议":"操作编号或空字符串"}。',
+            {"当地": place, "侦探亲历": observations, "连续无进展": stalled, "可建议": labels},
+            temp=0.2, accept=lambda r: str(r.get("建议", "")) in {*labels, ""})
+        return labels.get(str(raw.get("建议", "")), "") if raw else ""
+
     def propose(self, local, site, time, visits, nearby):
         """A passer-by, a chance to wait, or nothing. No goal cards or case solution."""
         visitors = VISITORS.get(site, []) if 6 <= time < 21 else []
@@ -154,11 +181,64 @@ class WorldAgent:
         return None
 
 
+@dataclass
+class SceneProgress:
+    loc: str
+    start: int
+    actions: list[str] = field(default_factory=list)
+    stalled: int = 0
+    change: str = ""
+    focus: str = ""
+    suggestion: str = ""
+    reviewed: int = 0
+
+
 class SceneDirector:
-    """Select a pause and, if useful, one read-only line of atmospheric prose."""
+    """Consider story progress separately from turn-taking and atmospheric prose."""
     def __init__(self, broker):
         self.broker = broker
         self.recent = []
+        self.current = None
+        self.completed = []
+
+    def enter(self, loc, tick):
+        if not self.current or self.current.loc != loc:
+            if self.current:
+                self.completed.append(self.current)
+            self.current = SceneProgress(loc, tick)
+        return self.current
+
+    def observe(self, loc, tick, action, events, new_evidence):
+        state = self.enter(loc, tick)
+        visible = [e for e in events if "holmes" in e["to"] and e["at"] == loc]
+        state.actions.append(action.kind)
+        state.suggestion = ""
+        changes = {"probe", "fieldwork", "object", "read", "inference", "display", "deliver", "test"}
+        if new_evidence:
+            state.change = "新增可核查材料"
+        elif action.kind == "move" or any(e["kind"] in changes for e in visible):
+            state.change = "现场或消息改变"
+        elif any(e["kind"] == "speech" and e["who"] != "holmes" for e in visible):
+            state.change = "对方已表态，留意条件或拒绝"
+        else:
+            state.change = "尚无新结果"
+        state.stalled = state.stalled + 1 if state.change == "尚无新结果" else 0
+        return state
+
+    def advise(self, world_agent, state, options, observations):
+        n = len(state.actions)
+        recent = state.actions[-2:]
+        if n == state.reviewed or n < 2:
+            return
+        if not (state.stalled or recent[0] == recent[1] or n - state.reviewed >= 3):
+            return
+        candidates = [a for a in options if a.kind in {"inspect", "ask", "move", "read"}]
+        if recent == ["inspect", "inspect"] and any(a.kind == "ask" for a in candidates):
+            candidates = [a for a in candidates if a.kind in {"ask", "read"}]
+        if all(k in {"ask", "say"} for k in recent):
+            candidates = [a for a in candidates if a.kind != "ask"] or candidates
+        state.suggestion = world_agent.redirect(state.loc, observations, candidates, state.stalled)
+        state.reviewed = n
 
     def frame(self, scene, records, style):
         if not records or not self.broker.live:
@@ -173,6 +253,9 @@ class SceneDirector:
         if not raw:
             return ""
         value = short(raw["旁白"], 68)
+        if self.broker.interactive and re.search(
+                "一向|平日|往日|向来|从未|素来|历来|多年前|想通|心里|早已|他知道|暗想|意识到|打定|牢记|一贯", value):
+            return ""
         if (not value or novel_terms(value, str(data)) or re.search("[“”「」光影]|暮色|没动|壁炉|一寸|静了", value) or
                 any(resembles(value, v) > 0.38 for v in body + self.recent[-3:])):
             return ""

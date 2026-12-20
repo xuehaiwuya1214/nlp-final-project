@@ -27,6 +27,9 @@ class Timeline(World):
         for _ in range(duration):
             if self.tick >= self.deadline:
                 break
+            # Tick tasks have a fixed wall-clock deadline. A conversation can
+            # start partway through the current interval.
+            self.minute_offset = 0
             self.tick += 1
             while self.tasks and self.tasks[0].tick <= self.tick:
                 task = heapq.heappop(self.tasks)
@@ -37,11 +40,25 @@ class Timeline(World):
                 self.complete(task.kind, task.who, task.data)
             self.resolve_wakes()
 
+    def elapse_minutes(self, minutes):
+        """Run each boundary at its exact time, then spend any remainder."""
+        unit = self.book.world["minutes_per_tick"]
+        while minutes and self.tick < self.deadline:
+            remaining = unit - self.minute_offset
+            if minutes < remaining:
+                self.minute_offset += minutes
+                break
+            minutes -= remaining
+            self.advance(1)
+
     def complete(self, kind, who, data):
         if kind == "arrive":
             self.arrive(data["dest"], who, data["group"])
         elif kind == "conversation":
-            self.background_exchange(who)
+            if "cue" in data and self.broker.interactive:
+                self.background_exchange(who, data["cue"])
+            else:
+                self.background_exchange(who)
         elif kind == "measure":
             if self.people[who].loc == "court":
                 self.emit("test", who, "华生踮起脚，从格窗外试了两回。", loc="court")
@@ -256,9 +273,17 @@ class Timeline(World):
             self.schedule(2, "go_out", who, version=plan.version)
             if self.people["watson"].loc == p.loc:
                 self.schedule(1, "wake", "watson", task="你见爵士拿起外套，考虑是否调整安排。")
+                if self.broker.interactive and self.h.loc != p.loc:
+                    self.schedule(1, "conversation", "watson", priority=1,
+                                  cue="刚才爵士取下外套，你答应照看他。若需要，和当事人商量下一步。")
         elif op == "escort":
             self.flags["escort"] = "准备陪同"
             self.emit("escort", who, "华生把帽子拿在手里，留在爵士身边。")
+            if (self.broker.interactive and not self.flags.get("henry_due") and
+                    not self.flags.get("spoken_escort") and self.h.loc != p.loc):
+                self.flags["spoken_escort"] = True
+                self.schedule(1, "conversation", who, priority=3,
+                              cue="你留下照看爵士。出发前的警告对他的安排有何影响？若拿不准，不妨问本人。")
             if not self.flags.get("reported") and not self.flags.get("escort_reminder"):
                 self.flags["escort_reminder"] = True
                 self.schedule(3, "wake", who, task="考虑给伦敦报告亲眼见到的情况。")

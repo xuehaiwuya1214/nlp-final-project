@@ -31,6 +31,12 @@ class Broker:
         self.lock = threading.Lock()
         self.output, self.failures, self.counts = {}, [], Counter()
         self.tape = None
+        # v3 tapes must consume exactly their original requests and actions.
+        self.legacy = False
+
+    @property
+    def interactive(self):
+        return self.live and not self.legacy
 
     @property
     def live(self):
@@ -118,8 +124,8 @@ class Floor:
         self.last: list[str] = []
         self.unanswered: dict[str, Bid] = {}
 
-    def ask(self, target, now, question):
-        self.unanswered[question] = Bid(target, "reply", "holmes", now, now + 2, question)
+    def ask(self, target, now, question, sender="holmes"):
+        self.unanswered[question] = Bid(target, "reply", sender, now, now + 2, question)
 
     def submit(self, bid):
         if bid not in self.pending:
@@ -160,6 +166,20 @@ class Decision:
     relation: str = ""
     consent: bool = False
     subject: str = ""
+    motive: str = ""
+    condition: str = ""
+    response: str = ""
+
+
+@dataclass
+class SceneIntent:
+    """Private to this actor. A conversation never supersedes a timed commitment."""
+    location: str
+    aim: str
+    condition: str
+    since: int
+    partner: str = ""
+    last: str = ""
 
 
 class Character:
@@ -179,6 +199,23 @@ class Character:
         self.history = []
         self.spoken = set()
         self.route = [self.card["place"]]
+        self.intent = None
+
+    def engage(self, d, now, partner=""):
+        current = self.intent
+        if not current or current.location != self.loc:
+            current = SceneIntent(self.loc, d.motive or d.goal or self.card["policy"]["drive"],
+                                  d.condition or d.when, now)
+            self.intent = current
+        elif d.motive:
+            current.aim = d.motive
+        if d.condition:
+            current.condition = d.condition
+        current.last, current.partner = d.goal, partner
+        if partner:
+            # Update beliefs and trust without cancelling, for example, a
+            # departure already scheduled by this actor's dispatch policy.
+            self.adopt(d, now, partner=partner, dialogue=True)
 
     def grounded(self, scene):
         """Plans and guesses cannot be their own source of newly introduced names."""
@@ -205,17 +242,23 @@ class Character:
     def view(self, scene, query=""):
         card = copy.deepcopy(self.card)
         card["place"] = scene["地点"]
-        return {"本人": card, "开场亲历": self.opening, "眼下": scene,
+        packet = {"本人": card, "开场亲历": self.opening, "眼下": scene,
                 "个人记录": self.retrieve(query, 16 if self.who == "holmes" else 10),
                 "个人判断（可能有误）": [asdict(b) for b in self.beliefs[-4:]],
                 "交往": {k: v[-3:] for k, v in self.relations.items()},
                 "计划": asdict(self.plan), "近期行动": self.history[-5:]}
+        if self.broker.interactive:
+            if self.intent and self.intent.location == self.loc:
+                packet["本幕私下动机（不是事实）"] = asdict(self.intent)
+            packet["我已说出的资料"] = sorted(self.spoken)
+        return packet
 
-    def adopt(self, decision, now, due=0, partner=""):
+    def adopt(self, decision, now, due=0, partner="", *, dialogue=False):
         refs = {o.id for o in self.obs} | self.personal.keys()
         basis = decision.basis if decision.basis in refs else ""
         p = Plan(decision.verb, decision.goal, decision.when, due, self.plan.version + 1, basis)
-        self.plan = p
+        if not dialogue:
+            self.plan = p
         self.history.append((now, decision.verb, decision.goal))
         if decision.idea and basis:
             subject = decision.subject or partner or self.name
@@ -258,6 +301,29 @@ class Character:
             prompt += "选择寄信时必须再写“原话”字段作为真实信文，40字内，限本人已知的具体消息，勿泄露自己的意图给无关人。"
         if kind == "initiative":
             prompt += "你自己决定是否开启一段谈话。必须有眼前明确缘由，选择开口后由你自己组织措辞。"
+        if self.broker.interactive and kind != "dispatch":
+            prompt += (
+                "另填“本幕目的”和“让步条件”，各18字以内。前者贯穿眼前这段事，后者指什么新情况会让你改变态度。"
+                "保持自己对人的顾虑，辨明谁听得见。看清刚说话的人、他真正想要什么和仍未答的问题。"
+                "根据亲疏、场合与对方拿出的根据，决定透露哪一部分。一次只谈一个有用细节，留出追问余地。"
+                "不把资料目录、动机或行动名说出口。不重复已说的句子。"
+                "“本幕目的”是可以跨多次行动持续的打算，并非一个动作名。若当前仍有同一目的，要保留它。"
+            )
+            if kind == "exchange":
+                prompt += (
+                    "你在一段还没结束的交谈里。回应对方最后一句的要害，允许有意隐瞒、反驳或反问。"
+                    "另填“回应”取值 作答/部分回答/回避/拒绝/反问/追问/补充/收束。若已经说透或没必要开口就选quiet。"
+                    "遇到疑点只追问一个关键，切勿把两个无关的调查问题连起来。不能替他人接受条件或完成操作。"
+                    "若接下来应该查物、走动、交付、写信而非说话，选quiet让出话轮。"
+                )
+            if kind == "detective":
+                prompt += (
+                    "优先接住未回答的质问，再由刚听到的异常引出验证。先看实际物件，再试探比你知道更多的人。"
+                    "在不同手段间变换，查出新东西就拿去印证，不要连读清单。已查过两处且有人在场，优先向他核实。"
+                    "仅向人说话时也要写原话，不得杜撰先前发生的事情。不要把两个人的请求放在同一行动里。"
+                    "连续孤身查验后，除非收到要紧来信或已能定案，优先去尚未勘查的地方找当事人核对。"
+                    "陌生的姓名与事物不得从原著补齐。避免在两个地方间折返和重复催信。"
+                )
         raw = self.broker.call(self.who + "." + kind, prompt, packet,
                                accept=lambda x: str(x.get("选")) in choices)
         if raw is None:
@@ -268,7 +334,8 @@ class Character:
                         short(raw.get("依据"), 9), short(raw.get("原话"), 150), list(dict.fromkeys(allowed))[:4],
                         raw.get("态度") if raw.get("态度") in ("采信", "存疑", "不信") else "存疑",
                         short(raw.get("看法"), 64), short(raw.get("交往"), 32), raw.get("同意") is True,
-                        short(raw.get("对象"), 20))
+                        short(raw.get("对象"), 20), short(raw.get("本幕目的"), 48),
+                        short(raw.get("让步条件"), 48), short(raw.get("回应"), 8))
 
     def speak(self, scene, decision, question, default, *, revision=""):
         """A granted turn can express, qualify or withhold what was selected."""
@@ -280,6 +347,15 @@ class Character:
         packet.update({"回应对象的话": question, "表达意图": decision.goal,
                        "策略": decision.verb, "选定的可说材料": selected,
                        "允许配合请求中的实物动作": decision.consent, "需改正": revision})
+        if self.broker.interactive:
+            packet["本轮回应"] = decision.response
+            packet["披露范围"] = ("已选材料以外的具体事实不能从意图、计划或流传的小说中补齐。"
+                              "只说一句能回答要害的已知细节。若拿不准，具体说哪里拿不准。"
+                              "如有过反问，不在每个回答末尾继续向对方索要理由。")
+            packet["写法"] = ("用词像这个人。先接对方最在意的半句，再让他听见一个会改变打算的细节，问句只问一件事。"
+                           "避免列名单、套用开头、大段解释和无故反问。语言量随场合变化。自己未做的动作不得说成已做。"
+                           "问题从对方刚才的原词出发，追一个与之直接相连的原因或反常处。不得借疑问句虚构现场物件。"
+                           "没有材料时可只说明不清楚，不可补写人物交情、方位或没有发生某事。对方说的也可能有误。")
         raw = self.broker.call(self.who + ".speak",
             "你刚获得发言机会。用有生活气息的中文写你此刻会说的一两句话，像柯南·道尔笔下的英国人。"
             "带着自己的目的开口，主动补充、质疑、辩解或讨个说法。能用一件具体经历带出态度就不列举资料。"
@@ -313,6 +389,10 @@ class Character:
         packet = {"身份": self.name, "在场": scene, "已知": self.card["background"],
                   "开场": self.opening, "亲历": self.retrieve(question),
                   "允许披露的命题": chosen, "他人刚说": question, "原话": quote, "神态": gesture}
+        if self.broker.interactive:
+            packet["核验要求"] = ("逐一核查客观断言和问句预设，特别是‘没有遇见过’‘从未往来’等绝对否定、"
+                              "凭空多出的人际关系、场景物件、具体时日。没有记录不等于已知没有，不能用常识补证。"
+                              "允许询问可能性、礼节性用语和不知道，允许转述已听到的话。证词必须由本人说出。")
         raw = self.broker.call(self.who + ".audit",
             "你是独立的证词核对员。只对本句逐项检查。允许合理的交际、拒答、情绪、主观评价和有依据的假设。"
             "若原话或神态凭空透露案件实情、擅自完成物理动作、改动关键事实、冒充他人，判为越界。"
