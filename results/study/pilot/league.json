@@ -1,0 +1,849 @@
+{
+  "case": "league",
+  "title": "红发会",
+  "model": "qwen3.8-flash",
+  "thinking": "live",
+  "outcome": "推断成立",
+  "total_actions": 29,
+  "total_outputs": 188,
+  "request_status": {
+    "ok": 189
+  },
+  "prologue": [
+    "华生手记\n那年秋天的一个星期六，我到贝克街拜访福尔摩斯。他正同一位上了年纪的胖先生谈得起劲。那位先生面色红润，头发却比脸膛红得多。我道了声歉，正打算退出去，福尔摩斯一把将我拉进了屋。\n福尔摩斯：“华生，再巧不过了！威尔逊先生，劳您从头再讲一遍。我这位朋友还没听见开头，我自己也生怕漏掉什么。”",
+    "客人挺了挺胸，从大衣内袋里摸出一份皱巴巴的旧报，在膝头上铺平。\n杰贝兹·威尔逊：“我在萨克斯·科堡广场开了家小当铺。早先雇得起两个伙计，如今供一个都吃力。您瞧这儿，红发会！就凭我这头头发，每礼拜给我四镑，干的活儿呢，抄《大英百科全书》！”\n福尔摩斯：“那么，您抄到哪儿了？”",
+    "威尔逊：“八个礼拜，快摆满一架子了。眼看就要抄到 B 字头，今早上楼一瞧，门锁着，正中间钉着这么一块牌子。”\n他把一块白硬纸板反扣在报上。我忍不住瞧了一眼福尔摩斯。\n威尔逊：“您二位可别笑。这上头说红发会解散了。我那每礼拜四镑的进项，难道就这么没了？”",
+    "炉旁的扶手椅上搭着一件褪了色的大衣，丝绒领口已经起了皱。茶几上，旧报的一角从那块白硬纸板底下露了出来。"
+  ],
+  "steps": [
+    {
+      "action_no": 1,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "11:10",
+      "elapsed_ms": 16525,
+      "visible": [
+        "福尔摩斯细读旧报上的招聘启事。",
+        "《晨报》报头印着一八九〇年四月二十七日。红发会的启事限身心健全、年逾二十一岁的红发男子应征。启事称凭霍普金斯的遗赠，做些轻省差事便可周领四镑。应征者须在星期一上午十一时亲到舰队街教皇巷七号面见邓肯·罗斯。",
+        "杰贝兹·威尔逊：“您别光顾着看那旧报纸。今早门上钉的告示才是正经事，红发会散了，我那八周的工钱和纸笔开销都悬在半空，您要不要过目？”"
+      ],
+      "calls": [
+        "1.holmes.detective.1",
+        "1.wilson.audit.1",
+        "1.wilson.initiative.1",
+        "1.wilson.speak.1"
+      ],
+      "characters": [
+        {
+          "event": "E12",
+          "call": "1.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "您别光顾着看那旧报纸。今早门上钉的告示才是正经事，红发会散了，我那八周的工钱和纸笔开销都悬在半空，您要不要过目？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 2,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "11:19",
+      "elapsed_ms": 8223,
+      "visible": [
+        "福尔摩斯把白硬纸板翻过来读一读。",
+        "白硬纸板上写着红发会解散，落款一八九〇年十月九日。"
+      ],
+      "calls": [
+        "2.holmes.detective.1",
+        "2.narrator.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 3,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "11:26",
+      "elapsed_ms": 38373,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，劳您赏脸再帮个忙——您每天到教皇巷那间屋子里抄书，大约从几点到几点？中途若当铺来了急客，走得开吗？”",
+        "杰贝兹·威尔逊：“上午十点到下午两点，雷打不动。斯波尔丁那小子自愿替我看店，我才能腾出这几小时去抄书，您问这个做什么？”",
+        "福尔摩斯：“雷打不动，这倒省了我不少口舌。既然他自愿替您看店，那小子究竟是个什么模样？”",
+        "杰贝兹·威尔逊：“他个头矮小，身板却结实得很，手脚麻利。当初十二个人来应聘，我挑中他就是图这个，还肯只领半份工钱。”"
+      ],
+      "calls": [
+        "3.holmes.audit.1",
+        "3.holmes.detective.1",
+        "3.holmes.exchange.1",
+        "3.holmes.speak.1",
+        "3.watson.initiative.1",
+        "3.wilson.audit.1",
+        "3.wilson.audit.2",
+        "3.wilson.exchange.1",
+        "3.wilson.exchange.2",
+        "3.wilson.speak.1",
+        "3.wilson.speak.2",
+        "3.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E22",
+          "call": "3.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "上午十点到下午两点，雷打不动。斯波尔丁那小子自愿替我看店，我才能腾出这几小时去抄书，您问这个做什么？",
+          "excerpt": false
+        },
+        {
+          "event": "E26",
+          "call": "3.wilson.speak.2",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "他个头矮小，身板却结实得很，手脚麻利。当初十二个人来应聘，我挑中他就是图这个，还肯只领半份工钱。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 4,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "11:32",
+      "elapsed_ms": 37051,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，恕我多嘴一句——斯波尔丁在您店里，除了招呼客人，还做些什么？我听说他手脚麻利，可麻利的人未必只肯看柜台。”",
+        "杰贝兹·威尔逊：“他倒真肯干，我常见他摆弄完相机就往地窖里钻。您若觉得这手脚麻利的人只肯看柜台，那便大错特错了。”",
+        "福尔摩斯：“摆弄相机？这倒是个新鲜的由头。他每次钻进去待多久，您可曾留意过那地窖里究竟有什么值得他这般‘摄影’的？”",
+        "杰贝兹·威尔逊：“时长我说不准，只知他常趁上午十点到下午两点我不在时钻进去。您若疑心那地窖有鬼，不妨想想这半薪伙计图什么？”"
+      ],
+      "calls": [
+        "4.holmes.audit.1",
+        "4.holmes.audit.2",
+        "4.holmes.detective.1",
+        "4.holmes.exchange.1",
+        "4.holmes.speak.1",
+        "4.wilson.audit.1",
+        "4.wilson.audit.2",
+        "4.wilson.exchange.1",
+        "4.wilson.exchange.2",
+        "4.wilson.speak.1",
+        "4.wilson.speak.2",
+        "4.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E32",
+          "call": "4.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "他倒真肯干，我常见他摆弄完相机就往地窖里钻。您若觉得这手脚麻利的人只肯看柜台，那便大错特错了。",
+          "excerpt": false
+        },
+        {
+          "event": "E36",
+          "call": "4.wilson.speak.2",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "时长我说不准，只知他常趁上午十点到下午两点我不在时钻进去。您若疑心那地窖有鬼，不妨想想这半薪伙计图什么？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 5,
+      "controller": "agent",
+      "input": "+",
+      "place": "萨克斯·科堡广场",
+      "clock": "11:57",
+      "elapsed_ms": 14753,
+      "visible": [
+        "福尔摩斯和华生动身前往萨克斯·科堡广场。",
+        "广场四周是两层高的旧砖房。铁栏杆围着一小片荒草和几丛褪了色的月桂。街角的褐色招牌上，杰贝兹·威尔逊的名字漆成白字，下面垂着三只金球。",
+        "车夫在广场边擦拭马具。"
+      ],
+      "calls": [
+        "5.holmes.detective.1",
+        "5.holmes.exchange.1",
+        "5.watson.travel.1",
+        "5.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 6,
+      "controller": "agent",
+      "input": "+",
+      "place": "当铺门前",
+      "clock": "12:01",
+      "elapsed_ms": 11331,
+      "visible": [
+        "福尔摩斯和华生动身前往当铺门前。",
+        "三只金球底下，一级石阶的边缘磨得发白。隔着店门的玻璃，只看得见柜台的一角，再往里便是一片昏暗。"
+      ],
+      "calls": [
+        "6.holmes.detective.1",
+        "6.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 7,
+      "controller": "agent",
+      "input": "+",
+      "place": "当铺门前",
+      "clock": "12:10",
+      "elapsed_ms": 8282,
+      "visible": [
+        "福尔摩斯侧过身子，隔着门上的玻璃往铺里看。",
+        "玻璃后面露出半截柜台。再往里就黑了，站在这级台阶上看不清后头的情形。"
+      ],
+      "calls": [
+        "7.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 8,
+      "controller": "agent",
+      "input": "+",
+      "place": "当铺门前",
+      "clock": "12:16",
+      "elapsed_ms": 20153,
+      "visible": [
+        "福尔摩斯：“劳驾，请问去河岸街怎么走？我找错了方向，想问个近路。”",
+        "文森特·斯波尔丁：“河岸街？顺着这巷子走，第三个路口向右拐，第四个向左。别绕远路，那前头正堵着车呢。”",
+        "一名脸刮得很干净的年轻人打开店门招呼来客。店门合拢时还留着一线窄缝。"
+      ],
+      "calls": [
+        "8.clerk.audit.1",
+        "8.clerk.dispatch.1",
+        "8.clerk.exchange.1",
+        "8.clerk.speak.1",
+        "8.holmes.detective.1",
+        "8.watson.initiative.1"
+      ],
+      "characters": [
+        {
+          "event": "E62",
+          "call": "8.clerk.speak.1",
+          "actor": "clerk",
+          "kind": "speak",
+          "private": false,
+          "text": "河岸街？顺着这巷子走，第三个路口向右拐，第四个向左。别绕远路，那前头正堵着车呢。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 9,
+      "controller": "agent",
+      "input": "+",
+      "place": "当铺门前",
+      "clock": "12:25",
+      "elapsed_ms": 15968,
+      "visible": [
+        "福尔摩斯仔细看看当铺伙计的穿戴。",
+        "那年轻人的裤子一到膝头便皱成一团。两膝的布都磨得很薄，上头沾满了污渍。"
+      ],
+      "calls": [
+        "9.holmes.detective.1",
+        "9.narrator.1",
+        "9.watson.initiative.1",
+        "9.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 10,
+      "controller": "agent",
+      "input": "+",
+      "place": "萨克斯·科堡广场",
+      "clock": "12:29",
+      "elapsed_ms": 33090,
+      "visible": [
+        "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+      ],
+      "calls": [
+        "10.holmes.audit.1",
+        "10.holmes.detective.1",
+        "10.holmes.detective.2",
+        "10.holmes.reflect.1",
+        "10.review.intent.1",
+        "10.watson.travel.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 11,
+      "controller": "agent",
+      "input": "+",
+      "place": "广场背街",
+      "clock": "12:33",
+      "elapsed_ms": 12346,
+      "visible": [
+        "福尔摩斯和华生动身前往广场背街。",
+        "绕过街角，马车的辘辘声盖过了人声。车轮一排挨着一排，行人贴着店窗穿行。高大的商号把方才那几排旧砖屋挡在了背后。",
+        "报童吆喝晚报，未停步。"
+      ],
+      "calls": [
+        "11.holmes.detective.1",
+        "11.watson.travel.1",
+        "11.world.offer.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 12,
+      "controller": "agent",
+      "input": "+",
+      "place": "广场背街",
+      "clock": "12:42",
+      "elapsed_ms": 9054,
+      "visible": [
+        "福尔摩斯沿街逐一认清店家的招牌。",
+        "从街角依次是莫蒂默烟草店、小报摊、都市郊区银行科堡分行、素食馆和麦克法兰马车厂。"
+      ],
+      "calls": [
+        "12.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 13,
+      "controller": "agent",
+      "input": "+",
+      "place": "广场背街",
+      "clock": "12:51",
+      "elapsed_ms": 8922,
+      "visible": [
+        "福尔摩斯比照两条街上各家铺面的位置。",
+        "科堡分行背后紧挨着威尔逊的当铺。"
+      ],
+      "calls": [
+        "13.holmes.detective.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 14,
+      "controller": "agent",
+      "input": "+",
+      "place": "萨克斯·科堡广场",
+      "clock": "12:55",
+      "elapsed_ms": 17671,
+      "visible": [
+        "一个念头忽然闪过福尔摩斯的脑海。若他中途能溜走，那磨破的膝盖便解释不通了？",
+        "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+      ],
+      "calls": [
+        "14.holmes.intention.1",
+        "14.holmes.reflect.1",
+        "14.review.intent.1",
+        "14.review.question.1",
+        "14.watson.travel.1",
+        "14.world.reflect.1"
+      ],
+      "characters": [],
+      "plan": {
+        "source": "14.holmes.intention.1",
+        "goal": "hours",
+        "action": "square"
+      }
+    },
+    {
+      "action_no": 15,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "13:20",
+      "elapsed_ms": 2159,
+      "visible": [
+        "福尔摩斯和华生动身前往贝克街起居室。"
+      ],
+      "calls": [
+        "15.watson.travel.1"
+      ],
+      "characters": [],
+      "plan": {
+        "source": "14.holmes.intention.1",
+        "goal": "hours",
+        "action": "baker"
+      }
+    },
+    {
+      "action_no": 16,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "13:26",
+      "elapsed_ms": 22418,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，您方才提到斯波尔丁摆弄相机就往地窖里钻——那相机是做什么用的？他钻下去多久才上来？”",
+        "杰贝兹·威尔逊没有答话。"
+      ],
+      "calls": [
+        "16.holmes.audit.1",
+        "16.holmes.detective.1",
+        "16.watson.initiative.1",
+        "16.wilson.audit.1",
+        "16.wilson.exchange.1",
+        "16.wilson.speak.1"
+      ],
+      "characters": [],
+      "plan": {
+        "source": "14.holmes.intention.1",
+        "goal": "hours",
+        "action": "hours"
+      }
+    },
+    {
+      "action_no": 17,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "13:33",
+      "elapsed_ms": 47419,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，恕我多嘴——您上午十点到下午两点抄书，中间若有人来当东西，您能搁下笔走开吗？还是说那间屋子根本不容您分心？”",
+        "杰贝兹·威尔逊：“走不开。罗斯亲口讲过，中途哪怕因病离开一回，这差事便永远丢了。我拿四镑周薪换八个礼拜的规矩，哪敢拿饭碗去接柜台上的散客？”",
+        "福尔摩斯：“您说得在理，饭碗要紧。可这八个礼拜里，您真就一步没挪过？哪怕去柜台递个物件也不行？”",
+        "杰贝兹·威尔逊：“一步没挪。罗斯讲得明白，中途哪怕因病离开一回，这差事便永远丢了。”"
+      ],
+      "calls": [
+        "17.clerk.dispatch.1",
+        "17.holmes.audit.1",
+        "17.holmes.detective.1",
+        "17.holmes.exchange.1",
+        "17.holmes.intention.1",
+        "17.holmes.speak.1",
+        "17.holmes.speak.2",
+        "17.wilson.audit.1",
+        "17.wilson.audit.2",
+        "17.wilson.exchange.1",
+        "17.wilson.exchange.2",
+        "17.wilson.speak.1",
+        "17.wilson.speak.2",
+        "17.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E136",
+          "call": "17.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "走不开。罗斯亲口讲过，中途哪怕因病离开一回，这差事便永远丢了。我拿四镑周薪换八个礼拜的规矩，哪敢拿饭碗去接柜台上的散客？",
+          "excerpt": false
+        },
+        {
+          "event": "E141",
+          "call": "17.wilson.speak.2",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "一步没挪。罗斯讲得明白，中途哪怕因病离开一回，这差事便永远丢了。",
+          "excerpt": true
+        }
+      ]
+    },
+    {
+      "action_no": 18,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "13:42",
+      "elapsed_ms": 26126,
+      "visible": [
+        "福尔摩斯端详威尔逊的两只衣袖。",
+        "右袖从袖口往上约五英寸都已磨亮。左袖的光滑斑块紧挨着肘部。"
+      ],
+      "calls": [
+        "18.holmes.detective.1",
+        "18.holmes.reflect.1",
+        "18.narrator.1",
+        "18.review.intent.1",
+        "18.watson.initiative.1",
+        "18.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 19,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "13:51",
+      "elapsed_ms": 2861,
+      "visible": [
+        "福尔摩斯仔细比对左右袖口的磨痕。",
+        "两处磨光的位置与长时间伏案书写相符。"
+      ],
+      "calls": [
+        "19.holmes.intention.1",
+        "19.review.question.1"
+      ],
+      "characters": [],
+      "plan": {
+        "source": "19.holmes.intention.1",
+        "goal": "deduce.cuff.writing_posture",
+        "action": "deduce.cuff.writing_posture"
+      }
+    },
+    {
+      "action_no": 20,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "13:57",
+      "elapsed_ms": 47815,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，恕我冒昧——您抄书用的是钢笔还是蘸水笔？可否让我看看袖口内侧，有无残留的墨迹？”",
+        "杰贝兹·威尔逊：“用的是鹅毛笔。头一天上工，我买了一便士一瓶的墨水，带上一支鹅毛笔和七张大稿纸。您要看袖口，尽管看，那上面的墨渍可是实打实的辛苦钱。”",
+        "福尔摩斯：“一便士的墨水，八个礼拜抄到B字头？这墨迹若是实打实的辛苦钱，怎会只染了袖口五寸，倒没渗进肘弯里去？”",
+        "杰贝兹·威尔逊：“您只看见袖口五寸，却没瞧见肘弯。抄书时胳膊得架在桌沿上用力，墨水自然只蹭到前臂。这姿势坐了八周，难道还能把墨迹渗进骨头里？”"
+      ],
+      "calls": [
+        "20.holmes.audit.1",
+        "20.holmes.audit.2",
+        "20.holmes.detective.1",
+        "20.holmes.exchange.1",
+        "20.holmes.speak.1",
+        "20.watson.initiative.1",
+        "20.wilson.audit.1",
+        "20.wilson.audit.2",
+        "20.wilson.exchange.1",
+        "20.wilson.exchange.2",
+        "20.wilson.speak.1",
+        "20.wilson.speak.2",
+        "20.world.floor.1",
+        "20.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E168",
+          "call": "20.wilson.speak.1",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "用的是鹅毛笔。头一天上工，我买了一便士一瓶的墨水，带上一支鹅毛笔和七张大稿纸。您要看袖口，尽管看，那上面的墨渍可是实打实的辛苦钱。",
+          "excerpt": false
+        },
+        {
+          "event": "E172",
+          "call": "20.wilson.speak.2",
+          "actor": "wilson",
+          "kind": "speak",
+          "private": false,
+          "text": "您只看见袖口五寸，却没瞧见肘弯。抄书时胳膊得架在桌沿上用力，墨水自然只蹭到前臂。这姿势坐了八周，难道还能把墨迹渗进骨头里？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 21,
+      "controller": "agent",
+      "input": "+",
+      "place": "贝克街起居室",
+      "clock": "14:03",
+      "elapsed_ms": 18778,
+      "visible": [
+        "福尔摩斯：“威尔逊先生，您说得在理——右手架桌沿蹭墨，左手按纸磨肘，一右一左正对得上。那么您抄书时，稿纸是摊在正前方还是偏左？我想知道那桌子有多大，够不够您同时摊开七张大纸。”",
+        "杰贝兹·威尔逊没有答话。"
+      ],
+      "calls": [
+        "21.holmes.detective.1",
+        "21.holmes.exchange.1",
+        "21.holmes.intention.1",
+        "21.wilson.exchange.1",
+        "21.wilson.speak.1",
+        "21.wilson.speak.2"
+      ],
+      "characters": [],
+      "plan": {
+        "source": "21.holmes.intention.1",
+        "goal": "pay",
+        "action": "pay"
+      }
+    },
+    {
+      "action_no": 22,
+      "controller": "agent",
+      "input": "+",
+      "place": "舰队街教皇巷七号",
+      "clock": "14:28",
+      "elapsed_ms": 27710,
+      "visible": [
+        "福尔摩斯和华生动身前往舰队街教皇巷七号。",
+        "教皇巷七号的木楼梯直通楼上，四号房的门关得严严实实。楼下是房东做会计生意的地方，窄窗底下摊着一本厚账簿。",
+        "送件人搁下包裹，抹汗。"
+      ],
+      "calls": [
+        "22.holmes.detective.1",
+        "22.holmes.reflect.1",
+        "22.review.intent.1",
+        "22.watson.travel.1",
+        "22.world.offer.1",
+        "22.world.reflect.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 23,
+      "controller": "agent",
+      "input": "+",
+      "place": "舰队街教皇巷七号",
+      "clock": "14:35",
+      "elapsed_ms": 39757,
+      "visible": [
+        "福尔摩斯：“先生，打扰您了。楼上四号房，您还记得租给过什么人没有？”",
+        "房东：“四号房？嗯，是个红头发的先生，自称威廉·莫里斯律师。不过昨天刚搬走，我可不敢替他担保什么。”",
+        "福尔摩斯：“莫里斯律师？这头衔倒是响亮。既然昨天才走，您收租金时可曾亲眼见过这位先生的真容，还是只凭那红头发认的人？”",
+        "房东：“哼，您问得刁。我收租只认钱不认脸，那红头发是进门时瞧见的，至于帽子底下藏的是律师还是骗子，我可没掀开验过。”"
+      ],
+      "calls": [
+        "23.holmes.audit.1",
+        "23.holmes.detective.1",
+        "23.holmes.exchange.1",
+        "23.holmes.intention.1",
+        "23.holmes.speak.1",
+        "23.landlord.audit.1",
+        "23.landlord.audit.2",
+        "23.landlord.audit.3",
+        "23.landlord.exchange.1",
+        "23.landlord.exchange.2",
+        "23.landlord.speak.1",
+        "23.landlord.speak.2",
+        "23.landlord.speak.3",
+        "23.review.question.1",
+        "23.watson.initiative.1",
+        "23.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E205",
+          "call": "23.landlord.speak.1",
+          "actor": "landlord",
+          "kind": "speak",
+          "private": false,
+          "text": "四号房？嗯，是个红头发的先生，自称威廉·莫里斯律师。不过昨天刚搬走，我可不敢替他担保什么。",
+          "excerpt": false
+        },
+        {
+          "event": "E210",
+          "call": "23.landlord.speak.3",
+          "actor": "landlord",
+          "kind": "speak",
+          "private": false,
+          "text": "哼，您问得刁。我收租只认钱不认脸，那红头发是进门时瞧见的，至于帽子底下藏的是律师还是骗子，我可没掀开验过。",
+          "excerpt": false
+        }
+      ],
+      "plan": {
+        "source": "23.holmes.intention.1",
+        "goal": "tenant",
+        "action": "tenant"
+      }
+    },
+    {
+      "action_no": 24,
+      "controller": "agent",
+      "input": "+",
+      "place": "舰队街教皇巷七号",
+      "clock": "14:44",
+      "elapsed_ms": 27635,
+      "visible": [
+        "福尔摩斯上楼看看四号房的门和走廊。",
+        "试拧四号房门把，门没有打开。门板正中有个小钉眼，边缘翘着浅色的木刺。这层走廊里看不见红发会的招牌。"
+      ],
+      "calls": [
+        "24.holmes.detective.1",
+        "24.holmes.detective.2",
+        "24.holmes.reflect.1",
+        "24.review.intent.1",
+        "24.world.interpret.1"
+      ],
+      "characters": []
+    },
+    {
+      "action_no": 25,
+      "controller": "agent",
+      "input": "+",
+      "place": "舰队街教皇巷七号",
+      "clock": "14:50",
+      "elapsed_ms": 40904,
+      "visible": [
+        "福尔摩斯：“房东先生，劳您再帮个忙——昨天那位红头发的莫里斯先生搬走时，可曾往门上钉过什么东西？我瞧那钉眼里的木茬子还是新的。”",
+        "房东：“钉东西？搬走那天我忙着收租单，没留意他手里攥着什么。您既瞧见木茬子新，那便是确凿了，我只管账目清楚。”"
+      ],
+      "calls": [
+        "25.holmes.audit.1",
+        "25.holmes.detective.1",
+        "25.holmes.reflect.1",
+        "25.landlord.audit.1",
+        "25.landlord.audit.2",
+        "25.landlord.exchange.1",
+        "25.landlord.speak.1",
+        "25.landlord.speak.2",
+        "25.world.reflect.1"
+      ],
+      "characters": [
+        {
+          "event": "E232",
+          "call": "25.landlord.speak.2",
+          "actor": "landlord",
+          "kind": "speak",
+          "private": false,
+          "text": "钉东西？搬走那天我忙着收租单，没留意他手里攥着什么。您既瞧见木茬子新，那便是确凿了，我只管账目清楚。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 26,
+      "controller": "agent",
+      "input": "+",
+      "place": "舰队街教皇巷七号",
+      "clock": "14:55",
+      "elapsed_ms": 32476,
+      "visible": [
+        "福尔摩斯：“房东先生，您只管账目清楚，我自然明白。不过那钉眼里的木茬子确实新鲜，若方便，请拿钥匙开一开四号房的门，我只瞧一眼里头有没有什么遗留——绝不动您一纸一账。”",
+        "房东：“行，钥匙给您。只瞧一眼就下来，别翻乱了我的账本，我下午还得把这几笔租金对清楚。”"
+      ],
+      "calls": [
+        "26.holmes.audit.1",
+        "26.holmes.detective.1",
+        "26.holmes.reflect.1",
+        "26.landlord.audit.1",
+        "26.landlord.exchange.1",
+        "26.landlord.speak.1",
+        "26.review.intent.1",
+        "26.watson.initiative.1",
+        "26.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E242",
+          "call": "26.landlord.speak.1",
+          "actor": "landlord",
+          "kind": "speak",
+          "private": false,
+          "text": "行，钥匙给您。只瞧一眼就下来，别翻乱了我的账本，我下午还得把这几笔租金对清楚。",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 27,
+      "controller": "agent",
+      "input": "+",
+      "place": "萨克斯·科堡广场",
+      "clock": "15:22",
+      "elapsed_ms": 67261,
+      "visible": [
+        "福尔摩斯和华生动身前往萨克斯·科堡广场。",
+        "华生：“房东只说没留意莫里斯手里攥着什么，并未证实他钉过东西。福尔摩斯，咱们现在是要去查那扇门的铰链，还是先弄明白这木茬子究竟是谁留下的？”",
+        "福尔摩斯：“华生，铰链是死的，木茬却是活的。房东没瞧见莫里斯手里攥着什么，可那浅色木刺分明是近一两天才翘起来的。咱们不必去猜谁的手，只消盯着这新鲜痕迹，便知告示何时钉上、又为何偏偏选在此刻。”",
+        "华生：“你断定木茬是近一两天翘起的，可我刚才只看见钉子眼，没凑近瞧那木刺的颜色。若这判断全凭肉眼远观，咱们是不是该先确认一下新鲜程度？”",
+        "福尔摩斯：“华生，别光盯着钉子眼。凑近点，瞧瞧木刺的颜色——若是浅白未氧化，便知是这两日才钉上的。这新鲜程度，可是咱们推断时间的唯一凭据。”"
+      ],
+      "calls": [
+        "27.holmes.audit.1",
+        "27.holmes.audit.2",
+        "27.holmes.detective.1",
+        "27.holmes.exchange.1",
+        "27.holmes.exchange.2",
+        "27.holmes.speak.1",
+        "27.holmes.speak.2",
+        "27.watson.audit.1",
+        "27.watson.audit.2",
+        "27.watson.audit.3",
+        "27.watson.audit.4",
+        "27.watson.exchange.1",
+        "27.watson.initiative.1",
+        "27.watson.speak.1",
+        "27.watson.speak.2",
+        "27.watson.speak.3",
+        "27.watson.speak.4",
+        "27.watson.travel.1",
+        "27.world.floor.1"
+      ],
+      "characters": [
+        {
+          "event": "E253",
+          "call": "27.watson.speak.2",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "房东只说没留意莫里斯手里攥着什么，并未证实他钉过东西。福尔摩斯，咱们现在是要去查那扇门的铰链，还是先弄明白这木茬子究竟是谁留下的？",
+          "excerpt": false
+        },
+        {
+          "event": "E257",
+          "call": "27.watson.speak.4",
+          "actor": "watson",
+          "kind": "speak",
+          "private": false,
+          "text": "你断定木茬是近一两天翘起的，可我刚才只看见钉子眼，没凑近瞧那木刺的颜色。若这判断全凭肉眼远观，咱们是不是该先确认一下新鲜程度？",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "action_no": 28,
+      "controller": "agent",
+      "input": "+",
+      "place": "萨克斯·科堡广场",
+      "clock": "15:31",
+      "elapsed_ms": 3855,
+      "visible": [
+        "福尔摩斯用手杖敲敲当铺前的人行道。",
+        "杖头敲在当铺正面的石板上，几处回声都短而实。"
+      ],
+      "calls": [
+        "28.holmes.intention.1",
+        "28.narrator.1",
+        "28.review.question.1"
+      ],
+      "characters": [],
+      "plan": {
+        "source": "28.holmes.intention.1",
+        "goal": "paving",
+        "action": "paving"
+      }
+    },
+    {
+      "action_no": 29,
+      "controller": "agent",
+      "input": "+",
+      "place": "萨克斯·科堡广场",
+      "clock": "21:00",
+      "elapsed_ms": 32247,
+      "visible": [
+        "福尔摩斯作出决定，请警方守住当铺，另派人在背街分行的地库守夜。",
+        "福尔摩斯在案卷中写道：“威尔逊先生，斯波尔丁的长裤两膝磨薄且沾着污渍，您又说他常趁您不在时往地窖钻。我怀疑地窖与紧邻的科堡分行之间恐怕有未探明的连通，今晚须守住分行金库，同时请斯波尔丁当面解释膝头的磨损。”",
+        "这份解释与案发前留下的痕迹相合。守夜的人在地库截住了从地下钻出来的来客，金币仍在箱里。"
+      ],
+      "calls": [
+        "29.holmes.reflect.1",
+        "29.holmes.revise.1",
+        "29.merryweather.dispatch.1",
+        "29.review.account.1",
+        "29.review.account.2",
+        "29.review.intent.1",
+        "29.review.intent.2",
+        "29.ross.dispatch.1"
+      ],
+      "characters": []
+    }
+  ]
+}

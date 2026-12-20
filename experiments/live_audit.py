@@ -57,6 +57,31 @@ def verify_usage(data, db):
     return dict(Counter(r[1] for r in rows))
 
 
+def plan_sources(events, calls):
+    """Trace a deterministic hop to the earlier choice by the same agent.
+
+    A free suggestion from the director is insufficient. The selection,
+    acceptance and enacted action must refer to the same goal.
+    """
+    pending, result = {}, {}
+    for e in events:
+        step = e["step"]
+        if e["kind"] == "commitment":
+            pending.clear()
+            matching = [k for k in calls if k.startswith(f"{step}.holmes.intention.")]
+            if matching and e["choice"] != "skip":
+                pending[e["choice"]] = (step, matching[-1])
+        if e["kind"] == "attention" and e.get("followed") and e["offered"] in pending:
+            origin, key = pending[e["offered"]]
+            if origin <= step <= origin + 8:
+                result[step] = dict(source=key, goal=e["offered"], action=e["method"])
+            if not e.get("route"):
+                pending.clear()
+    acts = {e["step"]: e for e in events if e["kind"] == "act"}
+    return {n: row for n, row in result.items() if n in acts and acts[n]["action"] == row["action"]
+            and acts[n].get("controller") == "agent" and acts[n]["tool"] in ("move", "inspect", "read", "ask")}
+
+
 def export(path, db):
     data = json.loads(path.read_text(encoding="utf8"))
     view = data["view"]
@@ -67,6 +92,7 @@ def export(path, db):
               "prologue": [s["text"] for s in view["story"][:view["openingCount"]]],
               "steps": []}
     speech = list(utterances(data))
+    plans = plan_sources(data["events"], data["calls"])
     events = {e["id"]: e for e in data["events"]}
     used = set()
     for row in data["turns"]:
@@ -80,7 +106,8 @@ def export(path, db):
         result["steps"].append({"action_no": step, "controller": source, "input": row["input"],
             "place": row["place"], "clock": row["time"], "elapsed_ms": row["ms"],
             "visible": [s["text"] for s in view["story"][row["start"]:row["stop"]]],
-            "calls": keys, "characters": [q for q in speech if q["event"] in ids]})
+            "calls": keys, "characters": [q for q in speech if q["event"] in ids],
+            **({"plan": plans[step]} if step in plans else {})})
     require(len(used) == len(data["calls"]), "unassigned calls")
     require(len(speech) == sum(len(r["characters"]) for r in result["steps"]), "lost a character line")
     return result
@@ -119,6 +146,15 @@ def check(result):
         require(not keys.intersection(calls) and len(keys) == len(row["calls"]), "duplicate model request")
         calls.update(keys)
         holmes = any(k.startswith(f"{n}.holmes.") for k in keys)
+        if "plan" in row:
+            plan = row["plan"]
+            src = plan["source"]
+            origin = int(src.split(".")[0])
+            require(owner == "agent" and src in calls and src.startswith(f"{origin}.holmes.intention.")
+                    and origin <= n <= origin + 8 and plan["goal"] and plan["action"], "invalid plan source")
+            first = result["steps"][origin - 1].get("plan", {})
+            require(first.get("source") == src and first.get("goal") == plan["goal"], "missing original choice")
+            holmes = True
         require(owner in ("player", "agent") and (owner == "agent") == holmes, "unexpected Holmes controller")
         for q in row["characters"]:
             k = q["call"]
