@@ -9,7 +9,8 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from agents import Decision
-from engine import Game, ROOT, open_replay
+from engine import CASES, PLAYABLE, RECORDINGS, Game, ROOT, open_replay
+from experiments.stability import clock_minutes
 from experiments.bookworld import Chat, STATE, simulation
 from experiments.probes import select
 from model import BudgetError, ModelError
@@ -122,6 +123,34 @@ class Integration(unittest.TestCase):
         self.assertEqual(g.view()["story"][:len(visible)], visible)
         self.assertEqual(g.stage, stage)
         self.assertFalse(g.view()["online"])
+
+    def test_first_middle_and_last_turn_takeover(self):
+        for run in PLAYABLE:
+            for case in CASES:
+                if not (RECORDINGS / run / f"{case}.json").exists():
+                    continue
+                for phase in range(3):
+                    with self.subTest(run=run, case=case, phase=phase):
+                        g = open_replay(case, run)
+                        for _ in range((1, g.tape_end // 2, g.tape_end)[phase]):
+                            g.step()
+                        if g.done:
+                            continue
+                        story = g.view()["story"]
+                        count, facts = len(g.events), set(g.known())
+                        g.step(text="我猜这里另有情况。")
+                        self.assertEqual(g.view()["story"][:len(story)], story)
+                        self.assertFalse(g.replaying or g.broker.live or g.view()["review"])
+                        self.assertEqual((len(g.events), g.known()), (count, facts))
+                        for _ in range(5):
+                            if g.done:
+                                break
+                            options = g.view()["choices"]
+                            self.assertTrue(options)
+                            tool = next((a for a in options if a["kind"] in ("inspect", "read", "ask")), options[0])
+                            g.step(tool["id"])
+                        times = [clock_minutes(e["time"]) for e in g.events]
+                        self.assertEqual(times, sorted(times))
 
     def test_broken_replay_rejects_missing_response(self):
         g = open_replay("league")

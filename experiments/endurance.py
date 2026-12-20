@@ -1,4 +1,4 @@
-"""Follow the first three evaluation runs beyond the scoring window, without changing it."""
+"""Continue frozen trajectories without changing the prefix used by the judge."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 
@@ -11,7 +11,9 @@ from experiments.stability import behavior, clock_minutes
 from model import BASE, Client, totals
 
 SERIES = {"scenes": ("trial04", "endurance"), "tuned": ("trial07", "endurance_tuned"),
-          "verified": ("trial10", "endurance_verified")}
+          "verified": ("trial10", "endurance_verified"),
+          "verified2": ("trial11", "endurance_verified2"),
+          "verified3": ("trial12", "endurance_verified3")}
 STEPS = 26
 
 
@@ -22,7 +24,8 @@ def run(case, client, series):
     path = root / run_name / "baker" / case / "tape.json"
     source = read_json(original / "tape.json")
     trace = read_json(original / "trace.json")
-    require(trace["chars"] >= 1500 and trace["completed_steps"] == source["steps"], "unfinished source")
+    require((trace["chars"] >= 1500 or trace["outcome"] or source["steps"] == STEPS)
+            and trace["completed_steps"] == source["steps"], "unfinished source")
     if not path.is_file():
         save(path, source)
     saved = read_json(path)
@@ -48,12 +51,18 @@ def replay(case, publish, series):
     tape = dict(short, steps=item["steps"], calls={**short["calls"], **item["extra"]})
     g = Game(case, recording=tape, playback=origin)
     start = None
+    # These diagnostics read answer labels only after steps have been committed.
+    # No signal is passed to the detective or to the generation client.
+    available = {"correct": [], "incorrect": []}
     for i in range(tape["steps"]):
         g.step()
+        for correct, label in ((True, "correct"), (False, "incorrect")):
+            if any(g.supported(goal) for goal in g.outcomes if goal["correct"] == correct):
+                available[label].append(i + 1)
         if i + 1 == short["steps"]:
             require(fingerprint(g.events) == read_json(RESULTS / origin / f"{case}.json")["event_sha256"],
                     "changed formal sample")
-            start = len(g.events), len(g.stage)
+            start = len(g.events), len(g.stage), set(g.known())
     require(start and (g.done or g.turns == STEPS) and g.turns <= STEPS, "early stop")
     require(sum(g.broker.counts.values()) == len(tape["calls"]), "unused response")
     times = [clock_minutes(e["time"]) for e in g.events]
@@ -67,6 +76,9 @@ def replay(case, publish, series):
                   scored_steps=short["steps"], tail=g.stage[start[1]:], outcome=g.outcome,
                   actions=[e["action"] for e in g.events[start[0]:] if e["kind"] == "act"],
                   behavior=behavior(g.events[start[0]:]))
+    if series.startswith("verified"):
+        result.update(eligible_after=available, acquired=sorted(g.known() - start[2]),
+                      minutes=clock_minutes(g.clock()), outcome_correct=g.solved)
     if publish:
         if (root / "trace.json").exists():
             trace = read_json(root / "trace.json")

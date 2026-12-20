@@ -26,6 +26,12 @@ class Verification(unittest.TestCase):
             self.assertEqual(g.objects["study_door"]["state"], "open")
             self.assertFalse(g.turns or speeches(g))
 
+    def test_explicit_confidentiality_in_dialogue(self):
+        g = Game("students")
+        g.step(text="我说，华生，这话只说给你听，我怀疑苏姆斯。")
+        self.assertEqual(speeches(g)[0]["to"], ["holmes", "watson"])
+        self.assertNotIn("只说给你听", str(g.people["soames"].obs))
+
     def test_model_cannot_overrule_recipient(self):
         for op in ("say", "0", "close"):
             g = Game("students", ask=lambda *a, **k: {"操作": op, "对象": "soames", "原话": "关门了吗？"})
