@@ -4,3 +4,4 @@
 data/sources/** -text
 data/texts/** -text
 data/index/** -text
+results/scores.csv -text
