@@ -8,7 +8,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from engine import CASES, Game, ROOT
+from engine import CASES, KERNELS, Game, ROOT
 from model import Client, totals
 
 
@@ -22,15 +22,17 @@ def save(path, value):
     tmp.replace(path)
 
 
-def play(case, client, run, steps, strategy="react", chars=0):
+def play(case, client, run, steps, strategy="react", chars=0, kernel=None):
     tag = f"{run}/baker/{case}"
     directory = ROOT / "runs" / tag
-    g = Game(case, ask=client, tag=tag, strategy=strategy, strict=True)
+    g = Game(case, ask=client, tag=tag, strategy=strategy, strict=True, kernel=kernel or "current")
     tape = directory / "tape.json"
     begin = time.monotonic()
     if tape.exists():
         previous = json.loads(tape.read_text(encoding="utf-8"))
-        if previous["strategy"] != strategy or previous["case"] != case or previous["schema"] not in (4, 5, 6):
+        if kernel is not None and previous["schema"] != KERNELS[kernel]:
+            raise ValueError("已有存档使用不同的交互策略，请换用新的运行名。")
+        if previous["strategy"] != strategy or previous["case"] != case or previous["schema"] not in KERNELS.values():
             raise ValueError("用不同的运行名开始新实验。")
         g.broker.schema = previous["schema"]
         g.broker.tape = previous["calls"]
@@ -61,6 +63,7 @@ if __name__ == "__main__":
     parser.add_argument("--steps", type=int, default=12)
     parser.add_argument("--chars", type=int, default=0, help="stop after a complete turn reaching this many visible characters")
     parser.add_argument("--strategy", choices=["react", "plan"], default="react")
+    parser.add_argument("--kernel", choices=KERNELS, help="默认 current，续跑时沿用原存档的版本")
     parser.add_argument("--online", action="store_true")
     parser.add_argument("--cap", type=float, default=10)
     args = parser.parse_args()
@@ -69,6 +72,7 @@ if __name__ == "__main__":
     caller = Client(args.cap) if args.online else None
     name = args.run if caller else "offline_" + args.run
     with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(lambda c: play(c, caller, name, args.steps, args.strategy, args.chars), dict.fromkeys(args.cases)))
+        list(pool.map(lambda c: play(c, caller, name, args.steps, args.strategy, args.chars, args.kernel),
+                      dict.fromkeys(args.cases)))
     if caller:
         print(totals(caller.path, name + "/baker/"))

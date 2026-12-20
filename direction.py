@@ -108,7 +108,7 @@ class WorldAgent:
         ttl = duration if type(duration) is int and 2 <= duration <= 5 else 3
         return name, phrase, "捎信" if raw.get("可托") == "捎信" else "留意", ttl
 
-    def interpret(self, text, scene, actions, people, aliases, verbs):
+    def interpret(self, text, scene, actions, people, aliases, verbs, *, player=False):
         """Return a capability of the current observer. IDs only have local scope."""
         text = text.strip()
         if not 1 <= len(text) <= 300:
@@ -118,8 +118,9 @@ class WorldAgent:
         people = {k: v for k, v in people.items() if k != "holmes"}
         private = bool(re.search(r"低声|悄悄|耳语|私下|只对|附耳", text))
         named = next((k for k, name in people.items() if name.split("·")[-1] in text or name in text), "")
-        speech_only = self.broker.verified and recipient.is_speech(text)
-        if self.broker.verified:
+        check_recipient = self.broker.verified or player
+        speech_only = check_recipient and recipient.is_speech(text)
+        if check_recipient:
             private = recipient.is_private(text)
             named = recipient.resolve(text, people) or ""
             if private and not named:
@@ -168,11 +169,11 @@ class WorldAgent:
             op, target = str(raw["操作"]), short(raw.get("对象"))
             quote = short(raw.get("原话"), 180)
             private = private or raw.get("私语") is True
-            if self.broker.verified and private and not named:
+            if check_recipient and private and not named:
                 return None
             if op.isdigit() and len(op) < 5 and int(op) < len(safe):
                 a = safe[int(op)]
-                if self.broker.verified and private and (a.kind != "ask" or a.target != named):
+                if check_recipient and private and (a.kind != "ask" or a.target != named):
                     return None
                 if private and not a.target:
                     return None
@@ -180,10 +181,10 @@ class WorldAgent:
                     return Action(a.kind, a.key, a.label, a.target, quote or text, private)
                 return a
             if op == "say" and quote and (target in people or (not target and not private)):
-                if self.broker.verified and private and target != named:
+                if check_recipient and private and target != named:
                     return None
                 return Action("say", "say", text, target, quote, private)
-            if op in verbs and not (self.broker.verified and private):
+            if op in verbs and not (check_recipient and private):
                 return Action("other", op, text, text=text)
             return None
 

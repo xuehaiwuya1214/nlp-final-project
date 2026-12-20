@@ -1,10 +1,16 @@
 """A name in the body of a whisper is not permission to hear it."""
 import unittest
 
-from recipient import is_private, resolve
+from recipient import called_on, is_private, resolve
 
 
 class Recipient(unittest.TestCase):
+    def test_unambiguous_vocative_required_to_redirect(self):
+        self.assertEqual(called_on("这事得有人担保——华生医生，您肯说一句吗？", self.people), "watson")
+        for line in ("您认识华生医生吗？", "华生医生，您先坐。", "华生，苏姆斯，你们愿意吗？",
+                     "华生，您愿意吗？您还记得他吗？", "他说“华生，您肯去吗”对吗？"):
+            self.assertFalse(called_on(line, self.people))
+
     people = {"soames": "苏姆斯", "watson": "华生", "wilson": "杰贝兹·威尔逊"}
 
     def test_direct_address_wins_regardless_of_cast_order(self):

@@ -5,7 +5,7 @@ import threading
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit,parse_qs
-from engine import PLAYABLE, ROOT, Game, catalog, open_replay
+from engine import KERNELS, PLAYABLE, ROOT, Game, catalog, open_replay
 from model import Client, BudgetError, ModelError
 
 ASSETS = {"/web/"+n: ROOT/"web"/n for n in ("index.html","style.css","app.js","art.svg")}
@@ -18,17 +18,18 @@ ASSETS["/favicon.ico"]=ASSETS["/web/art.svg"]
 
 class Server(ThreadingHTTPServer):
     daemon_threads=True
-    def __init__(self,port,ask=None,playback="trial03"):
+    def __init__(self,port,ask=None,playback="trial03",kernel="current"):
         self.sessions={}
         self.guard=threading.Lock()
         self.ask=ask
         self.playback=playback
+        self.kernel=kernel
         self.catalog=catalog()
         super().__init__(("127.0.0.1",port),Handler)
 
     def create(self,k,recording=False):
         g=(open_replay(k, self.playback) if recording else
-           Game(k, ask=self.ask, tag="demo", strict=bool(self.ask), playback=self.playback))
+           Game(k, ask=self.ask, tag="demo", strict=bool(self.ask), playback=self.playback, kernel=self.kernel))
         with self.guard:
             if len(self.sessions)>=40:
                 self.sessions.pop(next(iter(self.sessions)))
@@ -122,10 +123,11 @@ if __name__=="__main__":
     parser.add_argument("--open",action="store_true")
     parser.add_argument("--online",action="store_true")
     parser.add_argument("--playback", choices=PLAYABLE, default="trial03")
+    parser.add_argument("--kernel", choices=KERNELS, default="current", help="新局的在线策略，录制始终按原版本播放")
     parser.add_argument("--cap",type=float,default=10)
     opt=parser.parse_args()
     ask=Client(opt.cap) if opt.online else None
-    with Server(opt.port,ask,opt.playback) as srv:
+    with Server(opt.port,ask,opt.playback,opt.kernel) as srv:
         address=f"http://127.0.0.1:{srv.server_port}/"
         print("BakerWorld",address,"online" if ask else "offline",flush=True)
         if opt.open:

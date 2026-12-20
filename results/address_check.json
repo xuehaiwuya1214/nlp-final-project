@@ -1,0 +1,60 @@
+{
+  "run": "trial12",
+  "case": "league",
+  "steps": 14,
+  "source_schema": 6,
+  "schema": 7,
+  "model": "qwen3.8-flash",
+  "reused": 87,
+  "omitted": "14.holmes.exchange.2",
+  "identical_through": "E125",
+  "question": {
+    "id": "E126",
+    "text": "您说的倒不假，今晚确实是窗口。不过下地库这事总得有人替您担个保——华生医生，您肯说一句吗？",
+    "before": "holmes",
+    "after": "watson"
+  },
+  "answer": {
+    "id": "E128",
+    "who": "watson",
+    "kind": "speech",
+    "text": "肯。我跟他同住好几年，这位先生从不拿正经事开玩笑。"
+  },
+  "pending": {
+    "id": "E121",
+    "action": "slabs",
+    "owner": "merryweather",
+    "location": "bank"
+  },
+  "event_sha256": "f6781a636a663e594b36ba452840b6259b1df31c7d19b8a389358c3c215e6537",
+  "calls": {
+    "14.watson.exchange.1": {
+      "选": "reply",
+      "资料": [],
+      "同意": true,
+      "回应": "作答"
+    },
+    "14.watson.speak.1": {
+      "原话": "肯。我跟他同住好几年，这位先生从不拿正经事开玩笑。",
+      "动作": ""
+    },
+    "14.watson.audit.1": {
+      "越界": false,
+      "问题": "",
+      "证词": [
+        {
+          "编号": "m1",
+          "片段": "肯"
+        },
+        {
+          "编号": "m2",
+          "片段": "我跟他同住好几年"
+        },
+        {
+          "编号": "m3",
+          "片段": "这位先生从不拿正经事开玩笑"
+        }
+      ]
+    }
+  }
+}

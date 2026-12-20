@@ -1,6 +1,50 @@
 # 实验设置与复现
 
-实验比较两种多智能体系统从相同案情出发生成短剧本和对白的能力。我们把福尔摩斯也交给智能体，全程不输入玩家指令，不给出原著后续提纲。各系统生成之后，由不同模型匿名换序评阅。[主要结果](../results/README.md)以第三轮复测为准。
+实验比较多智能体系统从相同案情出发生成短剧本和对白的能力。我们把福尔摩斯也交给智能体，全程不输入玩家指令，不给出原著后续提纲。各系统生成之后，由不同模型匿名换序评阅。[多轮交互](../results/scenes/README.md)、[节奏调整](../results/tuned/README.md)和[转述及异地查证](../results/verified/README.md)均对照旧版与 BookWorld Free，[历史结果](../results/README.md)保留升级前的三轮实验。
+
+## 场景交互升级后的重复实验
+
+依据[场景交互评测协议](../experiments/scene-protocol.md)，我们固定第三轮旧版与 BookWorld 的完整输出，每个版本重新生成三轮，每轮、每案均重新初始化。新版与两个对照分别匿名换序评阅，每组使用原来的评委、评分标准、开场和人物资料。新版分数按配对组分别报告，避免将不同长度的对白和不同评审上下文混合。旧版与 BookWorld 共六条轨迹反复作为对照，每组九次配对只代表这三个案例的重复采样。
+
+| 生成代码 | 运行 | 主要调整 |
+|---|---|---|
+| `f5c0c88` | trial04 至 trial06 | 多轮交谈、角色动机、场景调度与现场操作 |
+| `8a338db` | trial07 至 trial09 | 减少重复追问，在交谈、查验、转场间切换 |
+| `1a16b67` | trial10 至 trial12 | 复核转述、拆信后就地询问、记录走过的路口 |
+
+下面的命令分别复算三批评分和验证延长轨迹。每条 stability 命令都逐步重放旧版与该批共十二条轨迹，复核 72 份评委输入、720 项评分、每条完整剧本和事件指纹。服务中断、输出过长或评审缺项时，只重试没有有效记录的请求。每份评分都绑定匿名次序、评委和输入指纹。
+
+trajectory 命令在剧本送评前缀上统计对白分布、重复操作和异地行动。endurance 命令重放从原存档接续到第 26 次主行动或提前结束的记录。前两批各延长首次运行的三案，第三批增加到九案，依次对应 verified、verified2、verified3。延长段独立保存，不计入评分。
+
+```sh
+python -B -X utf8 -m experiments.stability --check
+python -B -X utf8 -m experiments.stability --series tuned --check
+python -B -X utf8 -m experiments.stability --series verified --check
+python -B -X utf8 -m experiments.trajectory --details
+python -B -X utf8 -m experiments.endurance --check
+python -B -X utf8 -m experiments.endurance --series tuned --check
+python -B -X utf8 -m experiments.endurance --series verified --check
+python -B -X utf8 -m experiments.endurance --series verified2 --check
+python -B -X utf8 -m experiments.endurance --series verified3 --check
+```
+
+如只需检查已提交的全部材料，在项目根目录执行 `python -B -X utf8 -m experiments` 即可。它会验证历史阅读页、三批评测与十五条延长记录，并打印各版本分差和第三批的材料收集情况。
+
+**点名复测。** 我们在第三批生成结束后发现一条明确点名第三人的问句仍然传给了上一位发言者。当前默认策略 `current` 在第三版基础上修复了这项调度，同时在侦探误填操作编号时强调当前可用编号。运行 `python -B -X utf8 -m experiments.address_check --check` 可以重放相同前缀，核对接话人、入库权限和新增三次调用的结果。这次单场景补测独立于主表，主表仍采用三批的原始录制。
+
+**接手复测。** 当前内核还修正了证词齐全时误收起实物查验请求的问题。运行 `python -B -X utf8 -m unittest tests.test_continuation`，会在重放九条第三版延长记录后，按测试给出的固定路线接手。测试使用离线角色，检查系统能否正常执行各项操作以及在调查时限内结案。在线侦探从未看到这些路径。
+
+需要重新采样时，可使用下列命令。生成程序的 `--kernel` 还接受 `scenes`、`tuned`、`verified`，分别对应第一、第二、第三版。运行名应互不相同。样本和评委缓存保存在本地 runs 目录。每一组评阅只依赖项目内的第三轮冻结对照和新生成的记录，无需另行下载 BookWorld。
+
+```sh
+python -B -X utf8 -m experiments.baker --online --run repeat01 --kernel verified --cap 12 --strategy react --steps 26 --chars 1500
+python -B -X utf8 -m experiments.compare --run repeat01
+python -B -X utf8 -m experiments.compare --run repeat01 --online --cap 12
+python -B -X utf8 -m experiments.compare --run repeat01 --export
+python -B -X utf8 -m experiments.compare --run repeat01 --check
+```
+
+前三轮实验的生成和评分设置如下。场景交互重构更改了角色、交谈、场景控制和现场查验，沿用取样、打分与汇总规则。
 
 ## 与 BookWorld 的对应关系
 

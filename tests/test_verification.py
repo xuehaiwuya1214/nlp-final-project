@@ -3,11 +3,66 @@ import unittest
 
 from agents import Decision, supports_attribution
 from direction import Action
-from engine import Game
+from engine import KERNELS, Game, open_replay
 from tests.test_exchange import Cast, speeches
 
 
 class Verification(unittest.TestCase):
+    def test_described_shoes_still_require_a_display_after_takeover(self):
+        g = open_replay("students", "trial10")
+        while g.replaying:
+            g.step()
+        self.assertTrue({"practice.training", "practice.carried_shoes"} <= g.known())
+        self.assertNotIn("practice.shown_spikes", g.known())
+        self.assertFalse(g.supported({"requires": ["practice"]}))
+        i = next(i for i, a in enumerate(g.available()) if a.key == "practice")
+        g.step(g.mask(i))
+        self.assertIn("practice.shown_spikes", g.known())
+        self.assertTrue(g.supported({"requires": ["practice"]}))
+        self.assertNotIn("practice", [a.key for a in g.available()])
+    def test_invalid_detective_choice_repeats_only_the_current_options(self):
+        calls = []
+        def ask(prompt, packet, tag, **kw):
+            calls.append((packet, kw["temp"]))
+            return {"选": "9" if len(calls) == 1 else "0"}
+        g = Game("students", ask=ask, strict=True)
+        d = g.h.decide(g.scene(), "走哪条路？", {"0": "回到院子"}, Decision("0"), kind="detective")
+        self.assertEqual(d.verb, "0")
+        self.assertEqual(len(calls), 2)
+        self.assertNotIn("本次有效操作", calls[0][0])
+        self.assertEqual(calls[1][0]["本次有效操作"], {"0": "回到院子"})
+        self.assertLess(calls[1][1], calls[0][1])
+        self.assertEqual(g.turns, 0)
+
+    def test_named_third_listener_cannot_consent_for_original_witness(self):
+        cast = Cast(("soames", "我先问一件事——华生医生，您能作保吗？", "反问"),
+                    ("watson", "我可以担保。", "收束"),
+                    decisions={"watson": {"同意": True}})
+        g = Game("students", ask=cast, strict=True)
+        g.converse(Action("ask", "proofs", "查校样", "soames", "请取出校样让我看看。"))
+        self.assertEqual([(e["who"], e["target"]) for e in speeches(g)],
+                         [("holmes", "soames"), ("soames", "watson"), ("watson", "soames")])
+        self.assertFalse(any(e["kind"] == "display" for e in g.events))
+        self.assertNotIn("proofs.relocked", g.known())
+
+    def test_private_exchange_does_not_invite_a_named_third_party(self):
+        cast = Cast(("soames", "华生医生，您能作保吗？", "反问"))
+        g = Game("students", ask=cast, strict=True)
+        g.player_turn = True
+        g.converse(Action("say", "say", "询问", "soames", "您愿意解释一下吗？", True))
+        self.assertTrue(all(e["to"] == ["holmes", "soames"] for e in speeches(g)))
+        self.assertFalse(g.people["watson"].obs)
+
+    def test_historical_generation_modes_respect_player_whispers(self):
+        for kernel, version in KERNELS.items():
+            with self.subTest(kernel=kernel):
+                cast = Cast(("watson", "明白了。", "收束"))
+                g = Game("students", ask=cast, kernel=kernel)
+                g.step(text="低声说，华生，苏姆斯的话未必可靠。")
+                self.assertEqual(g.broker.schema, version)
+                self.assertEqual(speeches(g)[0]["to"], ["holmes", "watson"])
+                self.assertNotIn("未必可靠", str(g.people["soames"].obs))
+
     def test_whisper_keeps_actual_recipient_and_excludes_subject(self):
         msg = "低声说，华生，我怀疑苏姆斯在隐瞒，先不要告诉他。"
         for live in (False, True):

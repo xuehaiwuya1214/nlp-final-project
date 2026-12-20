@@ -10,6 +10,8 @@ from dataclasses import asdict, dataclass, field
 from casebook import Ledger
 from model import BudgetError, ModelError
 
+KERNELS = {"scenes": 4, "tuned": 5, "verified": 6, "current": 7}
+
 
 def short(value, size=100):
     return " ".join(value.split())[:size] if isinstance(value, str) else ""
@@ -59,7 +61,7 @@ class Broker:
         self.tape = None
         # v3 tapes must consume exactly their original requests and actions.
         self.legacy = False
-        self.schema = 6
+        self.schema = KERNELS["current"]
 
     @property
     def verified(self):
@@ -108,6 +110,14 @@ class Broker:
                     self.failures.append((key, str(exc)))
                 if str(exc).startswith(("http_401", "http_403")):
                     raise
+                if (self.schema >= 7 and role == "holmes.detective" and not trial
+                        and str(exc) == "schema" and packet.get("可选")):
+                    # A format retry has no state effects. Put the *current*
+                    # legal keys last, in case the model copied an earlier list.
+                    instruction += ("上次所选编号不在本次候选中。忽略之前见过的操作编号。"
+                                    "只在本次有效操作中选择，用键填入“选”，不能用描述代替。")
+                    packet = {**packet, "本次有效操作": packet["可选"]}
+                    temp = 0.1
                 if trial and self.strict:
                     raise
         self.output[key] = None

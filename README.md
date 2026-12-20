@@ -2,7 +2,7 @@
 
 贝克街案卷是一个基于福尔摩斯原著的多智能体互动推理系统。我们将《三个学生》《红发会》《巴斯克维尔的猎犬》整理成三个案件世界。人物各自保存经历、判断、关系和计划，世界引擎负责位置、时间、物件与消息传递。玩家能扮演福尔摩斯，也能让智能体独立调查，随时暂停接手。
 
-[运行原理](docs/method.md) · [三案数据](data/README.md) · [实验结果](results/README.md) · [方法复现](docs/experiment.md)
+[运行原理](docs/method.md) · [三案数据](data/README.md) · [三次改进的结果对比](results/iterations.md) · [最新实验和九份剧本](results/verified/README.md) · [方法复现](docs/experiment.md)
 
 ![贝克街案卷首页，选择三个学生、红发会或巴斯克维尔的猎犬](docs/home.png)
 
@@ -23,7 +23,13 @@ python -B -X utf8 server.py --port 0 --open
 | 离线自动演示 | 在新开的一局中打开“案卷”，选择“自动一步”或“连续调查”。固定策略可完整走到结案。结案后能复盘部分当时未见的事件。 |
 | 阅读对照结果 | 在文件管理器中直接打开 [results/index.html](results/index.html)。选择轮次、案件和评分维度，查看两个排列下的评语、原句和完整送评片段。内含剧透。 |
 
-演示服务只监听本机。控制台关闭后游戏进度失效。换看第二轮录制时，在启动命令末尾加 `--playback trial02`。录制保留的是模型的结构化回答，播放时引擎会重算现场。自动实验按片段长度停止，播放完可继续调查。
+演示服务只监听本机。控制台关闭后游戏进度失效。录制保留模型的结构化回答，播放时引擎重算现场。自动实验按片段长度停止，播放完可继续调查。
+
+双击脚本默认回放旧版 trial03。在线生成和批量实验使用最新内核。下列命令可离线观看新版，另外两轮为 trial11 和 trial12。界面沿用旧版轮次文案，实际录制以命令行参数为准。查看两地并行的完整读者剧本可直接打开[新版续写](results/verified/README.md)。
+
+```sh
+python -B -X utf8 server.py --port 0 --open --playback trial10
+```
 
 ### 在线生成
 
@@ -41,9 +47,29 @@ python -B -X utf8 server.py --online --cap 10 --port 0 --open
 | RQ2　偏离原著的行动能否产生持续后果 | World Agent 解释新意图并提出临时机会，World Engine 核验条件、更新状态、安排延迟事件 | 当铺伙计听到风声后可以写信示警。信件送达的时间影响同伙能否及时改主意 |
 | RQ3　对话与异地事件如何共同推进 | 角色决定是否接话，现场调度器处理插话和待答问题，统一时钟推进异地行动 | 华生在庄园行动时，福尔摩斯可以在伦敦查报纸。收到信封和读到信文分别发生 |
 
-[角色与发言](agents.py) · [侦探的 ReAct 和 Plan-and-Solve 策略](detective.py) · [世界智能体](direction.py) · [世界状态](world.py) · [事件调度](schedules.py) · [局部对话](dialogue.py) · [交互入口](engine.py)
+[角色与发言](agents.py) · [侦探的 ReAct 和 Plan-and-Solve 策略](detective.py) · [世界智能体](direction.py) · [世界状态](world.py) · [事件调度](schedules.py) · [多轮交互](interactions.py) · [节奏策略](pacing.py) · [交互入口](engine.py)
 
-## 无玩家复测
+## 内核改进对对白和互动节奏的影响
+
+我们为每个版本独立生成三轮三案，分别与重构前的贝克街案卷和 BookWorld Free 的固定录制比较。下表为第三版的九份新剧本。DeepSeek V4.1 Flash 在隐藏系统名的条件下交换两段文本的次序各评一次，满分 5 分。对白单独评分，互动节奏结合完整剧本片段评分。
+
+| 维度 | 第三版 | 旧版 | 同组分差 | 第三版 | BookWorld Free | 同组分差 |
+|---|---:|---:|---:|---:|---:|---:|
+| 对白均分 | 3.76 | 3.43 | **+0.33** | 3.54 | 3.33 | **+0.20** |
+| 互动节奏 | 3.50 | 3.22 | **+0.28** | 3.39 | 3.28 | **+0.11** |
+| 知识边界 | 3.56 | 3.50 | +0.06 | 3.83 | 2.28 | +1.56 |
+| 世界因果 | 3.61 | 3.50 | +0.11 | 4.06 | 2.78 | +1.28 |
+| 剧本均分 | 3.60 | 3.49 | +0.11 | 3.71 | 2.96 | +0.75 |
+
+同一批第三版剧本分别与两组对照配对。对手不同，评委给出的分数和每组配齐的对白长度也会变化。分差按舍入前的分数计算。与 BookWorld 相比，第三版在知识边界和世界因果上各有九胜，互动节奏为四胜两平三负。对白在《红发会》和《猎犬》领先，在《三个学生》仍落后。
+
+建议先读[《红发会》的银行交涉](results/verified/trial10-league.md#L133-L151)，观察人物如何从索要凭据谈到打开地库，再看[三次改进的得失](results/iterations.md)。模型对照沿用历史复测的六条对照轨迹，所有新版样本均纳入统计。
+
+第三版的九局都继续演化至第 26 个主行动，两局中断后从存档恢复。九局均未集齐正确结案的材料。评分后，我们修复了点名换人及实物查验权限，改进了无效操作编号的重试。按[指定路线接手](tests/test_continuation.py)后九局都能结案。接手测试和[点名复测](results/address_check.json)独立于表中分数。
+
+在线启动和批量生成均支持 `--kernel`。默认的 `current` 包含评分后的修正，`verified` 对应上表的第三版，`tuned` 为第二版，`scenes` 为第一版。此参数控制新局，录制按原版本回放。
+
+## 重构前的无玩家复测
 
 双方从相同的三段案情开场出发，使用 Qwen3.8 Flash 生成后续。我们对照了 [BookWorld 作者的 Free 模式](https://github.com/alienet1109/BookWorld/tree/a00371637ca805bf4625d4610c74764f9d83bdc2)，由 DeepSeek V4.1 Flash 匿名换序评分。下表为冻结方案后双方各自重新生成的结果，三案等权，满分 5 分。
 
@@ -62,10 +88,11 @@ python -B -X utf8 server.py --online --cap 10 --port 0 --open
 ```sh
 python -B -X utf8 validate.py
 python -B -X utf8 -m unittest discover
-python -B -X utf8 -m experiments.reader --check
+python -B -X utf8 -m experiments
+python -B -X utf8 -m experiments.trajectory
 ```
 
-三条命令依次回查原文和人物权限、测试交互与结案路径、复算评分并重放六份角色录制。重新生成样本、运行上游 BookWorld 和调用评委的步骤见[实验设置与复现](docs/experiment.md)。
+这些命令依次核对原文和人物权限、运行测试、复算全部历史与新版实验、统计剧本中对白和行动的分布。验证时无需密钥。重新生成样本、运行上游 BookWorld 和调用评委的步骤见[实验设置与复现](docs/experiment.md)。
 
 ## 来源
 

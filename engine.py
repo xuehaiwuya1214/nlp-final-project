@@ -10,9 +10,10 @@ from pathlib import Path
 import affordances
 import pacing
 import recipient
-from agents import Broker, attributes_claim
+from agents import Broker, KERNELS, attributes_claim
 from casebook import CASES, DATA, CaseBook, Entry, read_json
 from detective import Detective
+from dialogue import PHYSICAL
 from interactions import SceneConversation
 from grounding import draft_issue, repair_action
 from direction import Action, novel_terms
@@ -40,13 +41,17 @@ def catalog():
 
 class Game(SceneConversation):
     def __init__(self, case, *, ask=None, tag="demo", strategy="react", strict=False, recording=None,
-                 playback="trial03"):
+                 playback="trial03", kernel="current"):
         if case not in CASES:
             raise ValueError("没有这份委托。")
         if playback not in PLAYABLE:
             raise ValueError("没有这次录制。")
+        if kernel not in KERNELS:
+            raise ValueError("没有这套交互策略。")
         self.playback = playback
-        super().__init__(CaseBook(case), Broker(ask, tag, strict))
+        broker = Broker(ask, tag, strict)
+        broker.schema = KERNELS[kernel]
+        super().__init__(CaseBook(case), broker)
         self.id = secrets.token_hex(16)
         self.outcomes = read_json(DATA / "outcomes" / (case + ".json"))
         self.pending_speech = {}
@@ -59,7 +64,7 @@ class Game(SceneConversation):
         self.replaying = False
         self.problems = []
         if recording:
-            if recording.get("case") != case or recording.get("schema") not in (3, 4, 5, 6) or ask:
+            if recording.get("case") != case or recording.get("schema") not in (3, *KERNELS.values()) or ask:
                 raise ValueError("这份录制无法播放。")
             self.broker.schema = recording["schema"]
             self.broker.legacy = recording["schema"] == 3
@@ -117,6 +122,11 @@ class Game(SceneConversation):
                     continue
                 aux = set(self.book.parts(key, "memory", "cover"))
                 full = aux and aux <= known
+                if self.broker.schema >= 7 and key in PHYSICAL:
+                    # A witness can talk about both shoes without displaying
+                    # either. Their knowledge is not a receipt for the act.
+                    observed = set(self.book.parts(key, "observe", "event"))
+                    full = bool(observed) and observed <= known
                 if key in topics and (full or self.attempts[key] >= 2 or key in ("borrow", "compare", "door", "slabs")):
                     continue
                 a = Action("ask", key, ("再问一次 · " if self.attempts[key] else "") + row["label"], target)
@@ -164,9 +174,10 @@ class Game(SceneConversation):
         here = self.present(self.h.loc)
         people = {k: self.name(k) for k in sorted(here)}
         aliases = {k: v["aliases"] for k, v in self.book.tools.items()}
-        if self.broker.verified and recipient.is_speech(text):
+        if (self.player_turn or self.broker.verified) and recipient.is_speech(text):
             # Do not turn quoted references to mail, doors or objects into actions.
-            return self.world_agent.interpret(text, self.scene(), options, people, aliases, self.verbs())
+            return self.world_agent.interpret(text, self.scene(), options, people, aliases, self.verbs(),
+                                               player=self.player_turn)
         special = re.match("^(我说|低声|我怀疑|我猜|我推测|我认为|推测|我问|告诉|问)", text)
         if not special:
             if not self.broker.legacy and (probe := affordances.match(text, options)):
@@ -179,7 +190,8 @@ class Game(SceneConversation):
         if self.case == "hound" and "watson" not in here and "华生" in text and re.search("信|电报", text):
             if not special:
                 return Action("assign", "report", "写信给华生", text=text)
-        return self.world_agent.interpret(text, self.scene(), options, people, aliases, self.verbs())
+        return self.world_agent.interpret(text, self.scene(), options, people, aliases, self.verbs(),
+                                           player=self.player_turn)
 
     def detect(self, options):
         if not self.broker.live:
@@ -445,11 +457,11 @@ class Game(SceneConversation):
         if self.replaying and (action not in ("auto", "hint") or text):
             self.replaying = False
             self.broker.tape = None
-        if not self.broker.live and self.broker.schema < 6:
-            # Once a player takes over, old recordings no longer dictate how
-            # their free-form speech is addressed. Keep the legacy strategy.
-            self.broker.schema = 6
         options = self.available()
+        if not self.broker.live:
+            # Decode a takeover click using the menu the player actually
+            # saw. Further player actions use the current eligibility rules.
+            self.broker.schema = KERNELS["current"]
         self.player_turn = action != "auto" or bool(text.strip())
         self.broker.tick = self.turns + 1
         if action == "hint":
@@ -514,6 +526,7 @@ class Game(SceneConversation):
         if self.replaying and self.turns >= self.tape_end:
             self.replaying = False
             self.broker.tape = None
+            self.broker.schema = KERNELS["current"]
             if not self.done:
                 self.tell("hint", "本段自主录制到此为止。案卷和现场已保留，接下来由你接手。")
         self.rev += 1

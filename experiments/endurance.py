@@ -88,6 +88,7 @@ def replay(case, publish, series):
     require(read_json(path) == result, "invalid extension")
     print(case, result["scored_steps"], result["steps"], g.outcome or "尚未结案",
           result["actions"], result["behavior"])
+    return result
 
 
 def main():

@@ -4,6 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 import re
 import pacing
+import recipient
 
 from agents import Bid, Decision, Floor
 from dialogue import Conversation, PHYSICAL, QUESTIONS
@@ -273,7 +274,13 @@ class SceneConversation(Conversation):
                 any(r["who"] == bid.who and resembles(r["text"], line) > 0.67 for r in x.lines)):
             self.log("repeat_blocked", bid.who, "重复之前的话，停止。")
             return d, None
-        ans = self.speak(bid.who, line, target=bid.to, private=x.private, gesture=gesture,
+        target = bid.to
+        if self.broker.schema >= 7 and not x.private:
+            # Responding to A and asking B are compatible. The owner of a
+            # pending physical request stays unchanged, even when B answers.
+            listeners = {k: self.name(k) for k in x.audience.intersection(self.present(x.loc)) if k != bid.who}
+            target = recipient.called_on(line, listeners) or target
+        ans = self.speak(bid.who, line, target=target, private=x.private, gesture=gesture,
                          spans=spans, purpose=d.verb)
         return d, ans
 

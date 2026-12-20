@@ -219,6 +219,20 @@ def tables(summary, series="scenes"):
     return "\n".join(lines)
 
 
+def archive(series, publish=False):
+    output = RESULTS / series
+    result, scripts = verified(write=publish, series=series)
+    files = {**scripts, "README.md": tables(result, series),
+             "summary.json": json.dumps(result, ensure_ascii=False, indent=2) + "\n"}
+    if publish:
+        output.mkdir(parents=True, exist_ok=True)
+        for name, text in files.items():
+            (output / name).write_bytes(text.encode("utf8"))
+    for name, text in files.items():
+        require((output / name).read_text(encoding="utf8") == text, "changed " + name)
+    return result, files["README.md"]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--series", choices=SERIES, default="scenes")
@@ -226,18 +240,9 @@ def main():
     mode.add_argument("--export", action="store_true")
     mode.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    output = RESULTS / args.series
-    result, scripts = verified(write=args.export, series=args.series)
-    files = {**scripts, "README.md": tables(result, args.series),
-             "summary.json": json.dumps(result, ensure_ascii=False, indent=2) + "\n"}
-    if args.export:
-        output.mkdir(parents=True, exist_ok=True)
-        for name, text in files.items():
-            (output / name).write_bytes(text.encode("utf8"))
-    for name, text in files.items():
-        require((output / name).read_text(encoding="utf8") == text, "changed " + name)
+    _, doc = archive(args.series, args.export)
     print("Verified 12 engine trajectories, 72 blind judgments and 720 scores.")
-    print(files["README.md"])
+    print(doc)
 
 
 if __name__ == "__main__":

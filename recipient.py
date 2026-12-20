@@ -23,6 +23,31 @@ def is_speech(text: str) -> bool:
         r"^\s*(?:我)?(?:说|大声说|询问|追问|问|请问|告诉|对.{1,18}说|向.{1,18}打听)|[“”「」]", text))
 
 
+def called_on(line: str, people: dict[str, str]) -> str:
+    """A reply may end by asking a named *other* listener a question.
+
+    Accept just a clear vocative followed by second-person address in the
+    final question. Exclude reported quotations and ambiguous group calls.
+    """
+    if not line.endswith(("？", "?")):
+        return ""
+    question = re.split(r"[。！？!?]", line[:-1])[-1]
+    if re.search(r'''[“”‘’「」"']''', question):
+        return ""
+    parts = [s.strip() for s in re.split(r"[，,：:；;—…]+", question) if s.strip()]
+    calls = []
+    for i, piece in enumerate(parts[:-1]):
+        key = resolve(piece, people)
+        if not key:
+            continue
+        stem = re.sub(_TITLE + "$", "", piece)
+        if stem and stem in {re.sub(_TITLE + "$", "", v) for v in (people[key], people[key].split("·")[-1])}:
+            calls.append((i, key))
+    if len(calls) == 1 and re.match(r"(?:您|你)(?!们)", parts[calls[0][0] + 1]):
+        return calls[0][1]
+    return ""
+
+
 def resolve(text: str, people: dict[str, str]) -> str | None:
     """Return one local ID, '' for no local name, or None for ambiguity.
 
