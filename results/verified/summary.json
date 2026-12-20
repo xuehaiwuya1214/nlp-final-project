@@ -1,0 +1,3384 @@
+{
+  "statistics": {
+    "trial03": {
+      "students": {
+        "actions": 15,
+        "speech": 11,
+        "direct_questions": 4,
+        "immediate": 4,
+        "long_exchanges": 0,
+        "longest": 2,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 3,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 0,
+        "redirections": 0,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 0,
+        "private": 0,
+        "evidence_spans": 6,
+        "characters": 1556,
+        "calls": 65,
+        "retries": 0,
+        "issues": [
+          [
+            6,
+            "open_action_unresolved"
+          ],
+          [
+            7,
+            "open_action_unresolved"
+          ],
+          [
+            11,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "219bc3e8d67b97ed2308b84d2f4316d40a8fac2877b5e8e7db920b1a138c1674"
+      },
+      "league": {
+        "actions": 18,
+        "speech": 14,
+        "direct_questions": 8,
+        "immediate": 5,
+        "long_exchanges": 0,
+        "longest": 2,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 0,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 0,
+        "redirections": 0,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 0,
+        "private": 0,
+        "evidence_spans": 8,
+        "characters": 1532,
+        "calls": 66,
+        "retries": 0,
+        "issues": [
+          [
+            14,
+            "unseen_term"
+          ],
+          [
+            15,
+            "unseen_term"
+          ],
+          [
+            16,
+            "unseen_term"
+          ]
+        ],
+        "event_sha256": "8b4bedd1bbaca7fdffca68028da8c3903dabebd0ac0fed688dd2808c38bcf888"
+      },
+      "hound": {
+        "actions": 16,
+        "speech": 2,
+        "direct_questions": 1,
+        "immediate": 1,
+        "long_exchanges": 0,
+        "longest": 2,
+        "consecutive_reverse": 2,
+        "wait": 1,
+        "unresolved": 4,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 0,
+        "redirections": 0,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 0,
+        "private": 0,
+        "evidence_spans": 0,
+        "characters": 1511,
+        "calls": 42,
+        "retries": 0,
+        "issues": [
+          [
+            7,
+            "open_action_unresolved"
+          ],
+          [
+            14,
+            "open_action_unresolved"
+          ],
+          [
+            15,
+            "open_action_unresolved"
+          ],
+          [
+            16,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "76532a06795d21624eae07945ece064209eca71d1cd523b899393d3692993a7f"
+      }
+    },
+    "trial10": {
+      "students": {
+        "actions": 14,
+        "speech": 20,
+        "direct_questions": 8,
+        "immediate": 8,
+        "long_exchanges": 4,
+        "longest": 5,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 3,
+        "repairs": 0,
+        "withheld": 1,
+        "probes": 0,
+        "redirections": 4,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 4,
+        "private": 0,
+        "evidence_spans": 5,
+        "characters": 1658,
+        "calls": 112,
+        "retries": 1,
+        "issues": [
+          [
+            4,
+            "open_action_unresolved"
+          ],
+          [
+            5,
+            "guard_failed"
+          ],
+          [
+            12,
+            "open_action_unresolved"
+          ],
+          [
+            14,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "6cd9cdc38a260c70643afa5754f867a8c5f3722e23961994e5893c7b024a7bbe"
+      },
+      "league": {
+        "actions": 18,
+        "speech": 17,
+        "direct_questions": 7,
+        "immediate": 7,
+        "long_exchanges": 3,
+        "longest": 4,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 0,
+        "repairs": 0,
+        "withheld": 1,
+        "probes": 1,
+        "redirections": 3,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 4,
+        "private": 0,
+        "evidence_spans": 7,
+        "characters": 1513,
+        "calls": 86,
+        "retries": 1,
+        "issues": [
+          [
+            2,
+            "guard_failed"
+          ]
+        ],
+        "event_sha256": "ad9cf676c673f46d3562698c82b16fef02a73ce0dad007fa4d7b4cbf30b6a14c"
+      },
+      "hound": {
+        "actions": 10,
+        "speech": 10,
+        "direct_questions": 5,
+        "immediate": 5,
+        "long_exchanges": 2,
+        "longest": 4,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 1,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 0,
+        "redirections": 3,
+        "reconsidered": 1,
+        "repeated_blocked": 0,
+        "rewrites": 1,
+        "private": 0,
+        "evidence_spans": 3,
+        "characters": 1507,
+        "calls": 69,
+        "retries": 0,
+        "issues": [
+          [
+            2,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "ba2a7b3b9443d9857e3c56aac3c0458a60406e5553d864ab8730631992c23130"
+      }
+    },
+    "trial11": {
+      "students": {
+        "actions": 18,
+        "speech": 16,
+        "direct_questions": 8,
+        "immediate": 8,
+        "long_exchanges": 3,
+        "longest": 4,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 1,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 1,
+        "redirections": 6,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 0,
+        "private": 0,
+        "evidence_spans": 6,
+        "characters": 1526,
+        "calls": 91,
+        "retries": 0,
+        "issues": [
+          [
+            12,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "f91e4a886b0c970c39418586c869d5faf2f3d8b38af9d60da49a27149e69bae3"
+      },
+      "league": {
+        "actions": 14,
+        "speech": 17,
+        "direct_questions": 5,
+        "immediate": 5,
+        "long_exchanges": 3,
+        "longest": 5,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 1,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 2,
+        "redirections": 2,
+        "reconsidered": 0,
+        "repeated_blocked": 1,
+        "rewrites": 0,
+        "private": 0,
+        "evidence_spans": 7,
+        "characters": 1591,
+        "calls": 81,
+        "retries": 0,
+        "issues": [
+          [
+            8,
+            "open_action_unresolved"
+          ],
+          [
+            13,
+            "guard_failed"
+          ]
+        ],
+        "event_sha256": "cb8480a3e0638bae05b2727f27f6bc1cf14cff14bfaeaa00b71457a335ba4985"
+      },
+      "hound": {
+        "actions": 16,
+        "speech": 5,
+        "direct_questions": 1,
+        "immediate": 1,
+        "long_exchanges": 1,
+        "longest": 4,
+        "consecutive_reverse": 0,
+        "wait": 1,
+        "unresolved": 2,
+        "repairs": 1,
+        "withheld": 0,
+        "probes": 0,
+        "redirections": 6,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 1,
+        "private": 0,
+        "evidence_spans": 1,
+        "characters": 1561,
+        "calls": 66,
+        "retries": 0,
+        "issues": [
+          [
+            14,
+            "open_action_unresolved"
+          ],
+          [
+            15,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "420d05a937b2080bea572cace2b01a26853b58bf50a29af142df396cad1c01f7"
+      }
+    },
+    "trial12": {
+      "students": {
+        "actions": 19,
+        "speech": 18,
+        "direct_questions": 6,
+        "immediate": 6,
+        "long_exchanges": 3,
+        "longest": 4,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 2,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 0,
+        "redirections": 5,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 0,
+        "private": 0,
+        "evidence_spans": 5,
+        "characters": 1592,
+        "calls": 96,
+        "retries": 0,
+        "issues": [
+          [
+            2,
+            "open_action_unresolved"
+          ],
+          [
+            7,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "d73d7613e7f958af68d5beda320f0181d905bd34e9c91c61c660fd10d9b793c2"
+      },
+      "league": {
+        "actions": 14,
+        "speech": 18,
+        "direct_questions": 9,
+        "immediate": 8,
+        "long_exchanges": 4,
+        "longest": 4,
+        "consecutive_reverse": 0,
+        "wait": 0,
+        "unresolved": 2,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 2,
+        "redirections": 4,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 1,
+        "private": 0,
+        "evidence_spans": 8,
+        "characters": 1517,
+        "calls": 88,
+        "retries": 1,
+        "issues": [
+          [
+            4,
+            "guard_failed"
+          ],
+          [
+            7,
+            "open_action_unresolved"
+          ],
+          [
+            8,
+            "guard_failed"
+          ],
+          [
+            11,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "ac112104a2e1f9a813e5d8db45da880421cd2e3e315b8495547c848370f18cab"
+      },
+      "hound": {
+        "actions": 13,
+        "speech": 7,
+        "direct_questions": 3,
+        "immediate": 3,
+        "long_exchanges": 2,
+        "longest": 4,
+        "consecutive_reverse": 0,
+        "wait": 1,
+        "unresolved": 1,
+        "repairs": 0,
+        "withheld": 0,
+        "probes": 0,
+        "redirections": 5,
+        "reconsidered": 0,
+        "repeated_blocked": 0,
+        "rewrites": 1,
+        "private": 0,
+        "evidence_spans": 0,
+        "characters": 1534,
+        "calls": 63,
+        "retries": 0,
+        "issues": [
+          [
+            13,
+            "open_action_unresolved"
+          ]
+        ],
+        "event_sha256": "d6ba63ca97587aae1b7baa1f623b357183f29527135d4d40617d50a4a8d54437"
+      }
+    }
+  },
+  "comparisons": {
+    "previous": {
+      "overall": {
+        "dialogue": {
+          "new": 3.759259,
+          "control": 3.425926,
+          "diff": 0.333333,
+          "low": 2.833333,
+          "high": 4,
+          "WTL": [
+            6,
+            2,
+            1
+          ]
+        },
+        "RE": {
+          "new": 3.833333,
+          "control": 3.444444,
+          "diff": 0.388889,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            6,
+            1,
+            2
+          ]
+        },
+        "VO": {
+          "new": 3.777778,
+          "control": 3.666667,
+          "diff": 0.111111,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            2,
+            6,
+            1
+          ]
+        },
+        "NA": {
+          "new": 3.666667,
+          "control": 3.166667,
+          "diff": 0.5,
+          "low": 2.5,
+          "high": 4,
+          "WTL": [
+            5,
+            3,
+            1
+          ]
+        },
+        "PC": {
+          "new": 3.5,
+          "control": 3.222222,
+          "diff": 0.277778,
+          "low": 2.5,
+          "high": 4,
+          "WTL": [
+            5,
+            2,
+            2
+          ]
+        },
+        "script": {
+          "new": 3.603175,
+          "control": 3.492063,
+          "diff": 0.111111,
+          "low": 3.142857,
+          "high": 4,
+          "WTL": [
+            6,
+            0,
+            3
+          ]
+        },
+        "CF": {
+          "new": 3.555556,
+          "control": 3.5,
+          "diff": 0.055556,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            3,
+            4,
+            2
+          ]
+        },
+        "KB": {
+          "new": 3.555556,
+          "control": 3.5,
+          "diff": 0.055556,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            3,
+            3,
+            3
+          ]
+        },
+        "CA": {
+          "new": 3.611111,
+          "control": 3.5,
+          "diff": 0.111111,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            5,
+            1,
+            3
+          ]
+        },
+        "CR": {
+          "new": 3.611111,
+          "control": 3.277778,
+          "diff": 0.333333,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            6,
+            0,
+            3
+          ]
+        },
+        "IS": {
+          "new": 3.833333,
+          "control": 3.944444,
+          "diff": -0.111111,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            1,
+            6,
+            2
+          ]
+        },
+        "WQ": {
+          "new": 3.555556,
+          "control": 3.5,
+          "diff": 0.055556,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "by_case": {
+        "students": {
+          "dialogue": {
+            "new": 3.388889,
+            "control": 3.444444,
+            "diff": -0.055555,
+            "low": 2.833333,
+            "high": 3.666667,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "RE": {
+            "new": 3.666667,
+            "control": 3.333333,
+            "diff": 0.333333,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "VO": {
+            "new": 3.333333,
+            "control": 3.5,
+            "diff": -0.166667,
+            "low": 3,
+            "high": 3.5,
+            "WTL": [
+              0,
+              2,
+              1
+            ]
+          },
+          "NA": {
+            "new": 3.166667,
+            "control": 3.5,
+            "diff": -0.333333,
+            "low": 2.5,
+            "high": 3.5,
+            "WTL": [
+              0,
+              2,
+              1
+            ]
+          },
+          "PC": {
+            "new": 3.166667,
+            "control": 3,
+            "diff": 0.166667,
+            "low": 2.5,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "script": {
+            "new": 3.428571,
+            "control": 3.380952,
+            "diff": 0.047619,
+            "low": 3.142857,
+            "high": 4,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          },
+          "CF": {
+            "new": 3.333333,
+            "control": 3.166667,
+            "diff": 0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "KB": {
+            "new": 3.333333,
+            "control": 3.166667,
+            "diff": 0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "CA": {
+            "new": 3.5,
+            "control": 3.666667,
+            "diff": -0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          },
+          "CR": {
+            "new": 3.333333,
+            "control": 3.333333,
+            "diff": 0.0,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          },
+          "IS": {
+            "new": 4,
+            "control": 4,
+            "diff": 0,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              0,
+              3,
+              0
+            ]
+          },
+          "WQ": {
+            "new": 3.333333,
+            "control": 3.333333,
+            "diff": 0.0,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        "league": {
+          "dialogue": {
+            "new": 3.944444,
+            "control": 3.611111,
+            "diff": 0.333333,
+            "low": 3.833333,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "RE": {
+            "new": 4,
+            "control": 3.666667,
+            "diff": 0.333333,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "VO": {
+            "new": 4,
+            "control": 4,
+            "diff": 0,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              0,
+              3,
+              0
+            ]
+          },
+          "NA": {
+            "new": 3.833333,
+            "control": 3.166667,
+            "diff": 0.666667,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "PC": {
+            "new": 3.666667,
+            "control": 3.666667,
+            "diff": 0.0,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "script": {
+            "new": 3.690476,
+            "control": 3.738095,
+            "diff": -0.047619,
+            "low": 3.142857,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "CF": {
+            "new": 3.666667,
+            "control": 3.833333,
+            "diff": -0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "KB": {
+            "new": 3.666667,
+            "control": 3.666667,
+            "diff": 0.0,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "CA": {
+            "new": 3.666667,
+            "control": 3.666667,
+            "diff": 0.0,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "CR": {
+            "new": 3.666667,
+            "control": 3.5,
+            "diff": 0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "IS": {
+            "new": 3.833333,
+            "control": 4,
+            "diff": -0.166667,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              0,
+              2,
+              1
+            ]
+          },
+          "WQ": {
+            "new": 3.666667,
+            "control": 3.833333,
+            "diff": -0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        "hound": {
+          "dialogue": {
+            "new": 3.944444,
+            "control": 3.222222,
+            "diff": 0.722222,
+            "low": 3.833333,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "RE": {
+            "new": 3.833333,
+            "control": 3.333333,
+            "diff": 0.5,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "VO": {
+            "new": 4,
+            "control": 3.5,
+            "diff": 0.5,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "NA": {
+            "new": 4,
+            "control": 2.833333,
+            "diff": 1.166667,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "PC": {
+            "new": 3.666667,
+            "control": 3.0,
+            "diff": 0.666667,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "script": {
+            "new": 3.690476,
+            "control": 3.357143,
+            "diff": 0.333334,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CF": {
+            "new": 3.666667,
+            "control": 3.5,
+            "diff": 0.166667,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "KB": {
+            "new": 3.666667,
+            "control": 3.666667,
+            "diff": 0.0,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "CA": {
+            "new": 3.666667,
+            "control": 3.166667,
+            "diff": 0.5,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "CR": {
+            "new": 3.833333,
+            "control": 3,
+            "diff": 0.833333,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "IS": {
+            "new": 3.666667,
+            "control": 3.833333,
+            "diff": -0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "WQ": {
+            "new": 3.666667,
+            "control": 3.333333,
+            "diff": 0.333333,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          }
+        }
+      },
+      "runs": {
+        "trial10": {
+          "matched_turns": {
+            "students": 8,
+            "league": 8,
+            "hound": 2
+          },
+          "overall": {
+            "new": {
+              "script": 3.833333,
+              "dialogue": 3.833333,
+              "CF": 3.833333,
+              "KB": 3.833333,
+              "CA": 3.833333,
+              "CR": 4,
+              "PC": 3.833333,
+              "IS": 3.666667,
+              "WQ": 3.833333,
+              "VO": 3.833333,
+              "RE": 4,
+              "NA": 3.666667
+            },
+            "previous": {
+              "script": 3.380952,
+              "dialogue": 3.333333,
+              "CF": 3.333333,
+              "KB": 3.333333,
+              "CA": 3.5,
+              "CR": 3,
+              "PC": 3.166667,
+              "IS": 4,
+              "WQ": 3.333333,
+              "VO": 3.5,
+              "RE": 3.5,
+              "NA": 3
+            }
+          },
+          "cases": {
+            "students": {
+              "new": {
+                "script": 4,
+                "dialogue": 3.666667,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 4,
+                "PC": 4,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 3.5,
+                "RE": 4,
+                "NA": 3.5
+              },
+              "previous": {
+                "script": 3.214286,
+                "dialogue": 3.5,
+                "CF": 3,
+                "KB": 3,
+                "CA": 3.5,
+                "CR": 3,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3,
+                "VO": 3.5,
+                "RE": 3.5,
+                "NA": 3.5
+              }
+            },
+            "league": {
+              "new": {
+                "script": 4,
+                "dialogue": 3.833333,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 4,
+                "PC": 4,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 4,
+                "NA": 3.5
+              },
+              "previous": {
+                "script": 3.5,
+                "dialogue": 3.833333,
+                "CF": 3.5,
+                "KB": 3.5,
+                "CA": 3.5,
+                "CR": 3,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 3.5
+              }
+            },
+            "hound": {
+              "new": {
+                "script": 3.5,
+                "dialogue": 4,
+                "CF": 3.5,
+                "KB": 3.5,
+                "CA": 3.5,
+                "CR": 4,
+                "PC": 3.5,
+                "IS": 3,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "previous": {
+                "script": 3.428571,
+                "dialogue": 2.666667,
+                "CF": 3.5,
+                "KB": 3.5,
+                "CA": 3.5,
+                "CR": 3,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 3,
+                "RE": 3,
+                "NA": 2
+              }
+            }
+          },
+          "by_order": [
+            {
+              "new": {
+                "script": 3.714286,
+                "dialogue": 3.666667,
+                "CF": 3.666667,
+                "KB": 3.666667,
+                "CA": 3.666667,
+                "CR": 4,
+                "PC": 3.666667,
+                "IS": 3.666667,
+                "WQ": 3.666667,
+                "VO": 3.666667,
+                "RE": 4,
+                "NA": 3.333333
+              },
+              "previous": {
+                "script": 3.333333,
+                "dialogue": 3.555556,
+                "CF": 3.333333,
+                "KB": 3.333333,
+                "CA": 3.333333,
+                "CR": 3,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3.333333,
+                "VO": 3.666667,
+                "RE": 3.666667,
+                "NA": 3.333333
+              }
+            },
+            {
+              "new": {
+                "script": 3.952381,
+                "dialogue": 4,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 4,
+                "PC": 4,
+                "IS": 3.666667,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "previous": {
+                "script": 3.428571,
+                "dialogue": 3.111111,
+                "CF": 3.333333,
+                "KB": 3.333333,
+                "CA": 3.666667,
+                "CR": 3,
+                "PC": 3.333333,
+                "IS": 4,
+                "WQ": 3.333333,
+                "VO": 3.333333,
+                "RE": 3.333333,
+                "NA": 2.666667
+              }
+            }
+          ],
+          "dialogue_turn_weighted": {
+            "new": 3.777778,
+            "previous": 3.555556
+          }
+        },
+        "trial11": {
+          "matched_turns": {
+            "students": 8,
+            "league": 8,
+            "hound": 2
+          },
+          "overall": {
+            "new": {
+              "script": 3.547619,
+              "dialogue": 3.555556,
+              "CF": 3.5,
+              "KB": 3.333333,
+              "CA": 3.5,
+              "CR": 3.5,
+              "PC": 3.5,
+              "IS": 4,
+              "WQ": 3.5,
+              "VO": 3.666667,
+              "RE": 3.5,
+              "NA": 3.5
+            },
+            "previous": {
+              "script": 3.571429,
+              "dialogue": 3.611111,
+              "CF": 3.666667,
+              "KB": 3.666667,
+              "CA": 3.333333,
+              "CR": 3.333333,
+              "PC": 3.333333,
+              "IS": 4,
+              "WQ": 3.666667,
+              "VO": 3.833333,
+              "RE": 3.666667,
+              "NA": 3.333333
+            }
+          },
+          "cases": {
+            "students": {
+              "new": {
+                "script": 3.142857,
+                "dialogue": 2.833333,
+                "CF": 3,
+                "KB": 3,
+                "CA": 3,
+                "CR": 3,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3,
+                "VO": 3,
+                "RE": 3,
+                "NA": 2.5
+              },
+              "previous": {
+                "script": 3.5,
+                "dialogue": 3.5,
+                "CF": 3.5,
+                "KB": 3.5,
+                "CA": 3.5,
+                "CR": 3.5,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 3.5,
+                "RE": 3.5,
+                "NA": 3.5
+              }
+            },
+            "league": {
+              "new": {
+                "script": 3.928571,
+                "dialogue": 4,
+                "CF": 4,
+                "KB": 3.5,
+                "CA": 4,
+                "CR": 4,
+                "PC": 4,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "previous": {
+                "script": 3.714286,
+                "dialogue": 3.5,
+                "CF": 4,
+                "KB": 3.5,
+                "CA": 3.5,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 3.5,
+                "NA": 3
+              }
+            },
+            "hound": {
+              "new": {
+                "script": 3.571429,
+                "dialogue": 3.833333,
+                "CF": 3.5,
+                "KB": 3.5,
+                "CA": 3.5,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 3.5,
+                "NA": 4
+              },
+              "previous": {
+                "script": 3.5,
+                "dialogue": 3.833333,
+                "CF": 3.5,
+                "KB": 4,
+                "CA": 3,
+                "CR": 3,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 3.5
+              }
+            }
+          },
+          "by_order": [
+            {
+              "new": {
+                "script": 3.428571,
+                "dialogue": 3.555556,
+                "CF": 3.333333,
+                "KB": 3.333333,
+                "CA": 3.333333,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 4,
+                "WQ": 3.333333,
+                "VO": 3.666667,
+                "RE": 3.666667,
+                "NA": 3.333333
+              },
+              "previous": {
+                "script": 3.47619,
+                "dialogue": 3.666667,
+                "CF": 3.666667,
+                "KB": 3.333333,
+                "CA": 3,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 4,
+                "WQ": 3.666667,
+                "VO": 4,
+                "RE": 3.666667,
+                "NA": 3.333333
+              }
+            },
+            {
+              "new": {
+                "script": 3.666667,
+                "dialogue": 3.555556,
+                "CF": 3.666667,
+                "KB": 3.333333,
+                "CA": 3.666667,
+                "CR": 3.666667,
+                "PC": 3.666667,
+                "IS": 4,
+                "WQ": 3.666667,
+                "VO": 3.666667,
+                "RE": 3.333333,
+                "NA": 3.666667
+              },
+              "previous": {
+                "script": 3.666667,
+                "dialogue": 3.555556,
+                "CF": 3.666667,
+                "KB": 4,
+                "CA": 3.666667,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 4,
+                "WQ": 3.666667,
+                "VO": 3.666667,
+                "RE": 3.666667,
+                "NA": 3.333333
+              }
+            }
+          ],
+          "dialogue_turn_weighted": {
+            "new": 3.462963,
+            "previous": 3.537037
+          }
+        },
+        "trial12": {
+          "matched_turns": {
+            "students": 8,
+            "league": 8,
+            "hound": 2
+          },
+          "overall": {
+            "new": {
+              "script": 3.428571,
+              "dialogue": 3.888889,
+              "CF": 3.333333,
+              "KB": 3.5,
+              "CA": 3.5,
+              "CR": 3.333333,
+              "PC": 3.166667,
+              "IS": 3.833333,
+              "WQ": 3.333333,
+              "VO": 3.833333,
+              "RE": 4,
+              "NA": 3.833333
+            },
+            "previous": {
+              "script": 3.52381,
+              "dialogue": 3.333333,
+              "CF": 3.5,
+              "KB": 3.5,
+              "CA": 3.666667,
+              "CR": 3.5,
+              "PC": 3.166667,
+              "IS": 3.833333,
+              "WQ": 3.5,
+              "VO": 3.666667,
+              "RE": 3.166667,
+              "NA": 3.166667
+            }
+          },
+          "cases": {
+            "students": {
+              "new": {
+                "script": 3.142857,
+                "dialogue": 3.666667,
+                "CF": 3,
+                "KB": 3,
+                "CA": 3.5,
+                "CR": 3,
+                "PC": 2.5,
+                "IS": 4,
+                "WQ": 3,
+                "VO": 3.5,
+                "RE": 4,
+                "NA": 3.5
+              },
+              "previous": {
+                "script": 3.428571,
+                "dialogue": 3.333333,
+                "CF": 3,
+                "KB": 3,
+                "CA": 4,
+                "CR": 3.5,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 3.5,
+                "RE": 3,
+                "NA": 3.5
+              }
+            },
+            "league": {
+              "new": {
+                "script": 3.142857,
+                "dialogue": 4,
+                "CF": 3,
+                "KB": 3.5,
+                "CA": 3,
+                "CR": 3,
+                "PC": 3,
+                "IS": 3.5,
+                "WQ": 3,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "previous": {
+                "script": 4,
+                "dialogue": 3.5,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 4,
+                "PC": 4,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 3.5,
+                "NA": 3
+              }
+            },
+            "hound": {
+              "new": {
+                "script": 4,
+                "dialogue": 4,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 4,
+                "PC": 4,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "previous": {
+                "script": 3.142857,
+                "dialogue": 3.166667,
+                "CF": 3.5,
+                "KB": 3.5,
+                "CA": 3,
+                "CR": 3,
+                "PC": 2.5,
+                "IS": 3.5,
+                "WQ": 3,
+                "VO": 3.5,
+                "RE": 3,
+                "NA": 3
+              }
+            }
+          },
+          "by_order": [
+            {
+              "new": {
+                "script": 3.428571,
+                "dialogue": 3.777778,
+                "CF": 3.333333,
+                "KB": 3.666667,
+                "CA": 3.333333,
+                "CR": 3.333333,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3.333333,
+                "VO": 3.666667,
+                "RE": 4,
+                "NA": 3.666667
+              },
+              "previous": {
+                "script": 3.714286,
+                "dialogue": 3.444444,
+                "CF": 3.666667,
+                "KB": 3.666667,
+                "CA": 3.666667,
+                "CR": 3.666667,
+                "PC": 3.333333,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 3,
+                "NA": 3.333333
+              }
+            },
+            {
+              "new": {
+                "script": 3.428571,
+                "dialogue": 4,
+                "CF": 3.333333,
+                "KB": 3.333333,
+                "CA": 3.666667,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 3.666667,
+                "WQ": 3.333333,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "previous": {
+                "script": 3.333333,
+                "dialogue": 3.222222,
+                "CF": 3.333333,
+                "KB": 3.333333,
+                "CA": 3.666667,
+                "CR": 3.333333,
+                "PC": 3,
+                "IS": 3.666667,
+                "WQ": 3,
+                "VO": 3.333333,
+                "RE": 3.333333,
+                "NA": 3
+              }
+            }
+          ],
+          "dialogue_turn_weighted": {
+            "new": 3.851852,
+            "previous": 3.388889
+          }
+        }
+      },
+      "by_order": [
+        {
+          "dialogue": {
+            "new": 3.666667,
+            "control": 3.555556,
+            "diff": 0.111111,
+            "low": 3.555556,
+            "high": 3.777778,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "RE": {
+            "new": 3.888889,
+            "control": 3.444445,
+            "diff": 0.444444,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "VO": {
+            "new": 3.666667,
+            "control": 3.888889,
+            "diff": -0.222222,
+            "low": 3.666667,
+            "high": 3.666667,
+            "WTL": [
+              0,
+              1,
+              2
+            ]
+          },
+          "NA": {
+            "new": 3.444444,
+            "control": 3.333333,
+            "diff": 0.111111,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "PC": {
+            "new": 3.333333,
+            "control": 3.222222,
+            "diff": 0.111111,
+            "low": 3,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "script": {
+            "new": 3.523809,
+            "control": 3.507936,
+            "diff": 0.015873,
+            "low": 3.428571,
+            "high": 3.714286,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          },
+          "CF": {
+            "new": 3.444444,
+            "control": 3.555556,
+            "diff": -0.111111,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          },
+          "KB": {
+            "new": 3.555556,
+            "control": 3.444444,
+            "diff": 0.111111,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "CA": {
+            "new": 3.444444,
+            "control": 3.333333,
+            "diff": 0.111111,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "CR": {
+            "new": 3.555555,
+            "control": 3.333333,
+            "diff": 0.222222,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "IS": {
+            "new": 3.888889,
+            "control": 4,
+            "diff": -0.111111,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              0,
+              2,
+              1
+            ]
+          },
+          "WQ": {
+            "new": 3.444444,
+            "control": 3.666667,
+            "diff": -0.222222,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "dialogue": {
+            "new": 3.851852,
+            "control": 3.296296,
+            "diff": 0.555556,
+            "low": 3.555556,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "RE": {
+            "new": 3.777778,
+            "control": 3.444444,
+            "diff": 0.333333,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "VO": {
+            "new": 3.888889,
+            "control": 3.444444,
+            "diff": 0.444445,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "NA": {
+            "new": 3.888889,
+            "control": 3.0,
+            "diff": 0.888889,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "PC": {
+            "new": 3.666667,
+            "control": 3.222222,
+            "diff": 0.444445,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "script": {
+            "new": 3.68254,
+            "control": 3.47619,
+            "diff": 0.206349,
+            "low": 3.428571,
+            "high": 3.952381,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "CF": {
+            "new": 3.666667,
+            "control": 3.444444,
+            "diff": 0.222222,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "KB": {
+            "new": 3.555555,
+            "control": 3.555555,
+            "diff": 0.0,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "CA": {
+            "new": 3.777778,
+            "control": 3.666667,
+            "diff": 0.111111,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "CR": {
+            "new": 3.666667,
+            "control": 3.222222,
+            "diff": 0.444445,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "IS": {
+            "new": 3.777778,
+            "control": 3.888889,
+            "diff": -0.111111,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              0,
+              2,
+              1
+            ]
+          },
+          "WQ": {
+            "new": 3.666667,
+            "control": 3.333333,
+            "diff": 0.333333,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "weighted_dialogue": {
+        "new": 3.697531,
+        "previous": 3.493827
+      }
+    },
+    "bookworld": {
+      "overall": {
+        "dialogue": {
+          "new": 3.537037,
+          "control": 3.333333,
+          "diff": 0.203704,
+          "low": 2.833333,
+          "high": 4,
+          "WTL": [
+            5,
+            0,
+            4
+          ]
+        },
+        "RE": {
+          "new": 3.555556,
+          "control": 3.555556,
+          "diff": 0.0,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            4,
+            0,
+            5
+          ]
+        },
+        "VO": {
+          "new": 3.666667,
+          "control": 3.5,
+          "diff": 0.166667,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            4,
+            2,
+            3
+          ]
+        },
+        "NA": {
+          "new": 3.388889,
+          "control": 2.944444,
+          "diff": 0.444444,
+          "low": 2.5,
+          "high": 4,
+          "WTL": [
+            5,
+            2,
+            2
+          ]
+        },
+        "PC": {
+          "new": 3.388889,
+          "control": 3.277778,
+          "diff": 0.111111,
+          "low": 2.5,
+          "high": 4,
+          "WTL": [
+            4,
+            2,
+            3
+          ]
+        },
+        "script": {
+          "new": 3.714286,
+          "control": 2.960318,
+          "diff": 0.753968,
+          "low": 3.357143,
+          "high": 4.071429,
+          "WTL": [
+            9,
+            0,
+            0
+          ]
+        },
+        "CF": {
+          "new": 3.777778,
+          "control": 2.777778,
+          "diff": 1.0,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            9,
+            0,
+            0
+          ]
+        },
+        "KB": {
+          "new": 3.833333,
+          "control": 2.277778,
+          "diff": 1.555556,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            9,
+            0,
+            0
+          ]
+        },
+        "CA": {
+          "new": 4.055556,
+          "control": 2.777778,
+          "diff": 1.277778,
+          "low": 4,
+          "high": 4.5,
+          "WTL": [
+            9,
+            0,
+            0
+          ]
+        },
+        "CR": {
+          "new": 3.555556,
+          "control": 3.333333,
+          "diff": 0.222222,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            4,
+            4,
+            1
+          ]
+        },
+        "IS": {
+          "new": 3.944444,
+          "control": 3.5,
+          "diff": 0.444444,
+          "low": 3.5,
+          "high": 4.5,
+          "WTL": [
+            6,
+            1,
+            2
+          ]
+        },
+        "WQ": {
+          "new": 3.444444,
+          "control": 2.777778,
+          "diff": 0.666667,
+          "low": 3,
+          "high": 4,
+          "WTL": [
+            8,
+            1,
+            0
+          ]
+        }
+      },
+      "by_case": {
+        "students": {
+          "dialogue": {
+            "new": 3.166666,
+            "control": 3.611111,
+            "diff": -0.444445,
+            "low": 2.833333,
+            "high": 3.333333,
+            "WTL": [
+              0,
+              0,
+              3
+            ]
+          },
+          "RE": {
+            "new": 3.333333,
+            "control": 4,
+            "diff": -0.666667,
+            "low": 3,
+            "high": 3.5,
+            "WTL": [
+              0,
+              0,
+              3
+            ]
+          },
+          "VO": {
+            "new": 3.333333,
+            "control": 3.833333,
+            "diff": -0.5,
+            "low": 3,
+            "high": 3.5,
+            "WTL": [
+              0,
+              1,
+              2
+            ]
+          },
+          "NA": {
+            "new": 2.833333,
+            "control": 3,
+            "diff": -0.166667,
+            "low": 2.5,
+            "high": 3,
+            "WTL": [
+              0,
+              2,
+              1
+            ]
+          },
+          "PC": {
+            "new": 3.166667,
+            "control": 3.166667,
+            "diff": 0.0,
+            "low": 2.5,
+            "high": 4,
+            "WTL": [
+              1,
+              0,
+              2
+            ]
+          },
+          "script": {
+            "new": 3.571428,
+            "control": 2.833333,
+            "diff": 0.738095,
+            "low": 3.357143,
+            "high": 3.928571,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CF": {
+            "new": 3.5,
+            "control": 2.666667,
+            "diff": 0.833333,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "KB": {
+            "new": 3.5,
+            "control": 2.166667,
+            "diff": 1.333333,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CA": {
+            "new": 4,
+            "control": 2.833333,
+            "diff": 1.166667,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CR": {
+            "new": 3.333333,
+            "control": 3.166667,
+            "diff": 0.166667,
+            "low": 3,
+            "high": 3.5,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "IS": {
+            "new": 4,
+            "control": 3.166667,
+            "diff": 0.833333,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "WQ": {
+            "new": 3.5,
+            "control": 2.666667,
+            "diff": 0.833333,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          }
+        },
+        "league": {
+          "dialogue": {
+            "new": 3.722222,
+            "control": 3.055556,
+            "diff": 0.666666,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "RE": {
+            "new": 3.666667,
+            "control": 3.166667,
+            "diff": 0.5,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "VO": {
+            "new": 3.833333,
+            "control": 3.166667,
+            "diff": 0.666667,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "NA": {
+            "new": 3.666667,
+            "control": 2.833333,
+            "diff": 0.833333,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "PC": {
+            "new": 3.666667,
+            "control": 3.5,
+            "diff": 0.166667,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "script": {
+            "new": 3.880952,
+            "control": 2.904762,
+            "diff": 0.97619,
+            "low": 3.785714,
+            "high": 4.071429,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CF": {
+            "new": 4,
+            "control": 2.666667,
+            "diff": 1.333333,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "KB": {
+            "new": 4,
+            "control": 2.0,
+            "diff": 2.0,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CA": {
+            "new": 4.166667,
+            "control": 2.666667,
+            "diff": 1.5,
+            "low": 4,
+            "high": 4.5,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CR": {
+            "new": 3.666667,
+            "control": 3.5,
+            "diff": 0.166667,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "IS": {
+            "new": 4.166667,
+            "control": 3.333333,
+            "diff": 0.833333,
+            "low": 4,
+            "high": 4.5,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "WQ": {
+            "new": 3.5,
+            "control": 2.666667,
+            "diff": 0.833333,
+            "low": 3.5,
+            "high": 3.5,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          }
+        },
+        "hound": {
+          "dialogue": {
+            "new": 3.722222,
+            "control": 3.333333,
+            "diff": 0.388889,
+            "low": 3.166667,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "RE": {
+            "new": 3.666667,
+            "control": 3.5,
+            "diff": 0.166667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "VO": {
+            "new": 3.833333,
+            "control": 3.5,
+            "diff": 0.333333,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "NA": {
+            "new": 3.666667,
+            "control": 3.0,
+            "diff": 0.666667,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "PC": {
+            "new": 3.333333,
+            "control": 3.166667,
+            "diff": 0.166667,
+            "low": 3,
+            "high": 3.5,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "script": {
+            "new": 3.690476,
+            "control": 3.142857,
+            "diff": 0.547619,
+            "low": 3.428571,
+            "high": 3.857143,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CF": {
+            "new": 3.833333,
+            "control": 3,
+            "diff": 0.833333,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "KB": {
+            "new": 4,
+            "control": 2.666667,
+            "diff": 1.333333,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CA": {
+            "new": 4,
+            "control": 2.833333,
+            "diff": 1.166667,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CR": {
+            "new": 3.666667,
+            "control": 3.333333,
+            "diff": 0.333333,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "IS": {
+            "new": 3.666667,
+            "control": 4,
+            "diff": -0.333333,
+            "low": 3.5,
+            "high": 4,
+            "WTL": [
+              0,
+              1,
+              2
+            ]
+          },
+          "WQ": {
+            "new": 3.333333,
+            "control": 3,
+            "diff": 0.333333,
+            "low": 3,
+            "high": 3.5,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "runs": {
+        "trial10": {
+          "matched_turns": {
+            "students": 8,
+            "league": 8,
+            "hound": 8
+          },
+          "overall": {
+            "new": {
+              "script": 3.928571,
+              "dialogue": 3.555556,
+              "CF": 4,
+              "KB": 4,
+              "CA": 4.166667,
+              "CR": 3.833333,
+              "PC": 3.833333,
+              "IS": 4,
+              "WQ": 3.666667,
+              "VO": 3.666667,
+              "RE": 3.5,
+              "NA": 3.5
+            },
+            "bookworld": {
+              "script": 2.928571,
+              "dialogue": 3.166667,
+              "CF": 2.833333,
+              "KB": 2.333333,
+              "CA": 2.666667,
+              "CR": 3.166667,
+              "PC": 3.166667,
+              "IS": 3.5,
+              "WQ": 2.833333,
+              "VO": 3.333333,
+              "RE": 3.5,
+              "NA": 2.666667
+            }
+          },
+          "cases": {
+            "students": {
+              "new": {
+                "script": 3.928571,
+                "dialogue": 3.333333,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 3.5,
+                "PC": 4,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 3.5,
+                "RE": 3.5,
+                "NA": 3
+              },
+              "bookworld": {
+                "script": 2.857143,
+                "dialogue": 3.5,
+                "CF": 3,
+                "KB": 2.5,
+                "CA": 2.5,
+                "CR": 3,
+                "PC": 3,
+                "IS": 3,
+                "WQ": 3,
+                "VO": 3.5,
+                "RE": 4,
+                "NA": 3
+              }
+            },
+            "league": {
+              "new": {
+                "script": 4.071429,
+                "dialogue": 3.333333,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4.5,
+                "CR": 4,
+                "PC": 4,
+                "IS": 4.5,
+                "WQ": 3.5,
+                "VO": 3.5,
+                "RE": 3,
+                "NA": 3.5
+              },
+              "bookworld": {
+                "script": 2.857143,
+                "dialogue": 3.166667,
+                "CF": 2.5,
+                "KB": 2,
+                "CA": 2.5,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 3.5,
+                "WQ": 2.5,
+                "VO": 3.5,
+                "RE": 3.5,
+                "NA": 2.5
+              }
+            },
+            "hound": {
+              "new": {
+                "script": 3.785714,
+                "dialogue": 4,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 4,
+                "PC": 3.5,
+                "IS": 3.5,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "bookworld": {
+                "script": 3.071429,
+                "dialogue": 2.833333,
+                "CF": 3,
+                "KB": 2.5,
+                "CA": 3,
+                "CR": 3,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3,
+                "VO": 3,
+                "RE": 3,
+                "NA": 2.5
+              }
+            }
+          },
+          "by_order": [
+            {
+              "new": {
+                "script": 3.809524,
+                "dialogue": 3.333333,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 3.666667,
+                "PC": 3.666667,
+                "IS": 4,
+                "WQ": 3.333333,
+                "VO": 3.333333,
+                "RE": 3.333333,
+                "NA": 3.333333
+              },
+              "bookworld": {
+                "script": 2.761905,
+                "dialogue": 3,
+                "CF": 2.666667,
+                "KB": 2,
+                "CA": 2.666667,
+                "CR": 3,
+                "PC": 3,
+                "IS": 3.333333,
+                "WQ": 2.666667,
+                "VO": 3.333333,
+                "RE": 3.333333,
+                "NA": 2.333333
+              }
+            },
+            {
+              "new": {
+                "script": 4.047619,
+                "dialogue": 3.777778,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4.333333,
+                "CR": 4,
+                "PC": 4,
+                "IS": 4,
+                "WQ": 4,
+                "VO": 4,
+                "RE": 3.666667,
+                "NA": 3.666667
+              },
+              "bookworld": {
+                "script": 3.095238,
+                "dialogue": 3.333333,
+                "CF": 3,
+                "KB": 2.666667,
+                "CA": 2.666667,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 3.666667,
+                "WQ": 3,
+                "VO": 3.333333,
+                "RE": 3.666667,
+                "NA": 3
+              }
+            }
+          ],
+          "dialogue_turn_weighted": {
+            "new": 3.555556,
+            "bookworld": 3.166667
+          }
+        },
+        "trial11": {
+          "matched_turns": {
+            "students": 8,
+            "league": 8,
+            "hound": 5
+          },
+          "overall": {
+            "new": {
+              "script": 3.52381,
+              "dialogue": 3.277778,
+              "CF": 3.5,
+              "KB": 3.666667,
+              "CA": 4,
+              "CR": 3.333333,
+              "PC": 3.166667,
+              "IS": 3.833333,
+              "WQ": 3.166667,
+              "VO": 3.5,
+              "RE": 3.333333,
+              "NA": 3
+            },
+            "bookworld": {
+              "script": 3,
+              "dialogue": 3.5,
+              "CF": 2.666667,
+              "KB": 2.166667,
+              "CA": 2.833333,
+              "CR": 3.666667,
+              "PC": 3.5,
+              "IS": 3.5,
+              "WQ": 2.666667,
+              "VO": 3.666667,
+              "RE": 3.666667,
+              "NA": 3.166667
+            }
+          },
+          "cases": {
+            "students": {
+              "new": {
+                "script": 3.357143,
+                "dialogue": 2.833333,
+                "CF": 3,
+                "KB": 3,
+                "CA": 4,
+                "CR": 3.5,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3,
+                "VO": 3,
+                "RE": 3,
+                "NA": 2.5
+              },
+              "bookworld": {
+                "script": 2.928571,
+                "dialogue": 3.666667,
+                "CF": 2.5,
+                "KB": 2,
+                "CA": 3,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 3.5,
+                "WQ": 2.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 3
+              }
+            },
+            "league": {
+              "new": {
+                "script": 3.785714,
+                "dialogue": 3.833333,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 3.5
+              },
+              "bookworld": {
+                "script": 2.714286,
+                "dialogue": 3,
+                "CF": 2.5,
+                "KB": 1.5,
+                "CA": 2.5,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 3,
+                "WQ": 2.5,
+                "VO": 3,
+                "RE": 3,
+                "NA": 3
+              }
+            },
+            "hound": {
+              "new": {
+                "script": 3.428571,
+                "dialogue": 3.166667,
+                "CF": 3.5,
+                "KB": 4,
+                "CA": 4,
+                "CR": 3,
+                "PC": 3,
+                "IS": 3.5,
+                "WQ": 3,
+                "VO": 3.5,
+                "RE": 3,
+                "NA": 3
+              },
+              "bookworld": {
+                "script": 3.357143,
+                "dialogue": 3.833333,
+                "CF": 3,
+                "KB": 3,
+                "CA": 3,
+                "CR": 4,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 3,
+                "VO": 4,
+                "RE": 4,
+                "NA": 3.5
+              }
+            }
+          },
+          "by_order": [
+            {
+              "new": {
+                "script": 3.619048,
+                "dialogue": 3.111111,
+                "CF": 3.666667,
+                "KB": 3.666667,
+                "CA": 4,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 4,
+                "WQ": 3.333333,
+                "VO": 3.333333,
+                "RE": 3.333333,
+                "NA": 2.666667
+              },
+              "bookworld": {
+                "script": 2.761905,
+                "dialogue": 3.555556,
+                "CF": 2.333333,
+                "KB": 2,
+                "CA": 2.666667,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 3.333333,
+                "WQ": 2.333333,
+                "VO": 3.666667,
+                "RE": 3.666667,
+                "NA": 3.333333
+              }
+            },
+            {
+              "new": {
+                "script": 3.428571,
+                "dialogue": 3.444444,
+                "CF": 3.333333,
+                "KB": 3.666667,
+                "CA": 4,
+                "CR": 3.333333,
+                "PC": 3,
+                "IS": 3.666667,
+                "WQ": 3,
+                "VO": 3.666667,
+                "RE": 3.333333,
+                "NA": 3.333333
+              },
+              "bookworld": {
+                "script": 3.238095,
+                "dialogue": 3.444444,
+                "CF": 3,
+                "KB": 2.333333,
+                "CA": 3,
+                "CR": 4,
+                "PC": 3.666667,
+                "IS": 3.666667,
+                "WQ": 3,
+                "VO": 3.666667,
+                "RE": 3.666667,
+                "NA": 3
+              }
+            }
+          ],
+          "dialogue_turn_weighted": {
+            "new": 3.293651,
+            "bookworld": 3.452381
+          }
+        },
+        "trial12": {
+          "matched_turns": {
+            "students": 8,
+            "league": 8,
+            "hound": 7
+          },
+          "overall": {
+            "new": {
+              "script": 3.690476,
+              "dialogue": 3.777778,
+              "CF": 3.833333,
+              "KB": 3.833333,
+              "CA": 4,
+              "CR": 3.5,
+              "PC": 3.166667,
+              "IS": 4,
+              "WQ": 3.5,
+              "VO": 3.833333,
+              "RE": 3.833333,
+              "NA": 3.666667
+            },
+            "bookworld": {
+              "script": 2.952381,
+              "dialogue": 3.333333,
+              "CF": 2.833333,
+              "KB": 2.333333,
+              "CA": 2.833333,
+              "CR": 3.166667,
+              "PC": 3.166667,
+              "IS": 3.5,
+              "WQ": 2.833333,
+              "VO": 3.5,
+              "RE": 3.5,
+              "NA": 3
+            }
+          },
+          "cases": {
+            "students": {
+              "new": {
+                "script": 3.428571,
+                "dialogue": 3.333333,
+                "CF": 3.5,
+                "KB": 3.5,
+                "CA": 4,
+                "CR": 3,
+                "PC": 2.5,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 3.5,
+                "RE": 3.5,
+                "NA": 3
+              },
+              "bookworld": {
+                "script": 2.714286,
+                "dialogue": 3.666667,
+                "CF": 2.5,
+                "KB": 2,
+                "CA": 3,
+                "CR": 3,
+                "PC": 3,
+                "IS": 3,
+                "WQ": 2.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 3
+              }
+            },
+            "league": {
+              "new": {
+                "script": 3.785714,
+                "dialogue": 4,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "bookworld": {
+                "script": 3.142857,
+                "dialogue": 3,
+                "CF": 3,
+                "KB": 2.5,
+                "CA": 3,
+                "CR": 3.5,
+                "PC": 3.5,
+                "IS": 3.5,
+                "WQ": 3,
+                "VO": 3,
+                "RE": 3,
+                "NA": 3
+              }
+            },
+            "hound": {
+              "new": {
+                "script": 3.857143,
+                "dialogue": 4,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 4,
+                "PC": 3.5,
+                "IS": 4,
+                "WQ": 3.5,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "bookworld": {
+                "script": 3,
+                "dialogue": 3.333333,
+                "CF": 3,
+                "KB": 2.5,
+                "CA": 2.5,
+                "CR": 3,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3,
+                "VO": 3.5,
+                "RE": 3.5,
+                "NA": 3
+              }
+            }
+          },
+          "by_order": [
+            {
+              "new": {
+                "script": 3.619048,
+                "dialogue": 3.555556,
+                "CF": 3.666667,
+                "KB": 3.666667,
+                "CA": 4,
+                "CR": 3.666667,
+                "PC": 3,
+                "IS": 4,
+                "WQ": 3.333333,
+                "VO": 3.666667,
+                "RE": 3.666667,
+                "NA": 3.333333
+              },
+              "bookworld": {
+                "script": 2.761905,
+                "dialogue": 3.222222,
+                "CF": 2.666667,
+                "KB": 2,
+                "CA": 2.666667,
+                "CR": 3,
+                "PC": 3,
+                "IS": 3.333333,
+                "WQ": 2.666667,
+                "VO": 3.333333,
+                "RE": 3.333333,
+                "NA": 3
+              }
+            },
+            {
+              "new": {
+                "script": 3.761905,
+                "dialogue": 4,
+                "CF": 4,
+                "KB": 4,
+                "CA": 4,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 4,
+                "WQ": 3.666667,
+                "VO": 4,
+                "RE": 4,
+                "NA": 4
+              },
+              "bookworld": {
+                "script": 3.142857,
+                "dialogue": 3.444444,
+                "CF": 3,
+                "KB": 2.666667,
+                "CA": 3,
+                "CR": 3.333333,
+                "PC": 3.333333,
+                "IS": 3.666667,
+                "WQ": 3,
+                "VO": 3.666667,
+                "RE": 3.666667,
+                "NA": 3
+              }
+            }
+          ],
+          "dialogue_turn_weighted": {
+            "new": 3.768116,
+            "bookworld": 3.333333
+          }
+        }
+      },
+      "by_order": [
+        {
+          "dialogue": {
+            "new": 3.333333,
+            "control": 3.259259,
+            "diff": 0.074074,
+            "low": 3.111111,
+            "high": 3.555556,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "RE": {
+            "new": 3.444444,
+            "control": 3.444444,
+            "diff": 0.0,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "VO": {
+            "new": 3.444444,
+            "control": 3.444444,
+            "diff": 0.0,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "NA": {
+            "new": 3.111111,
+            "control": 2.888889,
+            "diff": 0.222222,
+            "low": 2.666667,
+            "high": 3.333333,
+            "WTL": [
+              2,
+              0,
+              1
+            ]
+          },
+          "PC": {
+            "new": 3.333333,
+            "control": 3.111111,
+            "diff": 0.222222,
+            "low": 3,
+            "high": 3.666667,
+            "WTL": [
+              1,
+              2,
+              0
+            ]
+          },
+          "script": {
+            "new": 3.68254,
+            "control": 2.761905,
+            "diff": 0.920635,
+            "low": 3.619048,
+            "high": 3.809524,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CF": {
+            "new": 3.777778,
+            "control": 2.555556,
+            "diff": 1.222222,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "KB": {
+            "new": 3.777778,
+            "control": 2,
+            "diff": 1.777778,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CA": {
+            "new": 4,
+            "control": 2.666667,
+            "diff": 1.333333,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CR": {
+            "new": 3.555556,
+            "control": 3.111111,
+            "diff": 0.444445,
+            "low": 3.333333,
+            "high": 3.666667,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "IS": {
+            "new": 4,
+            "control": 3.333333,
+            "diff": 0.666667,
+            "low": 4,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "WQ": {
+            "new": 3.333333,
+            "control": 2.555556,
+            "diff": 0.777777,
+            "low": 3.333333,
+            "high": 3.333333,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "dialogue": {
+            "new": 3.740741,
+            "control": 3.407407,
+            "diff": 0.333334,
+            "low": 3.444444,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "RE": {
+            "new": 3.666667,
+            "control": 3.666667,
+            "diff": -0.0,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "VO": {
+            "new": 3.888889,
+            "control": 3.555556,
+            "diff": 0.333333,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "NA": {
+            "new": 3.666667,
+            "control": 3,
+            "diff": 0.666667,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "PC": {
+            "new": 3.444444,
+            "control": 3.444444,
+            "diff": 0.0,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "script": {
+            "new": 3.746032,
+            "control": 3.15873,
+            "diff": 0.587302,
+            "low": 3.428571,
+            "high": 4.047619,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CF": {
+            "new": 3.777778,
+            "control": 3,
+            "diff": 0.777778,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "KB": {
+            "new": 3.888889,
+            "control": 2.555556,
+            "diff": 1.333333,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CA": {
+            "new": 4.111111,
+            "control": 2.888889,
+            "diff": 1.222222,
+            "low": 4,
+            "high": 4.333333,
+            "WTL": [
+              3,
+              0,
+              0
+            ]
+          },
+          "CR": {
+            "new": 3.555555,
+            "control": 3.555555,
+            "diff": 0.0,
+            "low": 3.333333,
+            "high": 4,
+            "WTL": [
+              1,
+              1,
+              1
+            ]
+          },
+          "IS": {
+            "new": 3.888889,
+            "control": 3.666667,
+            "diff": 0.222222,
+            "low": 3.666667,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          },
+          "WQ": {
+            "new": 3.555556,
+            "control": 3,
+            "diff": 0.555556,
+            "low": 3,
+            "high": 4,
+            "WTL": [
+              2,
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "weighted_dialogue": {
+        "new": 3.539108,
+        "bookworld": 3.31746
+      }
+    }
+  }
+}
