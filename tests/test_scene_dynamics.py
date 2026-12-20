@@ -1,14 +1,43 @@
 """Counterfactuals at scene boundaries, using the production event queue."""
+import random
 import unittest
 
 from agents import Decision
 from direction import Action
-from engine import Game
+from engine import CASES, Game
+from experiments.stability import clock_minutes
 from grounding import draft_issue, fresh_line, unsupported_quantity
 from tests.test_exchange import Cast, speeches
 
 
 class Scenes(unittest.TestCase):
+    def test_seeded_walks_on_all_public_actions(self):
+        # An offline check of the rules shared by people, agents and replays.
+        # These runs never enter the model-quality scores.
+        rng = random.Random(7)
+        for case in CASES:
+            for i in range(60):
+                g = Game(case)
+                for _ in range(30):
+                    if g.done:
+                        break
+                    choices = g.available()
+                    self.assertTrue(choices)
+                    recent = {e["action"] for e in g.events[-14:] if e["kind"] == "act"}
+                    fresh = [j for j, a in enumerate(choices) if a.key not in recent]
+                    idx = rng.choice(fresh or list(range(len(choices))))
+                    old, rev = len(g.events), g.rev
+                    g.step(g.mask(idx))
+                    self.assertEqual(g.rev, rev + 1)
+                    self.assertTrue(0 <= g.tick <= g.deadline)
+                    for event in g.events[old:]:
+                        if event["kind"] == "speech":
+                            self.assertIn(event["who"], event["to"])
+                            if event["private"]:
+                                self.assertEqual(set(event["to"]), {event["who"], event["target"]})
+                times = [clock_minutes(e["time"]) for e in g.events]
+                self.assertEqual(times, sorted(times), (case, i))
+
     def test_consent_after_a_challenge_uses_the_original_request_once(self):
         cast = Cast(("soames", "您何必要动它们呢？", "反问"),
                     ("holmes", "我想核对摆放的顺序。", "作答"),
