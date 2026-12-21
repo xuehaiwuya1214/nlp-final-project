@@ -1,0 +1,6464 @@
+{
+  "pilot": {
+    "profile": {
+      "scene": {
+        "script_chars": 1393,
+        "lines": 17.333333,
+        "script_speakers": 3.666667,
+        "dialogue_chars": 434,
+        "volume_chars": 434.666667,
+        "volume_lines": 8.333333,
+        "calls": 107,
+        "cny": 0.316935
+      },
+      "relay": {
+        "script_chars": 1403.333333,
+        "lines": 16.333333,
+        "script_speakers": 3.333333,
+        "dialogue_chars": 385.666667,
+        "volume_chars": 434,
+        "volume_lines": 9,
+        "calls": 101.333333,
+        "cny": 0.324346
+      },
+      "final": {
+        "script_chars": 1397.333333,
+        "lines": 13,
+        "script_speakers": 4,
+        "dialogue_chars": 337,
+        "volume_chars": 440.666667,
+        "volume_lines": 10.666667,
+        "calls": 96.333333,
+        "cny": 0.283392
+      },
+      "evolving": {
+        "script_chars": 1315.666667,
+        "lines": 9.333333,
+        "script_speakers": 3.333333,
+        "dialogue_chars": 740,
+        "volume_chars": 422.666667,
+        "volume_lines": 6.666667,
+        "calls": 43.333333,
+        "cny": 0.120662
+      }
+    },
+    "script": {
+      "board": {
+        "scene": {
+          "CF": 3.444444,
+          "KB": 3.5,
+          "CA": 3.444444,
+          "CR": 3.444444,
+          "PC": 3.444444,
+          "IS": 3.777778,
+          "WQ": 3.444444,
+          "mean": 3.5
+        },
+        "relay": {
+          "CF": 3.277778,
+          "KB": 3.388889,
+          "CA": 3.444444,
+          "CR": 3.333333,
+          "PC": 3.222222,
+          "IS": 3.888889,
+          "WQ": 3.388889,
+          "mean": 3.420635
+        },
+        "final": {
+          "CF": 3.444444,
+          "KB": 3.666667,
+          "CA": 3.777778,
+          "CR": 3.666667,
+          "PC": 3.388889,
+          "IS": 3.944444,
+          "WQ": 3.5,
+          "mean": 3.626984
+        },
+        "evolving": {
+          "CF": 3.444444,
+          "KB": 3.277778,
+          "CA": 3.388889,
+          "CR": 3.5,
+          "PC": 3.888889,
+          "IS": 3.722222,
+          "WQ": 3.5,
+          "mean": 3.531746
+        }
+      },
+      "pairs": {
+        "scene-relay": {
+          "CF": {
+            "left": 3.666667,
+            "right": 3.333333,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 1
+            },
+            "first": 0.333333,
+            "second": 0.333333
+          },
+          "KB": {
+            "left": 3.833333,
+            "right": 3.666667,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "CA": {
+            "left": 3.5,
+            "right": 3.5,
+            "delta": 0.0,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -1,
+              "hound": 0.5
+            },
+            "first": 0.333333,
+            "second": -0.333333
+          },
+          "CR": {
+            "left": 3.666667,
+            "right": 3.333333,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 1
+            },
+            "first": 0.333333,
+            "second": 0.333333
+          },
+          "PC": {
+            "left": 3.666667,
+            "right": 3.333333,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 1
+            },
+            "first": 0.333333,
+            "second": 0.333333
+          },
+          "IS": {
+            "left": 4,
+            "right": 4,
+            "delta": 0,
+            "wtl": [
+              0,
+              3,
+              0
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "WQ": {
+            "left": 3.666667,
+            "right": 3.5,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 0.5
+            },
+            "first": 0,
+            "second": 0.333333
+          },
+          "mean": {
+            "left": 3.714286,
+            "right": 3.52381,
+            "delta": 0.190476,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.714286,
+              "league": -0.714286,
+              "hound": 0.571429
+            },
+            "first": 0.238095,
+            "second": 0.142857
+          }
+        },
+        "scene-final": {
+          "CF": {
+            "left": 3.666667,
+            "right": 3.666667,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": 0.5
+            },
+            "first": 0,
+            "second": 0
+          },
+          "KB": {
+            "left": 3.5,
+            "right": 3.833333,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": -0.5
+            },
+            "first": 0.333333,
+            "second": -1
+          },
+          "CA": {
+            "left": 3.666667,
+            "right": 4,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": -0.666667
+          },
+          "CR": {
+            "left": 3.5,
+            "right": 4,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -1,
+              "hound": 0
+            },
+            "first": -0.666667,
+            "second": -0.333333
+          },
+          "PC": {
+            "left": 3.666667,
+            "right": 3.5,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -1,
+              "hound": 1
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "IS": {
+            "left": 3.833333,
+            "right": 4,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": -0.5
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "WQ": {
+            "left": 3.666667,
+            "right": 3.666667,
+            "delta": 0,
+            "wtl": [
+              0,
+              3,
+              0
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.642857,
+            "right": 3.809524,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -0.071429,
+              "league": -0.5,
+              "hound": 0.071429
+            },
+            "first": 0.0,
+            "second": -0.333333
+          }
+        },
+        "scene-evolving": {
+          "CF": {
+            "left": 3,
+            "right": 3.5,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": -1
+            },
+            "first": 0.333333,
+            "second": -1.333333
+          },
+          "KB": {
+            "left": 3.166667,
+            "right": 3.5,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": -0.5
+            },
+            "first": 0.333333,
+            "second": -1
+          },
+          "CA": {
+            "left": 3.166667,
+            "right": 3.5,
+            "delta": -0.333333,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -0.5,
+              "hound": -1
+            },
+            "first": 0.333333,
+            "second": -1
+          },
+          "CR": {
+            "left": 3.166667,
+            "right": 3.666667,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1,
+              "hound": -0.5
+            },
+            "first": -0.333333,
+            "second": -0.666667
+          },
+          "PC": {
+            "left": 3,
+            "right": 4,
+            "delta": -1.0,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -1.5,
+              "hound": -1
+            },
+            "first": -0.666667,
+            "second": -1.333333
+          },
+          "IS": {
+            "left": 3.5,
+            "right": 3.833333,
+            "delta": -0.333333,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -0.5,
+              "hound": -1
+            },
+            "first": 0,
+            "second": -0.666667
+          },
+          "WQ": {
+            "left": 3,
+            "right": 3.666667,
+            "delta": -0.666667,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1.5,
+              "hound": -0.5
+            },
+            "first": 0,
+            "second": -1.333333
+          },
+          "mean": {
+            "left": 3.142857,
+            "right": 3.666667,
+            "delta": -0.52381,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": 0.071429,
+              "league": -0.857143,
+              "hound": -0.785714
+            },
+            "first": 0.0,
+            "second": -1.047619
+          }
+        },
+        "relay-final": {
+          "CF": {
+            "left": 3.5,
+            "right": 3.5,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": 0.5
+            },
+            "first": 0,
+            "second": 0
+          },
+          "KB": {
+            "left": 3.333333,
+            "right": 3.833333,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.5,
+              "hound": -0.5
+            },
+            "first": 0,
+            "second": -1
+          },
+          "CA": {
+            "left": 3.666667,
+            "right": 3.666667,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": -0.333333
+          },
+          "CR": {
+            "left": 3.333333,
+            "right": 3.666667,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": -0.5
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "PC": {
+            "left": 3.5,
+            "right": 3.5,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": -0.333333
+          },
+          "IS": {
+            "left": 3.833333,
+            "right": 4,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "WQ": {
+            "left": 3.5,
+            "right": 3.666667,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.5,
+              "hound": -0.5
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.52381,
+            "right": 3.690476,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.142857,
+              "hound": -0.142857
+            },
+            "first": 0.047619,
+            "second": -0.380952
+          }
+        },
+        "relay-evolving": {
+          "CF": {
+            "left": 3,
+            "right": 3.5,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": -1
+            },
+            "first": 0,
+            "second": -1
+          },
+          "KB": {
+            "left": 3.166667,
+            "right": 3.166667,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 1,
+            "second": -1
+          },
+          "CA": {
+            "left": 3.166667,
+            "right": 3.333333,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": -0.5
+            },
+            "first": 0.666667,
+            "second": -1
+          },
+          "CR": {
+            "left": 3.333333,
+            "right": 3.5,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -1,
+              "hound": 0
+            },
+            "first": -0.333333,
+            "second": 0
+          },
+          "PC": {
+            "left": 2.833333,
+            "right": 3.833333,
+            "delta": -1.0,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -1,
+              "hound": -1.5
+            },
+            "first": -0.666667,
+            "second": -1.333333
+          },
+          "IS": {
+            "left": 3.833333,
+            "right": 3.666667,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": -0.5
+            },
+            "first": 0.666667,
+            "second": -0.333333
+          },
+          "WQ": {
+            "left": 3.166667,
+            "right": 3.5,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": -0.5
+            },
+            "first": 0,
+            "second": -0.666667
+          },
+          "mean": {
+            "left": 3.214286,
+            "right": 3.5,
+            "delta": -0.285714,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -0.142857,
+              "league": -0.142857,
+              "hound": -0.571429
+            },
+            "first": 0.190476,
+            "second": -0.761905
+          }
+        },
+        "final-evolving": {
+          "CF": {
+            "left": 3.166667,
+            "right": 3.333333,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": -0.5
+            },
+            "first": 0.666667,
+            "second": -1
+          },
+          "KB": {
+            "left": 3.333333,
+            "right": 3.166667,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 1,
+            "second": -0.666667
+          },
+          "CA": {
+            "left": 3.666667,
+            "right": 3.333333,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 1,
+            "second": -0.333333
+          },
+          "CR": {
+            "left": 3.333333,
+            "right": 3.333333,
+            "delta": 0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "PC": {
+            "left": 3.166667,
+            "right": 3.833333,
+            "delta": -0.666667,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": -1.5
+            },
+            "first": 0,
+            "second": -1.333333
+          },
+          "IS": {
+            "left": 3.833333,
+            "right": 3.666667,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": -0.5
+            },
+            "first": 0.666667,
+            "second": -0.333333
+          },
+          "WQ": {
+            "left": 3.166667,
+            "right": 3.333333,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": -0.5
+            },
+            "first": 0.666667,
+            "second": -1
+          },
+          "mean": {
+            "left": 3.380952,
+            "right": 3.428571,
+            "delta": -0.047619,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.285714,
+              "league": 0.0,
+              "hound": -0.428571
+            },
+            "first": 0.571429,
+            "second": -0.666667
+          }
+        }
+      }
+    },
+    "dialogue": {
+      "board": {
+        "scene": {
+          "VO": 3.888889,
+          "RE": 3.777778,
+          "NA": 3.444444,
+          "mean": 3.703704
+        },
+        "relay": {
+          "VO": 3.555556,
+          "RE": 3.722222,
+          "NA": 3.333333,
+          "mean": 3.537037
+        },
+        "final": {
+          "VO": 3.5,
+          "RE": 3.444444,
+          "NA": 3.222222,
+          "mean": 3.388889
+        },
+        "evolving": {
+          "VO": 3.611111,
+          "RE": 3.611111,
+          "NA": 3,
+          "mean": 3.407407
+        }
+      },
+      "pairs": {
+        "scene-relay": {
+          "VO": {
+            "left": 4,
+            "right": 3.5,
+            "delta": 0.5,
+            "wtl": [
+              2,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0,
+              "hound": 0.5
+            },
+            "first": 0.333333,
+            "second": 0.666667
+          },
+          "RE": {
+            "left": 4,
+            "right": 3.666667,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0,
+              "hound": 0.5
+            },
+            "first": 0,
+            "second": 0.666667
+          },
+          "NA": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": -0.333333,
+            "second": 0.666667
+          },
+          "mean": {
+            "left": 3.833333,
+            "right": 3.5,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.833333,
+              "league": -0.166667,
+              "hound": 0.333333
+            },
+            "first": -0.0,
+            "second": 0.666667
+          }
+        },
+        "scene-final": {
+          "VO": {
+            "left": 3.833333,
+            "right": 3.5,
+            "delta": 0.333333,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.666667
+          },
+          "RE": {
+            "left": 3.666667,
+            "right": 3.5,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.333333
+          },
+          "NA": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.333333
+          },
+          "mean": {
+            "left": 3.666667,
+            "right": 3.444444,
+            "delta": 0.222222,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.333333,
+              "hound": 0
+            },
+            "first": 0.0,
+            "second": 0.444444
+          }
+        },
+        "scene-evolving": {
+          "VO": {
+            "left": 3.833333,
+            "right": 3.5,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 1,
+              "hound": -0.5
+            },
+            "first": 0.333333,
+            "second": 0.333333
+          },
+          "RE": {
+            "left": 3.666667,
+            "right": 3.5,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 1,
+              "hound": -1
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "NA": {
+            "left": 3.333333,
+            "right": 2.666667,
+            "delta": 0.666667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 1.5,
+              "hound": -0.5
+            },
+            "first": 0.666667,
+            "second": 0.666667
+          },
+          "mean": {
+            "left": 3.611111,
+            "right": 3.222222,
+            "delta": 0.388889,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.666667,
+              "league": 1.166667,
+              "hound": -0.666667
+            },
+            "first": 0.444444,
+            "second": 0.333333
+          }
+        },
+        "relay-final": {
+          "VO": {
+            "left": 3.833333,
+            "right": 3.666667,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.333333
+          },
+          "RE": {
+            "left": 4,
+            "right": 3.5,
+            "delta": 0.5,
+            "wtl": [
+              2,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 0.666667,
+            "second": 0.333333
+          },
+          "NA": {
+            "left": 3.333333,
+            "right": 3.166667,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.722222,
+            "right": 3.444444,
+            "delta": 0.277778,
+            "wtl": [
+              2,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 0.666667,
+              "league": 0.166667,
+              "hound": 0.0
+            },
+            "first": 0.333333,
+            "second": 0.222222
+          }
+        },
+        "relay-evolving": {
+          "VO": {
+            "left": 3.333333,
+            "right": 3.666667,
+            "delta": -0.333333,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 1,
+              "hound": -1
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "RE": {
+            "left": 3.5,
+            "right": 3.666667,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 1,
+              "hound": -1
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "NA": {
+            "left": 3.333333,
+            "right": 3.166667,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 1.5,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.388889,
+            "right": 3.5,
+            "delta": -0.111111,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -0.833333,
+              "league": 1.166667,
+              "hound": -0.666667
+            },
+            "first": 0.0,
+            "second": -0.222222
+          }
+        },
+        "final-evolving": {
+          "VO": {
+            "left": 3.333333,
+            "right": 3.666667,
+            "delta": -0.333333,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 1,
+              "hound": -1
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "RE": {
+            "left": 3.333333,
+            "right": 3.666667,
+            "delta": -0.333333,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 1,
+              "hound": -1
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "NA": {
+            "left": 3.166667,
+            "right": 3.166667,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 1.5,
+              "hound": -0.5
+            },
+            "first": 0.333333,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.277778,
+            "right": 3.5,
+            "delta": -0.222222,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 1.166667,
+              "hound": -0.833333
+            },
+            "first": -0.111111,
+            "second": -0.333333
+          }
+        }
+      }
+    },
+    "matched": {
+      "totals": {
+        "scene": {
+          "steps": 28,
+          "records": 37,
+          "spoken": 62,
+          "npc": 35,
+          "initiatives": 12,
+          "shared": 7,
+          "uptake": 3,
+          "questions": 21,
+          "answered": 20,
+          "max_silent": 8,
+          "withheld": 2,
+          "moves": 7,
+          "nominated": 11,
+          "exposure": 22,
+          "adopted": 8,
+          "calls": 321
+        },
+        "relay": {
+          "steps": 28,
+          "records": 38,
+          "spoken": 41,
+          "npc": 24,
+          "initiatives": 8,
+          "shared": 8,
+          "uptake": 4,
+          "questions": 16,
+          "answered": 13,
+          "max_silent": 10,
+          "withheld": 1,
+          "moves": 5,
+          "nominated": 8,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 212
+        },
+        "final": {
+          "steps": 28,
+          "records": 34,
+          "spoken": 26,
+          "npc": 14,
+          "initiatives": 3,
+          "shared": 8,
+          "uptake": 2,
+          "questions": 11,
+          "answered": 8,
+          "max_silent": 15,
+          "withheld": 1,
+          "moves": 4,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 132
+        }
+      },
+      "trials": [
+        {
+          "case": "students",
+          "replicate": 1,
+          "stats": {
+            "scene": {
+              "steps": 10,
+              "records": 16,
+              "spoken": 25,
+              "npc": 13,
+              "initiatives": 4,
+              "shared": 3,
+              "uptake": 2,
+              "questions": 6,
+              "answered": 6,
+              "max_silent": 2,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 4,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 126
+            },
+            "relay": {
+              "steps": 10,
+              "records": 16,
+              "spoken": 17,
+              "npc": 9,
+              "initiatives": 3,
+              "shared": 3,
+              "uptake": 2,
+              "questions": 5,
+              "answered": 4,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 3,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 80
+            },
+            "final": {
+              "steps": 10,
+              "records": 15,
+              "spoken": 15,
+              "npc": 8,
+              "initiatives": 1,
+              "shared": 4,
+              "uptake": 1,
+              "questions": 5,
+              "answered": 4,
+              "max_silent": 2,
+              "withheld": 0,
+              "moves": 0,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 62
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 1,
+          "stats": {
+            "scene": {
+              "steps": 11,
+              "records": 12,
+              "spoken": 21,
+              "npc": 11,
+              "initiatives": 5,
+              "shared": 4,
+              "uptake": 1,
+              "questions": 8,
+              "answered": 7,
+              "max_silent": 2,
+              "withheld": 2,
+              "moves": 4,
+              "nominated": 6,
+              "exposure": 9,
+              "adopted": 4,
+              "calls": 122
+            },
+            "relay": {
+              "steps": 11,
+              "records": 12,
+              "spoken": 20,
+              "npc": 11,
+              "initiatives": 4,
+              "shared": 5,
+              "uptake": 2,
+              "questions": 10,
+              "answered": 8,
+              "max_silent": 2,
+              "withheld": 1,
+              "moves": 3,
+              "nominated": 5,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 105
+            },
+            "final": {
+              "steps": 11,
+              "records": 11,
+              "spoken": 9,
+              "npc": 4,
+              "initiatives": 1,
+              "shared": 4,
+              "uptake": 1,
+              "questions": 5,
+              "answered": 3,
+              "max_silent": 6,
+              "withheld": 1,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 53
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 1,
+          "stats": {
+            "scene": {
+              "steps": 7,
+              "records": 9,
+              "spoken": 16,
+              "npc": 11,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 4,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 1,
+              "exposure": 5,
+              "adopted": 0,
+              "calls": 73
+            },
+            "relay": {
+              "steps": 7,
+              "records": 10,
+              "spoken": 4,
+              "npc": 4,
+              "initiatives": 1,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 1,
+              "answered": 1,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 27
+            },
+            "final": {
+              "steps": 7,
+              "records": 8,
+              "spoken": 2,
+              "npc": 2,
+              "initiatives": 1,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 1,
+              "answered": 1,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 17
+            }
+          }
+        }
+      ]
+    },
+    "window": {
+      "totals": {
+        "scene": {
+          "steps": 28,
+          "records": 37,
+          "spoken": 62,
+          "npc": 35,
+          "initiatives": 12,
+          "shared": 7,
+          "uptake": 3,
+          "questions": 21,
+          "answered": 20,
+          "max_silent": 8,
+          "withheld": 2,
+          "moves": 7,
+          "nominated": 11,
+          "exposure": 22,
+          "adopted": 8,
+          "calls": 321
+        },
+        "relay": {
+          "steps": 37,
+          "records": 46,
+          "spoken": 60,
+          "npc": 35,
+          "initiatives": 11,
+          "shared": 8,
+          "uptake": 4,
+          "questions": 23,
+          "answered": 17,
+          "max_silent": 14,
+          "withheld": 2,
+          "moves": 9,
+          "nominated": 11,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 303
+        },
+        "final": {
+          "steps": 56,
+          "records": 50,
+          "spoken": 44,
+          "npc": 23,
+          "initiatives": 4,
+          "shared": 14,
+          "uptake": 2,
+          "questions": 15,
+          "answered": 12,
+          "max_silent": 24,
+          "withheld": 2,
+          "moves": 14,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 289
+        }
+      },
+      "trials": [
+        {
+          "case": "students",
+          "replicate": 1,
+          "stats": {
+            "scene": {
+              "steps": 10,
+              "records": 16,
+              "spoken": 25,
+              "npc": 13,
+              "initiatives": 4,
+              "shared": 3,
+              "uptake": 2,
+              "questions": 6,
+              "answered": 6,
+              "max_silent": 2,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 4,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 126
+            },
+            "relay": {
+              "steps": 13,
+              "records": 22,
+              "spoken": 21,
+              "npc": 11,
+              "initiatives": 3,
+              "shared": 3,
+              "uptake": 2,
+              "questions": 5,
+              "answered": 4,
+              "max_silent": 2,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 4,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 98
+            },
+            "final": {
+              "steps": 18,
+              "records": 22,
+              "spoken": 19,
+              "npc": 10,
+              "initiatives": 1,
+              "shared": 7,
+              "uptake": 1,
+              "questions": 7,
+              "answered": 6,
+              "max_silent": 6,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 102
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 1,
+          "stats": {
+            "scene": {
+              "steps": 11,
+              "records": 12,
+              "spoken": 21,
+              "npc": 11,
+              "initiatives": 5,
+              "shared": 4,
+              "uptake": 1,
+              "questions": 8,
+              "answered": 7,
+              "max_silent": 2,
+              "withheld": 2,
+              "moves": 4,
+              "nominated": 6,
+              "exposure": 9,
+              "adopted": 4,
+              "calls": 122
+            },
+            "relay": {
+              "steps": 12,
+              "records": 13,
+              "spoken": 24,
+              "npc": 13,
+              "initiatives": 4,
+              "shared": 5,
+              "uptake": 2,
+              "questions": 12,
+              "answered": 10,
+              "max_silent": 2,
+              "withheld": 1,
+              "moves": 3,
+              "nominated": 5,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 118
+            },
+            "final": {
+              "steps": 23,
+              "records": 15,
+              "spoken": 14,
+              "npc": 6,
+              "initiatives": 1,
+              "shared": 7,
+              "uptake": 1,
+              "questions": 6,
+              "answered": 4,
+              "max_silent": 6,
+              "withheld": 2,
+              "moves": 8,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 113
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 1,
+          "stats": {
+            "scene": {
+              "steps": 7,
+              "records": 9,
+              "spoken": 16,
+              "npc": 11,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 4,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 1,
+              "exposure": 5,
+              "adopted": 0,
+              "calls": 73
+            },
+            "relay": {
+              "steps": 12,
+              "records": 11,
+              "spoken": 15,
+              "npc": 11,
+              "initiatives": 4,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 6,
+              "answered": 3,
+              "max_silent": 10,
+              "withheld": 1,
+              "moves": 4,
+              "nominated": 2,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 87
+            },
+            "final": {
+              "steps": 15,
+              "records": 13,
+              "spoken": 11,
+              "npc": 7,
+              "initiatives": 2,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 2,
+              "max_silent": 12,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 74
+            }
+          }
+        }
+      ]
+    }
+  },
+  "main": {
+    "profile": {
+      "coupled": {
+        "script_chars": 1403.666667,
+        "lines": 16.555556,
+        "script_speakers": 3.444444,
+        "dialogue_chars": 470.555556,
+        "volume_chars": 447,
+        "volume_lines": 7.555556,
+        "calls": 103.444444,
+        "cny": 0.319495
+      },
+      "final": {
+        "script_chars": 1403.111111,
+        "lines": 12.777778,
+        "script_speakers": 3.777778,
+        "dialogue_chars": 349.777778,
+        "volume_chars": 447.555556,
+        "volume_lines": 10.444444,
+        "calls": 91,
+        "cny": 0.269867
+      },
+      "evolving": {
+        "script_chars": 1412.888889,
+        "lines": 8.111111,
+        "script_speakers": 2.888889,
+        "dialogue_chars": 938.666667,
+        "volume_chars": 441.222222,
+        "volume_lines": 5.111111,
+        "calls": 36.555556,
+        "cny": 0.10774
+      }
+    },
+    "script": {
+      "board": {
+        "coupled": {
+          "CF": 3.388889,
+          "KB": 3.444444,
+          "CA": 3.333333,
+          "CR": 3.305556,
+          "PC": 3.305556,
+          "IS": 3.694444,
+          "WQ": 3.25,
+          "mean": 3.388889
+        },
+        "final": {
+          "CF": 3.444444,
+          "KB": 3.638889,
+          "CA": 3.777778,
+          "CR": 3.444444,
+          "PC": 3.361111,
+          "IS": 3.888889,
+          "WQ": 3.416667,
+          "mean": 3.56746
+        },
+        "evolving": {
+          "CF": 3.472222,
+          "KB": 3.361111,
+          "CA": 3.361111,
+          "CR": 3.555556,
+          "PC": 3.722222,
+          "IS": 3.833333,
+          "WQ": 3.527778,
+          "mean": 3.547619
+        }
+      },
+      "pairs": {
+        "coupled-final": {
+          "CF": {
+            "left": 3.5,
+            "right": 3.611111,
+            "delta": -0.111111,
+            "wtl": [
+              1,
+              5,
+              3
+            ],
+            "by_case": {
+              "students": -0.166667,
+              "league": -0.166667,
+              "hound": 0.0
+            },
+            "first": -0.111111,
+            "second": -0.111111
+          },
+          "KB": {
+            "left": 3.5,
+            "right": 3.722222,
+            "delta": -0.222222,
+            "wtl": [
+              1,
+              4,
+              4
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": 0.0,
+              "hound": -0.333333
+            },
+            "first": 0.111111,
+            "second": -0.555556
+          },
+          "CA": {
+            "left": 3.333333,
+            "right": 3.833333,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              3,
+              6
+            ],
+            "by_case": {
+              "students": -0.666667,
+              "league": 0,
+              "hound": -0.833333
+            },
+            "first": -0.222222,
+            "second": -0.777778
+          },
+          "CR": {
+            "left": 3.444444,
+            "right": 3.611111,
+            "delta": -0.166667,
+            "wtl": [
+              3,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.166667,
+              "hound": -0.166667
+            },
+            "first": -0.222222,
+            "second": -0.111111
+          },
+          "PC": {
+            "left": 3.388889,
+            "right": 3.555556,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              5,
+              3
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": 0,
+              "hound": -0.166667
+            },
+            "first": -0.222222,
+            "second": -0.111111
+          },
+          "IS": {
+            "left": 3.777778,
+            "right": 4.055556,
+            "delta": -0.277778,
+            "wtl": [
+              0,
+              5,
+              4
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.166667,
+              "hound": -0.166667
+            },
+            "first": -0.111111,
+            "second": -0.444444
+          },
+          "WQ": {
+            "left": 3.333333,
+            "right": 3.611111,
+            "delta": -0.277778,
+            "wtl": [
+              1,
+              3,
+              5
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.166667,
+              "hound": -0.166667
+            },
+            "first": -0.222222,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.468254,
+            "right": 3.714286,
+            "delta": -0.246032,
+            "wtl": [
+              1,
+              2,
+              6
+            ],
+            "by_case": {
+              "students": -0.428571,
+              "league": -0.047619,
+              "hound": -0.261905
+            },
+            "first": -0.142857,
+            "second": -0.349206
+          }
+        },
+        "coupled-evolving": {
+          "CF": {
+            "left": 3.277778,
+            "right": 3.555556,
+            "delta": -0.277778,
+            "wtl": [
+              2,
+              1,
+              6
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": 0.333333,
+              "hound": -0.833333
+            },
+            "first": -0.111111,
+            "second": -0.444444
+          },
+          "KB": {
+            "left": 3.388889,
+            "right": 3.444444,
+            "delta": -0.055556,
+            "wtl": [
+              2,
+              4,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.333333,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": -0.444444
+          },
+          "CA": {
+            "left": 3.333333,
+            "right": 3.444444,
+            "delta": -0.111111,
+            "wtl": [
+              2,
+              3,
+              4
+            ],
+            "by_case": {
+              "students": 0.0,
+              "league": 0.333333,
+              "hound": -0.666667
+            },
+            "first": 0.222222,
+            "second": -0.444444
+          },
+          "CR": {
+            "left": 3.166667,
+            "right": 3.722222,
+            "delta": -0.555556,
+            "wtl": [
+              0,
+              3,
+              6
+            ],
+            "by_case": {
+              "students": -0.166667,
+              "league": -0.833333,
+              "hound": -0.666667
+            },
+            "first": -0.555556,
+            "second": -0.555556
+          },
+          "PC": {
+            "left": 3.222222,
+            "right": 3.777778,
+            "delta": -0.555556,
+            "wtl": [
+              0,
+              1,
+              8
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": -0.5,
+              "hound": -0.833333
+            },
+            "first": -0.333333,
+            "second": -0.777778
+          },
+          "IS": {
+            "left": 3.611111,
+            "right": 3.888889,
+            "delta": -0.277778,
+            "wtl": [
+              1,
+              4,
+              4
+            ],
+            "by_case": {
+              "students": -0.166667,
+              "league": -0.166667,
+              "hound": -0.5
+            },
+            "first": 0,
+            "second": -0.555556
+          },
+          "WQ": {
+            "left": 3.166667,
+            "right": 3.666667,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              2,
+              7
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": -0.5,
+              "hound": -0.666667
+            },
+            "first": -0.333333,
+            "second": -0.666667
+          },
+          "mean": {
+            "left": 3.309524,
+            "right": 3.642857,
+            "delta": -0.333333,
+            "wtl": [
+              2,
+              0,
+              7
+            ],
+            "by_case": {
+              "students": -0.261905,
+              "league": -0.142857,
+              "hound": -0.595238
+            },
+            "first": -0.111111,
+            "second": -0.555556
+          }
+        },
+        "final-evolving": {
+          "CF": {
+            "left": 3.277778,
+            "right": 3.388889,
+            "delta": -0.111111,
+            "wtl": [
+              3,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.0,
+              "hound": -0.833333
+            },
+            "first": 0.444444,
+            "second": -0.666667
+          },
+          "KB": {
+            "left": 3.555556,
+            "right": 3.277778,
+            "delta": 0.277778,
+            "wtl": [
+              4,
+              4,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": -0.166667
+            },
+            "first": 0.777778,
+            "second": -0.222222
+          },
+          "CA": {
+            "left": 3.722222,
+            "right": 3.277778,
+            "delta": 0.444444,
+            "wtl": [
+              5,
+              3,
+              1
+            ],
+            "by_case": {
+              "students": 1.0,
+              "league": 0.5,
+              "hound": -0.166667
+            },
+            "first": 0.888889,
+            "second": 0
+          },
+          "CR": {
+            "left": 3.277778,
+            "right": 3.388889,
+            "delta": -0.111111,
+            "wtl": [
+              3,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": 0.833333,
+              "league": -1,
+              "hound": -0.166667
+            },
+            "first": -0.111111,
+            "second": -0.111111
+          },
+          "PC": {
+            "left": 3.166667,
+            "right": 3.666667,
+            "delta": -0.5,
+            "wtl": [
+              2,
+              1,
+              6
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -0.5,
+              "hound": -1.5
+            },
+            "first": -0.111111,
+            "second": -0.888889
+          },
+          "IS": {
+            "left": 3.722222,
+            "right": 3.777778,
+            "delta": -0.055556,
+            "wtl": [
+              3,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": 0.333333,
+              "league": 0.0,
+              "hound": -0.5
+            },
+            "first": 0.333333,
+            "second": -0.444444
+          },
+          "WQ": {
+            "left": 3.222222,
+            "right": 3.388889,
+            "delta": -0.166667,
+            "wtl": [
+              2,
+              3,
+              4
+            ],
+            "by_case": {
+              "students": 0.333333,
+              "league": -0.5,
+              "hound": -0.333333
+            },
+            "first": 0.222222,
+            "second": -0.555556
+          },
+          "mean": {
+            "left": 3.420635,
+            "right": 3.452381,
+            "delta": -0.031746,
+            "wtl": [
+              3,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": 0.571429,
+              "league": -0.142857,
+              "hound": -0.52381
+            },
+            "first": 0.349206,
+            "second": -0.412698
+          }
+        }
+      }
+    },
+    "dialogue": {
+      "board": {
+        "coupled": {
+          "VO": 3.722222,
+          "RE": 3.666667,
+          "NA": 3.472222,
+          "mean": 3.62037
+        },
+        "final": {
+          "VO": 3.388889,
+          "RE": 3.305556,
+          "NA": 3.166667,
+          "mean": 3.287037
+        },
+        "evolving": {
+          "VO": 3.694444,
+          "RE": 3.777778,
+          "NA": 3.055556,
+          "mean": 3.509259
+        }
+      },
+      "pairs": {
+        "coupled-final": {
+          "VO": {
+            "left": 3.777778,
+            "right": 3.5,
+            "delta": 0.277778,
+            "wtl": [
+              5,
+              2,
+              2
+            ],
+            "by_case": {
+              "students": 0.833333,
+              "league": -0.166667,
+              "hound": 0.166667
+            },
+            "first": 0.222222,
+            "second": 0.333333
+          },
+          "RE": {
+            "left": 3.777778,
+            "right": 3.388889,
+            "delta": 0.388889,
+            "wtl": [
+              6,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0.166667,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0.444444
+          },
+          "NA": {
+            "left": 3.611111,
+            "right": 3.222222,
+            "delta": 0.388889,
+            "wtl": [
+              6,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0.166667,
+              "hound": 0
+            },
+            "first": 0.444444,
+            "second": 0.333333
+          },
+          "mean": {
+            "left": 3.722222,
+            "right": 3.37037,
+            "delta": 0.351852,
+            "wtl": [
+              6,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0.944444,
+              "league": 0.055556,
+              "hound": 0.055556
+            },
+            "first": 0.333333,
+            "second": 0.37037
+          }
+        },
+        "coupled-evolving": {
+          "VO": {
+            "left": 3.666667,
+            "right": 3.611111,
+            "delta": 0.055556,
+            "wtl": [
+              5,
+              1,
+              3
+            ],
+            "by_case": {
+              "students": 0.0,
+              "league": 0.5,
+              "hound": -0.333333
+            },
+            "first": 0.111111,
+            "second": 0
+          },
+          "RE": {
+            "left": 3.555556,
+            "right": 3.666667,
+            "delta": -0.111111,
+            "wtl": [
+              4,
+              2,
+              3
+            ],
+            "by_case": {
+              "students": 0.0,
+              "league": 0.5,
+              "hound": -0.833333
+            },
+            "first": -0.111111,
+            "second": -0.111111
+          },
+          "NA": {
+            "left": 3.333333,
+            "right": 2.944444,
+            "delta": 0.388889,
+            "wtl": [
+              5,
+              2,
+              2
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0.166667
+            },
+            "first": 0.555556,
+            "second": 0.222222
+          },
+          "mean": {
+            "left": 3.518519,
+            "right": 3.407407,
+            "delta": 0.111111,
+            "wtl": [
+              5,
+              0,
+              4
+            ],
+            "by_case": {
+              "students": 0.166667,
+              "league": 0.5,
+              "hound": -0.333333
+            },
+            "first": 0.185185,
+            "second": 0.037037
+          }
+        },
+        "final-evolving": {
+          "VO": {
+            "left": 3.277778,
+            "right": 3.777778,
+            "delta": -0.5,
+            "wtl": [
+              1,
+              2,
+              6
+            ],
+            "by_case": {
+              "students": -0.666667,
+              "league": 0.166667,
+              "hound": -1
+            },
+            "first": -0.222222,
+            "second": -0.777778
+          },
+          "RE": {
+            "left": 3.222222,
+            "right": 3.888889,
+            "delta": -0.666667,
+            "wtl": [
+              1,
+              0,
+              8
+            ],
+            "by_case": {
+              "students": -0.833333,
+              "league": 0.0,
+              "hound": -1.166667
+            },
+            "first": -0.555556,
+            "second": -0.777778
+          },
+          "NA": {
+            "left": 3.111111,
+            "right": 3.166667,
+            "delta": -0.055556,
+            "wtl": [
+              3,
+              1,
+              5
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": 0.666667,
+              "hound": -0.5
+            },
+            "first": 0.222222,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.203704,
+            "right": 3.611111,
+            "delta": -0.407407,
+            "wtl": [
+              1,
+              2,
+              6
+            ],
+            "by_case": {
+              "students": -0.611111,
+              "league": 0.277778,
+              "hound": -0.888889
+            },
+            "first": -0.185185,
+            "second": -0.62963
+          }
+        }
+      }
+    },
+    "volume": {
+      "board": {
+        "coupled": {
+          "VO": 3.833333,
+          "RE": 3.777778,
+          "NA": 3.5,
+          "mean": 3.703704
+        },
+        "final": {
+          "VO": 3.333333,
+          "RE": 3.166667,
+          "NA": 3.027778,
+          "mean": 3.175926
+        },
+        "evolving": {
+          "VO": 3.583333,
+          "RE": 3.666667,
+          "NA": 3.055556,
+          "mean": 3.435185
+        }
+      },
+      "pairs": {
+        "coupled-final": {
+          "VO": {
+            "left": 3.888889,
+            "right": 3.444444,
+            "delta": 0.444444,
+            "wtl": [
+              6,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0.666667,
+              "league": 0.166667,
+              "hound": 0.5
+            },
+            "first": 0.222222,
+            "second": 0.666667
+          },
+          "RE": {
+            "left": 3.888889,
+            "right": 3.277778,
+            "delta": 0.611111,
+            "wtl": [
+              7,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.833333,
+              "league": 0.5,
+              "hound": 0.5
+            },
+            "first": 0.444444,
+            "second": 0.777778
+          },
+          "NA": {
+            "left": 3.555556,
+            "right": 3.111111,
+            "delta": 0.444444,
+            "wtl": [
+              6,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0.833333,
+              "league": 0.333333,
+              "hound": 0.166667
+            },
+            "first": 0.222222,
+            "second": 0.666667
+          },
+          "mean": {
+            "left": 3.777778,
+            "right": 3.277778,
+            "delta": 0.5,
+            "wtl": [
+              7,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": 0.777778,
+              "league": 0.333333,
+              "hound": 0.388889
+            },
+            "first": 0.296296,
+            "second": 0.703704
+          }
+        },
+        "coupled-evolving": {
+          "VO": {
+            "left": 3.777778,
+            "right": 3.5,
+            "delta": 0.277778,
+            "wtl": [
+              5,
+              3,
+              1
+            ],
+            "by_case": {
+              "students": 0.166667,
+              "league": 0.5,
+              "hound": 0.166667
+            },
+            "first": 0,
+            "second": 0.555556
+          },
+          "RE": {
+            "left": 3.666667,
+            "right": 3.611111,
+            "delta": 0.055556,
+            "wtl": [
+              3,
+              4,
+              2
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": -0.111111,
+            "second": 0.222222
+          },
+          "NA": {
+            "left": 3.444444,
+            "right": 2.944444,
+            "delta": 0.5,
+            "wtl": [
+              5,
+              2,
+              2
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0.5
+            },
+            "first": 0.444444,
+            "second": 0.555556
+          },
+          "mean": {
+            "left": 3.62963,
+            "right": 3.351852,
+            "delta": 0.277778,
+            "wtl": [
+              5,
+              1,
+              3
+            ],
+            "by_case": {
+              "students": 0.111111,
+              "league": 0.5,
+              "hound": 0.222222
+            },
+            "first": 0.111111,
+            "second": 0.444444
+          }
+        },
+        "final-evolving": {
+          "VO": {
+            "left": 3.222222,
+            "right": 3.666667,
+            "delta": -0.444444,
+            "wtl": [
+              2,
+              0,
+              7
+            ],
+            "by_case": {
+              "students": -0.833333,
+              "league": 0.333333,
+              "hound": -0.833333
+            },
+            "first": -0.555556,
+            "second": -0.333333
+          },
+          "RE": {
+            "left": 3.055556,
+            "right": 3.722222,
+            "delta": -0.666667,
+            "wtl": [
+              2,
+              0,
+              7
+            ],
+            "by_case": {
+              "students": -1.166667,
+              "league": 0.333333,
+              "hound": -1.166667
+            },
+            "first": -0.666667,
+            "second": -0.666667
+          },
+          "NA": {
+            "left": 2.944444,
+            "right": 3.166667,
+            "delta": -0.222222,
+            "wtl": [
+              2,
+              0,
+              7
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.5,
+              "hound": -0.666667
+            },
+            "first": -0.111111,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.074074,
+            "right": 3.518519,
+            "delta": -0.444444,
+            "wtl": [
+              2,
+              0,
+              7
+            ],
+            "by_case": {
+              "students": -0.833333,
+              "league": 0.388889,
+              "hound": -0.888889
+            },
+            "first": -0.444444,
+            "second": -0.444444
+          }
+        }
+      }
+    },
+    "matched": {
+      "totals": {
+        "coupled": {
+          "steps": 88,
+          "records": 112,
+          "spoken": 173,
+          "npc": 103,
+          "initiatives": 33,
+          "shared": 20,
+          "uptake": 12,
+          "questions": 58,
+          "answered": 56,
+          "max_silent": 32,
+          "withheld": 3,
+          "moves": 22,
+          "nominated": 28,
+          "exposure": 64,
+          "adopted": 31,
+          "calls": 917
+        },
+        "final": {
+          "steps": 88,
+          "records": 122,
+          "spoken": 71,
+          "npc": 41,
+          "initiatives": 9,
+          "shared": 27,
+          "uptake": 4,
+          "questions": 31,
+          "answered": 24,
+          "max_silent": 48,
+          "withheld": 1,
+          "moves": 16,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 391
+        }
+      },
+      "trials": [
+        {
+          "case": "students",
+          "replicate": 1,
+          "stats": {
+            "coupled": {
+              "steps": 13,
+              "records": 19,
+              "spoken": 28,
+              "npc": 15,
+              "initiatives": 4,
+              "shared": 5,
+              "uptake": 2,
+              "questions": 9,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 1,
+              "moves": 2,
+              "nominated": 5,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 142
+            },
+            "final": {
+              "steps": 13,
+              "records": 20,
+              "spoken": 15,
+              "npc": 8,
+              "initiatives": 1,
+              "shared": 6,
+              "uptake": 1,
+              "questions": 5,
+              "answered": 4,
+              "max_silent": 3,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 69
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 1,
+          "stats": {
+            "coupled": {
+              "steps": 11,
+              "records": 12,
+              "spoken": 19,
+              "npc": 11,
+              "initiatives": 4,
+              "shared": 3,
+              "uptake": 2,
+              "questions": 8,
+              "answered": 8,
+              "max_silent": 3,
+              "withheld": 1,
+              "moves": 3,
+              "nominated": 4,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 116
+            },
+            "final": {
+              "steps": 11,
+              "records": 11,
+              "spoken": 9,
+              "npc": 4,
+              "initiatives": 1,
+              "shared": 4,
+              "uptake": 1,
+              "questions": 5,
+              "answered": 3,
+              "max_silent": 6,
+              "withheld": 1,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 53
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 1,
+          "stats": {
+            "coupled": {
+              "steps": 9,
+              "records": 7,
+              "spoken": 13,
+              "npc": 9,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 3,
+              "answered": 3,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 7,
+              "adopted": 4,
+              "calls": 72
+            },
+            "final": {
+              "steps": 9,
+              "records": 10,
+              "spoken": 2,
+              "npc": 2,
+              "initiatives": 1,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 1,
+              "answered": 1,
+              "max_silent": 9,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 21
+            }
+          }
+        },
+        {
+          "case": "students",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 12,
+              "records": 16,
+              "spoken": 29,
+              "npc": 16,
+              "initiatives": 4,
+              "shared": 1,
+              "uptake": 1,
+              "questions": 8,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 4,
+              "exposure": 10,
+              "adopted": 4,
+              "calls": 128
+            },
+            "final": {
+              "steps": 12,
+              "records": 18,
+              "spoken": 8,
+              "npc": 4,
+              "initiatives": 0,
+              "shared": 5,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 2,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 48
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 12,
+              "spoken": 19,
+              "npc": 10,
+              "initiatives": 5,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 5,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 104
+            },
+            "final": {
+              "steps": 8,
+              "records": 12,
+              "spoken": 8,
+              "npc": 4,
+              "initiatives": 0,
+              "shared": 3,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 2,
+              "max_silent": 2,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 40
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 5,
+              "spoken": 12,
+              "npc": 10,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 6,
+              "adopted": 2,
+              "calls": 69
+            },
+            "final": {
+              "steps": 8,
+              "records": 10,
+              "spoken": 2,
+              "npc": 2,
+              "initiatives": 1,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 1,
+              "max_silent": 8,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 22
+            }
+          }
+        },
+        {
+          "case": "students",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 7,
+              "records": 16,
+              "spoken": 22,
+              "npc": 13,
+              "initiatives": 3,
+              "shared": 3,
+              "uptake": 3,
+              "questions": 6,
+              "answered": 6,
+              "max_silent": 0,
+              "withheld": 0,
+              "moves": 0,
+              "nominated": 3,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 87
+            },
+            "final": {
+              "steps": 7,
+              "records": 13,
+              "spoken": 7,
+              "npc": 4,
+              "initiatives": 1,
+              "shared": 4,
+              "uptake": 1,
+              "questions": 3,
+              "answered": 2,
+              "max_silent": 4,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 31
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 14,
+              "spoken": 23,
+              "npc": 13,
+              "initiatives": 4,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 9,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 1,
+              "moves": 2,
+              "nominated": 4,
+              "exposure": 5,
+              "adopted": 3,
+              "calls": 125
+            },
+            "final": {
+              "steps": 8,
+              "records": 13,
+              "spoken": 9,
+              "npc": 5,
+              "initiatives": 1,
+              "shared": 3,
+              "uptake": 1,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 4,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 44
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 12,
+              "records": 11,
+              "spoken": 8,
+              "npc": 6,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 3,
+              "answered": 3,
+              "max_silent": 11,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 74
+            },
+            "final": {
+              "steps": 12,
+              "records": 15,
+              "spoken": 11,
+              "npc": 8,
+              "initiatives": 3,
+              "shared": 2,
+              "uptake": 0,
+              "questions": 6,
+              "answered": 4,
+              "max_silent": 5,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 63
+            }
+          }
+        }
+      ]
+    },
+    "window": {
+      "totals": {
+        "coupled": {
+          "steps": 89,
+          "records": 113,
+          "spoken": 177,
+          "npc": 105,
+          "initiatives": 33,
+          "shared": 20,
+          "uptake": 12,
+          "questions": 60,
+          "answered": 58,
+          "max_silent": 32,
+          "withheld": 3,
+          "moves": 22,
+          "nominated": 28,
+          "exposure": 65,
+          "adopted": 31,
+          "calls": 930
+        },
+        "final": {
+          "steps": 160,
+          "records": 162,
+          "spoken": 128,
+          "npc": 70,
+          "initiatives": 11,
+          "shared": 40,
+          "uptake": 4,
+          "questions": 49,
+          "answered": 42,
+          "max_silent": 71,
+          "withheld": 3,
+          "moves": 42,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 819
+        }
+      },
+      "trials": [
+        {
+          "case": "students",
+          "replicate": 1,
+          "stats": {
+            "coupled": {
+              "steps": 13,
+              "records": 19,
+              "spoken": 28,
+              "npc": 15,
+              "initiatives": 4,
+              "shared": 5,
+              "uptake": 2,
+              "questions": 9,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 1,
+              "moves": 2,
+              "nominated": 5,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 142
+            },
+            "final": {
+              "steps": 18,
+              "records": 22,
+              "spoken": 19,
+              "npc": 10,
+              "initiatives": 1,
+              "shared": 7,
+              "uptake": 1,
+              "questions": 7,
+              "answered": 6,
+              "max_silent": 6,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 102
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 1,
+          "stats": {
+            "coupled": {
+              "steps": 11,
+              "records": 12,
+              "spoken": 19,
+              "npc": 11,
+              "initiatives": 4,
+              "shared": 3,
+              "uptake": 2,
+              "questions": 8,
+              "answered": 8,
+              "max_silent": 3,
+              "withheld": 1,
+              "moves": 3,
+              "nominated": 4,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 116
+            },
+            "final": {
+              "steps": 23,
+              "records": 15,
+              "spoken": 14,
+              "npc": 6,
+              "initiatives": 1,
+              "shared": 7,
+              "uptake": 1,
+              "questions": 6,
+              "answered": 4,
+              "max_silent": 6,
+              "withheld": 2,
+              "moves": 8,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 113
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 1,
+          "stats": {
+            "coupled": {
+              "steps": 9,
+              "records": 7,
+              "spoken": 13,
+              "npc": 9,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 3,
+              "answered": 3,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 7,
+              "adopted": 4,
+              "calls": 72
+            },
+            "final": {
+              "steps": 15,
+              "records": 13,
+              "spoken": 11,
+              "npc": 7,
+              "initiatives": 2,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 2,
+              "max_silent": 12,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 74
+            }
+          }
+        },
+        {
+          "case": "students",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 12,
+              "records": 16,
+              "spoken": 29,
+              "npc": 16,
+              "initiatives": 4,
+              "shared": 1,
+              "uptake": 1,
+              "questions": 8,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 4,
+              "exposure": 10,
+              "adopted": 4,
+              "calls": 128
+            },
+            "final": {
+              "steps": 19,
+              "records": 20,
+              "spoken": 14,
+              "npc": 7,
+              "initiatives": 0,
+              "shared": 5,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 5,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 87
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 12,
+              "spoken": 19,
+              "npc": 10,
+              "initiatives": 5,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 5,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 104
+            },
+            "final": {
+              "steps": 17,
+              "records": 18,
+              "spoken": 16,
+              "npc": 8,
+              "initiatives": 0,
+              "shared": 4,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 6,
+              "withheld": 0,
+              "moves": 5,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 87
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 5,
+              "spoken": 12,
+              "npc": 10,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 6,
+              "adopted": 2,
+              "calls": 69
+            },
+            "final": {
+              "steps": 18,
+              "records": 16,
+              "spoken": 10,
+              "npc": 7,
+              "initiatives": 2,
+              "shared": 2,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 4,
+              "max_silent": 12,
+              "withheld": 1,
+              "moves": 4,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 82
+            }
+          }
+        },
+        {
+          "case": "students",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 7,
+              "records": 16,
+              "spoken": 22,
+              "npc": 13,
+              "initiatives": 3,
+              "shared": 3,
+              "uptake": 3,
+              "questions": 6,
+              "answered": 6,
+              "max_silent": 0,
+              "withheld": 0,
+              "moves": 0,
+              "nominated": 3,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 87
+            },
+            "final": {
+              "steps": 17,
+              "records": 24,
+              "spoken": 16,
+              "npc": 8,
+              "initiatives": 1,
+              "shared": 7,
+              "uptake": 1,
+              "questions": 6,
+              "answered": 5,
+              "max_silent": 8,
+              "withheld": 0,
+              "moves": 4,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 97
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 14,
+              "spoken": 23,
+              "npc": 13,
+              "initiatives": 4,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 9,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 1,
+              "moves": 2,
+              "nominated": 4,
+              "exposure": 5,
+              "adopted": 3,
+              "calls": 125
+            },
+            "final": {
+              "steps": 21,
+              "records": 19,
+              "spoken": 17,
+              "npc": 9,
+              "initiatives": 1,
+              "shared": 6,
+              "uptake": 1,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 9,
+              "withheld": 0,
+              "moves": 7,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 114
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 13,
+              "records": 12,
+              "spoken": 12,
+              "npc": 8,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 11,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 9,
+              "adopted": 4,
+              "calls": 87
+            },
+            "final": {
+              "steps": 12,
+              "records": 15,
+              "spoken": 11,
+              "npc": 8,
+              "initiatives": 3,
+              "shared": 2,
+              "uptake": 0,
+              "questions": 6,
+              "answered": 4,
+              "max_silent": 5,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 63
+            }
+          }
+        }
+      ]
+    }
+  },
+  "held_out": {
+    "profile": {
+      "coupled": {
+        "script_chars": 1406.833333,
+        "lines": 16.166667,
+        "script_speakers": 3.5,
+        "dialogue_chars": 473.333333,
+        "volume_chars": 448.833333,
+        "volume_lines": 7.333333,
+        "calls": 100.166667,
+        "cny": 0.312085
+      },
+      "final": {
+        "script_chars": 1406,
+        "lines": 12.666667,
+        "script_speakers": 3.666667,
+        "dialogue_chars": 356.166667,
+        "volume_chars": 451,
+        "volume_lines": 10.333333,
+        "calls": 88.333333,
+        "cny": 0.263105
+      },
+      "evolving": {
+        "script_chars": 1461.5,
+        "lines": 7.5,
+        "script_speakers": 2.666667,
+        "dialogue_chars": 1038,
+        "volume_chars": 450.5,
+        "volume_lines": 4.333333,
+        "calls": 33.166667,
+        "cny": 0.101278
+      }
+    },
+    "script": {
+      "board": {
+        "coupled": {
+          "CF": 3.333333,
+          "KB": 3.5,
+          "CA": 3.333333,
+          "CR": 3.333333,
+          "PC": 3.333333,
+          "IS": 3.625,
+          "WQ": 3.333333,
+          "mean": 3.39881
+        },
+        "final": {
+          "CF": 3.416667,
+          "KB": 3.666667,
+          "CA": 3.791667,
+          "CR": 3.375,
+          "PC": 3.333333,
+          "IS": 3.875,
+          "WQ": 3.375,
+          "mean": 3.547619
+        },
+        "evolving": {
+          "CF": 3.5,
+          "KB": 3.416667,
+          "CA": 3.291667,
+          "CR": 3.583333,
+          "PC": 3.666667,
+          "IS": 3.875,
+          "WQ": 3.541667,
+          "mean": 3.553571
+        }
+      },
+      "pairs": {
+        "coupled-final": {
+          "CF": {
+            "left": 3.416667,
+            "right": 3.5,
+            "delta": -0.083333,
+            "wtl": [
+              1,
+              3,
+              2
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": 0,
+              "hound": 0.0
+            },
+            "first": 0,
+            "second": -0.166667
+          },
+          "KB": {
+            "left": 3.5,
+            "right": 3.666667,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              4,
+              2
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": -0.25,
+              "hound": 0
+            },
+            "first": 0.166667,
+            "second": -0.5
+          },
+          "CA": {
+            "left": 3.333333,
+            "right": 3.833333,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": -0.75,
+              "league": 0,
+              "hound": -0.75
+            },
+            "first": -0.333333,
+            "second": -0.666667
+          },
+          "CR": {
+            "left": 3.416667,
+            "right": 3.5,
+            "delta": -0.083333,
+            "wtl": [
+              3,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.5,
+              "hound": -0.25
+            },
+            "first": -0.166667,
+            "second": 0
+          },
+          "PC": {
+            "left": 3.416667,
+            "right": 3.5,
+            "delta": -0.083333,
+            "wtl": [
+              1,
+              3,
+              2
+            ],
+            "by_case": {
+              "students": 0.0,
+              "league": 0,
+              "hound": -0.25
+            },
+            "first": -0.166667,
+            "second": 0
+          },
+          "IS": {
+            "left": 3.75,
+            "right": 4.083333,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              3,
+              3
+            ],
+            "by_case": {
+              "students": -0.75,
+              "league": -0.25,
+              "hound": 0
+            },
+            "first": -0.166667,
+            "second": -0.5
+          },
+          "WQ": {
+            "left": 3.416667,
+            "right": 3.5,
+            "delta": -0.083333,
+            "wtl": [
+              1,
+              3,
+              2
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": 0,
+              "hound": 0.0
+            },
+            "first": 0,
+            "second": -0.166667
+          },
+          "mean": {
+            "left": 3.464286,
+            "right": 3.654762,
+            "delta": -0.190476,
+            "wtl": [
+              1,
+              2,
+              3
+            ],
+            "by_case": {
+              "students": -0.392857,
+              "league": 0.0,
+              "hound": -0.178571
+            },
+            "first": -0.095238,
+            "second": -0.285714
+          }
+        },
+        "coupled-evolving": {
+          "CF": {
+            "left": 3.25,
+            "right": 3.583333,
+            "delta": -0.333333,
+            "wtl": [
+              1,
+              1,
+              4
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": 0.25,
+              "hound": -1
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "KB": {
+            "left": 3.5,
+            "right": 3.5,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              3,
+              2
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": 0.25,
+              "hound": 0
+            },
+            "first": 0.166667,
+            "second": -0.166667
+          },
+          "CA": {
+            "left": 3.333333,
+            "right": 3.333333,
+            "delta": 0.0,
+            "wtl": [
+              2,
+              1,
+              3
+            ],
+            "by_case": {
+              "students": 0.0,
+              "league": 0.5,
+              "hound": -0.5
+            },
+            "first": 0.166667,
+            "second": -0.166667
+          },
+          "CR": {
+            "left": 3.25,
+            "right": 3.75,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": -0.75,
+              "hound": -0.5
+            },
+            "first": -0.5,
+            "second": -0.5
+          },
+          "PC": {
+            "left": 3.25,
+            "right": 3.75,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              1,
+              5
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": -0.5,
+              "hound": -0.75
+            },
+            "first": -0.333333,
+            "second": -0.666667
+          },
+          "IS": {
+            "left": 3.5,
+            "right": 3.916667,
+            "delta": -0.416667,
+            "wtl": [
+              0,
+              3,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.25,
+              "hound": -0.5
+            },
+            "first": -0.166667,
+            "second": -0.666667
+          },
+          "WQ": {
+            "left": 3.25,
+            "right": 3.666667,
+            "delta": -0.416667,
+            "wtl": [
+              0,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": -0.25,
+              "hound": -0.75
+            },
+            "first": -0.333333,
+            "second": -0.5
+          },
+          "mean": {
+            "left": 3.333333,
+            "right": 3.642857,
+            "delta": -0.309524,
+            "wtl": [
+              2,
+              0,
+              4
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": -0.107143,
+              "hound": -0.571429
+            },
+            "first": -0.190476,
+            "second": -0.428571
+          }
+        },
+        "final-evolving": {
+          "CF": {
+            "left": 3.333333,
+            "right": 3.416667,
+            "delta": -0.083333,
+            "wtl": [
+              3,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": 0.75,
+              "league": 0.0,
+              "hound": -1.0
+            },
+            "first": 0.333333,
+            "second": -0.5
+          },
+          "KB": {
+            "left": 3.666667,
+            "right": 3.333333,
+            "delta": 0.333333,
+            "wtl": [
+              3,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0.75,
+              "league": 0.5,
+              "hound": -0.25
+            },
+            "first": 0.666667,
+            "second": 0
+          },
+          "CA": {
+            "left": 3.75,
+            "right": 3.25,
+            "delta": 0.5,
+            "wtl": [
+              3,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 1.25,
+              "league": 0.5,
+              "hound": -0.25
+            },
+            "first": 0.833333,
+            "second": 0.166667
+          },
+          "CR": {
+            "left": 3.25,
+            "right": 3.416667,
+            "delta": -0.166667,
+            "wtl": [
+              2,
+              1,
+              3
+            ],
+            "by_case": {
+              "students": 0.75,
+              "league": -1,
+              "hound": -0.25
+            },
+            "first": -0.166667,
+            "second": -0.166667
+          },
+          "PC": {
+            "left": 3.166667,
+            "right": 3.583333,
+            "delta": -0.416667,
+            "wtl": [
+              2,
+              0,
+              4
+            ],
+            "by_case": {
+              "students": 0.75,
+              "league": -0.5,
+              "hound": -1.5
+            },
+            "first": -0.166667,
+            "second": -0.666667
+          },
+          "IS": {
+            "left": 3.666667,
+            "right": 3.833333,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              2,
+              3
+            ],
+            "by_case": {
+              "students": 0.25,
+              "league": -0.25,
+              "hound": -0.5
+            },
+            "first": 0.166667,
+            "second": -0.5
+          },
+          "WQ": {
+            "left": 3.25,
+            "right": 3.416667,
+            "delta": -0.166667,
+            "wtl": [
+              2,
+              1,
+              3
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -0.75,
+              "hound": -0.25
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.440476,
+            "right": 3.464286,
+            "delta": -0.02381,
+            "wtl": [
+              2,
+              1,
+              3
+            ],
+            "by_case": {
+              "students": 0.714286,
+              "league": -0.214286,
+              "hound": -0.571429
+            },
+            "first": 0.238095,
+            "second": -0.285714
+          }
+        }
+      }
+    },
+    "dialogue": {
+      "board": {
+        "coupled": {
+          "VO": 3.75,
+          "RE": 3.666667,
+          "NA": 3.541667,
+          "mean": 3.652778
+        },
+        "final": {
+          "VO": 3.333333,
+          "RE": 3.208333,
+          "NA": 3.083333,
+          "mean": 3.208333
+        },
+        "evolving": {
+          "VO": 3.75,
+          "RE": 3.875,
+          "NA": 3.083333,
+          "mean": 3.569444
+        }
+      },
+      "pairs": {
+        "coupled-final": {
+          "VO": {
+            "left": 3.833333,
+            "right": 3.416667,
+            "delta": 0.416667,
+            "wtl": [
+              4,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.75,
+              "league": 0.25,
+              "hound": 0.25
+            },
+            "first": 0.333333,
+            "second": 0.5
+          },
+          "RE": {
+            "left": 3.833333,
+            "right": 3.25,
+            "delta": 0.583333,
+            "wtl": [
+              5,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0.75,
+              "hound": 0
+            },
+            "first": 0.5,
+            "second": 0.666667
+          },
+          "NA": {
+            "left": 3.666667,
+            "right": 3.083333,
+            "delta": 0.583333,
+            "wtl": [
+              5,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0.75,
+              "hound": 0
+            },
+            "first": 0.5,
+            "second": 0.666667
+          },
+          "mean": {
+            "left": 3.777778,
+            "right": 3.25,
+            "delta": 0.527778,
+            "wtl": [
+              5,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.916667,
+              "league": 0.583333,
+              "hound": 0.083333
+            },
+            "first": 0.444444,
+            "second": 0.611111
+          }
+        },
+        "coupled-evolving": {
+          "VO": {
+            "left": 3.666667,
+            "right": 3.666667,
+            "delta": 0.0,
+            "wtl": [
+              3,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": 0.5,
+              "hound": -0.25
+            },
+            "first": 0.166667,
+            "second": -0.166667
+          },
+          "RE": {
+            "left": 3.5,
+            "right": 3.75,
+            "delta": -0.25,
+            "wtl": [
+              2,
+              2,
+              2
+            ],
+            "by_case": {
+              "students": -0.25,
+              "league": 0.5,
+              "hound": -1
+            },
+            "first": -0.166667,
+            "second": -0.333333
+          },
+          "NA": {
+            "left": 3.416667,
+            "right": 3,
+            "delta": 0.416667,
+            "wtl": [
+              3,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0.25
+            },
+            "first": 0.666667,
+            "second": 0.166667
+          },
+          "mean": {
+            "left": 3.527778,
+            "right": 3.472222,
+            "delta": 0.055556,
+            "wtl": [
+              3,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": 0.0,
+              "league": 0.5,
+              "hound": -0.333333
+            },
+            "first": 0.222222,
+            "second": -0.111111
+          }
+        },
+        "final-evolving": {
+          "VO": {
+            "left": 3.25,
+            "right": 3.833333,
+            "delta": -0.583333,
+            "wtl": [
+              0,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.25,
+              "hound": -1
+            },
+            "first": -0.166667,
+            "second": -1
+          },
+          "RE": {
+            "left": 3.166667,
+            "right": 4,
+            "delta": -0.833333,
+            "wtl": [
+              0,
+              0,
+              6
+            ],
+            "by_case": {
+              "students": -0.75,
+              "league": -0.5,
+              "hound": -1.25
+            },
+            "first": -0.666667,
+            "second": -1
+          },
+          "NA": {
+            "left": 3.083333,
+            "right": 3.166667,
+            "delta": -0.083333,
+            "wtl": [
+              2,
+              1,
+              3
+            ],
+            "by_case": {
+              "students": 0.0,
+              "league": 0.25,
+              "hound": -0.5
+            },
+            "first": 0.166667,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.166667,
+            "right": 3.666667,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              2,
+              4
+            ],
+            "by_case": {
+              "students": -0.416667,
+              "league": -0.166667,
+              "hound": -0.916667
+            },
+            "first": -0.222222,
+            "second": -0.777778
+          }
+        }
+      }
+    },
+    "volume": {
+      "board": {
+        "coupled": {
+          "VO": 3.833333,
+          "RE": 3.833333,
+          "NA": 3.458333,
+          "mean": 3.708333
+        },
+        "final": {
+          "VO": 3.208333,
+          "RE": 3.041667,
+          "NA": 2.875,
+          "mean": 3.041667
+        },
+        "evolving": {
+          "VO": 3.625,
+          "RE": 3.666667,
+          "NA": 3.083333,
+          "mean": 3.458333
+        }
+      },
+      "pairs": {
+        "coupled-final": {
+          "VO": {
+            "left": 3.916667,
+            "right": 3.25,
+            "delta": 0.666667,
+            "wtl": [
+              5,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 0.75,
+              "league": 0.5,
+              "hound": 0.75
+            },
+            "first": 0.5,
+            "second": 0.833333
+          },
+          "RE": {
+            "left": 3.916667,
+            "right": 3.166667,
+            "delta": 0.75,
+            "wtl": [
+              5,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 0.75,
+              "league": 1,
+              "hound": 0.5
+            },
+            "first": 0.5,
+            "second": 1
+          },
+          "NA": {
+            "left": 3.5,
+            "right": 2.916667,
+            "delta": 0.583333,
+            "wtl": [
+              4,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 1,
+              "hound": -0.25
+            },
+            "first": 0.333333,
+            "second": 0.833333
+          },
+          "mean": {
+            "left": 3.777778,
+            "right": 3.111111,
+            "delta": 0.666667,
+            "wtl": [
+              5,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.833333,
+              "league": 0.833333,
+              "hound": 0.333333
+            },
+            "first": 0.444444,
+            "second": 0.888889
+          }
+        },
+        "coupled-evolving": {
+          "VO": {
+            "left": 3.75,
+            "right": 3.5,
+            "delta": 0.25,
+            "wtl": [
+              3,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0.5,
+              "hound": 0.25
+            },
+            "first": 0,
+            "second": 0.5
+          },
+          "RE": {
+            "left": 3.75,
+            "right": 3.583333,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              3,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.333333
+          },
+          "NA": {
+            "left": 3.416667,
+            "right": 2.916667,
+            "delta": 0.5,
+            "wtl": [
+              3,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0.25,
+              "hound": 0.25
+            },
+            "first": 0.5,
+            "second": 0.5
+          },
+          "mean": {
+            "left": 3.638889,
+            "right": 3.333333,
+            "delta": 0.305556,
+            "wtl": [
+              3,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0.333333,
+              "league": 0.416667,
+              "hound": 0.166667
+            },
+            "first": 0.166667,
+            "second": 0.444444
+          }
+        },
+        "final-evolving": {
+          "VO": {
+            "left": 3.166667,
+            "right": 3.75,
+            "delta": -0.583333,
+            "wtl": [
+              1,
+              0,
+              5
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 0,
+              "hound": -0.75
+            },
+            "first": -0.666667,
+            "second": -0.5
+          },
+          "RE": {
+            "left": 2.916667,
+            "right": 3.75,
+            "delta": -0.833333,
+            "wtl": [
+              1,
+              0,
+              5
+            ],
+            "by_case": {
+              "students": -1.25,
+              "league": 0,
+              "hound": -1.25
+            },
+            "first": -0.833333,
+            "second": -0.833333
+          },
+          "NA": {
+            "left": 2.833333,
+            "right": 3.25,
+            "delta": -0.416667,
+            "wtl": [
+              1,
+              0,
+              5
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": -0.75
+            },
+            "first": -0.166667,
+            "second": -0.666667
+          },
+          "mean": {
+            "left": 2.972222,
+            "right": 3.583333,
+            "delta": -0.611111,
+            "wtl": [
+              1,
+              0,
+              5
+            ],
+            "by_case": {
+              "students": -0.916667,
+              "league": 0,
+              "hound": -0.916667
+            },
+            "first": -0.555556,
+            "second": -0.666667
+          }
+        }
+      }
+    },
+    "matched": {
+      "totals": {
+        "coupled": {
+          "steps": 55,
+          "records": 74,
+          "spoken": 113,
+          "npc": 68,
+          "initiatives": 22,
+          "shared": 12,
+          "uptake": 8,
+          "questions": 38,
+          "answered": 37,
+          "max_silent": 21,
+          "withheld": 1,
+          "moves": 14,
+          "nominated": 18,
+          "exposure": 41,
+          "adopted": 19,
+          "calls": 587
+        },
+        "final": {
+          "steps": 55,
+          "records": 81,
+          "spoken": 45,
+          "npc": 27,
+          "initiatives": 6,
+          "shared": 17,
+          "uptake": 2,
+          "questions": 20,
+          "answered": 16,
+          "max_silent": 30,
+          "withheld": 0,
+          "moves": 11,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 248
+        }
+      },
+      "trials": [
+        {
+          "case": "students",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 12,
+              "records": 16,
+              "spoken": 29,
+              "npc": 16,
+              "initiatives": 4,
+              "shared": 1,
+              "uptake": 1,
+              "questions": 8,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 4,
+              "exposure": 10,
+              "adopted": 4,
+              "calls": 128
+            },
+            "final": {
+              "steps": 12,
+              "records": 18,
+              "spoken": 8,
+              "npc": 4,
+              "initiatives": 0,
+              "shared": 5,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 2,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 48
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 12,
+              "spoken": 19,
+              "npc": 10,
+              "initiatives": 5,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 5,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 104
+            },
+            "final": {
+              "steps": 8,
+              "records": 12,
+              "spoken": 8,
+              "npc": 4,
+              "initiatives": 0,
+              "shared": 3,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 2,
+              "max_silent": 2,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 40
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 5,
+              "spoken": 12,
+              "npc": 10,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 6,
+              "adopted": 2,
+              "calls": 69
+            },
+            "final": {
+              "steps": 8,
+              "records": 10,
+              "spoken": 2,
+              "npc": 2,
+              "initiatives": 1,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 2,
+              "answered": 1,
+              "max_silent": 8,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 22
+            }
+          }
+        },
+        {
+          "case": "students",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 7,
+              "records": 16,
+              "spoken": 22,
+              "npc": 13,
+              "initiatives": 3,
+              "shared": 3,
+              "uptake": 3,
+              "questions": 6,
+              "answered": 6,
+              "max_silent": 0,
+              "withheld": 0,
+              "moves": 0,
+              "nominated": 3,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 87
+            },
+            "final": {
+              "steps": 7,
+              "records": 13,
+              "spoken": 7,
+              "npc": 4,
+              "initiatives": 1,
+              "shared": 4,
+              "uptake": 1,
+              "questions": 3,
+              "answered": 2,
+              "max_silent": 4,
+              "withheld": 0,
+              "moves": 1,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 31
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 14,
+              "spoken": 23,
+              "npc": 13,
+              "initiatives": 4,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 9,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 1,
+              "moves": 2,
+              "nominated": 4,
+              "exposure": 5,
+              "adopted": 3,
+              "calls": 125
+            },
+            "final": {
+              "steps": 8,
+              "records": 13,
+              "spoken": 9,
+              "npc": 5,
+              "initiatives": 1,
+              "shared": 3,
+              "uptake": 1,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 4,
+              "withheld": 0,
+              "moves": 2,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 44
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 12,
+              "records": 11,
+              "spoken": 8,
+              "npc": 6,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 3,
+              "answered": 3,
+              "max_silent": 11,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 8,
+              "adopted": 4,
+              "calls": 74
+            },
+            "final": {
+              "steps": 12,
+              "records": 15,
+              "spoken": 11,
+              "npc": 8,
+              "initiatives": 3,
+              "shared": 2,
+              "uptake": 0,
+              "questions": 6,
+              "answered": 4,
+              "max_silent": 5,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 63
+            }
+          }
+        }
+      ]
+    },
+    "window": {
+      "totals": {
+        "coupled": {
+          "steps": 56,
+          "records": 75,
+          "spoken": 117,
+          "npc": 70,
+          "initiatives": 22,
+          "shared": 12,
+          "uptake": 8,
+          "questions": 40,
+          "answered": 39,
+          "max_silent": 21,
+          "withheld": 1,
+          "moves": 14,
+          "nominated": 18,
+          "exposure": 42,
+          "adopted": 19,
+          "calls": 600
+        },
+        "final": {
+          "steps": 104,
+          "records": 112,
+          "spoken": 84,
+          "npc": 47,
+          "initiatives": 7,
+          "shared": 26,
+          "uptake": 2,
+          "questions": 34,
+          "answered": 30,
+          "max_silent": 47,
+          "withheld": 1,
+          "moves": 28,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 530
+        }
+      },
+      "trials": [
+        {
+          "case": "students",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 12,
+              "records": 16,
+              "spoken": 29,
+              "npc": 16,
+              "initiatives": 4,
+              "shared": 1,
+              "uptake": 1,
+              "questions": 8,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 4,
+              "exposure": 10,
+              "adopted": 4,
+              "calls": 128
+            },
+            "final": {
+              "steps": 19,
+              "records": 20,
+              "spoken": 14,
+              "npc": 7,
+              "initiatives": 0,
+              "shared": 5,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 5,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 87
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 12,
+              "spoken": 19,
+              "npc": 10,
+              "initiatives": 5,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 1,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 5,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 104
+            },
+            "final": {
+              "steps": 17,
+              "records": 18,
+              "spoken": 16,
+              "npc": 8,
+              "initiatives": 0,
+              "shared": 4,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 6,
+              "withheld": 0,
+              "moves": 5,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 87
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 2,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 5,
+              "spoken": 12,
+              "npc": 10,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 7,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 6,
+              "adopted": 2,
+              "calls": 69
+            },
+            "final": {
+              "steps": 18,
+              "records": 16,
+              "spoken": 10,
+              "npc": 7,
+              "initiatives": 2,
+              "shared": 2,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 4,
+              "max_silent": 12,
+              "withheld": 1,
+              "moves": 4,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 82
+            }
+          }
+        },
+        {
+          "case": "students",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 7,
+              "records": 16,
+              "spoken": 22,
+              "npc": 13,
+              "initiatives": 3,
+              "shared": 3,
+              "uptake": 3,
+              "questions": 6,
+              "answered": 6,
+              "max_silent": 0,
+              "withheld": 0,
+              "moves": 0,
+              "nominated": 3,
+              "exposure": 6,
+              "adopted": 3,
+              "calls": 87
+            },
+            "final": {
+              "steps": 17,
+              "records": 24,
+              "spoken": 16,
+              "npc": 8,
+              "initiatives": 1,
+              "shared": 7,
+              "uptake": 1,
+              "questions": 6,
+              "answered": 5,
+              "max_silent": 8,
+              "withheld": 0,
+              "moves": 4,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 97
+            }
+          }
+        },
+        {
+          "case": "league",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 8,
+              "records": 14,
+              "spoken": 23,
+              "npc": 13,
+              "initiatives": 4,
+              "shared": 4,
+              "uptake": 2,
+              "questions": 9,
+              "answered": 8,
+              "max_silent": 1,
+              "withheld": 1,
+              "moves": 2,
+              "nominated": 4,
+              "exposure": 5,
+              "adopted": 3,
+              "calls": 125
+            },
+            "final": {
+              "steps": 21,
+              "records": 19,
+              "spoken": 17,
+              "npc": 9,
+              "initiatives": 1,
+              "shared": 6,
+              "uptake": 1,
+              "questions": 7,
+              "answered": 7,
+              "max_silent": 9,
+              "withheld": 0,
+              "moves": 7,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 114
+            }
+          }
+        },
+        {
+          "case": "hound",
+          "replicate": 3,
+          "stats": {
+            "coupled": {
+              "steps": 13,
+              "records": 12,
+              "spoken": 12,
+              "npc": 8,
+              "initiatives": 3,
+              "shared": 0,
+              "uptake": 0,
+              "questions": 5,
+              "answered": 5,
+              "max_silent": 11,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 1,
+              "exposure": 9,
+              "adopted": 4,
+              "calls": 87
+            },
+            "final": {
+              "steps": 12,
+              "records": 15,
+              "spoken": 11,
+              "npc": 8,
+              "initiatives": 3,
+              "shared": 2,
+              "uptake": 0,
+              "questions": 6,
+              "answered": 4,
+              "max_silent": 5,
+              "withheld": 0,
+              "moves": 3,
+              "nominated": 0,
+              "exposure": 0,
+              "adopted": 0,
+              "calls": 63
+            }
+          }
+        }
+      ]
+    }
+  },
+  "archive": {
+    "final": {
+      "left": 2.777778,
+      "right": 3.888889,
+      "delta": -1.111111,
+      "wtl": [
+        0,
+        1,
+        8
+      ],
+      "by_case": {
+        "students": -1,
+        "league": -1.0,
+        "hound": -1.333333
+      },
+      "first": -0.888889,
+      "second": -1.333333
+    },
+    "grouped": {
+      "left": 2.555556,
+      "right": 3.777778,
+      "delta": -1.222222,
+      "wtl": [
+        0,
+        0,
+        9
+      ],
+      "by_case": {
+        "students": -1.333333,
+        "league": -1.333333,
+        "hound": -1.0
+      },
+      "first": -0.888889,
+      "second": -1.555556
+    },
+    "change": -0.222222,
+    "gap_change": -0.111111
+  },
+  "continuation": [
+    {
+      "case": "students",
+      "final": {
+        "steps": 18,
+        "records": 22,
+        "spoken": 19,
+        "npc": 10,
+        "initiatives": 1,
+        "shared": 7,
+        "uptake": 1,
+        "questions": 7,
+        "answered": 6,
+        "max_silent": 6,
+        "withheld": 0,
+        "moves": 3,
+        "nominated": 0,
+        "exposure": 0,
+        "adopted": 0,
+        "calls": 102,
+        "step": 18,
+        "verified": 22,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      "coupled": {
+        "steps": 18,
+        "records": 19,
+        "spoken": 38,
+        "npc": 20,
+        "initiatives": 6,
+        "shared": 5,
+        "uptake": 2,
+        "questions": 13,
+        "answered": 12,
+        "max_silent": 1,
+        "withheld": 2,
+        "moves": 4,
+        "nominated": 7,
+        "exposure": 11,
+        "adopted": 4,
+        "calls": 211,
+        "step": 18,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      }
+    },
+    {
+      "case": "league",
+      "final": {
+        "steps": 18,
+        "records": 14,
+        "spoken": 13,
+        "npc": 6,
+        "initiatives": 1,
+        "shared": 6,
+        "uptake": 1,
+        "questions": 6,
+        "answered": 4,
+        "max_silent": 6,
+        "withheld": 1,
+        "moves": 6,
+        "nominated": 0,
+        "exposure": 0,
+        "adopted": 0,
+        "calls": 86,
+        "step": 18,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      "coupled": {
+        "steps": 18,
+        "records": 14,
+        "spoken": 36,
+        "npc": 20,
+        "initiatives": 7,
+        "shared": 4,
+        "uptake": 2,
+        "questions": 14,
+        "answered": 14,
+        "max_silent": 3,
+        "withheld": 1,
+        "moves": 7,
+        "nominated": 8,
+        "exposure": 12,
+        "adopted": 5,
+        "calls": 210,
+        "step": 18,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      }
+    },
+    {
+      "case": "hound",
+      "final": {
+        "steps": 18,
+        "records": 14,
+        "spoken": 15,
+        "npc": 9,
+        "initiatives": 2,
+        "shared": 0,
+        "uptake": 0,
+        "questions": 4,
+        "answered": 4,
+        "max_silent": 12,
+        "withheld": 0,
+        "moves": 4,
+        "nominated": 0,
+        "exposure": 0,
+        "adopted": 0,
+        "calls": 89,
+        "step": 18,
+        "verified": 14,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      "coupled": {
+        "steps": 18,
+        "records": 19,
+        "spoken": 33,
+        "npc": 19,
+        "initiatives": 6,
+        "shared": 2,
+        "uptake": 1,
+        "questions": 12,
+        "answered": 11,
+        "max_silent": 7,
+        "withheld": 1,
+        "moves": 5,
+        "nominated": 4,
+        "exposure": 14,
+        "adopted": 5,
+        "calls": 172,
+        "step": 18,
+        "verified": 19,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      }
+    }
+  ],
+  "horizon": {
+    "CF": {
+      "left": 3.666667,
+      "right": 3.5,
+      "delta": 0.166667,
+      "wtl": [
+        1,
+        1,
+        1
+      ],
+      "by_case": {
+        "students": 0,
+        "league": -0.5,
+        "hound": 1
+      },
+      "first": 0.333333,
+      "second": 0
+    },
+    "KB": {
+      "left": 3.833333,
+      "right": 3.5,
+      "delta": 0.333333,
+      "wtl": [
+        2,
+        1,
+        0
+      ],
+      "by_case": {
+        "students": 0.5,
+        "league": 0,
+        "hound": 0.5
+      },
+      "first": 0.333333,
+      "second": 0.333333
+    },
+    "CA": {
+      "left": 4,
+      "right": 3.666667,
+      "delta": 0.333333,
+      "wtl": [
+        1,
+        2,
+        0
+      ],
+      "by_case": {
+        "students": 0,
+        "league": 0,
+        "hound": 1
+      },
+      "first": 0.333333,
+      "second": 0.333333
+    },
+    "CR": {
+      "left": 3.833333,
+      "right": 3,
+      "delta": 0.833333,
+      "wtl": [
+        3,
+        0,
+        0
+      ],
+      "by_case": {
+        "students": 1,
+        "league": 0.5,
+        "hound": 1
+      },
+      "first": 0.666667,
+      "second": 1
+    },
+    "PC": {
+      "left": 3.5,
+      "right": 3.166667,
+      "delta": 0.333333,
+      "wtl": [
+        2,
+        0,
+        1
+      ],
+      "by_case": {
+        "students": 0.5,
+        "league": -0.5,
+        "hound": 1
+      },
+      "first": 0.333333,
+      "second": 0.333333
+    },
+    "IS": {
+      "left": 4,
+      "right": 4,
+      "delta": 0,
+      "wtl": [
+        0,
+        3,
+        0
+      ],
+      "by_case": {
+        "students": 0,
+        "league": 0,
+        "hound": 0
+      },
+      "first": 0,
+      "second": 0
+    },
+    "WQ": {
+      "left": 3.5,
+      "right": 3.5,
+      "delta": 0.0,
+      "wtl": [
+        2,
+        0,
+        1
+      ],
+      "by_case": {
+        "students": 0.5,
+        "league": -1,
+        "hound": 0.5
+      },
+      "first": -0.333333,
+      "second": 0.333333
+    },
+    "mean": {
+      "left": 3.761905,
+      "right": 3.47619,
+      "delta": 0.285714,
+      "wtl": [
+        2,
+        0,
+        1
+      ],
+      "by_case": {
+        "students": 0.357143,
+        "league": -0.214286,
+        "hound": 0.714286
+      },
+      "first": 0.238095,
+      "second": 0.333333
+    }
+  },
+  "replays": {
+    "historical": {
+      "trials": 9,
+      "single_scene": 7,
+      "hit_cap": 2,
+      "turns": 103,
+      "updates": 20,
+      "reflections": 7
+    },
+    "upstream": {
+      "trials": 9,
+      "single_scene": 8,
+      "hit_cap": 2,
+      "turns": 87,
+      "updates": 23,
+      "reflections": 4
+    }
+  },
+  "reviews": 354,
+  "blocks_sha256": "3ccec73bdb0749661c4a2d6741263f56ecb7180ce08fb368423514bee5bdb52b",
+  "reader": {
+    "edits": [
+      {
+        "case": "students",
+        "replicate": 1,
+        "eligible": 7,
+        "changed": 5,
+        "old": 1408,
+        "new": 1421,
+        "cuts": 2
+      },
+      {
+        "case": "league",
+        "replicate": 1,
+        "eligible": 8,
+        "changed": 8,
+        "old": 1402,
+        "new": 1397,
+        "cuts": 0
+      },
+      {
+        "case": "hound",
+        "replicate": 1,
+        "eligible": 7,
+        "changed": 3,
+        "old": 1382,
+        "new": 1414,
+        "cuts": 3
+      },
+      {
+        "case": "students",
+        "replicate": 2,
+        "eligible": 7,
+        "changed": 4,
+        "old": 1423,
+        "new": 1416,
+        "cuts": 0
+      },
+      {
+        "case": "league",
+        "replicate": 2,
+        "eligible": 7,
+        "changed": 5,
+        "old": 1408,
+        "new": 1398,
+        "cuts": 0
+      },
+      {
+        "case": "hound",
+        "replicate": 2,
+        "eligible": 7,
+        "changed": 4,
+        "old": 1402,
+        "new": 1437,
+        "cuts": 3
+      },
+      {
+        "case": "students",
+        "replicate": 3,
+        "eligible": 3,
+        "changed": 3,
+        "old": 1382,
+        "new": 1376,
+        "cuts": 0
+      },
+      {
+        "case": "league",
+        "replicate": 3,
+        "eligible": 6,
+        "changed": 5,
+        "old": 1395,
+        "new": 1386,
+        "cuts": 0
+      },
+      {
+        "case": "hound",
+        "replicate": 3,
+        "eligible": 9,
+        "changed": 6,
+        "old": 1431,
+        "new": 1442,
+        "cuts": 2
+      }
+    ],
+    "comparisons": 54,
+    "pairs": {
+      "coupled": {
+        "CF": {
+          "left": 3.722222,
+          "right": 3.722222,
+          "delta": 0,
+          "wtl": [
+            0,
+            9,
+            0
+          ],
+          "by_case": {
+            "students": 0,
+            "league": 0,
+            "hound": 0
+          },
+          "first": 0,
+          "second": 0
+        },
+        "KB": {
+          "left": 3.833333,
+          "right": 3.833333,
+          "delta": 0,
+          "wtl": [
+            0,
+            9,
+            0
+          ],
+          "by_case": {
+            "students": 0,
+            "league": 0,
+            "hound": 0
+          },
+          "first": 0,
+          "second": 0
+        },
+        "CA": {
+          "left": 3.722222,
+          "right": 3.666667,
+          "delta": 0.055556,
+          "wtl": [
+            2,
+            6,
+            1
+          ],
+          "by_case": {
+            "students": 0,
+            "league": 0,
+            "hound": 0.166667
+          },
+          "first": 0,
+          "second": 0.111111
+        },
+        "CR": {
+          "left": 3.5,
+          "right": 3.333333,
+          "delta": 0.166667,
+          "wtl": [
+            3,
+            6,
+            0
+          ],
+          "by_case": {
+            "students": 0.166667,
+            "league": 0.333333,
+            "hound": 0
+          },
+          "first": 0.555556,
+          "second": -0.222222
+        },
+        "PC": {
+          "left": 3.666667,
+          "right": 3.444444,
+          "delta": 0.222222,
+          "wtl": [
+            4,
+            5,
+            0
+          ],
+          "by_case": {
+            "students": 0.166667,
+            "league": 0.333333,
+            "hound": 0.166667
+          },
+          "first": 0.333333,
+          "second": 0.111111
+        },
+        "IS": {
+          "left": 4,
+          "right": 3.944444,
+          "delta": 0.055556,
+          "wtl": [
+            1,
+            8,
+            0
+          ],
+          "by_case": {
+            "students": 0,
+            "league": 0,
+            "hound": 0.166667
+          },
+          "first": 0,
+          "second": 0.111111
+        },
+        "WQ": {
+          "left": 3.666667,
+          "right": 3.555556,
+          "delta": 0.111111,
+          "wtl": [
+            3,
+            5,
+            1
+          ],
+          "by_case": {
+            "students": -0.166667,
+            "league": 0.333333,
+            "hound": 0.166667
+          },
+          "first": 0,
+          "second": 0.222222
+        },
+        "mean": {
+          "left": 3.730159,
+          "right": 3.642857,
+          "delta": 0.087302,
+          "wtl": [
+            5,
+            2,
+            2
+          ],
+          "by_case": {
+            "students": 0.02381,
+            "league": 0.142857,
+            "hound": 0.095238
+          },
+          "first": 0.126984,
+          "second": 0.047619
+        }
+      },
+      "final": {
+        "CF": {
+          "left": 3.555556,
+          "right": 3.555556,
+          "delta": 0.0,
+          "wtl": [
+            3,
+            3,
+            3
+          ],
+          "by_case": {
+            "students": -0.333333,
+            "league": 0.333333,
+            "hound": 0
+          },
+          "first": 0.222222,
+          "second": -0.222222
+        },
+        "KB": {
+          "left": 3.722222,
+          "right": 3.666667,
+          "delta": 0.055556,
+          "wtl": [
+            3,
+            3,
+            3
+          ],
+          "by_case": {
+            "students": -0.333333,
+            "league": 0.333333,
+            "hound": 0.166667
+          },
+          "first": 0.222222,
+          "second": -0.111111
+        },
+        "CA": {
+          "left": 3.333333,
+          "right": 3.722222,
+          "delta": -0.388889,
+          "wtl": [
+            2,
+            1,
+            6
+          ],
+          "by_case": {
+            "students": -0.666667,
+            "league": 0.0,
+            "hound": -0.5
+          },
+          "first": 0,
+          "second": -0.777778
+        },
+        "CR": {
+          "left": 3.5,
+          "right": 3.5,
+          "delta": 0.0,
+          "wtl": [
+            3,
+            3,
+            3
+          ],
+          "by_case": {
+            "students": -0.5,
+            "league": 0.5,
+            "hound": 0.0
+          },
+          "first": -0.111111,
+          "second": 0.111111
+        },
+        "PC": {
+          "left": 3.388889,
+          "right": 3.277778,
+          "delta": 0.111111,
+          "wtl": [
+            5,
+            1,
+            3
+          ],
+          "by_case": {
+            "students": -0.166667,
+            "league": 0.5,
+            "hound": 0
+          },
+          "first": 0.222222,
+          "second": 0
+        },
+        "IS": {
+          "left": 3.666667,
+          "right": 3.944444,
+          "delta": -0.277778,
+          "wtl": [
+            0,
+            4,
+            5
+          ],
+          "by_case": {
+            "students": -0.5,
+            "league": -0.166667,
+            "hound": -0.166667
+          },
+          "first": 0,
+          "second": -0.555556
+        },
+        "WQ": {
+          "left": 3.277778,
+          "right": 3.388889,
+          "delta": -0.111111,
+          "wtl": [
+            1,
+            5,
+            3
+          ],
+          "by_case": {
+            "students": -0.333333,
+            "league": 0,
+            "hound": 0
+          },
+          "first": 0,
+          "second": -0.222222
+        },
+        "mean": {
+          "left": 3.492063,
+          "right": 3.579365,
+          "delta": -0.087302,
+          "wtl": [
+            4,
+            0,
+            5
+          ],
+          "by_case": {
+            "students": -0.404762,
+            "league": 0.214286,
+            "hound": -0.071429
+          },
+          "first": 0.079365,
+          "second": -0.253968
+        }
+      },
+      "evolving": {
+        "CF": {
+          "left": 3.333333,
+          "right": 3.611111,
+          "delta": -0.277778,
+          "wtl": [
+            1,
+            3,
+            5
+          ],
+          "by_case": {
+            "students": 0.0,
+            "league": -0.333333,
+            "hound": -0.5
+          },
+          "first": 0.111111,
+          "second": -0.666667
+        },
+        "KB": {
+          "left": 3.611111,
+          "right": 3.444444,
+          "delta": 0.166667,
+          "wtl": [
+            5,
+            2,
+            2
+          ],
+          "by_case": {
+            "students": 0.0,
+            "league": 0.166667,
+            "hound": 0.333333
+          },
+          "first": 0.666667,
+          "second": -0.333333
+        },
+        "CA": {
+          "left": 3.444444,
+          "right": 3.5,
+          "delta": -0.055556,
+          "wtl": [
+            2,
+            5,
+            2
+          ],
+          "by_case": {
+            "students": 0.166667,
+            "league": 0.0,
+            "hound": -0.333333
+          },
+          "first": 0.555556,
+          "second": -0.666667
+        },
+        "CR": {
+          "left": 3.388889,
+          "right": 3.611111,
+          "delta": -0.222222,
+          "wtl": [
+            3,
+            1,
+            5
+          ],
+          "by_case": {
+            "students": 0.166667,
+            "league": -0.833333,
+            "hound": 0.0
+          },
+          "first": -0.111111,
+          "second": -0.333333
+        },
+        "PC": {
+          "left": 3.166667,
+          "right": 3.777778,
+          "delta": -0.611111,
+          "wtl": [
+            1,
+            1,
+            7
+          ],
+          "by_case": {
+            "students": -0.333333,
+            "league": -0.833333,
+            "hound": -0.666667
+          },
+          "first": -0.444444,
+          "second": -0.777778
+        },
+        "IS": {
+          "left": 3.722222,
+          "right": 3.888889,
+          "delta": -0.166667,
+          "wtl": [
+            2,
+            3,
+            4
+          ],
+          "by_case": {
+            "students": -0.333333,
+            "league": 0.0,
+            "hound": -0.166667
+          },
+          "first": 0.111111,
+          "second": -0.444444
+        },
+        "WQ": {
+          "left": 3.166667,
+          "right": 3.5,
+          "delta": -0.333333,
+          "wtl": [
+            1,
+            3,
+            5
+          ],
+          "by_case": {
+            "students": -0.166667,
+            "league": -0.666667,
+            "hound": -0.166667
+          },
+          "first": -0.111111,
+          "second": -0.555556
+        },
+        "mean": {
+          "left": 3.404762,
+          "right": 3.619048,
+          "delta": -0.214286,
+          "wtl": [
+            2,
+            0,
+            7
+          ],
+          "by_case": {
+            "students": -0.071429,
+            "league": -0.357143,
+            "hound": -0.214286
+          },
+          "first": 0.111111,
+          "second": -0.539683
+        }
+      }
+    }
+  },
+  "symmetric": {
+    "edits": [
+      {
+        "case": "students",
+        "replicate": 1,
+        "final": {
+          "accepted": 10,
+          "rejected": [],
+          "cuts": 0,
+          "sha256": "3a540b234af2706c917b222e0de345684a019e60dbcd903f20f629bdf0cda3fd"
+        },
+        "coupled": {
+          "accepted": 5,
+          "rejected": [],
+          "cuts": 2,
+          "sha256": "2c6415c1b20c274981df5c0e9d2a37889d68f9f056c9c67d099ef61182d4e205"
+        }
+      },
+      {
+        "case": "league",
+        "replicate": 1,
+        "final": {
+          "accepted": 9,
+          "rejected": [],
+          "cuts": 0,
+          "sha256": "17d67d65ab5ff626a1f9328a75a7f002e11f574242d5c671a82b21a94610fa89"
+        },
+        "coupled": {
+          "accepted": 8,
+          "rejected": [],
+          "cuts": 0,
+          "sha256": "c8c7402d8c15b70fa0bb54f6c7d6abdc9b761c9a26a8884e711012964d8aeedc"
+        }
+      },
+      {
+        "case": "hound",
+        "replicate": 1,
+        "final": {
+          "accepted": 8,
+          "rejected": [],
+          "cuts": 4,
+          "sha256": "b24a82b4409c14f9025ff39fcef894e15afa4422c3c63c9e4399a000b9ff37cf"
+        },
+        "coupled": {
+          "accepted": 3,
+          "rejected": [],
+          "cuts": 3,
+          "sha256": "59c629a4a7f81e8d149437fc36090dd6dd6b1a03b279a13ed1a43b1526fee0fc"
+        }
+      },
+      {
+        "case": "students",
+        "replicate": 2,
+        "final": {
+          "accepted": 8,
+          "rejected": [],
+          "cuts": 2,
+          "sha256": "51ff85c30249814c3217ae7eeebfb7b133192e51f0bee103b571b391b25d398c"
+        },
+        "coupled": {
+          "accepted": 4,
+          "rejected": [],
+          "cuts": 0,
+          "sha256": "7806287ecb7543c79f071c76f9451b59da321e40513e080d79b0424314404b58"
+        }
+      },
+      {
+        "case": "league",
+        "replicate": 2,
+        "final": {
+          "accepted": 11,
+          "rejected": [],
+          "cuts": 0,
+          "sha256": "b60881aadf066f9ece3a8bdeadbc0feec9be02c63a90abada9ca0a8ad212500e"
+        },
+        "coupled": {
+          "accepted": 5,
+          "rejected": [],
+          "cuts": 0,
+          "sha256": "faf415b5729e289949eb6c941ae5dd9edd19d71a679a45bf7a83ae1fca8830e3"
+        }
+      },
+      {
+        "case": "hound",
+        "replicate": 2,
+        "final": {
+          "accepted": 6,
+          "rejected": [],
+          "cuts": 2,
+          "sha256": "47343cf293edb2762d03a05e886fe2a68447ac669a8e0a78ee7569911e1628c7"
+        },
+        "coupled": {
+          "accepted": 4,
+          "rejected": [],
+          "cuts": 3,
+          "sha256": "270ea4e2ef256d2aa8780bb8d3ca88001260f185e62ed371093f143586a93bad"
+        }
+      },
+      {
+        "case": "students",
+        "replicate": 3,
+        "final": {
+          "accepted": 10,
+          "rejected": [],
+          "cuts": 2,
+          "sha256": "4d550b50219c682bc13d5e684e2e4a6b3a054320ed1a7c1cb8c5130621fbd135"
+        },
+        "coupled": {
+          "accepted": 3,
+          "rejected": [],
+          "cuts": 0,
+          "sha256": "c64aa13e11af48d59a5c50f83a318bdbb0f09ec1f2528709191d99f7b0100180"
+        }
+      },
+      {
+        "case": "league",
+        "replicate": 3,
+        "final": {
+          "accepted": 17,
+          "rejected": [
+            "18"
+          ],
+          "cuts": 0,
+          "sha256": "1b1ec68a26d312110dbb570f4eacf69e283b4fb4e6f26a70d894a8a3fc3c2c49"
+        },
+        "coupled": {
+          "accepted": 4,
+          "rejected": [
+            "26"
+          ],
+          "cuts": 0,
+          "sha256": "e329f7feb6b5dbb39432901492aecd4a344eee0264d7104fcfef4fd61af13cba"
+        }
+      },
+      {
+        "case": "hound",
+        "replicate": 3,
+        "final": {
+          "accepted": 6,
+          "rejected": [],
+          "cuts": 3,
+          "sha256": "7717eba951ff8188b5cb51d5e25ead44075eaa9b899dc48b6ec26ade5ef4a0b1"
+        },
+        "coupled": {
+          "accepted": 6,
+          "rejected": [],
+          "cuts": 2,
+          "sha256": "4331a29a9c5d3158c0571d408ef79a91b66cd1aad6a84f54ca4747dd400af5bd"
+        }
+      }
+    ],
+    "comparisons": 36,
+    "contrast": {
+      "CF": {
+        "left": 3.388889,
+        "right": 3.444444,
+        "delta": -0.055556,
+        "wtl": [
+          2,
+          3,
+          4
+        ],
+        "by_case": {
+          "students": -0.333333,
+          "league": 0.166667,
+          "hound": 0.0
+        },
+        "first": -0.111111,
+        "second": 0
+      },
+      "KB": {
+        "left": 3.444444,
+        "right": 3.388889,
+        "delta": 0.055556,
+        "wtl": [
+          4,
+          2,
+          3
+        ],
+        "by_case": {
+          "students": -0.166667,
+          "league": 0.166667,
+          "hound": 0.166667
+        },
+        "first": 0.222222,
+        "second": -0.111111
+      },
+      "CA": {
+        "left": 3.222222,
+        "right": 3.611111,
+        "delta": -0.388889,
+        "wtl": [
+          1,
+          3,
+          5
+        ],
+        "by_case": {
+          "students": -0.5,
+          "league": -0.166667,
+          "hound": -0.5
+        },
+        "first": -0.333333,
+        "second": -0.444444
+      },
+      "CR": {
+        "left": 3.5,
+        "right": 3.722222,
+        "delta": -0.222222,
+        "wtl": [
+          1,
+          4,
+          4
+        ],
+        "by_case": {
+          "students": -0.5,
+          "league": 0.166667,
+          "hound": -0.333333
+        },
+        "first": -0.444444,
+        "second": 0
+      },
+      "PC": {
+        "left": 3.388889,
+        "right": 3.444444,
+        "delta": -0.055556,
+        "wtl": [
+          3,
+          2,
+          4
+        ],
+        "by_case": {
+          "students": -0.5,
+          "league": 0.166667,
+          "hound": 0.166667
+        },
+        "first": 0,
+        "second": -0.111111
+      },
+      "IS": {
+        "left": 3.777778,
+        "right": 4,
+        "delta": -0.222222,
+        "wtl": [
+          0,
+          6,
+          3
+        ],
+        "by_case": {
+          "students": -0.5,
+          "league": 0,
+          "hound": -0.166667
+        },
+        "first": -0.111111,
+        "second": -0.333333
+      },
+      "WQ": {
+        "left": 3.388889,
+        "right": 3.388889,
+        "delta": 0.0,
+        "wtl": [
+          3,
+          4,
+          2
+        ],
+        "by_case": {
+          "students": -0.166667,
+          "league": 0.0,
+          "hound": 0.166667
+        },
+        "first": -0.111111,
+        "second": 0.111111
+      },
+      "mean": {
+        "left": 3.444444,
+        "right": 3.571429,
+        "delta": -0.126984,
+        "wtl": [
+          4,
+          0,
+          5
+        ],
+        "by_case": {
+          "students": -0.380952,
+          "league": 0.071429,
+          "hound": -0.071429
+        },
+        "first": -0.126984,
+        "second": -0.126984
+      }
+    },
+    "control": {
+      "CF": {
+        "left": 3.611111,
+        "right": 3.611111,
+        "delta": 0,
+        "wtl": [
+          0,
+          9,
+          0
+        ],
+        "by_case": {
+          "students": 0,
+          "league": 0,
+          "hound": 0
+        },
+        "first": 0,
+        "second": 0
+      },
+      "KB": {
+        "left": 3.611111,
+        "right": 3.611111,
+        "delta": 0,
+        "wtl": [
+          0,
+          9,
+          0
+        ],
+        "by_case": {
+          "students": 0,
+          "league": 0,
+          "hound": 0
+        },
+        "first": 0,
+        "second": 0
+      },
+      "CA": {
+        "left": 3.666667,
+        "right": 3.722222,
+        "delta": -0.055556,
+        "wtl": [
+          0,
+          8,
+          1
+        ],
+        "by_case": {
+          "students": 0,
+          "league": 0,
+          "hound": -0.166667
+        },
+        "first": 0,
+        "second": -0.111111
+      },
+      "CR": {
+        "left": 3.611111,
+        "right": 3.277778,
+        "delta": 0.333333,
+        "wtl": [
+          6,
+          3,
+          0
+        ],
+        "by_case": {
+          "students": 0.333333,
+          "league": 0.5,
+          "hound": 0.166667
+        },
+        "first": 0.777778,
+        "second": -0.111111
+      },
+      "PC": {
+        "left": 3.5,
+        "right": 3.222222,
+        "delta": 0.277778,
+        "wtl": [
+          5,
+          4,
+          0
+        ],
+        "by_case": {
+          "students": 0.166667,
+          "league": 0.5,
+          "hound": 0.166667
+        },
+        "first": 0.666667,
+        "second": -0.111111
+      },
+      "IS": {
+        "left": 4,
+        "right": 3.944444,
+        "delta": 0.055556,
+        "wtl": [
+          1,
+          8,
+          0
+        ],
+        "by_case": {
+          "students": 0,
+          "league": 0,
+          "hound": 0.166667
+        },
+        "first": 0.111111,
+        "second": 0
+      },
+      "WQ": {
+        "left": 3.611111,
+        "right": 3.333333,
+        "delta": 0.277778,
+        "wtl": [
+          5,
+          4,
+          0
+        ],
+        "by_case": {
+          "students": 0.166667,
+          "league": 0.5,
+          "hound": 0.166667
+        },
+        "first": 0.555556,
+        "second": 0
+      },
+      "mean": {
+        "left": 3.65873,
+        "right": 3.531746,
+        "delta": 0.126984,
+        "wtl": [
+          6,
+          3,
+          0
+        ],
+        "by_case": {
+          "students": 0.095238,
+          "league": 0.214286,
+          "hound": 0.071429
+        },
+        "first": 0.301587,
+        "second": -0.047619
+      }
+    }
+  }
+}

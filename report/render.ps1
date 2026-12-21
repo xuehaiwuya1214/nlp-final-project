@@ -27,8 +27,12 @@ try {
     $file.ExportAsFixedFormat($target, 17)
     Write-Output "$pages pages -> $target"
 } finally {
-    if ($null -ne $file) { $file.Close(0) }
-    if ($null -ne $word) { $word.Quit(0) }
+    $discard = 0
+    try {
+        if ($null -ne $file) { $file.Close([ref]$discard) }
+    } finally {
+        if ($null -ne $word) { $word.Quit([ref]$discard) }
+    }
     [System.GC]::Collect()
     [System.GC]::WaitForPendingFinalizers()
 }

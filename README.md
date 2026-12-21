@@ -2,7 +2,18 @@
 
 贝克街案卷是一个面向交互式小说世界的多智能体系统。我们以三部福尔摩斯小说为例，保留开场前已经发生的事实，让人物从各自掌握的信息出发行动。你可以扮演福尔摩斯，也可以让模型接替调查。**两种方式共用一局世界，只切换福尔摩斯的控制者。** 其余人物依据各自的记忆、所见与目标决定怎样行动、是否开口、透露哪些信息。
 
-[课程报告 PDF](report/贝克街案卷-课程报告.pdf) · [可编辑 Word](report/贝克街案卷-课程报告.docx) · [五种方法的正式结果](results/study/README.md) · [逐句评审和长程轨迹](results/study/index.html)
+[新版课程报告 PDF](report/贝克街案卷-场景调度版.pdf) · [可编辑 Word](report/贝克街案卷-场景调度版.docx) · [场景调度实验](results/tempo/README.md) · [逐句对照阅读](results/tempo/index.html)
+
+新版将一次交互分为提名、角色回应和实际执行。世界智能体根据在场者的共同经历提名下一位参与者，角色可以拒绝，世界引擎核对物件、许可和时间。三部作品的九组自主模拟中，调度版对定向问题的获答率由 77.4% 提高到 96.6%，近似等字数对白直接比较提高 0.50 分。基础版在固定篇幅内的因果评分更高，因此保留两种启动方式及原有前端。
+
+| 用途 | 入口 |
+|---|---|
+| 体验新架构 | [Start-Scene-Lab.cmd](Start-Scene-Lab.cmd) 或 `python -B -X utf8 -m experiments.tempo.demo --online --open`。需配置模型密钥 |
+| 运行基础版 | [Start-Demo.cmd](Start-Demo.cmd)，下方的启动说明适用于基础版 |
+| 不调用模型，阅读第二轮轨迹 | 下载仓库后打开 [results/tempo/index.html](results/tempo/index.html)，可以核对两次换序、评语与对应原句 |
+| 复核第一轮 | [第一轮报告](report/贝克街案卷-课程报告.pdf) · [五方实验](results/study/README.md) · [逐句评审和长程轨迹](results/study/index.html) |
+
+![角色智能体、世界智能体与世界引擎的职责和事件流](report/figures/turn-model.svg)
 
 将仓库下载到本地，直接用浏览器打开 `results/study/index.html`，可以按作品、开局和维度查看匿名评语对应的原句。展开「定位报告中的实例」可跳到当时的行动、人物发言与模型调用。打开「机制检验」可交换收话人、改变信件送达时间或撤销角色配合，查看已归档的成对结果。离线阅读不需要密钥，包含剧情细节。
 

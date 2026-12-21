@@ -1,0 +1,7259 @@
+{
+  "case": "students",
+  "replicate": 2,
+  "runs": {
+    "coupled": {
+      "case": "students",
+      "replicate": 2,
+      "arm": "coupled",
+      "input": "d83c8a150c9ac459e2f94e82d678e30540836cd2a9dbd5eaf63d8b5c4d27a0a3",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "320ee5eab20966b4d715821e40c3845a9ffd220f502e9a75df0eeb0467006348",
+      "seed": null,
+      "rows": [
+        {
+          "step": 1,
+          "time": "18:00",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“苏姆斯先生，劳您把校样取出来，按您推门进来时看到的样子摆回写字台上——我想知道它们是怎么散的。”"
+        },
+        {
+          "step": 1,
+          "time": "18:01",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“好，我这就摆给您看。我回来时三条已经散了，第一条掉在地上。”"
+        },
+        {
+          "step": 1,
+          "time": "18:01",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "苏姆斯打开锁，取出三张校样给众人过目。"
+        },
+        {
+          "step": 1,
+          "time": "18:01",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“第二条在靠窗的小桌上，第三条还留在写字台上，没动过。”"
+        },
+        {
+          "step": 1,
+          "time": "18:01",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "苏姆斯把出示过的三条校样重新锁好。"
+        },
+        {
+          "step": 2,
+          "time": "18:06",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯俯身细看窗下小桌的边缝。"
+        },
+        {
+          "step": 2,
+          "time": "18:06",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "窗边小桌上留着一截断掉的软铅笔尖。深蓝漆的笔屑上留着银字 NN，字母后面是一段空白。"
+        },
+        {
+          "step": 2,
+          "time": "18:15",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "华生：“苏姆斯说第二条搁在桌面上，你倒去看边缝——是觉得校样被人从缝里塞进去过？”"
+        },
+        {
+          "step": 2,
+          "time": "18:16",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“未必是塞进去的。你过来看这桌角上搁着什么。”"
+        },
+        {
+          "step": 3,
+          "time": "18:16",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯从笔屑的弧度估量笔杆有多粗。"
+        },
+        {
+          "step": 3,
+          "time": "18:16",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "留下木屑的铅笔可能比常用的铅笔粗。"
+        },
+        {
+          "step": 3,
+          "time": "18:25",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "福尔摩斯捏着笔屑没松手，拇指停在弧面最高点。"
+        },
+        {
+          "step": 4,
+          "time": "18:25",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“苏姆斯先生，楼上三位考生，各自用什么文具，您可有印象？”"
+        },
+        {
+          "step": 4,
+          "time": "18:26",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“恕我实在没有留意过。只依稀记得楼上三位都报了这次考试，平日里各人用什么笔、什么墨，我竟不曾细看过。”"
+        },
+        {
+          "step": 4,
+          "time": "18:26",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“文具的事暂且搁下。苏姆斯先生，楼上三位考生各自的房间离这扇窗有多远？我刚才在外面试过，踮起脚才勉强看见桌面——住得近的人，未必需要踮脚。”"
+        },
+        {
+          "step": 4,
+          "time": "18:27",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“第一间住的是吉尔克里斯特，另外两间离这扇窗多远我确实没有量过。只记得吉尔克里斯特是跳远好手，腿脚比旁人利索些。”"
+        },
+        {
+          "step": 5,
+          "time": "18:32",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往学院石院。"
+        },
+        {
+          "step": 5,
+          "time": "18:36",
+          "place": "学院石院",
+          "kind": "scene",
+          "text": "石院四周的墙上爬着地衣。拱门下的石阶已经磨得凹了下去，书房上方三层楼各有一扇亮着灯的窗。院门另一头，一条小路通向运动场。"
+        },
+        {
+          "step": 5,
+          "time": "18:36",
+          "place": "学院石院",
+          "kind": "scene",
+          "text": "守门人坐在门房里打盹。"
+        },
+        {
+          "step": 5,
+          "time": "18:36",
+          "place": "学院石院",
+          "kind": "dialogue",
+          "text": "班尼斯特：“先生，您此番到石院来，是来查我家主人的，还是查旁人的？”"
+        },
+        {
+          "step": 5,
+          "time": "18:37",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯：“都不是。不过您既然提到旁人——今晚这院门，进出过几个人？”"
+        },
+        {
+          "step": 5,
+          "time": "18:37",
+          "place": "学院石院",
+          "kind": "dialogue",
+          "text": "班尼斯特：“先生，这个我实在说不准。守门人今晚在门房里打盹，未必留意着进出的人。”"
+        },
+        {
+          "step": 6,
+          "time": "18:38",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯：“钥匙的事您总该瞧见了吧——那把插在门上的，是谁的？”"
+        },
+        {
+          "step": 6,
+          "time": "18:39",
+          "place": "学院石院",
+          "kind": "dialogue",
+          "text": "班尼斯特低头，声音发涩：“是我的，先生。我端着茶盘忘了拔。以前也偶尔忘过。”"
+        },
+        {
+          "step": 6,
+          "time": "18:39",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯：“忘拔过几回，每回隔多久才想起来？”"
+        },
+        {
+          "step": 6,
+          "time": "18:40",
+          "place": "学院石院",
+          "kind": "dialogue",
+          "text": "班尼斯特：“记不清了，先生。偶尔的事，想不起隔了多久才发觉。”"
+        },
+        {
+          "step": 7,
+          "time": "18:45",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往楼上第一间。"
+        },
+        {
+          "step": 7,
+          "time": "18:49",
+          "place": "楼上第一间",
+          "kind": "scene",
+          "text": "石阶第一处转弯，吉尔克里斯特的房门嵌在一道低矮的木拱里。门楣上还留着中世纪的雕花，边角已磨得发亮。"
+        },
+        {
+          "step": 7,
+          "time": "18:49",
+          "place": "楼上第一间",
+          "kind": "dialogue",
+          "text": "华生：“我站在门口往里看，这间房的窗和楼下书房是不是正对着，我看不准。你刚才在楼下踮脚才勉强看见桌面——住得近的人未必需要踮脚，可这间到底够不够近，我说不清。”"
+        },
+        {
+          "step": 7,
+          "time": "18:50",
+          "place": "楼上第一间",
+          "kind": "scene",
+          "text": "福尔摩斯没有答话。"
+        },
+        {
+          "step": 8,
+          "time": "18:50",
+          "place": "楼上第一间",
+          "kind": "action",
+          "text": "福尔摩斯：“吉尔克里斯特先生，下午您练跳远还是散步？方便让我看看您穿的鞋吗？”"
+        },
+        {
+          "step": 8,
+          "time": "18:51",
+          "place": "楼上第一间",
+          "kind": "dialogue",
+          "text": "吉尔克里斯特：“练的跳远。鞋……我放在卧室里了，这会儿不太方便拿。”"
+        },
+        {
+          "step": 8,
+          "time": "18:51",
+          "place": "楼上第一间",
+          "kind": "scene",
+          "text": "吉尔克里斯特身材高挑。"
+        },
+        {
+          "step": 8,
+          "time": "18:51",
+          "place": "楼上第一间",
+          "kind": "action",
+          "text": "福尔摩斯：“您自己卧室里的鞋，怎么就不方便拿了？”"
+        },
+        {
+          "step": 8,
+          "time": "18:52",
+          "place": "楼上第一间",
+          "kind": "dialogue",
+          "text": "吉尔克里斯特：“那鞋上有尖钉，我怕刮着人。”"
+        },
+        {
+          "step": 9,
+          "time": "18:57",
+          "place": "楼上第一间",
+          "kind": "action",
+          "text": "福尔摩斯：“吉尔克里斯特先生，借支铅笔和一把小刀用用——我想把这道门楣的雕花轮廓画下来，量一量它离地多高。”"
+        },
+        {
+          "step": 9,
+          "time": "18:58",
+          "place": "楼上第一间",
+          "kind": "dialogue",
+          "text": "吉尔克里斯特：“当然，您尽管用。”"
+        },
+        {
+          "step": 9,
+          "time": "18:58",
+          "place": "楼上第一间",
+          "kind": "scene",
+          "text": "吉尔克里斯特把一支铅笔连同削笔刀递了过来。"
+        },
+        {
+          "step": 10,
+          "time": "19:03",
+          "place": "楼上第一间",
+          "kind": "action",
+          "text": "福尔摩斯仔细比对借来的文具和桌上的笔屑。"
+        },
+        {
+          "step": 10,
+          "time": "19:03",
+          "place": "楼上第一间",
+          "kind": "scene",
+          "text": "这次借到的笔和刀与窗边留下的笔屑特征不相合。"
+        },
+        {
+          "step": 11,
+          "time": "19:12",
+          "place": "楼上第一间",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往楼上第二间。"
+        },
+        {
+          "step": 11,
+          "time": "19:16",
+          "place": "楼上第二间",
+          "kind": "scene",
+          "text": "再上一层，门牌上刻着道拉特·拉斯的名字。灯光在百叶帘上投出细长的格子，帘后隐约有个人影。"
+        },
+        {
+          "step": 11,
+          "time": "19:16",
+          "place": "楼上第二间",
+          "kind": "dialogue",
+          "text": "华生：“帘后那人影还在，灯也亮着——咱们是先把这间的窗量完，还是现在就上去？我担心两头跑，回来时人已经熄了灯。”"
+        },
+        {
+          "step": 11,
+          "time": "19:17",
+          "place": "楼上第二间",
+          "kind": "action",
+          "text": "福尔摩斯：“灯亮着的人不会突然吹灭。先把这间的文具比完。”"
+        },
+        {
+          "step": 11,
+          "time": "19:17",
+          "place": "楼上第二间",
+          "kind": "dialogue",
+          "text": "华生：“行，先比文具。”"
+        },
+        {
+          "step": 11,
+          "time": "19:18",
+          "place": "楼上第二间",
+          "kind": "action",
+          "text": "福尔摩斯朝帘后的人影侧了侧身：“好。我去敲门。”"
+        },
+        {
+          "step": 12,
+          "time": "19:18",
+          "place": "楼上第二间",
+          "kind": "action",
+          "text": "福尔摩斯：“拉斯先生，冒昧打扰。能否借您一支铅笔和一把削笔刀用用？我在核对一样东西。”"
+        },
+        {
+          "step": 12,
+          "time": "19:19",
+          "place": "楼上第二间",
+          "kind": "dialogue",
+          "text": "道拉特·拉斯：“拿去用吧。”"
+        },
+        {
+          "step": 12,
+          "time": "19:19",
+          "place": "楼上第二间",
+          "kind": "scene",
+          "text": "拉斯借给福尔摩斯一支铅笔，又把自己的小刀递给他。"
+        },
+        {
+          "step": 12,
+          "time": "19:20",
+          "place": "学院石院",
+          "kind": "depart",
+          "text": "守门人走了。"
+        },
+        {
+          "step": 12,
+          "time": "19:20",
+          "place": "楼上第一间",
+          "kind": "send",
+          "text": "吉尔克里斯特封好一封信，交人带走。"
+        }
+      ],
+      "ready": true,
+      "characters": 1592,
+      "units": 12,
+      "progress": [
+        {
+          "step": 1,
+          "verified": 3,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 2,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 3,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 4,
+          "verified": 7,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 5,
+          "verified": 7,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 6,
+          "verified": 9,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 7,
+          "verified": 9,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 8,
+          "verified": 12,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 9,
+          "verified": 14,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 10,
+          "verified": 14,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 11,
+          "verified": 14,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 12,
+          "verified": 16,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        }
+      ],
+      "usage": {
+        "calls": 128,
+        "ok": 128,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.376007,
+        "reserved_cny": 0,
+        "input": 249597,
+        "output": 65307,
+        "thinking": 57174,
+        "ms": 817433
+      },
+      "audit": {
+        "usage": {
+          "calls": 128,
+          "ok": 128,
+          "models": [
+            "qwen3.8-flash"
+          ],
+          "estimated_cny": 0.376007,
+          "reserved_cny": 0,
+          "input": 249597,
+          "output": 65307,
+          "thinking": 57174,
+          "ms": 817433
+        },
+        "progress": [
+          {
+            "step": 1,
+            "verified": 3,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 2,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 3,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 4,
+            "verified": 7,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 5,
+            "verified": 7,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 6,
+            "verified": 9,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 7,
+            "verified": 9,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 8,
+            "verified": 12,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 9,
+            "verified": 14,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 10,
+            "verified": 14,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 11,
+            "verified": 14,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 12,
+            "verified": 16,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          }
+        ],
+        "units": 12,
+        "arm": "coupled",
+        "proof": {
+          "steps": [
+            {
+              "step": 1,
+              "event": "E4",
+              "at": "study",
+              "time": "18:00",
+              "tool": "ask",
+              "action": "proofs",
+              "calls": [
+                "1.world.focus.1",
+                "1.holmes.detective.1",
+                "1.watson.initiative.1",
+                "1.soames.exchange.1",
+                "1.soames.speak.1",
+                "1.soames.audit.1",
+                "1.soames.demonstrate.1",
+                "1.soames.speak.2",
+                "1.soames.audit.2"
+              ]
+            },
+            {
+              "step": 2,
+              "event": "E19",
+              "at": "study",
+              "time": "18:06",
+              "tool": "inspect",
+              "action": "pencil",
+              "calls": [
+                "2.world.focus.1",
+                "2.holmes.detective.1",
+                "2.world.reaction.1",
+                "2.watson.initiative.1",
+                "2.watson.speak.1",
+                "2.watson.audit.1",
+                "2.holmes.exchange.1",
+                "2.holmes.speak.1",
+                "2.holmes.audit.1",
+                "2.world.floor.1",
+                "2.watson.exchange.1"
+              ]
+            },
+            {
+              "step": 3,
+              "event": "E32",
+              "at": "study",
+              "time": "18:16",
+              "tool": "inspect",
+              "action": "deduce.pencil.unusual_width",
+              "calls": [
+                "3.world.focus.1",
+                "3.holmes.detective.1",
+                "3.narrator.1"
+              ]
+            },
+            {
+              "step": 4,
+              "event": "E37",
+              "at": "study",
+              "time": "18:25",
+              "tool": "ask",
+              "action": "roster",
+              "calls": [
+                "4.world.reflect.1",
+                "4.holmes.detective.1",
+                "4.watson.initiative.1",
+                "4.soames.exchange.1",
+                "4.soames.speak.1",
+                "4.soames.audit.1",
+                "4.world.floor.1",
+                "4.holmes.exchange.1",
+                "4.holmes.speak.1",
+                "4.holmes.audit.1",
+                "4.soames.exchange.2",
+                "4.soames.speak.2",
+                "4.soames.audit.2"
+              ]
+            },
+            {
+              "step": 5,
+              "event": "E50",
+              "at": "study",
+              "time": "18:32",
+              "tool": "move",
+              "action": "court",
+              "calls": [
+                "5.world.focus.1",
+                "5.holmes.intention.1",
+                "5.watson.travel.1",
+                "5.world.offer.1",
+                "5.world.reaction.1",
+                "5.bannister.initiative.1",
+                "5.bannister.speak.1",
+                "5.bannister.audit.1",
+                "5.watson.initiative.1",
+                "5.holmes.exchange.1",
+                "5.holmes.speak.1",
+                "5.holmes.audit.1",
+                "5.bannister.exchange.1",
+                "5.bannister.speak.2",
+                "5.bannister.audit.2"
+              ],
+              "plan": {
+                "source": "5.holmes.intention.1",
+                "goal": "visit.学院石院",
+                "action": "court"
+              },
+              "intention": {
+                "goal": "visit.学院石院",
+                "origin": 5,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 6,
+              "event": "E69",
+              "at": "court",
+              "time": "18:38",
+              "tool": "ask",
+              "action": "key",
+              "calls": [
+                "6.holmes.exchange.1",
+                "6.holmes.detective.1",
+                "6.bannister.exchange.1",
+                "6.bannister.speak.1",
+                "6.bannister.audit.1",
+                "6.world.floor.1",
+                "6.holmes.exchange.2",
+                "6.holmes.speak.1",
+                "6.holmes.audit.1",
+                "6.bannister.exchange.2",
+                "6.bannister.speak.2",
+                "6.bannister.audit.2"
+              ]
+            },
+            {
+              "step": 7,
+              "event": "E81",
+              "at": "court",
+              "time": "18:45",
+              "tool": "move",
+              "action": "first",
+              "calls": [
+                "7.world.focus.1",
+                "7.holmes.detective.1",
+                "7.holmes.detective.2",
+                "7.watson.travel.1",
+                "7.world.reaction.1",
+                "7.watson.initiative.1",
+                "7.watson.speak.1",
+                "7.watson.audit.1",
+                "7.gilchrist.initiative.1",
+                "7.holmes.exchange.1"
+              ]
+            },
+            {
+              "step": 8,
+              "event": "E94",
+              "at": "first",
+              "time": "18:50",
+              "tool": "ask",
+              "action": "practice",
+              "calls": [
+                "8.world.focus.1",
+                "8.holmes.detective.1",
+                "8.holmes.audit.1",
+                "8.gilchrist.exchange.1",
+                "8.gilchrist.speak.1",
+                "8.gilchrist.audit.1",
+                "8.world.floor.1",
+                "8.holmes.exchange.1",
+                "8.holmes.speak.1",
+                "8.holmes.audit.2",
+                "8.gilchrist.exchange.2",
+                "8.gilchrist.speak.2",
+                "8.gilchrist.audit.2",
+                "8.gilchrist.speak.3",
+                "8.gilchrist.audit.3"
+              ]
+            },
+            {
+              "step": 9,
+              "event": "E107",
+              "at": "first",
+              "time": "18:57",
+              "tool": "ask",
+              "action": "borrow",
+              "calls": [
+                "9.world.focus.1",
+                "9.holmes.detective.1",
+                "9.gilchrist.exchange.1",
+                "9.gilchrist.speak.1",
+                "9.gilchrist.audit.1"
+              ]
+            },
+            {
+              "step": 10,
+              "event": "E123",
+              "at": "first",
+              "time": "19:03",
+              "tool": "inspect",
+              "action": "deduce.borrow.comparison",
+              "calls": [
+                "10.world.focus.1",
+                "10.holmes.reflect.1",
+                "10.review.account.1",
+                "10.holmes.revise.1",
+                "10.review.account.2",
+                "10.review.intent.1",
+                "10.world.reflect.1",
+                "10.holmes.intention.1"
+              ],
+              "plan": {
+                "source": "10.holmes.intention.1",
+                "goal": "deduce.borrow.comparison",
+                "action": "deduce.borrow.comparison"
+              },
+              "intention": {
+                "goal": "deduce.borrow.comparison",
+                "origin": 10,
+                "result": "attempted",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 11,
+              "event": "E131",
+              "at": "first",
+              "time": "19:12",
+              "tool": "move",
+              "action": "second",
+              "calls": [
+                "11.world.focus.1",
+                "11.holmes.detective.1",
+                "11.holmes.detective.2",
+                "11.watson.travel.1",
+                "11.world.reaction.1",
+                "11.watson.initiative.1",
+                "11.watson.speak.1",
+                "11.watson.audit.1",
+                "11.ras.initiative.1",
+                "11.holmes.exchange.1",
+                "11.holmes.speak.1",
+                "11.holmes.audit.1",
+                "11.world.floor.1",
+                "11.watson.exchange.1",
+                "11.watson.speak.2",
+                "11.watson.audit.2",
+                "11.world.floor.2",
+                "11.holmes.exchange.2",
+                "11.holmes.speak.2",
+                "11.holmes.audit.2"
+              ]
+            },
+            {
+              "step": 12,
+              "event": "E148",
+              "at": "second",
+              "time": "19:18",
+              "tool": "ask",
+              "action": "compare",
+              "calls": [
+                "12.world.focus.1",
+                "12.holmes.detective.1",
+                "12.ras.exchange.1",
+                "12.ras.speak.1",
+                "12.ras.audit.1",
+                "12.gilchrist.dispatch.1",
+                "12.gilchrist.letter.1"
+              ]
+            }
+          ],
+          "choices": [
+            {
+              "step": 5,
+              "goal": "visit.学院石院"
+            },
+            {
+              "step": 10,
+              "goal": "deduce.borrow.comparison"
+            }
+          ],
+          "voices": [
+            {
+              "event": "E6",
+              "call": "1.soames.speak.1",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "61b98c852ee951e1b188d812bb8d18d9fa2cfe3ccbf224c8466bf9c714205343",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E11",
+              "call": "1.soames.speak.2",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "3b0e8611cbb262085227c9e01cdee37e7f753507be8bfe8182ef4e790965ac3a",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E25",
+              "call": "2.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 2,
+              "digest": "7fda27e85892f920a5c5dc31142fe5ae913ae60621ca9eaee8a53f1f2c11195f",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E39",
+              "call": "4.soames.speak.1",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 4,
+              "digest": "4a3c57b20b636dd59c6d7ac7d9463e0163bf55101b78c161bba63f981c06c0b5",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E43",
+              "call": "4.soames.speak.2",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 4,
+              "digest": "7dbe7527ce1311d000bc7545a4d881fba218e46b1468dbcc2b1f7e0355681366",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E60",
+              "call": "5.bannister.speak.1",
+              "actor": "bannister",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 5,
+              "digest": "7b2af551a877b24756798edca76b73f98bec963625a6b6d555484f1c1e3c6eb5",
+              "recipients": [
+                "bannister",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E63",
+              "call": "5.bannister.speak.2",
+              "actor": "bannister",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 5,
+              "digest": "8ed956891ebce79e63c452ccc6b30720aaa16688692f45302bb7cefec9cf0102",
+              "recipients": [
+                "bannister",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E71",
+              "call": "6.bannister.speak.1",
+              "actor": "bannister",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 6,
+              "digest": "cf26f58f63f09fc90ce72c3137fb0fad40d290d4c7fbb0358df1943da39dd53f",
+              "recipients": [
+                "bannister",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E75",
+              "call": "6.bannister.speak.2",
+              "actor": "bannister",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 6,
+              "digest": "623cdfff89b03ab09e85255f54ddcfc7c865fa48071c77124b581fbc0c8d28ba",
+              "recipients": [
+                "bannister",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E88",
+              "call": "7.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 7,
+              "digest": "1990dca1de40e64e6bab293ea45b48ca4dac7cac30543010614c0d9b769b55e7",
+              "recipients": [
+                "gilchrist",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E96",
+              "call": "8.gilchrist.speak.1",
+              "actor": "gilchrist",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "8d5f370f7b6a8448a66bae287a892670364ca8e340968ab2d9d4789bf54eabfc",
+              "recipients": [
+                "gilchrist",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E102",
+              "call": "8.gilchrist.speak.3",
+              "actor": "gilchrist",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "456be141ff1880df81bfea829709d3b98e90c94df1a48dcd5afbba6e152357f7",
+              "recipients": [
+                "gilchrist",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E109",
+              "call": "9.gilchrist.speak.1",
+              "actor": "gilchrist",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 9,
+              "digest": "9fe7b592cd78acb0f5d84db1ba8eeb3d66141ed23fc0dc8ec9d7bb3a1fe66b19",
+              "recipients": [
+                "gilchrist",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E138",
+              "call": "11.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 11,
+              "digest": "4dac350520e7ed641b6b7a623a8c25401bdcdfe40ec0d1b15f89e3bf3e65d793",
+              "recipients": [
+                "holmes",
+                "ras",
+                "watson"
+              ]
+            },
+            {
+              "event": "E141",
+              "call": "11.watson.speak.2",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 11,
+              "digest": "5acdc76dc975f64fec96679e2d24a04e57905fe8b8ab751587758efb64d35072",
+              "recipients": [
+                "holmes",
+                "ras",
+                "watson"
+              ]
+            },
+            {
+              "event": "E150",
+              "call": "12.ras.speak.1",
+              "actor": "ras",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 12,
+              "digest": "4355fb0e89afe84f4f7dfab8dfb793e9fdab886ef14c60fd3877a8562289939f",
+              "recipients": [
+                "holmes",
+                "ras",
+                "watson"
+              ]
+            },
+            {
+              "event": "E160",
+              "call": "12.gilchrist.letter.1",
+              "actor": "gilchrist",
+              "kind": "letter",
+              "private": false,
+              "excerpt": false,
+              "step": 12,
+              "digest": "08ec0ee9499cf79af85350aff0cad0f42f5f1f7dbaab2892e6c95fcfe12e7ba7",
+              "recipients": [
+                "gilchrist"
+              ]
+            }
+          ],
+          "issues": [],
+          "counts": {
+            "schedule": 4,
+            "focus": 10,
+            "act": 12,
+            "speech": 29,
+            "response": 21,
+            "mutate": 2,
+            "display": 1,
+            "display_bid": 1,
+            "display_reply": 1,
+            "event": 5,
+            "exchange_end": 10,
+            "scene_progress": 12,
+            "attention": 5,
+            "inspect": 3,
+            "observe": 3,
+            "nominate": 4,
+            "bid": 4,
+            "inference": 2,
+            "redirect": 2,
+            "commitment": 2,
+            "decision": 4,
+            "leave": 3,
+            "arrive": 3,
+            "setting": 3,
+            "offer": 1,
+            "intention_step": 2,
+            "departure": 2,
+            "silence": 1,
+            "rewrite": 1,
+            "revisit": 1,
+            "reflect": 1,
+            "retract": 1,
+            "defer": 1,
+            "due": 2,
+            "depart": 1,
+            "send": 1
+          },
+          "requests": {
+            "ok": 128
+          },
+          "calls": 128,
+          "known": [
+            "borrow.knife_lent",
+            "borrow.pencil_lent",
+            "compare.knife_lent",
+            "compare.pencil_lent",
+            "habit.before",
+            "key.forgot_key",
+            "pencil.blue_chip",
+            "pencil.broken_point",
+            "practice.carried_shoes",
+            "practice.stature",
+            "practice.training",
+            "proofs.first_slip",
+            "proofs.relocked",
+            "proofs.second_slip",
+            "roster.long_jumper",
+            "roster.three_candidates"
+          ]
+        },
+        "strategy": "react",
+        "links": [
+          {
+            "id": "E3",
+            "step": 1,
+            "kind": "focus",
+            "at": "study",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E4",
+            "step": 1,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E5",
+            "step": 1,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "question",
+            "question": false,
+            "digest": "ee983df44956299de93e6faa14ad17e40531d93d5cd7856c4cc7400ead43f919"
+          },
+          {
+            "id": "E6",
+            "step": 1,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "61b98c852ee951e1b188d812bb8d18d9fa2cfe3ccbf224c8466bf9c714205343"
+          },
+          {
+            "id": "E7",
+            "step": 1,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E5",
+            "answer": "E6",
+            "via": "点名"
+          },
+          {
+            "id": "E9",
+            "step": 1,
+            "kind": "display",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E10",
+            "step": 1,
+            "kind": "display_bid",
+            "at": "study",
+            "who": "soames",
+            "to": []
+          },
+          {
+            "id": "E11",
+            "step": 1,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "demonstrate",
+            "question": false,
+            "digest": "3b0e8611cbb262085227c9e01cdee37e7f753507be8bfe8182ef4e790965ac3a"
+          },
+          {
+            "id": "E12",
+            "step": 1,
+            "kind": "display_reply",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "cause": "E9",
+            "answer": "E11"
+          },
+          {
+            "id": "E17",
+            "step": 2,
+            "kind": "focus",
+            "at": "study",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E19",
+            "step": 2,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E20",
+            "step": 2,
+            "kind": "inspect",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E23",
+            "step": 2,
+            "kind": "nominate",
+            "at": "study",
+            "who": "导演",
+            "to": [],
+            "nominee": "watson",
+            "cue": "E20",
+            "audience": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E24",
+            "step": 2,
+            "kind": "bid",
+            "at": "study",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E25",
+            "step": 2,
+            "kind": "speech",
+            "at": "study",
+            "who": "watson",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "7fda27e85892f920a5c5dc31142fe5ae913ae60621ca9eaee8a53f1f2c11195f"
+          },
+          {
+            "id": "E26",
+            "step": 2,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "8667e802b9ae3a155c84930d4eaf807e3b77e15197e9a6cede8a41665deb831c"
+          },
+          {
+            "id": "E27",
+            "step": 2,
+            "kind": "response",
+            "at": "study",
+            "who": "holmes",
+            "to": [],
+            "question": "E25",
+            "answer": "E26",
+            "via": "点名"
+          },
+          {
+            "id": "E28",
+            "step": 2,
+            "kind": "response",
+            "at": "study",
+            "who": "watson",
+            "to": [],
+            "question": "E26",
+            "answer": "",
+            "via": "接话"
+          },
+          {
+            "id": "E31",
+            "step": 3,
+            "kind": "focus",
+            "at": "study",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E32",
+            "step": 3,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E33",
+            "step": 3,
+            "kind": "inspect",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E37",
+            "step": 4,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E38",
+            "step": 4,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "4225cc364dd03dfce12562ab29299df6c8ac7c5a887e5e173091a3c29a839197"
+          },
+          {
+            "id": "E39",
+            "step": 4,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "4a3c57b20b636dd59c6d7ac7d9463e0163bf55101b78c161bba63f981c06c0b5"
+          },
+          {
+            "id": "E40",
+            "step": 4,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E38",
+            "answer": "E39",
+            "via": "点名"
+          },
+          {
+            "id": "E41",
+            "step": 4,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "ask",
+            "question": false,
+            "digest": "6eb9e38d861dc9213eb6d51d66d4f1de54b10c74af1b62e3c002fe648b30aa67"
+          },
+          {
+            "id": "E42",
+            "step": 4,
+            "kind": "response",
+            "at": "study",
+            "who": "holmes",
+            "to": [],
+            "question": "E39",
+            "answer": "E41",
+            "via": "接话"
+          },
+          {
+            "id": "E43",
+            "step": 4,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "7dbe7527ce1311d000bc7545a4d881fba218e46b1468dbcc2b1f7e0355681366"
+          },
+          {
+            "id": "E44",
+            "step": 4,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E41",
+            "answer": "E43",
+            "via": "点名"
+          },
+          {
+            "id": "E48",
+            "step": 5,
+            "kind": "focus",
+            "at": "study",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E50",
+            "step": 5,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E53",
+            "step": 5,
+            "kind": "arrive",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E58",
+            "step": 5,
+            "kind": "nominate",
+            "at": "court",
+            "who": "导演",
+            "to": [],
+            "nominee": "bannister",
+            "cue": "E53",
+            "audience": [
+              "bannister",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E59",
+            "step": 5,
+            "kind": "bid",
+            "at": "court",
+            "who": "bannister",
+            "to": []
+          },
+          {
+            "id": "E60",
+            "step": 5,
+            "kind": "speech",
+            "at": "court",
+            "who": "bannister",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "7b2af551a877b24756798edca76b73f98bec963625a6b6d555484f1c1e3c6eb5"
+          },
+          {
+            "id": "E61",
+            "step": 5,
+            "kind": "speech",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "bannister",
+            "private": false,
+            "purpose": "reply",
+            "question": true,
+            "digest": "9cf8c084ff2893684a7b249efa34989428c1d2aa97bb5c319d9985a2cdb7d034"
+          },
+          {
+            "id": "E62",
+            "step": 5,
+            "kind": "response",
+            "at": "court",
+            "who": "holmes",
+            "to": [],
+            "question": "E60",
+            "answer": "E61",
+            "via": "点名"
+          },
+          {
+            "id": "E63",
+            "step": 5,
+            "kind": "speech",
+            "at": "court",
+            "who": "bannister",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "8ed956891ebce79e63c452ccc6b30720aaa16688692f45302bb7cefec9cf0102"
+          },
+          {
+            "id": "E64",
+            "step": 5,
+            "kind": "response",
+            "at": "court",
+            "who": "bannister",
+            "to": [],
+            "question": "E61",
+            "answer": "E63",
+            "via": "点名"
+          },
+          {
+            "id": "E67",
+            "step": 6,
+            "kind": "response",
+            "at": "court",
+            "who": "holmes",
+            "to": [],
+            "question": "E60",
+            "answer": "",
+            "via": ""
+          },
+          {
+            "id": "E69",
+            "step": 6,
+            "kind": "act",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E70",
+            "step": 6,
+            "kind": "speech",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "bannister",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "54ea9b9a8879bf09c2165be6748b25f7fd41fbfb21961d2b224c898b3432bf99"
+          },
+          {
+            "id": "E71",
+            "step": 6,
+            "kind": "speech",
+            "at": "court",
+            "who": "bannister",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "cf26f58f63f09fc90ce72c3137fb0fad40d290d4c7fbb0358df1943da39dd53f"
+          },
+          {
+            "id": "E72",
+            "step": 6,
+            "kind": "response",
+            "at": "court",
+            "who": "bannister",
+            "to": [],
+            "question": "E70",
+            "answer": "E71",
+            "via": "点名"
+          },
+          {
+            "id": "E73",
+            "step": 6,
+            "kind": "speech",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "bannister",
+            "private": false,
+            "purpose": "ask",
+            "question": true,
+            "digest": "c4efa0f088e86cd876ff3c202690e1ffa2e718a16fb227d9b5d14b8c34a184c8"
+          },
+          {
+            "id": "E74",
+            "step": 6,
+            "kind": "response",
+            "at": "court",
+            "who": "holmes",
+            "to": [],
+            "question": "E71",
+            "answer": "E73",
+            "via": "接话"
+          },
+          {
+            "id": "E75",
+            "step": 6,
+            "kind": "speech",
+            "at": "court",
+            "who": "bannister",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "623cdfff89b03ab09e85255f54ddcfc7c865fa48071c77124b581fbc0c8d28ba"
+          },
+          {
+            "id": "E76",
+            "step": 6,
+            "kind": "response",
+            "at": "court",
+            "who": "bannister",
+            "to": [],
+            "question": "E73",
+            "answer": "E75",
+            "via": "点名"
+          },
+          {
+            "id": "E80",
+            "step": 7,
+            "kind": "focus",
+            "at": "court",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E81",
+            "step": 7,
+            "kind": "act",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E84",
+            "step": 7,
+            "kind": "arrive",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E86",
+            "step": 7,
+            "kind": "nominate",
+            "at": "first",
+            "who": "导演",
+            "to": [],
+            "nominee": "watson",
+            "cue": "E84",
+            "audience": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E87",
+            "step": 7,
+            "kind": "bid",
+            "at": "first",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E88",
+            "step": 7,
+            "kind": "speech",
+            "at": "first",
+            "who": "watson",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": false,
+            "digest": "1990dca1de40e64e6bab293ea45b48ca4dac7cac30543010614c0d9b769b55e7"
+          },
+          {
+            "id": "E89",
+            "step": 7,
+            "kind": "response",
+            "at": "first",
+            "who": "holmes",
+            "to": [],
+            "question": "E88",
+            "answer": "",
+            "via": "点名"
+          },
+          {
+            "id": "E90",
+            "step": 7,
+            "kind": "silence",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E93",
+            "step": 8,
+            "kind": "focus",
+            "at": "first",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E94",
+            "step": 8,
+            "kind": "act",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E95",
+            "step": 8,
+            "kind": "speech",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ],
+            "target": "gilchrist",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "566742e390b693ec29f8c2aeaded4fd5ab2966a8930ba9f48aee08709fb8f1ad"
+          },
+          {
+            "id": "E96",
+            "step": 8,
+            "kind": "speech",
+            "at": "first",
+            "who": "gilchrist",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "8d5f370f7b6a8448a66bae287a892670364ca8e340968ab2d9d4789bf54eabfc"
+          },
+          {
+            "id": "E97",
+            "step": 8,
+            "kind": "response",
+            "at": "first",
+            "who": "gilchrist",
+            "to": [],
+            "question": "E95",
+            "answer": "E96",
+            "via": "点名"
+          },
+          {
+            "id": "E99",
+            "step": 8,
+            "kind": "speech",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ],
+            "target": "gilchrist",
+            "private": false,
+            "purpose": "ask",
+            "question": true,
+            "digest": "790e57c351e398c4bd64835a7457feaddcfe48d9d5e0807caf26697a112bb9aa"
+          },
+          {
+            "id": "E100",
+            "step": 8,
+            "kind": "response",
+            "at": "first",
+            "who": "holmes",
+            "to": [],
+            "question": "E96",
+            "answer": "E99",
+            "via": "接话"
+          },
+          {
+            "id": "E101",
+            "step": 8,
+            "kind": "rewrite",
+            "at": "first",
+            "who": "gilchrist",
+            "to": []
+          },
+          {
+            "id": "E102",
+            "step": 8,
+            "kind": "speech",
+            "at": "first",
+            "who": "gilchrist",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "456be141ff1880df81bfea829709d3b98e90c94df1a48dcd5afbba6e152357f7"
+          },
+          {
+            "id": "E103",
+            "step": 8,
+            "kind": "response",
+            "at": "first",
+            "who": "gilchrist",
+            "to": [],
+            "question": "E99",
+            "answer": "E102",
+            "via": "点名"
+          },
+          {
+            "id": "E106",
+            "step": 9,
+            "kind": "focus",
+            "at": "first",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E107",
+            "step": 9,
+            "kind": "act",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E108",
+            "step": 9,
+            "kind": "speech",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ],
+            "target": "gilchrist",
+            "private": false,
+            "purpose": "question",
+            "question": false,
+            "digest": "70cc4639dbef48192de48d120c63f7d1a4305f05c77d4f6a7e1ac75499a49a6d"
+          },
+          {
+            "id": "E109",
+            "step": 9,
+            "kind": "speech",
+            "at": "first",
+            "who": "gilchrist",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "9fe7b592cd78acb0f5d84db1ba8eeb3d66141ed23fc0dc8ec9d7bb3a1fe66b19"
+          },
+          {
+            "id": "E110",
+            "step": 9,
+            "kind": "response",
+            "at": "first",
+            "who": "gilchrist",
+            "to": [],
+            "question": "E108",
+            "answer": "E109",
+            "via": "点名"
+          },
+          {
+            "id": "E121",
+            "step": 10,
+            "kind": "focus",
+            "at": "first",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E123",
+            "step": 10,
+            "kind": "act",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E124",
+            "step": 10,
+            "kind": "inspect",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E129",
+            "step": 11,
+            "kind": "focus",
+            "at": "first",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E131",
+            "step": 11,
+            "kind": "act",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E134",
+            "step": 11,
+            "kind": "arrive",
+            "at": "second",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ]
+          },
+          {
+            "id": "E136",
+            "step": 11,
+            "kind": "nominate",
+            "at": "second",
+            "who": "导演",
+            "to": [],
+            "nominee": "watson",
+            "cue": "E134",
+            "audience": [
+              "holmes",
+              "ras",
+              "watson"
+            ]
+          },
+          {
+            "id": "E137",
+            "step": 11,
+            "kind": "bid",
+            "at": "second",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E138",
+            "step": 11,
+            "kind": "speech",
+            "at": "second",
+            "who": "watson",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": false,
+            "digest": "4dac350520e7ed641b6b7a623a8c25401bdcdfe40ec0d1b15f89e3bf3e65d793"
+          },
+          {
+            "id": "E139",
+            "step": 11,
+            "kind": "speech",
+            "at": "second",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "1b546ee88c50fe3155fb261b19703309a21e70b1f70347868bc58f2a26c6784c"
+          },
+          {
+            "id": "E140",
+            "step": 11,
+            "kind": "response",
+            "at": "second",
+            "who": "holmes",
+            "to": [],
+            "question": "E138",
+            "answer": "E139",
+            "via": "点名"
+          },
+          {
+            "id": "E141",
+            "step": 11,
+            "kind": "speech",
+            "at": "second",
+            "who": "watson",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "5acdc76dc975f64fec96679e2d24a04e57905fe8b8ab751587758efb64d35072"
+          },
+          {
+            "id": "E142",
+            "step": 11,
+            "kind": "response",
+            "at": "second",
+            "who": "watson",
+            "to": [],
+            "question": "E139",
+            "answer": "E141",
+            "via": "接话"
+          },
+          {
+            "id": "E143",
+            "step": 11,
+            "kind": "speech",
+            "at": "second",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "b4b17205fad1530a31664a5d6d87c903ecd29aa257ec2d43997c52ce8ba03242"
+          },
+          {
+            "id": "E144",
+            "step": 11,
+            "kind": "response",
+            "at": "second",
+            "who": "holmes",
+            "to": [],
+            "question": "E141",
+            "answer": "E143",
+            "via": "接话"
+          },
+          {
+            "id": "E147",
+            "step": 12,
+            "kind": "focus",
+            "at": "second",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E148",
+            "step": 12,
+            "kind": "act",
+            "at": "second",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E149",
+            "step": 12,
+            "kind": "speech",
+            "at": "second",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ],
+            "target": "ras",
+            "private": false,
+            "purpose": "question",
+            "question": false,
+            "digest": "d1e9298662c9fa5b3205219b8382b04e2e80afd304fc7e3d118d7cfe63d346e9"
+          },
+          {
+            "id": "E150",
+            "step": 12,
+            "kind": "speech",
+            "at": "second",
+            "who": "ras",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "4355fb0e89afe84f4f7dfab8dfb793e9fdab886ef14c60fd3877a8562289939f"
+          },
+          {
+            "id": "E151",
+            "step": 12,
+            "kind": "response",
+            "at": "second",
+            "who": "ras",
+            "to": [],
+            "question": "E149",
+            "answer": "E150",
+            "via": "点名"
+          }
+        ]
+      }
+    },
+    "evolving": {
+      "case": "students",
+      "replicate": 2,
+      "arm": "evolving",
+      "input": "d83c8a150c9ac459e2f94e82d678e30540836cd2a9dbd5eaf63d8b5c4d27a0a3",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "1de26550ccfff105f3ffe9f4b386716446291341",
+      "seed": 8021,
+      "rows": [
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：(蹲在红皮面椅子旁，从口袋里摸出一把小尺，贴着椅脚与写字台腿之间的地板量了一段，又挪到另一侧量了一次，眉头微微一动。)“苏姆斯先生，您进门时，这把椅子离写字台有多近？”(没有抬头，目光仍落在椅脚与地板的接缝处，用指尖沿着椅腿底部轻轻抹了一道。)“您只管说个大概。远近、先后，我来核实。”",
+          "speech": "苏姆斯先生，您进门时，这把椅子离写字台有多近？ 您只管说个大概。远近、先后，我来核实。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "苏姆斯",
+          "round": 1,
+          "text": "苏姆斯：（从写字台旁挪了半步，低头看着福尔摩斯量过的那段地板，手指无意识地摩挲着袖口的扣子。）“福尔摩斯先生，说来惭愧，这桩事我本不该提。只是我依稀记得，那把椅子从前挨着写字台的边沿，椅背几乎抵着桌腿，中间最多容得下一个侧身。可今晚我进门时……”（顿了一下，把到嘴边的话又咽回去半句，换了个说法。）“我不敢说它一定被人挪过。毕竟我四点半出门时天色还亮，回来时已经擦黑了，光线不同，人的印象也容易走样。不过您既然量了，我斗胆问一句——您量出来的距离，跟我方才说的对不对得上？”",
+          "speech": "福尔摩斯先生，说来惭愧，这桩事我本不该提。只是我依稀记得，那把椅子从前挨着写字台的边沿，椅背几乎抵着桌腿，中间最多容得下一个侧身。可今晚我进门时…… 我不敢说它一定被人挪过。毕竟我四点半出门时天色还亮，回来时已经擦黑了，光线不同，人的印象也容易走样。不过您既然量了，我斗胆问一句——您量出来的距离，跟我方才说的对不对得上？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：(站起身，拍了拍膝上的灰，目光从地板移到椅面上，语气平淡得像在报一个数字。)“比您说的远了约莫两寸。不多，但够了。”(伸手把椅子往写字台方向推了半寸，又停住，没有继续推。)“您四点半出门时，这把椅子是空着的？”",
+          "speech": "比您说的远了约莫两寸。不多，但够了。 您四点半出门时，这把椅子是空着的？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "苏姆斯",
+          "round": 1,
+          "text": "苏姆斯：（略一颔首，目光仍落在那把椅子上，语气比方才稳了些。）“空着的。我出门时，班尼斯特坐在窗边小桌旁那把椅子上，红皮面这把一直没人动过。”（顿了顿，又补一句，声音放低了些。）“不过福尔摩斯先生，您这一问，我忽然想起一件事——我回来时，班尼斯特还坐在窗边，位置没有变。可那两寸的距离……若是她坐在那把椅子上，起身时顺手带了一下，倒也不是不可能的事。”（把话收住，摆了摆手。）“不，我不该这样揣测。她替我照管了十年，我信得过她。您只管往下查，我不再多嘴了。”",
+          "speech": "空着的。我出门时，班尼斯特坐在窗边小桌旁那把椅子上，红皮面这把一直没人动过。 不过福尔摩斯先生，您这一问，我忽然想起一件事——我回来时，班尼斯特还坐在窗边，位置没有变。可那两寸的距离……若是她坐在那把椅子上，起身时顺手带了一下，倒也不是不可能的事。 不，我不该这样揣测。她替我照管了十年，我信得过她。您只管往下查，我不再多嘴了。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：(弯腰凑近椅面，用放大镜沿皮面边缘扫了一圈，又伸手探入椅背与座面的接缝处摸了一下。)“椅面上没有泥，没有墨渍。”(直起身，目光从椅子移到门口，再移到窗边小桌，像是在心里画一条线。)“苏姆斯先生，您进门后走到写字台前，中间要经过这把椅子，是不是？”(不等回答，已经转身朝门口走去，步子不快，一边走一边低头看地板上的毯纹。)",
+          "speech": "椅面上没有泥，没有墨渍。 苏姆斯先生，您进门后走到写字台前，中间要经过这把椅子，是不是？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "苏姆斯",
+          "round": 1,
+          "text": "苏姆斯：（朝福尔摩斯的背影点了点头，跟上去两步，又停住。）“是的，要经过。从外门进来，窄道正对着这把椅子的侧边，走到写字台前，肩头几乎擦着椅背。”（声音稍低，像是忽然想到了什么。）“福尔摩斯先生，您这么一说，我倒记起一件事——我进门时没听见楼梯上有急促的脚步声，可外门上插着另一把钥匙，我自己的好端端在兜里。若有人从门进来，走到写字台前动过校样，再退出去时顺手把椅子带偏了两寸……”（把话收住，摇了摇头。）“不，我不该这样推算。您往下查便是。”",
+          "speech": "是的，要经过。从外门进来，窄道正对着这把椅子的侧边，走到写字台前，肩头几乎擦着椅背。 福尔摩斯先生，您这么一说，我倒记起一件事——我进门时没听见楼梯上有急促的脚步声，可外门上插着另一把钥匙，我自己的好端端在兜里。若有人从门进来，走到写字台前动过校样，再退出去时顺手把椅子带偏了两寸…… 不，我不该这样推算。您往下查便是。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：(在门槛前蹲下，把脸贴近毯面，从外门一侧慢慢扫到内门一侧，手指沿着毯纹的走向轻轻按了两下。)“干燥的天气，地毯上却辨不出鞋印。”(站起身，拍了拍手，目光越过苏姆斯的肩膀，落在窗边小桌上。)“苏姆斯先生，您今晚进门后，有没有先往窗边那扇格窗看过一眼？”",
+          "speech": "干燥的天气，地毯上却辨不出鞋印。 苏姆斯先生，您今晚进门后，有没有先往窗边那扇格窗看过一眼？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "苏姆斯",
+          "round": 1,
+          "text": "苏姆斯：（朝窗边偏了偏头，目光跟着福尔摩斯的视线落过去。）“福尔摩斯先生，说来也怪。我进门后第一眼落在写字台上——三条校样原本叠在那儿，回来时只剩一条，我自然先看它。可窗边那扇格窗，我确实也望了一眼。”（略一停顿，像是在回忆当时的顺序。）“只是那一眼，是因为第二条校样已经摊在窗边小桌上了，我才顺着看过去。格窗本身……我依稀记得只开了一小格，跟平日一样。我出门前就是那样关着的，回来时也没有变。”（声音放低了些，语气里带着一丝不安。）“福尔摩斯先生，您这么问，莫非觉得有人是从窗外……？可这扇窗只能开一小格，人进不来。”",
+          "speech": "福尔摩斯先生，说来也怪。我进门后第一眼落在写字台上——三条校样原本叠在那儿，回来时只剩一条，我自然先看它。可窗边那扇格窗，我确实也望了一眼。 只是那一眼，是因为第二条校样已经摊在窗边小桌上了，我才顺着看过去。格窗本身……我依稀记得只开了一小格，跟平日一样。我出门前就是那样关着的，回来时也没有变。 福尔摩斯先生，您这么问，莫非觉得有人是从窗外……？可这扇窗只能开一小格，人进不来。"
+        }
+      ],
+      "ready": true,
+      "characters": 1501,
+      "scenes": 1,
+      "units": 8,
+      "usage": {
+        "calls": 31,
+        "ok": 31,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.093575,
+        "reserved_cny": 0,
+        "input": 70556,
+        "output": 13752,
+        "thinking": 10647,
+        "ms": 165091
+      }
+    },
+    "final": {
+      "case": "students",
+      "replicate": 2,
+      "arm": "final",
+      "input": "d83c8a150c9ac459e2f94e82d678e30540836cd2a9dbd5eaf63d8b5c4d27a0a3",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "09f0aeb70b0c29102e213e22622a3813e212915094fb1fe5525d318ed7a8da06",
+      "seed": null,
+      "rows": [
+        {
+          "step": 1,
+          "time": "18:00",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“苏姆斯先生，麻烦您把校样取出来，按您回来时看到的样子摆回写字台上——哪条在上，哪条滑到一边，尽量还原。”"
+        },
+        {
+          "step": 1,
+          "time": "18:01",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“好，我这就去取。”"
+        },
+        {
+          "step": 1,
+          "time": "18:01",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "苏姆斯打开锁，取出三张校样给众人过目。"
+        },
+        {
+          "step": 1,
+          "time": "18:01",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "苏姆斯把出示过的三条校样重新锁好。"
+        },
+        {
+          "step": 2,
+          "time": "18:06",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“苏姆斯先生，您方才只是把校样摊开让我们过目——能否劳您再取出来，照您四点半回来时看到的样子，一条压一条地放回桌面上？哪条滑到了边沿，哪条翘起一角，都照原样来。”"
+        },
+        {
+          "step": 2,
+          "time": "18:07",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“第一条掉在地上，第二条在靠窗的小桌上，第三条仍在写字台上——哪条翘了角，我回来时只顾着检查门锁，实在说不准。”"
+        },
+        {
+          "step": 3,
+          "time": "18:12",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯俯身到小桌前，透过格窗朝院里望。"
+        },
+        {
+          "step": 3,
+          "time": "18:12",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "从小桌前一抬头，便能望见横穿院子的人。至于苏姆斯回屋时是否打这儿经过，光看窗外可说不准。"
+        },
+        {
+          "step": 4,
+          "time": "18:21",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“苏姆斯先生，您从朋友家回来时，走的是哪条路？可曾经过这扇窗下方？”"
+        },
+        {
+          "step": 4,
+          "time": "18:22",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“记不太清是否经过窗下，只晓得回来走的是侧门。”"
+        },
+        {
+          "step": 5,
+          "time": "18:27",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯让灯光斜照写字台的红皮面。"
+        },
+        {
+          "step": 5,
+          "time": "18:27",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "灯影掠过红皮面，照出一道约三英寸长的割痕。起初只是一线，越往卧室门的方向越深，尽头的皮子竟豁了个洞。旁边有一小团黑泥，底宽顶尖。福尔摩斯把它翻过来，里面是空的，泥里嵌着些锯末似的细屑。"
+        },
+        {
+          "step": 6,
+          "time": "18:36",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往苏姆斯的卧室。"
+        },
+        {
+          "step": 6,
+          "time": "18:40",
+          "place": "苏姆斯的卧室",
+          "kind": "scene",
+          "text": "卧室里，长帘子垂到地板边。床和衣柜分列两侧，铅条嵌成的窗格外露出石院的一角。"
+        },
+        {
+          "step": 7,
+          "time": "18:40",
+          "place": "苏姆斯的卧室",
+          "kind": "action",
+          "text": "福尔摩斯撩开衣帘，细查脚下的地板。"
+        },
+        {
+          "step": 7,
+          "time": "18:40",
+          "place": "苏姆斯的卧室",
+          "kind": "scene",
+          "text": "帘子一掀，几件衣服跟着晃了晃，后面并没有人。福尔摩斯蹲下身去。帘脚边的地板上，粘着一小团塔尖似的黑泥。"
+        },
+        {
+          "step": 8,
+          "time": "18:49",
+          "place": "苏姆斯的卧室",
+          "kind": "action",
+          "text": "福尔摩斯试一试里间的窗扇。"
+        },
+        {
+          "step": 8,
+          "time": "18:49",
+          "place": "苏姆斯的卧室",
+          "kind": "scene",
+          "text": "卧室三扇铅框格窗中有一扇装着铰链。活动窗扇敞开后的空隙容得下一名成年人。卧室窗朝着院子的夹角，从院子对面看有一部分被墙遮住。"
+        },
+        {
+          "step": 9,
+          "time": "18:58",
+          "place": "苏姆斯的卧室",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往学院书房。"
+        },
+        {
+          "step": 10,
+          "time": "19:02",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯俯身细看窗下小桌的边缝。"
+        },
+        {
+          "step": 10,
+          "time": "19:02",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "窗边小桌上留着一截断掉的软铅笔尖。深蓝漆的笔屑上留着银字 NN，字母后面是一段空白。"
+        },
+        {
+          "step": 11,
+          "time": "19:11",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯把窗下小桌侧向灯光，找一找笔迹的压痕。"
+        },
+        {
+          "step": 11,
+          "time": "19:11",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "灯光斜斜地照过小桌的漆面，一直挪到桌沿，也没有显出半个字的压痕。"
+        },
+        {
+          "step": 11,
+          "time": "19:20",
+          "place": "楼上第一间",
+          "kind": "send",
+          "text": "吉尔克里斯特封好一封信，交人带走。"
+        },
+        {
+          "step": 11,
+          "time": "19:20",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "福尔摩斯将小桌推回原处，指腹在桌沿蹭了一下。"
+        },
+        {
+          "step": 12,
+          "time": "19:20",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“苏姆斯先生，班尼斯特当时坐在哪儿？窗边那张小桌的椅子，是他坐过的吗？”"
+        },
+        {
+          "step": 12,
+          "time": "19:21",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“我第二次出门时，班尼斯特还坐在那张椅子上，没挪过地方。”"
+        },
+        {
+          "step": 12,
+          "time": "19:21",
+          "place": "学院书房",
+          "kind": "scene",
+          "text": "门边就有椅子。要坐到窗下那一把，得经过好几把才行。福尔摩斯往椅面上瞥了一眼，什么也没有。"
+        },
+        {
+          "step": 13,
+          "time": "19:26",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯：“苏姆斯先生，您第二次出门前，班尼斯特有没有从椅子上站起来过？哪怕只是伸个懒腰？”"
+        },
+        {
+          "step": 13,
+          "time": "19:27",
+          "place": "学院书房",
+          "kind": "dialogue",
+          "text": "苏姆斯：“伸没伸懒腰我可真说不准，走的时候他还坐在那儿，但中途有没有挪动过身子，那时候满脑子都是校样，没顾上留意。”"
+        },
+        {
+          "step": 14,
+          "time": "19:32",
+          "place": "学院书房",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往学院石院。"
+        },
+        {
+          "step": 14,
+          "time": "19:36",
+          "place": "学院石院",
+          "kind": "scene",
+          "text": "石院四周的墙上爬着地衣。拱门下的石阶已经磨得凹了下去，书房上方三层楼各有一扇亮着灯的窗。院门另一头，一条小路通向运动场。"
+        },
+        {
+          "step": 14,
+          "time": "19:36",
+          "place": "学院石院",
+          "kind": "scene",
+          "text": "守门人正将石院侧门闩上。"
+        },
+        {
+          "step": 15,
+          "time": "19:36",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯：“班尼斯特先生，您说头晕那阵子——您是面朝哪边的？窗还是门？”"
+        },
+        {
+          "step": 15,
+          "time": "19:37",
+          "place": "学院石院",
+          "kind": "dialogue",
+          "text": "班尼斯特：“窗那边，先生。”"
+        },
+        {
+          "step": 15,
+          "time": "19:37",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯：“面朝窗。那小桌上断了的铅笔尖，您瞧见没有？”"
+        },
+        {
+          "step": 15,
+          "time": "19:38",
+          "place": "学院石院",
+          "kind": "dialogue",
+          "text": "班尼斯特：“没有留意，先生。我送茶那趟没有翻看桌上的纸。”"
+        },
+        {
+          "step": 16,
+          "time": "19:43",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯从笔屑的弧度估量笔杆有多粗。"
+        },
+        {
+          "step": 16,
+          "time": "19:43",
+          "place": "学院石院",
+          "kind": "scene",
+          "text": "留下木屑的铅笔可能比常用的铅笔粗。"
+        },
+        {
+          "step": 17,
+          "time": "19:52",
+          "place": "学院石院",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往楼上第一间。"
+        },
+        {
+          "step": 17,
+          "time": "19:56",
+          "place": "楼上第一间",
+          "kind": "scene",
+          "text": "石阶第一处转弯，吉尔克里斯特的房门嵌在一道低矮的木拱里。门楣上还留着中世纪的雕花，边角已磨得发亮。"
+        },
+        {
+          "step": 18,
+          "time": "19:56",
+          "place": "楼上第一间",
+          "kind": "action",
+          "text": "福尔摩斯看看笔屑的削面，判断刀口是否锋利。"
+        },
+        {
+          "step": 18,
+          "time": "19:56",
+          "place": "楼上第一间",
+          "kind": "scene",
+          "text": "削这支笔时用的刀刃可能很钝。"
+        },
+        {
+          "step": 18,
+          "time": "20:00",
+          "place": "学院石院",
+          "kind": "deliver",
+          "text": "一封署着吉尔克里斯特名字的信送到班尼斯特手中。"
+        },
+        {
+          "step": 18,
+          "time": "20:00",
+          "place": "学院石院",
+          "kind": "read",
+          "text": "班尼斯特拆开吉尔克里斯特的来信。信上写道：“考试在即，我心里仍不安，想请教您是否该继续应考，还是就此放弃。”"
+        },
+        {
+          "step": 19,
+          "time": "20:05",
+          "place": "楼上第一间",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往楼上第二间。"
+        },
+        {
+          "step": 19,
+          "time": "20:09",
+          "place": "楼上第二间",
+          "kind": "scene",
+          "text": "再上一层，门牌上刻着道拉特·拉斯的名字。灯光在百叶帘上投出细长的格子，帘后隐约有个人影。"
+        }
+      ],
+      "ready": true,
+      "characters": 1551,
+      "units": 19,
+      "progress": [
+        {
+          "step": 1,
+          "verified": 1,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 2,
+          "verified": 3,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 3,
+          "verified": 3,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 4,
+          "verified": 4,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 5,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 6,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 7,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 8,
+          "verified": 13,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 9,
+          "verified": 13,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 10,
+          "verified": 15,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 11,
+          "verified": 15,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 12,
+          "verified": 18,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 13,
+          "verified": 18,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 14,
+          "verified": 18,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 15,
+          "verified": 20,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 16,
+          "verified": 20,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 17,
+          "verified": 20,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 18,
+          "verified": 20,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 19,
+          "verified": 20,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        }
+      ],
+      "usage": {
+        "calls": 87,
+        "ok": 87,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.256167,
+        "reserved_cny": 0,
+        "input": 169896,
+        "output": 44537,
+        "thinking": 38123,
+        "ms": 536988
+      },
+      "audit": {
+        "usage": {
+          "calls": 87,
+          "ok": 87,
+          "models": [
+            "qwen3.8-flash"
+          ],
+          "estimated_cny": 0.256167,
+          "reserved_cny": 0,
+          "input": 169896,
+          "output": 44537,
+          "thinking": 38123,
+          "ms": 536988
+        },
+        "progress": [
+          {
+            "step": 1,
+            "verified": 1,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 2,
+            "verified": 3,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 3,
+            "verified": 3,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 4,
+            "verified": 4,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 5,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 6,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 7,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 8,
+            "verified": 13,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 9,
+            "verified": 13,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 10,
+            "verified": 15,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 11,
+            "verified": 15,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 12,
+            "verified": 18,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 13,
+            "verified": 18,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 14,
+            "verified": 18,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 15,
+            "verified": 20,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 16,
+            "verified": 20,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 17,
+            "verified": 20,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 18,
+            "verified": 20,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 19,
+            "verified": 20,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          }
+        ],
+        "units": 19,
+        "arm": "final",
+        "proof": {
+          "steps": [
+            {
+              "step": 1,
+              "event": "E3",
+              "at": "study",
+              "time": "18:00",
+              "tool": "ask",
+              "action": "proofs",
+              "calls": [
+                "1.holmes.detective.1",
+                "1.watson.initiative.1",
+                "1.soames.exchange.1",
+                "1.soames.speak.1",
+                "1.soames.audit.1"
+              ]
+            },
+            {
+              "step": 2,
+              "event": "E13",
+              "at": "study",
+              "time": "18:06",
+              "tool": "ask",
+              "action": "return",
+              "calls": [
+                "2.holmes.detective.1",
+                "2.holmes.audit.1",
+                "2.soames.exchange.1",
+                "2.soames.speak.1",
+                "2.soames.audit.1"
+              ]
+            },
+            {
+              "step": 3,
+              "event": "E20",
+              "at": "study",
+              "time": "18:12",
+              "tool": "inspect",
+              "action": "probe.courtyard",
+              "calls": [
+                "3.world.reflect.1",
+                "3.holmes.detective.1",
+                "3.watson.initiative.1",
+                "3.narrator.1"
+              ]
+            },
+            {
+              "step": 4,
+              "event": "E26",
+              "at": "study",
+              "time": "18:21",
+              "tool": "ask",
+              "action": "return",
+              "calls": [
+                "4.holmes.detective.1",
+                "4.watson.initiative.1",
+                "4.soames.exchange.1",
+                "4.soames.speak.1",
+                "4.soames.audit.1",
+                "4.world.floor.1",
+                "4.holmes.exchange.1"
+              ]
+            },
+            {
+              "step": 5,
+              "event": "E35",
+              "at": "study",
+              "time": "18:27",
+              "tool": "inspect",
+              "action": "desk",
+              "calls": [
+                "5.holmes.intention.1"
+              ],
+              "plan": {
+                "source": "5.holmes.intention.1",
+                "goal": "desk",
+                "action": "desk"
+              },
+              "intention": {
+                "goal": "desk",
+                "origin": 5,
+                "result": "attempted",
+                "new_information": 4
+              }
+            },
+            {
+              "step": 6,
+              "event": "E45",
+              "at": "study",
+              "time": "18:36",
+              "tool": "move",
+              "action": "bedroom",
+              "calls": [
+                "6.world.reflect.1",
+                "6.holmes.detective.1",
+                "6.holmes.detective.2",
+                "6.watson.travel.1"
+              ]
+            },
+            {
+              "step": 7,
+              "event": "E51",
+              "at": "bedroom",
+              "time": "18:40",
+              "tool": "inspect",
+              "action": "mud",
+              "calls": [
+                "7.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 8,
+              "event": "E56",
+              "at": "bedroom",
+              "time": "18:49",
+              "tool": "inspect",
+              "action": "casement",
+              "calls": [
+                "8.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 9,
+              "event": "E65",
+              "at": "bedroom",
+              "time": "18:58",
+              "tool": "move",
+              "action": "study",
+              "calls": [
+                "9.world.reflect.1",
+                "9.holmes.intention.1",
+                "9.watson.travel.1"
+              ],
+              "plan": {
+                "source": "9.holmes.intention.1",
+                "goal": "pencil",
+                "action": "study"
+              },
+              "intention": {
+                "goal": "pencil",
+                "origin": 9,
+                "result": "arrived",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 10,
+              "event": "E76",
+              "at": "study",
+              "time": "19:02",
+              "tool": "inspect",
+              "action": "pencil",
+              "calls": [
+                "10.holmes.reflect.1",
+                "10.review.account.1",
+                "10.holmes.revise.1",
+                "10.review.account.2",
+                "10.review.intent.1"
+              ],
+              "plan": {
+                "source": "9.holmes.intention.1",
+                "goal": "pencil",
+                "action": "pencil"
+              },
+              "intention": {
+                "goal": "pencil",
+                "origin": 9,
+                "result": "attempted",
+                "new_information": 2
+              }
+            },
+            {
+              "step": 11,
+              "event": "E83",
+              "at": "study",
+              "time": "19:11",
+              "tool": "inspect",
+              "action": "local.impressions",
+              "calls": [
+                "11.holmes.detective.1",
+                "11.gilchrist.dispatch.1",
+                "11.gilchrist.letter.1",
+                "11.narrator.1"
+              ]
+            },
+            {
+              "step": 12,
+              "event": "E94",
+              "at": "study",
+              "time": "19:20",
+              "tool": "ask",
+              "action": "chair",
+              "calls": [
+                "12.world.reflect.1",
+                "12.holmes.intention.1",
+                "12.holmes.detective.1",
+                "12.watson.initiative.1",
+                "12.soames.exchange.1",
+                "12.soames.speak.1",
+                "12.soames.audit.1",
+                "12.world.floor.1"
+              ],
+              "plan": {
+                "source": "12.holmes.intention.1",
+                "goal": "chair",
+                "action": "chair"
+              },
+              "intention": {
+                "goal": "chair",
+                "origin": 12,
+                "result": "attempted",
+                "new_information": 3
+              }
+            },
+            {
+              "step": 13,
+              "event": "E104",
+              "at": "study",
+              "time": "19:26",
+              "tool": "ask",
+              "action": "local.servant",
+              "calls": [
+                "13.holmes.detective.1",
+                "13.soames.exchange.1",
+                "13.soames.speak.1",
+                "13.soames.audit.1"
+              ]
+            },
+            {
+              "step": 14,
+              "event": "E115",
+              "at": "study",
+              "time": "19:32",
+              "tool": "move",
+              "action": "court",
+              "calls": [
+                "14.holmes.reflect.1",
+                "14.review.account.1",
+                "14.holmes.revise.1",
+                "14.review.account.2",
+                "14.review.intent.1",
+                "14.world.reflect.1",
+                "14.holmes.detective.1",
+                "14.watson.travel.1",
+                "14.world.offer.1",
+                "14.watson.initiative.1"
+              ]
+            },
+            {
+              "step": 15,
+              "event": "E125",
+              "at": "court",
+              "time": "19:36",
+              "tool": "ask",
+              "action": "evasion",
+              "calls": [
+                "15.holmes.detective.1",
+                "15.watson.initiative.1",
+                "15.bannister.exchange.1",
+                "15.bannister.speak.1",
+                "15.bannister.audit.1",
+                "15.world.floor.1",
+                "15.holmes.exchange.1",
+                "15.holmes.speak.1",
+                "15.holmes.audit.1",
+                "15.bannister.exchange.2",
+                "15.bannister.speak.2",
+                "15.bannister.audit.2"
+              ]
+            },
+            {
+              "step": 16,
+              "event": "E136",
+              "at": "court",
+              "time": "19:43",
+              "tool": "inspect",
+              "action": "deduce.pencil.unusual_width",
+              "calls": [
+                "16.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 17,
+              "event": "E147",
+              "at": "court",
+              "time": "19:52",
+              "tool": "move",
+              "action": "first",
+              "calls": [
+                "17.holmes.reflect.1",
+                "17.review.account.1",
+                "17.holmes.revise.1",
+                "17.review.account.2",
+                "17.review.intent.1",
+                "17.world.reflect.1",
+                "17.holmes.intention.1",
+                "17.watson.travel.1"
+              ],
+              "plan": {
+                "source": "17.holmes.intention.1",
+                "goal": "visit.楼上第一间",
+                "action": "first"
+              },
+              "intention": {
+                "goal": "visit.楼上第一间",
+                "origin": 17,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 18,
+              "event": "E155",
+              "at": "first",
+              "time": "19:56",
+              "tool": "inspect",
+              "action": "deduce.pencil.blunt_edge",
+              "calls": [
+                "18.holmes.detective.1",
+                "18.bannister.dispatch.1"
+              ]
+            },
+            {
+              "step": 19,
+              "event": "E166",
+              "at": "first",
+              "time": "20:05",
+              "tool": "move",
+              "action": "second",
+              "calls": [
+                "19.holmes.intention.1",
+                "19.watson.travel.1"
+              ],
+              "plan": {
+                "source": "19.holmes.intention.1",
+                "goal": "visit.楼上第二间",
+                "action": "second"
+              },
+              "intention": {
+                "goal": "visit.楼上第二间",
+                "origin": 19,
+                "result": "visited",
+                "new_information": 0
+              }
+            }
+          ],
+          "choices": [
+            {
+              "step": 5,
+              "goal": "desk"
+            },
+            {
+              "step": 9,
+              "goal": "pencil"
+            },
+            {
+              "step": 12,
+              "goal": "chair"
+            },
+            {
+              "step": 17,
+              "goal": "visit.楼上第一间"
+            },
+            {
+              "step": 19,
+              "goal": "visit.楼上第二间"
+            }
+          ],
+          "voices": [
+            {
+              "event": "E5",
+              "call": "1.soames.speak.1",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "91436b8ebfb2fb9ed21a60c38c146c6b0e012f566cd49f2374c434812afa161e",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E15",
+              "call": "2.soames.speak.1",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 2,
+              "digest": "ed3b3f2c579a06f2b053b108592976eebbe17b7cdf7a6ae85fcd1e37a49e8a22",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E28",
+              "call": "4.soames.speak.1",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 4,
+              "digest": "44323ffcec6844f3f8756ec78647d21212150f6cf7754b000a69f6158bf4969b",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E89",
+              "call": "11.gilchrist.letter.1",
+              "actor": "gilchrist",
+              "kind": "letter",
+              "private": false,
+              "excerpt": false,
+              "step": 11,
+              "digest": "9e126b52551c04d842e7200538d236728eba5df80ad9937d36397e36879ba528",
+              "recipients": [
+                "gilchrist"
+              ]
+            },
+            {
+              "event": "E96",
+              "call": "12.soames.speak.1",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 12,
+              "digest": "be0d026a6a2eb33c3c1ae273b5e9e84f68adf58829d3b3e6e57f6ffb73b4d31a",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E106",
+              "call": "13.soames.speak.1",
+              "actor": "soames",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 13,
+              "digest": "9d29d434e12e6e97b8841cfc1e479b949f1347121249a1c21606c74360218525",
+              "recipients": [
+                "holmes",
+                "soames",
+                "watson"
+              ]
+            },
+            {
+              "event": "E127",
+              "call": "15.bannister.speak.1",
+              "actor": "bannister",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 15,
+              "digest": "fccd576f2626473f7abb963644ecffcd8a7f0e14c37ad7d747ba42ce5914bf7a",
+              "recipients": [
+                "bannister",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E131",
+              "call": "15.bannister.speak.2",
+              "actor": "bannister",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 15,
+              "digest": "26b6895bcb6113df492657df38dc4d4cce5c4d27f04e46056d1c2216f6fd4cdd",
+              "recipients": [
+                "bannister",
+                "holmes",
+                "watson"
+              ]
+            }
+          ],
+          "issues": [],
+          "counts": {
+            "schedule": 5,
+            "act": 19,
+            "speech": 14,
+            "response": 9,
+            "mutate": 2,
+            "display": 1,
+            "event": 1,
+            "exchange_end": 6,
+            "scene_progress": 19,
+            "redirect": 6,
+            "inspect": 8,
+            "probe": 1,
+            "bid": 2,
+            "attention": 9,
+            "commitment": 5,
+            "observe": 13,
+            "intention_step": 6,
+            "departure": 1,
+            "decision": 7,
+            "leave": 5,
+            "arrive": 5,
+            "setting": 4,
+            "revisit": 3,
+            "reflect": 3,
+            "retract": 3,
+            "defer": 3,
+            "testing": 3,
+            "fieldwork": 1,
+            "due": 2,
+            "send": 1,
+            "offer": 1,
+            "inference": 2,
+            "deliver": 1,
+            "read": 1
+          },
+          "requests": {
+            "ok": 87
+          },
+          "calls": 87,
+          "known": [
+            "casement.hinged_pane",
+            "casement.obscured_corner",
+            "casement.opening_size",
+            "chair.empty_seat",
+            "chair.nearer_seats",
+            "chair.seat_at_departure",
+            "desk.clay_flecks",
+            "desk.cut_direction",
+            "desk.cut_length",
+            "desk.hollow_clay",
+            "evasion.indifferent_seat",
+            "key.left_papers_alone",
+            "mud.behind_curtain",
+            "mud.floor_clay",
+            "pencil.blue_chip",
+            "pencil.broken_point",
+            "proofs.first_slip",
+            "proofs.relocked",
+            "proofs.second_slip",
+            "return.side_entrance"
+          ]
+        },
+        "strategy": "react",
+        "links": [
+          {
+            "id": "E3",
+            "step": 1,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E4",
+            "step": 1,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "question",
+            "question": false,
+            "digest": "ce79366e5e47ebd601cfd97ac6cea194b46313ff53643a0b2b5c5e619a43bfbc"
+          },
+          {
+            "id": "E5",
+            "step": 1,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "91436b8ebfb2fb9ed21a60c38c146c6b0e012f566cd49f2374c434812afa161e"
+          },
+          {
+            "id": "E6",
+            "step": 1,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E4",
+            "answer": "E5",
+            "via": "点名"
+          },
+          {
+            "id": "E8",
+            "step": 1,
+            "kind": "display",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E13",
+            "step": 2,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E14",
+            "step": 2,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "question",
+            "question": false,
+            "digest": "af91b86d1d46f5000a814d4a4c44dcabd83d758a2516938723b7f6a0d60f646f"
+          },
+          {
+            "id": "E15",
+            "step": 2,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "ed3b3f2c579a06f2b053b108592976eebbe17b7cdf7a6ae85fcd1e37a49e8a22"
+          },
+          {
+            "id": "E16",
+            "step": 2,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E14",
+            "answer": "E15",
+            "via": "点名"
+          },
+          {
+            "id": "E20",
+            "step": 3,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E21",
+            "step": 3,
+            "kind": "inspect",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E23",
+            "step": 3,
+            "kind": "bid",
+            "at": "study",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E26",
+            "step": 4,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E27",
+            "step": 4,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "5ab3994a201d4f2dadd70414ba7aa9115b4190c88f12bb4a66e4cef30b6a43d7"
+          },
+          {
+            "id": "E28",
+            "step": 4,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "44323ffcec6844f3f8756ec78647d21212150f6cf7754b000a69f6158bf4969b"
+          },
+          {
+            "id": "E29",
+            "step": 4,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E27",
+            "answer": "E28",
+            "via": "点名"
+          },
+          {
+            "id": "E30",
+            "step": 4,
+            "kind": "response",
+            "at": "study",
+            "who": "holmes",
+            "to": [],
+            "question": "E28",
+            "answer": "",
+            "via": "接话"
+          },
+          {
+            "id": "E35",
+            "step": 5,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E36",
+            "step": 5,
+            "kind": "inspect",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E45",
+            "step": 6,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E48",
+            "step": 6,
+            "kind": "arrive",
+            "at": "bedroom",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E51",
+            "step": 7,
+            "kind": "act",
+            "at": "bedroom",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E52",
+            "step": 7,
+            "kind": "inspect",
+            "at": "bedroom",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E56",
+            "step": 8,
+            "kind": "act",
+            "at": "bedroom",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E57",
+            "step": 8,
+            "kind": "inspect",
+            "at": "bedroom",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E65",
+            "step": 9,
+            "kind": "act",
+            "at": "bedroom",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E68",
+            "step": 9,
+            "kind": "arrive",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E76",
+            "step": 10,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E77",
+            "step": 10,
+            "kind": "inspect",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ]
+          },
+          {
+            "id": "E83",
+            "step": 11,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E84",
+            "step": 11,
+            "kind": "inspect",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E94",
+            "step": 12,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E95",
+            "step": 12,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "6b6687434b1d9a5183251f3f640871dcc57913893d8bbf36030a74b6ff3fc25b"
+          },
+          {
+            "id": "E96",
+            "step": 12,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "be0d026a6a2eb33c3c1ae273b5e9e84f68adf58829d3b3e6e57f6ffb73b4d31a"
+          },
+          {
+            "id": "E97",
+            "step": 12,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E95",
+            "answer": "E96",
+            "via": "点名"
+          },
+          {
+            "id": "E104",
+            "step": 13,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E105",
+            "step": 13,
+            "kind": "speech",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "soames",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "42bd706f7b8e7ad2cc8ed936746515222347aa7ca5bdf35df3e595ec52a746be"
+          },
+          {
+            "id": "E106",
+            "step": 13,
+            "kind": "speech",
+            "at": "study",
+            "who": "soames",
+            "to": [
+              "holmes",
+              "soames",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "9d29d434e12e6e97b8841cfc1e479b949f1347121249a1c21606c74360218525"
+          },
+          {
+            "id": "E107",
+            "step": 13,
+            "kind": "response",
+            "at": "study",
+            "who": "soames",
+            "to": [],
+            "question": "E105",
+            "answer": "E106",
+            "via": "点名"
+          },
+          {
+            "id": "E115",
+            "step": 14,
+            "kind": "act",
+            "at": "study",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E118",
+            "step": 14,
+            "kind": "arrive",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E122",
+            "step": 14,
+            "kind": "bid",
+            "at": "court",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E125",
+            "step": 15,
+            "kind": "act",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E126",
+            "step": 15,
+            "kind": "speech",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "bannister",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "4eff7906761eb7136561bdcde15e1c62a4eec46ba9c72885d886f56844b53b65"
+          },
+          {
+            "id": "E127",
+            "step": 15,
+            "kind": "speech",
+            "at": "court",
+            "who": "bannister",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "fccd576f2626473f7abb963644ecffcd8a7f0e14c37ad7d747ba42ce5914bf7a"
+          },
+          {
+            "id": "E128",
+            "step": 15,
+            "kind": "response",
+            "at": "court",
+            "who": "bannister",
+            "to": [],
+            "question": "E126",
+            "answer": "E127",
+            "via": "点名"
+          },
+          {
+            "id": "E129",
+            "step": 15,
+            "kind": "speech",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "bannister",
+            "private": false,
+            "purpose": "ask",
+            "question": true,
+            "digest": "d86180b6f6319acbca1207665d986d57b716e2401dc007eb3add3c7a4729cbd7"
+          },
+          {
+            "id": "E130",
+            "step": 15,
+            "kind": "response",
+            "at": "court",
+            "who": "holmes",
+            "to": [],
+            "question": "E127",
+            "answer": "E129",
+            "via": "接话"
+          },
+          {
+            "id": "E131",
+            "step": 15,
+            "kind": "speech",
+            "at": "court",
+            "who": "bannister",
+            "to": [
+              "bannister",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "26b6895bcb6113df492657df38dc4d4cce5c4d27f04e46056d1c2216f6fd4cdd"
+          },
+          {
+            "id": "E132",
+            "step": 15,
+            "kind": "response",
+            "at": "court",
+            "who": "bannister",
+            "to": [],
+            "question": "E129",
+            "answer": "E131",
+            "via": "点名"
+          },
+          {
+            "id": "E136",
+            "step": 16,
+            "kind": "act",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E137",
+            "step": 16,
+            "kind": "inspect",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E147",
+            "step": 17,
+            "kind": "act",
+            "at": "court",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E150",
+            "step": 17,
+            "kind": "arrive",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "gilchrist",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E155",
+            "step": 18,
+            "kind": "act",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E156",
+            "step": 18,
+            "kind": "inspect",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E166",
+            "step": 19,
+            "kind": "act",
+            "at": "first",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E169",
+            "step": 19,
+            "kind": "arrive",
+            "at": "second",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "ras",
+              "watson"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "reviews": {
+    "archive/students2/script_final_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "6d035be70b080e58226f6064a24bba6908167c21c8ac31d61148c857f9fd697a",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011186,
+        "reserved_cny": 0,
+        "input": 3657,
+        "output": 484,
+        "thinking": 0,
+        "ms": 4629
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            17,
+            "班尼斯特答话带先生、承认疏忽，符合其护主又踌躇的立场，但主动交代钥匙细节略顺。"
+          ],
+          "KB": [
+            3,
+            6,
+            "福尔摩斯追问钥匙归属有据，苏姆斯只答所知，未越界；铅笔屑推断稍显跳跃。"
+          ],
+          "CA": [
+            4,
+            29,
+            "割痕、黑泥、断笔尖与窗扇可容人相互呼应，物品位置延续清楚，痕迹链完整。"
+          ],
+          "CR": [
+            3,
+            35,
+            "福尔摩斯主动查卧室帘后与窗扇，推进合理；但多数线索由他单方发现，角色互动推进有限。"
+          ],
+          "PC": [
+            3,
+            44,
+            "问答与转场交替，但多次重复“动身前往”造成节奏平直，缺少换人带来的新压力。"
+          ],
+          "IS": [
+            4,
+            29,
+            "红皮面割痕、黑泥团、铅框窗等细节具体，学院旧楼氛围可信。"
+          ],
+          "WQ": [
+            3,
+            24,
+            "文字准确简洁，但“可能”式推断句偏多，戏剧张力与表现力平常。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            6,
+            "苏姆斯絮叨自辩、福尔摩斯突然换问，语气可辨；但苏姆斯主动提拉斯并长篇解释，稍显越位。"
+          ],
+          "KB": [
+            3,
+            6,
+            "拉斯来访与拆卷时间由苏姆斯口述，来源清楚；福尔摩斯由割痕直接转向拉斯，推理依据偏薄。"
+          ],
+          "CA": [
+            3,
+            8,
+            "台面割痕与椅腿检查有延续，但校样折痕、割痕与后续人物行动尚未形成可追溯闭环。"
+          ],
+          "CR": [
+            3,
+            5,
+            "福尔摩斯以折痕和割痕主动推进，苏姆斯提供新信息；但新问题多由侦探单方抛出。"
+          ],
+          "PC": [
+            4,
+            7,
+            "问答紧凑，福尔摩斯不断换问、苏姆斯跟答，节奏有推进感，转场自然。"
+          ],
+          "IS": [
+            4,
+            3,
+            "窗格微光、红皮台面、地毯绒线等细节营造出书房现场感。"
+          ],
+          "WQ": [
+            4,
+            2,
+            "对白生动，动作与语气结合较好；个别“只是我依稀记得”重复略多。"
+          ]
+        }
+      }
+    },
+    "archive/students2/script_evolving_final": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "40590fdaa9f50ef88c13e3dbd6b8b09ba2b945ea5013ea25ba76b45b9f296220",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.01064,
+        "reserved_cny": 0,
+        "input": 3656,
+        "output": 416,
+        "thinking": 0,
+        "ms": 3991
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            5,
+            "福尔摩斯以割痕转向拉斯，符合其由物及人的查问方式，苏姆斯护院声誉的迟疑也自然。"
+          ],
+          "KB": [
+            4,
+            6,
+            "苏姆斯主动交代拉斯来访时间与校样未拆，信息有来源，未越权。"
+          ],
+          "CA": [
+            4,
+            5,
+            "台面割痕、椅腿无痕与卧室门追问形成可追溯的物证链，前后呼应。"
+          ],
+          "CR": [
+            4,
+            5,
+            "福尔摩斯借割痕与椅腿主动推进，苏姆斯补充细节，带来新疑点。"
+          ],
+          "PC": [
+            4,
+            7,
+            "问答与查看交替，福尔摩斯突然换问拉斯，节奏紧凑不空转。"
+          ],
+          "IS": [
+            4,
+            3,
+            "微光、皮面毛边、地毯绒线等细节营造出书房现场感。"
+          ],
+          "WQ": [
+            4,
+            2,
+            "对白自然，但“只是我依稀记得”重复三次，略显标签化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            18,
+            "班尼斯特承认忘拔钥匙，符合其护主又坦承疏忽的语气，但主动交代有限。"
+          ],
+          "KB": [
+            3,
+            7,
+            "苏姆斯称外门只有一把配钥匙，来源合理，但“据我所知”后未再核实。"
+          ],
+          "CA": [
+            4,
+            29,
+            "割痕、黑泥与锯末细屑延续了台面物证，与卧室泥团形成链条。"
+          ],
+          "CR": [
+            3,
+            30,
+            "吉尔克里斯特发信与班尼斯特收信带来新线索，但多数推进靠福尔摩斯独问。"
+          ],
+          "PC": [
+            3,
+            27,
+            "场景多次往返切换，问答有推进但部分转场显得机械。"
+          ],
+          "IS": [
+            4,
+            33,
+            "铅条窗格、长帘垂地、石院一角等细节有现场感。"
+          ],
+          "WQ": [
+            3,
+            24,
+            "叙述简洁，但“可能”式推断句与剧本对白混杂，表达略生硬。"
+          ]
+        }
+      }
+    },
+    "archive/students2/script_grouped_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "grouped",
+        "evolving"
+      ],
+      "input_sha256": "82753afc93a63ce7cc124f0ea10bafab37b03e5a6028d9f9229f196f653ed020",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010742,
+        "reserved_cny": 0,
+        "input": 3591,
+        "output": 445,
+        "thinking": 0,
+        "ms": 5647
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            8,
+            "班尼斯特答话带先生、护旧主之子，基本可辨；但主动交代钥匙细节略欠踌躇。"
+          ],
+          "KB": [
+            3,
+            3,
+            "福尔摩斯追问钥匙归属有据，苏姆斯只答所知范围，未越界；铅笔来源仍悬。"
+          ],
+          "CA": [
+            3,
+            13,
+            "割痕、黑泥、断笔尖与卧室泥团相互呼应，但多处转场重复，痕迹链略散。"
+          ],
+          "CR": [
+            3,
+            14,
+            "吉尔克里斯特寄信、班尼斯特收信带来新动向，但多数角色仍被动应答。"
+          ],
+          "PC": [
+            2,
+            21,
+            "反复“动身前往”与重复查看校样，问答推进被空转转场打断。"
+          ],
+          "IS": [
+            3,
+            7,
+            "石阶磨凹、地衣、亮灯窗有现场感，但泥团细屑等细节堆叠稍显刻意。"
+          ],
+          "WQ": [
+            2,
+            10,
+            "“可能比常用的粗”“刀刃可能很钝”等推测句重复，文字平直且标签化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            6,
+            "苏姆斯絮叨自辩、福尔摩斯忽然换问，二人语气贴合；拉斯仅被转述。"
+          ],
+          "KB": [
+            4,
+            6,
+            "拉斯来访时间与知情范围由苏姆斯口述，福尔摩斯未越权断言，边界清楚。"
+          ],
+          "CA": [
+            4,
+            5,
+            "折痕、割口、椅腿新痕依次承接，早先行动留下可查痕迹，链条较紧。"
+          ],
+          "CR": [
+            4,
+            5,
+            "福尔摩斯从折边转向割口再追问拉斯，主动开辟新疑点，推进自然。"
+          ],
+          "PC": [
+            4,
+            7,
+            "问答紧凑，换人换物有节奏，末尾留卧室门新问题，下一步明确。"
+          ],
+          "IS": [
+            4,
+            3,
+            "窗格微光、红皮台面、地毯绒线等细节营造出书房现场。"
+          ],
+          "WQ": [
+            4,
+            2,
+            "对白有停顿和改口，表达较自然；个别“只是我依稀记得”重复稍多。"
+          ]
+        }
+      }
+    },
+    "archive/students2/script_evolving_grouped": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "grouped"
+      ],
+      "input_sha256": "142901ab433310dba7fe6fe7593f0ea8f2e7050febfc22230e046cf8df9c3168",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010476,
+        "reserved_cny": 0,
+        "input": 3590,
+        "output": 412,
+        "thinking": 0,
+        "ms": 5306
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            5,
+            "福尔摩斯以割痕转向拉斯，查问时机自然，符合其查问先后远近的习惯。"
+          ],
+          "KB": [
+            4,
+            6,
+            "苏姆斯补充拉斯三点过一刻来访，来源明确，未越出主考人视野。"
+          ],
+          "CA": [
+            4,
+            5,
+            "台面割痕与校样折痕相互支持，物品痕迹延续到后续查问。"
+          ],
+          "CR": [
+            4,
+            7,
+            "福尔摩斯主动追问台面口子与卧室门，推进出新的查证方向。"
+          ],
+          "PC": [
+            4,
+            3,
+            "问答紧凑，福尔摩斯在寻常答复后忽然换问，节奏有推动。"
+          ],
+          "IS": [
+            4,
+            1,
+            "俯身拨纸、鞋底蹭地、凑近微光等动作具体，现场感较强。"
+          ],
+          "WQ": [
+            4,
+            2,
+            "文字准确，但“只是我依稀记得”在苏姆斯口中重复多次，略显标签化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            8,
+            "班尼斯特答话带“先生”，但主动交代钥匙疏忽，稍显直白。"
+          ],
+          "KB": [
+            3,
+            3,
+            "福尔摩斯追问钥匙归属有据，苏姆斯只答所知，未把推测当事实。"
+          ],
+          "CA": [
+            3,
+            13,
+            "割痕、黑泥与卧室泥团形成物证链，但铅笔屑与钥匙的因果尚未接上。"
+          ],
+          "CR": [
+            3,
+            14,
+            "吉尔克里斯特发信、班尼斯特收信带来新线索，但多由旁支事件推动。"
+          ],
+          "PC": [
+            2,
+            21,
+            "多次“动身前往”与重复查看书房，场景切换频繁而问答推进不足。"
+          ],
+          "IS": [
+            3,
+            17,
+            "石院地衣、磨凹石阶、铅框格窗等细节可信，但部分转场像记录切分。"
+          ],
+          "WQ": [
+            3,
+            10,
+            "文字简洁，但“可能比常用的铅笔粗”等判断句偏说明，表现力平常。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/script_coupled_final": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "dcf8ad260f2d5355ae898e02a7fd8cf7fdb851e41555591cd07f3c0e25e9e84f",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010666,
+        "reserved_cny": 0,
+        "input": 3809,
+        "output": 381,
+        "thinking": 0,
+        "ms": 3938
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            31,
+            "福尔摩斯借鞋与文具试探，符合其查证方式；但吉尔克里斯特推托略生硬。"
+          ],
+          "KB": [
+            3,
+            15,
+            "福尔摩斯以窗外所见推断距离，来源清楚；对考生文具无据，未强断。"
+          ],
+          "CA": [
+            3,
+            7,
+            "笔屑与借笔比对形成线索链，但断尖来源尚未与具体人接上。"
+          ],
+          "CR": [
+            3,
+            31,
+            "主动借鞋、借笔制造新试探，推进合理；华生提问稍显重复。"
+          ],
+          "PC": [
+            3,
+            43,
+            "问答与转场有推进，但多处询问后停顿，节奏略散。"
+          ],
+          "IS": [
+            4,
+            28,
+            "石阶、木拱、雕花与地衣等细节营造出学院现场感。"
+          ],
+          "WQ": [
+            3,
+            11,
+            "文字准确，但“可能比常用的粗”等句偏说明，表现力平常。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            34,
+            "福尔摩斯追问班尼斯特朝向，符合查问习惯；苏姆斯答话略含糊。"
+          ],
+          "KB": [
+            3,
+            8,
+            "由窗望院子的推断有视角依据，未把猜测写成事实。"
+          ],
+          "CA": [
+            4,
+            12,
+            "红皮面割痕、黑泥与卧室帘脚泥团相互呼应，因果链明确。"
+          ],
+          "CR": [
+            3,
+            24,
+            "插入吉尔克里斯特送信带来新动向，但未充分展开。"
+          ],
+          "PC": [
+            3,
+            31,
+            "场景切换频繁，问答有推进，但部分线索重复取放。"
+          ],
+          "IS": [
+            4,
+            14,
+            "卧室长帘、铅框窗与石院一角细节具体，沉浸感强。"
+          ],
+          "WQ": [
+            3,
+            12,
+            "描写细致，但“底宽顶尖”等句稍显堆砌，节奏略滞。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/script_final_coupled": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "80422ae1503b7c18b7ea2e15270f616fb4928c4f1a344e3d846ae069d0869663",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010972,
+        "reserved_cny": 0,
+        "input": 3810,
+        "output": 419,
+        "thinking": 0,
+        "ms": 4192
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            13,
+            "福尔摩斯与华生主动转场查卧室，符合查案目标，但苏姆斯对细节的含糊稍显被动。"
+          ],
+          "KB": [
+            3,
+            8,
+            "华生推断苏姆斯是否经过窗下，有观察依据但结论谨慎，未越界。"
+          ],
+          "CA": [
+            4,
+            12,
+            "割痕、黑泥与锯末细屑相互支持，延续了窗边痕迹的物证链。"
+          ],
+          "CR": [
+            3,
+            13,
+            "福尔摩斯主动查卧室和窗扇，推进合理，但部分行动依赖苏姆斯回忆。"
+          ],
+          "PC": [
+            3,
+            26,
+            "问答推动查证，但多次转场后节奏稍散，部分问题未即时回应。"
+          ],
+          "IS": [
+            4,
+            14,
+            "卧室长帘、铅条窗和石院一角细节具体，营造出学院旧楼氛围。"
+          ],
+          "WQ": [
+            3,
+            12,
+            "文字准确，但“底宽顶尖”等描述稍显堆砌，部分句子冗长。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            24,
+            "班尼斯特承认忘拔钥匙，符合其护主又内疚的处境，但主动反问稍显越位。"
+          ],
+          "KB": [
+            3,
+            22,
+            "班尼斯特对守门人打盹的转述有来源，未把猜测当事实。"
+          ],
+          "CA": [
+            3,
+            7,
+            "笔屑NN与借文具比对形成线索，但校样位置与笔屑关联稍弱。"
+          ],
+          "CR": [
+            3,
+            31,
+            "福尔摩斯借画门楣索要文具，主动设局有新意，但吉尔克里斯特配合略顺。"
+          ],
+          "PC": [
+            4,
+            34,
+            "追问鞋与借文具形成连续压力，问答推动明显，节奏较紧。"
+          ],
+          "IS": [
+            3,
+            28,
+            "石阶木拱与雕花门楣有现场感，但部分场景切换稍显跳跃。"
+          ],
+          "WQ": [
+            3,
+            29,
+            "华生长段自述稍显啰嗦，整体表达自然但个别句子重复。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/script_coupled_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "e9cbc2571e7d2ce219dd33b2a30af293cb3f1e4f1a35969ff2d8d09e6dfd4352",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011104,
+        "reserved_cny": 0,
+        "input": 3700,
+        "output": 463,
+        "thinking": 0,
+        "ms": 4545
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            31,
+            "福尔摩斯借鞋查跳远痕迹，符合其查证方式；吉尔克里斯特推托也贴合其遮掩心态。"
+          ],
+          "KB": [
+            3,
+            15,
+            "福尔摩斯以窗外踮脚所见推断距离，来源清楚；苏姆斯对文具无印象，未越界。"
+          ],
+          "CA": [
+            3,
+            7,
+            "笔屑与借笔比对形成物证链，但铅笔来源尚未落实，因果只推进一半。"
+          ],
+          "CR": [
+            3,
+            31,
+            "借鞋与借笔两次主动试探带来新线索，但楼上第二间尚未展开，推进有限。"
+          ],
+          "PC": [
+            3,
+            27,
+            "问答后即转场，节奏清楚；但多次“动身前往”略机械，选择感偏弱。"
+          ],
+          "IS": [
+            4,
+            28,
+            "石阶转弯、低拱门楣与磨亮雕花等细节具体，学院旧楼氛围可信。"
+          ],
+          "WQ": [
+            3,
+            7,
+            "文字准确，但“深蓝漆的笔屑上留着银字NN”等表述稍生硬，偶有说明腔。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            4,
+            "苏姆斯对班尼斯特既信任又起疑，符合其护学院名声的处境；但“她”指班尼斯特与人物资料不符。"
+          ],
+          "KB": [
+            3,
+            3,
+            "福尔摩斯量椅距后报出两寸，依据来自现场测量；苏姆斯只述印象，未把猜测当事实。"
+          ],
+          "CA": [
+            3,
+            3,
+            "椅子偏移与进门路线被串联，但校样散落位置与椅距之间尚缺直接因果。"
+          ],
+          "CR": [
+            3,
+            5,
+            "福尔摩斯主动量距、查椅面并重走路线，推进自然；苏姆斯反复收话，主动性稍弱。"
+          ],
+          "PC": [
+            3,
+            6,
+            "问答与测量交替推进，但苏姆斯多次“我不该这样推算”造成重复停顿。"
+          ],
+          "IS": [
+            4,
+            1,
+            "小尺贴地量距、放大镜扫皮面等动作具体，书房现场感较强。"
+          ],
+          "WQ": [
+            3,
+            2,
+            "叙述细腻，但“把到嘴边的话又咽回去半句”一类表达重复，略显拖沓。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/script_evolving_coupled": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "f7de1308d9c6deba7d81add45deeb2e12688b09a45dc092fee24f0436bdbd3af",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.01172,
+        "reserved_cny": 0,
+        "input": 3700,
+        "output": 540,
+        "thinking": 0,
+        "ms": 6065
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            4,
+            "苏姆斯对班尼斯特的信任与迟疑符合其护院动机，但称班尼斯特为“她”与人物资料中男性身份不符，属明显疏漏。"
+          ],
+          "KB": [
+            3,
+            2,
+            "苏姆斯对椅子距离的回忆有保留，符合其只凭印象说话；但福尔摩斯量出“两寸”缺乏可验证来源，稍显武断。"
+          ],
+          "CA": [
+            3,
+            1,
+            "量椅距、查地毯、问格窗的顺序连贯，但椅子被挪两寸这一线索未与后续校样散落建立明确因果。"
+          ],
+          "CR": [
+            3,
+            3,
+            "福尔摩斯主动量距并追问出门时椅子状态，推进合理；苏姆斯两次自我打断略显重复，主动性有限。"
+          ],
+          "PC": [
+            3,
+            5,
+            "问答交替自然，福尔摩斯以动作带出问题，但八段中场景几乎未移动，节奏偏慢。"
+          ],
+          "IS": [
+            4,
+            1,
+            "红皮椅、毯纹、格窗小开等细节营造出书房现场感，动作描写具体可信。"
+          ],
+          "WQ": [
+            3,
+            6,
+            "文字准确，但“把话收住”“摇了摇头”重复出现，苏姆斯两次自我否定结构雷同，略显堆砌。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            24,
+            "班尼斯特承认忘拔钥匙并说“以前也偶尔忘过”，符合其护主又坦白的语气；但整体对白偏短，人物辨识度有限。"
+          ],
+          "KB": [
+            3,
+            7,
+            "铅笔屑上“NN”银字与笔杆粗细的推断有物证来源，但福尔摩斯从弧度估量笔杆粗细缺乏充分依据。"
+          ],
+          "CA": [
+            4,
+            5,
+            "校样按原位置摆回、重新锁好、再查窗边桌缝，物品与时间线延续清晰，早先锁卷行动有后续影响。"
+          ],
+          "CR": [
+            3,
+            31,
+            "福尔摩斯借画门楣为由索要铅笔，主动制造比对机会，有新意；但多数角色仅被动应答。"
+          ],
+          "PC": [
+            3,
+            43,
+            "转场频繁，从书房到石院再到楼上各间，推进明显；但部分段落仅一句叙述，问答衔接稍碎。"
+          ],
+          "IS": [
+            4,
+            18,
+            "石院地衣、磨凹石阶、中世纪雕花门楣等环境细节扎实，时代氛围可信。"
+          ],
+          "WQ": [
+            3,
+            11,
+            "表达简洁，但“留下木屑的铅笔可能比常用的铅笔粗”等句偏说明性，缺乏戏剧张力。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/script_final_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "356e0e1ba87d0efd2f1c4bbcb2ae5cfd2da7b6c94be4b4c6ebddcce71f421134",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.01131,
+        "reserved_cny": 0,
+        "input": 3727,
+        "output": 482,
+        "thinking": 0,
+        "ms": 4733
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            13,
+            "福尔摩斯与华生主动转场查卧室，符合查案目标，但苏姆斯对校样摆放的迟疑略损其严谨教师形象。"
+          ],
+          "KB": [
+            3,
+            6,
+            "苏姆斯承认说不准翘角，符合其只知大致位置的视野；福尔摩斯由笔屑推笔杆粗细属合理推断。"
+          ],
+          "CA": [
+            4,
+            12,
+            "红皮面割痕、黑泥与锯末、卧室帘脚泥团、断铅笔尖相互呼应，物品位置延续清楚。"
+          ],
+          "CR": [
+            3,
+            21,
+            "断铅笔尖与泥团带来新线索，但多数转场由福尔摩斯单向推动，角色自主推进有限。"
+          ],
+          "PC": [
+            3,
+            5,
+            "福尔摩斯反复要求还原校样，问答有推进但同一请求重复出现，节奏略滞。"
+          ],
+          "IS": [
+            4,
+            32,
+            "石院地衣、磨凹石阶、三层亮灯窗与中世纪门楣，环境细节扎实可感。"
+          ],
+          "WQ": [
+            3,
+            12,
+            "割痕描写具体有力，但“动身前往”句式多次重复，部分记录偏清单化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            2,
+            4,
+            "苏姆斯突然称班尼斯特为“她”，与人物资料中男性班尼斯特及“故主儿子”关系明显冲突。"
+          ],
+          "KB": [
+            3,
+            2,
+            "苏姆斯对椅子距离只给模糊印象并自承光线影响，符合其视野；福尔摩斯量距有依据。"
+          ],
+          "CA": [
+            2,
+            3,
+            "椅子被挪两寸的推断缺乏可追溯痕迹支撑，且“她”的性别矛盾破坏前史连贯。"
+          ],
+          "CR": [
+            3,
+            6,
+            "苏姆斯主动回忆进门路线与钥匙细节，推动查问，但随即自我否定，推进力被削弱。"
+          ],
+          "PC": [
+            3,
+            5,
+            "问答围绕椅子与路线逐步展开，有来有往，但苏姆斯多次“收住话头”造成原地打转。"
+          ],
+          "IS": [
+            4,
+            1,
+            "小尺量地、指尖抹椅脚、毯纹与放大镜等动作细节营造出较强现场感。"
+          ],
+          "WQ": [
+            3,
+            2,
+            "对白有时代腔调，但“把话收住”“摇了摇头”反复出现，略显程式化。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/script_evolving_final": {
+      "case": "students",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "573b6ab15640bb7c813cd5403ba887806888c4054cfb126c169bcd173f09009c",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010748,
+        "reserved_cny": 0,
+        "input": 3726,
+        "output": 412,
+        "thinking": 0,
+        "ms": 4136
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            4,
+            "苏姆斯对班尼斯特的信任与踌躇合乎其护院动机，但反复自我打断略多。"
+          ],
+          "KB": [
+            3,
+            2,
+            "苏姆斯只凭光线差异谈椅子距离，未越出亲见范围，但两寸之说来源稍显含糊。"
+          ],
+          "CA": [
+            3,
+            3,
+            "椅子距离与进门路线承接前文，但量距结论未与校样散落建立明确因果。"
+          ],
+          "CR": [
+            2,
+            5,
+            "福尔摩斯量椅、查毯纹推进有限，苏姆斯多次收话，主动性偏弱。"
+          ],
+          "PC": [
+            3,
+            6,
+            "问答围绕椅子与窗扇层层追问，但缺少换人或转场，节奏略黏。"
+          ],
+          "IS": [
+            4,
+            1,
+            "小尺贴地量距、指尖抹椅脚等动作具体，书房现场感明确。"
+          ],
+          "WQ": [
+            3,
+            2,
+            "叙述细致但苏姆斯台词冗长，反复“我不该这样揣测”稍显重复。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            27,
+            "苏姆斯配合还原校样、答班尼斯特位置，符合其配合查证的目标。"
+          ],
+          "KB": [
+            4,
+            36,
+            "福尔摩斯由笔屑追问班尼斯特是否见铅笔，问题有物证来源，未越界。"
+          ],
+          "CA": [
+            4,
+            21,
+            "断铅笔尖、黑泥、割痕与卧室活动窗扇相互衔接，痕迹链清楚。"
+          ],
+          "CR": [
+            4,
+            34,
+            "福尔摩斯主动换场查卧室、石院并追问朝向，带来新线索。"
+          ],
+          "PC": [
+            4,
+            40,
+            "场景连续切换，每处留下物证或问话，推动下一步。"
+          ],
+          "IS": [
+            4,
+            32,
+            "石院地衣、磨凹石阶、三层亮灯窗等细节营造出学院夜色。"
+          ],
+          "WQ": [
+            3,
+            12,
+            "黑泥、割痕描写有力，但“动身前往”重复出现，稍显机械。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/dialogue_coupled_final": {
+      "case": "students",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "df42070f5c8e5cd0de0f2385fed5109f2a60f04c271eb80945dfbb2284690f63",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005116,
+        "reserved_cny": 0,
+        "input": 1934,
+        "output": 156,
+        "thinking": 0,
+        "ms": 2007
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            6,
+            "福尔摩斯问文具，苏姆斯答得郑重又窘迫，声口贴合。"
+          ],
+          "RE": [
+            4,
+            8,
+            "从文具转到窗与距离，接住踮脚所见，产生新方向。"
+          ],
+          "NA": [
+            4,
+            5,
+            "对白自然，华生插问与福尔摩斯短答衔接顺畅。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            3,
+            "福尔摩斯措辞细密，苏姆斯答话保留着急与不确定。"
+          ],
+          "RE": [
+            3,
+            4,
+            "苏姆斯承认说不准，回应诚实，但信息推进有限。"
+          ],
+          "NA": [
+            3,
+            3,
+            "第三句追问略冗长，像在反复补条件，稍显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/dialogue_final_coupled": {
+      "case": "students",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "dbb27b856513a7d7cd820d7a7b19805e3c030b04ff86b5ca43fbf5b471566d35",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005508,
+        "reserved_cny": 0,
+        "input": 1934,
+        "output": 205,
+        "thinking": 0,
+        "ms": 2449
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            3,
+            "福尔摩斯措辞礼貌而精确，苏姆斯答话也符合教师身份，但整体偏平。"
+          ],
+          "RE": [
+            3,
+            4,
+            "苏姆斯承认说不准翘角，是有效回应；但福尔摩斯连问路线、椅子，信息推进较散。"
+          ],
+          "NA": [
+            3,
+            3,
+            "对话自然，但福尔摩斯两次要求还原校样，措辞重复，略显机械。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            1,
+            "福尔摩斯用“推门进来时”点明视角，苏姆斯分条叙述也贴合其着急细说的语气。"
+          ],
+          "RE": [
+            4,
+            4,
+            "华生从桌缝追问，福尔摩斯转而看桌角，接得紧且有新信息；文具一问稍显突兀。"
+          ],
+          "NA": [
+            4,
+            5,
+            "“未必是塞进去的”与“你过来看”衔接自然，像现场交谈，不显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/dialogue_coupled_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "1d2c93d434a813c063ae8cbda7b6aafa828b4cac45be7d9d43aea71711bdcb7c",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00602,
+        "reserved_cny": 0,
+        "input": 2314,
+        "output": 174,
+        "thinking": 0,
+        "ms": 2402
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            7,
+            "苏姆斯答文具时连说“不曾细看”，语气合身份，但稍显冗长。"
+          ],
+          "RE": [
+            3,
+            8,
+            "福尔摩斯从文具转到距离，接得自然，但前一轮文具问答未推进。"
+          ],
+          "NA": [
+            3,
+            4,
+            "华生插话点出桌缝，像人追问；整体偏平实，少些现场感。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            4,
+            "苏姆斯两次自我打断“不该揣测”，郑重又着急，声口鲜明。"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯以两寸差距紧接椅距，追问有推进，回应扎实。"
+          ],
+          "NA": [
+            3,
+            2,
+            "苏姆斯长段回忆自然，但反复“您往下查”略见套式。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/dialogue_evolving_coupled": {
+      "case": "students",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "a126c59f1189fe256e079cb916b91553b7b182822fe66454b43d07d883351ddb",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006412,
+        "reserved_cny": 0,
+        "input": 2314,
+        "output": 223,
+        "thinking": 0,
+        "ms": 3744
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "苏姆斯语气郑重又反复自我打断，符合着急而克制的身份，但两寸之说略像侦探提示。"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯接住椅子距离并追问出门时是否空着，每轮推进新疑点，回应紧密。"
+          ],
+          "NA": [
+            3,
+            4,
+            "对白自然，但苏姆斯多次“我不该这样揣测”结构重复，稍显用力。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            7,
+            "苏姆斯答文具时“恕我实在没有留意”尚合身份，但整体偏资料问答。"
+          ],
+          "RE": [
+            3,
+            8,
+            "福尔摩斯从文具跳到窗距，有转折但中间华生插话略突兀，信息推进有限。"
+          ],
+          "NA": [
+            3,
+            4,
+            "对话基本顺畅，华生“你倒去看边缝”稍显生硬，像替读者提问。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/dialogue_final_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "c090c5610f993c8c20bbc6aa26146ae6737a670e46674d1b5fdb24356ed867f9",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006236,
+        "reserved_cny": 0,
+        "input": 2330,
+        "output": 197,
+        "thinking": 0,
+        "ms": 2612
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            3,
+            "福尔摩斯措辞得体，但苏姆斯两次回答都过于顺从，缺少教师自己的判断和着急感。"
+          ],
+          "RE": [
+            3,
+            4,
+            "追问还原校样位置有推进，但第3句几乎重复第1句，回应链出现原地打转。"
+          ],
+          "NA": [
+            3,
+            3,
+            "整体像查案对白，但第3句冗长重复，第5、7句接连换题略显机械。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "苏姆斯自称惭愧、斗胆，语气郑重而絮叨，符合着急又护学院名声的身份。"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯用距离和两寸接住回答，苏姆斯由回忆到自我制止，每轮有变化。"
+          ],
+          "NA": [
+            4,
+            4,
+            "对话有停顿、改口和克制，像人在边想边说；个别推算句稍显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/dialogue_evolving_final": {
+      "case": "students",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "2fd3411038078ede67aaf7078424b0c3eba68044bec38502c38dd377e1663485",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005708,
+        "reserved_cny": 0,
+        "input": 2330,
+        "output": 131,
+        "thinking": 0,
+        "ms": 1522
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "苏姆斯语气郑重又迟疑，避讳与自我打断贴合身份"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯接住距离追问，苏姆斯回应并带出新疑点"
+          ],
+          "NA": [
+            3,
+            4,
+            "对话自然，但苏姆斯反复自我否定略显重复"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            4,
+            "苏姆斯答话简短，声口区分度有限"
+          ],
+          "RE": [
+            3,
+            3,
+            "福尔摩斯重复要求还原校样，信息推进较慢"
+          ],
+          "NA": [
+            3,
+            6,
+            "对白平实，部分问答略显机械"
+          ]
+        }
+      }
+    },
+    "fresh/students2/volume_coupled_final": {
+      "case": "students",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "7120aab637df63663d7905929d5c98948e68c5b742384ad466411dcb40de6288",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005678,
+        "reserved_cny": 0,
+        "input": 2083,
+        "output": 189,
+        "thinking": 0,
+        "ms": 2181
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            9,
+            "苏姆斯答话带出跳远好手，符合其着急又护院的口气，但文具一问略显生硬。"
+          ],
+          "RE": [
+            4,
+            8,
+            "福尔摩斯借身高与窗距追问，接住前文踮脚细节，产生新线索。"
+          ],
+          "NA": [
+            3,
+            7,
+            "苏姆斯连说“不曾细看”稍显重复，整体尚自然。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            6,
+            "苏姆斯答“记不太清”“只晓得”尚可，但连续被问路径与椅子，语气趋同。"
+          ],
+          "RE": [
+            3,
+            9,
+            "追问班尼斯特是否起身有新意，但苏姆斯答“说不准”使线索推进有限。"
+          ],
+          "NA": [
+            2,
+            3,
+            "福尔摩斯两次要求还原校样，措辞冗长重复，像在宣读指令而非谈话。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/volume_final_coupled": {
+      "case": "students",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "ad55a8d897b5332163ff158f571f6bd2872bbb076bb0846179a16e843c7b9c22",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00567,
+        "reserved_cny": 0,
+        "input": 2083,
+        "output": 188,
+        "thinking": 0,
+        "ms": 3070
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            3,
+            "福尔摩斯与苏姆斯声口区分尚可，但苏姆斯两次答话偏啰嗦，缺少教师式的克制。"
+          ],
+          "RE": [
+            3,
+            4,
+            "苏姆斯答出三条校样位置，接住了还原现场的要求，但未产生新态度。"
+          ],
+          "NA": [
+            3,
+            3,
+            "还原校样的追问重复两遍，像机械复述，谈话推进感偏弱。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            3,
+            "苏姆斯答话有教师口吻，班尼斯特末句带护主意味，声口较分明。"
+          ],
+          "RE": [
+            4,
+            8,
+            "福尔摩斯借踮脚所见追问考生住处远近，接住前文并推进查证。"
+          ],
+          "NA": [
+            4,
+            5,
+            "华生插话与福尔摩斯看桌角衔接自然，像现场交谈而非报数。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/volume_coupled_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "d3572bb69a46be6a54a620814898e68adadccea41a641c473652aa20081fa5e3",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.030324,
+        "reserved_cny": 0,
+        "input": 4086,
+        "output": 2769,
+        "thinking": 0,
+        "ms": 11337
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            7,
+            "苏姆斯答文具时连说“不曾细看”，语气合身份，但稍显冗长。"
+          ],
+          "RE": [
+            3,
+            8,
+            "福尔摩斯从文具转问距离，接得自然，也带出新线索。"
+          ],
+          "NA": [
+            3,
+            4,
+            "华生插话点出边缝，像人在追问，但“塞进去”略突兀。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "苏姆斯先自陈印象易走样，又忍不住揣测，声口有层次。"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯用“两寸”回应前句，产生新信息与态度变化。"
+          ],
+          "NA": [
+            3,
+            2,
+            "长段独白自然但略满，末尾自我打断稍显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/volume_evolving_coupled": {
+      "case": "students",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "8c3702836734da941b4c4eb872db916d241242cccd0a993398e2a848a2829803",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005238,
+        "reserved_cny": 0,
+        "input": 2043,
+        "output": 144,
+        "thinking": 0,
+        "ms": 3797
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "苏姆斯郑重又迟疑，避讳与自我纠正贴合身份"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯接住距离差，追问椅子空否，推进自然"
+          ],
+          "NA": [
+            3,
+            4,
+            "苏姆斯一段话略长，但踌躇口吻尚自然"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            10,
+            "班尼斯特一句护主试探有辨识度，其余偏平"
+          ],
+          "RE": [
+            3,
+            8,
+            "福尔摩斯借身高接窗距，但文具问答略空转"
+          ],
+          "NA": [
+            3,
+            4,
+            "华生插话自然，摆校样一段稍像复述"
+          ]
+        }
+      }
+    },
+    "fresh/students2/volume_final_evolving": {
+      "case": "students",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "1e5fdd8640b0b2ae53aa085636364f785fd5de8f64af9f72dd2ad31b0e36356d",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005592,
+        "reserved_cny": 0,
+        "input": 2060,
+        "output": 184,
+        "thinking": 0,
+        "ms": 2382
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            3,
+            "福尔摩斯问得具体，苏姆斯答得实在，但两人用词偏近，身份差别不够明显。"
+          ],
+          "RE": [
+            3,
+            4,
+            "苏姆斯承认说不准翘角，接住了追问；但福尔摩斯连问椅子，信息推进偏慢。"
+          ],
+          "NA": [
+            3,
+            3,
+            "还原校样一段自然，后几轮反复问椅子略显机械。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "苏姆斯一口气说椅子距离又自我怀疑，语气郑重而絮叨，符合着急的教师。"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯用两寸差距接住前答，苏姆斯随即联想到班尼斯特，产生新信息。"
+          ],
+          "NA": [
+            3,
+            4,
+            "对话有来有往，但苏姆斯末段独白偏长，稍显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/students2/volume_evolving_final": {
+      "case": "students",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "42915626749937672c4eb48405f8548efc32337e0e86879ad89c400d850cdd16",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005304,
+        "reserved_cny": 0,
+        "input": 2060,
+        "output": 148,
+        "thinking": 0,
+        "ms": 1924
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "苏姆斯措辞郑重又迟疑，符合教师身份与护短心理"
+          ],
+          "RE": [
+            4,
+            3,
+            "福尔摩斯接住距离问题并推进到椅子空否，信息递进"
+          ],
+          "NA": [
+            3,
+            2,
+            "苏姆斯一段话略长，但犹疑口吻尚自然"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            4,
+            "苏姆斯答话简短，声口偏平，缺少教师郑重感"
+          ],
+          "RE": [
+            2,
+            3,
+            "福尔摩斯重复要求还原校样，苏姆斯已答仍再问，推进有限"
+          ],
+          "NA": [
+            2,
+            1,
+            "连续追问还原摆放，像清单核对，对话机械"
+          ]
+        }
+      }
+    }
+  },
+  "reader": {
+    "sample": {
+      "source": "3627ec636fe4f034716737a2a2df3753d0822c2e04efc14777a9d5786cb37110",
+      "edits": {
+        "5": "福尔摩斯俯身细看窗下小桌的边缝，桌上留着一截断掉的软铅笔尖，深蓝漆的笔屑上留着银字NN，字母后面是一段空白。",
+        "8": "福尔摩斯从笔屑的弧度估量笔杆有多粗，留下木屑的铅笔可能比常用的铅笔粗。他捏着笔屑没松手，拇指停在弧面最高点。",
+        "14": "石院四周的墙上爬着地衣，拱门下的石阶已经磨得凹了下去，书房上方三层楼各有一扇亮着灯的窗，院门另一头一条小路通向运动场。守门人坐在门房里打盹。",
+        "34": "福尔摩斯仔细比对借来的文具和桌上的笔屑，这次借到的笔和刀与窗边留下的笔屑特征不相合。"
+      },
+      "eligible": 7,
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.004278,
+        "reserved_cny": 0,
+        "input": 1048,
+        "output": 1274,
+        "thinking": 1024,
+        "ms": 14387
+      }
+    },
+    "reviews": {
+      "reader/students2/script_narrated_coupled": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "coupled"
+        ],
+        "input_sha256": "bdc4abb729515c4200790ac3217aa2e344846be4334957a5391350ffcd75cb9f",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010034,
+          "reserved_cny": 0,
+          "input": 3761,
+          "output": 314,
+          "thinking": 0,
+          "ms": 3216
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              20,
+              "班尼斯特承认忘拔钥匙，护主又劝诫的分寸可辨。"
+            ],
+            "KB": [
+              4,
+              12,
+              "福尔摩斯以自身踮脚所见推断距离，未越出亲历。"
+            ],
+            "CA": [
+              4,
+              6,
+              "铅笔屑与校样散落位置相连，物证延续自然。"
+            ],
+            "CR": [
+              4,
+              27,
+              "借看鞋、借文具试探，主动制造新问题。"
+            ],
+            "PC": [
+              4,
+              38,
+              "问答推进并留下选窗或上楼的选择。"
+            ],
+            "IS": [
+              4,
+              24,
+              "石阶、门楣雕花与百叶帘营造学院现场。"
+            ],
+            "WQ": [
+              4,
+              9,
+              "笔屑描写具体，个别叙述稍显重复。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              24,
+              "班尼斯特答话带先生，护主与内疚均可见。"
+            ],
+            "KB": [
+              4,
+              15,
+              "福尔摩斯只凭窗外踮脚经验发问，未越界。"
+            ],
+            "CA": [
+              4,
+              7,
+              "笔屑与校样位置呼应，物证链清楚。"
+            ],
+            "CR": [
+              3,
+              31,
+              "查问鞋与文具合理，但推进较平缓。"
+            ],
+            "PC": [
+              3,
+              43,
+              "对白顺畅，华生末问留下选择但节奏稍慢。"
+            ],
+            "IS": [
+              4,
+              18,
+              "石院地衣、磨凹石阶与亮窗有现场感。"
+            ],
+            "WQ": [
+              4,
+              10,
+              "文字简洁准确，分句略碎但可读。"
+            ]
+          }
+        }
+      },
+      "reader/students2/script_coupled_narrated": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "coupled",
+          "narrated"
+        ],
+        "input_sha256": "1fae64949834c6a4e1fdc14c267a6d63d926436c1da274c8905ea30f2cd9b0bf",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011066,
+          "reserved_cny": 0,
+          "input": 3761,
+          "output": 443,
+          "thinking": 0,
+          "ms": 4249
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              31,
+              "福尔摩斯借看鞋、借文具试探，符合其查问风格；吉尔克里斯特推托也贴合其遮掩心态。"
+            ],
+            "KB": [
+              4,
+              15,
+              "福尔摩斯以窗外踮脚所见推断距离，来源清楚；苏姆斯对文具无印象，未越界。"
+            ],
+            "CA": [
+              4,
+              7,
+              "铅笔屑与后续借笔比对形成线索链，校样位置和锁卷延续前史，因果可追。"
+            ],
+            "CR": [
+              4,
+              31,
+              "福尔摩斯主动借文具、问鞋，引出新物证；华生提出窗距疑问，推动下一步。"
+            ],
+            "PC": [
+              4,
+              43,
+              "问答与转场交替，华生结尾留下选择，节奏有推进；部分问话略重复。"
+            ],
+            "IS": [
+              4,
+              28,
+              "石阶、木拱雕花、百叶帘光影等细节营造学院现场感，动作自然。"
+            ],
+            "WQ": [
+              4,
+              7,
+              "文字简洁，笔屑描写具体；个别句子如“留下木屑的铅笔”稍显生硬。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              27,
+              "福尔摩斯查鞋、借笔试探，吉尔克里斯特推托，人物反应贴合各自利益。"
+            ],
+            "KB": [
+              4,
+              12,
+              "福尔摩斯依据窗外踮脚经历发问，苏姆斯只答所知，未把猜测当事实。"
+            ],
+            "CA": [
+              4,
+              6,
+              "铅笔屑、校样位置与锁卷延续前史，借笔比对形成可追溯的物证链。"
+            ],
+            "CR": [
+              4,
+              27,
+              "福尔摩斯主动借文具取证，华生提出窗距与帘后人影，推动新问题。"
+            ],
+            "PC": [
+              4,
+              38,
+              "问答紧凑，转场清晰，结尾留下下一步选择；中段问话稍显平直。"
+            ],
+            "IS": [
+              4,
+              24,
+              "石院地衣、磨凹石阶、百叶帘格子等细节有现场感，动作穿插自然。"
+            ],
+            "WQ": [
+              4,
+              6,
+              "叙述简洁准确，笔屑细节具体；部分句子合并后略密，但整体流畅。"
+            ]
+          }
+        }
+      },
+      "reader/students2/script_narrated_final": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "final"
+        ],
+        "input_sha256": "c595649628a73fe7aa5daa2824ec6489a285f5c6d3da18cfb3312302162bda54",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010966,
+          "reserved_cny": 0,
+          "input": 3787,
+          "output": 424,
+          "thinking": 0,
+          "ms": 3952
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              20,
+              "班尼斯特承认忘拔钥匙，符合其护主又内疚的处境，但主动追问查谁略显越界。"
+            ],
+            "KB": [
+              3,
+              9,
+              "福尔摩斯凭笔屑估笔杆粗细，属合理推断，但银字NN来源未交代。"
+            ],
+            "CA": [
+              3,
+              6,
+              "断铅笔尖与笔屑作为物证延续，但苏姆斯摆校样后未真正复原散落位置。"
+            ],
+            "CR": [
+              3,
+              27,
+              "福尔摩斯借画门楣索要文具以比对笔屑，主动推进有新意。"
+            ],
+            "PC": [
+              3,
+              38,
+              "问答与转场交替，但多处“动身前往”重复，节奏略平。"
+            ],
+            "IS": [
+              4,
+              15,
+              "石院地衣、磨凹石阶、门房打盹，时代现场感明确。"
+            ],
+            "WQ": [
+              3,
+              25,
+              "华生坦承看不清窗距，语气可信，但部分对白偏解释性。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              34,
+              "福尔摩斯问班尼斯特面朝哪边，符合查证习惯，但“头晕”前情未在片段交代。"
+            ],
+            "KB": [
+              3,
+              21,
+              "铅笔屑银字NN与B段前文无来源衔接，福尔摩斯据此推断略超前。"
+            ],
+            "CA": [
+              4,
+              12,
+              "红皮面割痕、黑泥与卧室帘脚泥团相互呼应，物证链清晰。"
+            ],
+            "CR": [
+              3,
+              5,
+              "福尔摩斯要求复原校样摆位，主动推进，但苏姆斯答“说不准”削弱效果。"
+            ],
+            "PC": [
+              3,
+              24,
+              "插入吉尔克里斯特寄信一笔，制造新动向，但与前后的查证衔接稍跳。"
+            ],
+            "IS": [
+              4,
+              14,
+              "卧室长帘、铅条窗格与石院一角，空间细节扎实。"
+            ],
+            "WQ": [
+              3,
+              8,
+              "叙述简洁，但“光看窗外可说不准”等句偏说明，戏剧张力有限。"
+            ]
+          }
+        }
+      },
+      "reader/students2/script_final_narrated": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "final",
+          "narrated"
+        ],
+        "input_sha256": "14183cabe2bcab39b56fdcde2c9c0448e01e456f6350eea9521f574a6d7b67a6",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010824,
+          "reserved_cny": 0,
+          "input": 3788,
+          "output": 406,
+          "thinking": 0,
+          "ms": 3970
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              13,
+              "福尔摩斯主动转场查卧室，符合其查证动机；苏姆斯对细节的谨慎也贴合其着急又求稳的性格。"
+            ],
+            "KB": [
+              4,
+              6,
+              "苏姆斯只陈述自己回来时所见，不虚构翘角等细节，知识边界清晰。"
+            ],
+            "CA": [
+              4,
+              12,
+              "割痕、黑泥与锯末等物证延续了窗边小桌和卧室线索，前后可追溯。"
+            ],
+            "CR": [
+              4,
+              12,
+              "福尔摩斯从红皮面割痕和泥团主动推进，带来新物证而非空转。"
+            ],
+            "PC": [
+              3,
+              5,
+              "问答有推进，但多次重复取校样和转场，节奏略显拖沓。"
+            ],
+            "IS": [
+              4,
+              12,
+              "灯影、红皮面、黑泥与锯末等细节营造出可感的书房现场。"
+            ],
+            "WQ": [
+              4,
+              12,
+              "文字准确，割痕描写有层次；个别转场句稍显机械。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              20,
+              "班尼斯特承认忘拔钥匙并带出旧习惯，符合其护主又内疚的处境。"
+            ],
+            "KB": [
+              4,
+              11,
+              "苏姆斯坦言未留意文具，不把猜测当事实，角色视野清楚。"
+            ],
+            "CA": [
+              3,
+              35,
+              "笔屑与借来的文具比对有因果，但铅笔特征不相合后未再追查，线索悬置。"
+            ],
+            "CR": [
+              4,
+              27,
+              "福尔摩斯借画门楣为由索要文具，主动制造验证机会，有新意。"
+            ],
+            "PC": [
+              4,
+              38,
+              "华生提出两头跑的顾虑，留下下一步选择，问答与行动交替推进。"
+            ],
+            "IS": [
+              3,
+              24,
+              "石院、门楣雕花等细节成立，但部分场景偏简略。"
+            ],
+            "WQ": [
+              4,
+              20,
+              "对白自然，班尼斯特的迟疑写得简洁；个别叙述稍平。"
+            ]
+          }
+        }
+      },
+      "reader/students2/script_narrated_evolving": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "evolving"
+        ],
+        "input_sha256": "259d426ce8cb7c211ab61a4ef2d17b8c11e177a5acecf3f75a967cc0a88f07f4",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.01054,
+          "reserved_cny": 0,
+          "input": 3678,
+          "output": 398,
+          "thinking": 0,
+          "ms": 3870
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              27,
+              "福尔摩斯借鞋与文具查证，符合其取证习惯；但吉尔克里斯特推脱鞋的动机略生硬。"
+            ],
+            "KB": [
+              4,
+              35,
+              "福尔摩斯凭笔屑比对文具，来源清楚；未把猜测当事实，边界稳。"
+            ],
+            "CA": [
+              3,
+              6,
+              "笔屑与桌椅位置延续前史，但铅笔来源与窗边小桌的关联尚未闭合。"
+            ],
+            "CR": [
+              3,
+              12,
+              "福尔摩斯主动以身高与窗距设问，推进合理；华生提问稍显重复。"
+            ],
+            "PC": [
+              3,
+              23,
+              "问答后转场明确，但第26句无回应造成短暂停顿。"
+            ],
+            "IS": [
+              4,
+              15,
+              "石院地衣、磨凹石阶与亮灯窗，现场感具体。"
+            ],
+            "WQ": [
+              3,
+              9,
+              "叙述准确，但“笔屑的弧度估量笔杆”稍显技术化堆叠。"
+            ]
+          },
+          "B": {
+            "CF": [
+              2,
+              4,
+              "苏姆斯反复揣测班尼斯特又自我否定，与其郑重着急的语气不符。"
+            ],
+            "KB": [
+              3,
+              3,
+              "福尔摩斯量距后追问椅子状态，依据来自现场；苏姆斯对班尼斯特的推测属转述。"
+            ],
+            "CA": [
+              3,
+              1,
+              "椅子距离与毯纹延续书房现场，但两寸偏差的因果尚未落实。"
+            ],
+            "CR": [
+              2,
+              6,
+              "苏姆斯多次“不该推算”后仍推算，主动推进被重复自我打断削弱。"
+            ],
+            "PC": [
+              3,
+              5,
+              "福尔摩斯连续量查并换问窗边，节奏尚可；苏姆斯长段独白拖慢。"
+            ],
+            "IS": [
+              4,
+              7,
+              "毯纹、格窗与擦黑光线营造出书房夜查氛围。"
+            ],
+            "WQ": [
+              2,
+              2,
+              "苏姆斯台词冗长且反复收回，标签化犹豫影响表达。"
+            ]
+          }
+        }
+      },
+      "reader/students2/script_evolving_narrated": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "evolving",
+          "narrated"
+        ],
+        "input_sha256": "b963d04b08bd340841703a2e70d389ad350d7bb03e888f402534d2efeb99d040",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011316,
+          "reserved_cny": 0,
+          "input": 3678,
+          "output": 495,
+          "thinking": 0,
+          "ms": 4703
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              4,
+              "苏姆斯对班尼斯特的信任与迟疑符合其护院动机，但称班尼斯特为“她”与人物资料中男性身份不符。"
+            ],
+            "KB": [
+              3,
+              2,
+              "苏姆斯对椅子距离的回忆有保留，符合其只凭印象发言的边界，但“两寸”的精确判断缺乏来源。"
+            ],
+            "CA": [
+              3,
+              3,
+              "椅子位置与校样散落形成可追溯线索，但福尔摩斯量椅距的推理链尚未与窗、门痕迹充分咬合。"
+            ],
+            "CR": [
+              3,
+              5,
+              "福尔摩斯主动量距、查椅面推动查证，苏姆斯两次欲言又止带来新疑点，但推进较慢。"
+            ],
+            "PC": [
+              3,
+              6,
+              "问答围绕椅子逐步深入，但苏姆斯反复收住话头，节奏略显拖沓。"
+            ],
+            "IS": [
+              4,
+              1,
+              "红皮椅、小尺、毯纹、格窗等细节营造出书房现场感，动作具体。"
+            ],
+            "WQ": [
+              3,
+              2,
+              "文字自然，但“把话收住”“摇了摇头”重复出现，略显程式化。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              20,
+              "班尼斯特承认忘拔钥匙并带出护主焦虑，符合其动机，但“以前也偶尔忘过”是新增自辩，稍显主动。"
+            ],
+            "KB": [
+              3,
+              6,
+              "福尔摩斯从笔屑银字NN推断文具来源，线索有物证支撑，但“NN”含义未交代，知识边界略模糊。"
+            ],
+            "CA": [
+              4,
+              4,
+              "校样位置、断铅笔尖、窗边小桌与考生文具形成连贯物证链，早先行动有可追溯影响。"
+            ],
+            "CR": [
+              4,
+              12,
+              "福尔摩斯以窗距和文具主动缩小范围，华生提出帘后人影的取舍，推动下一步选择。"
+            ],
+            "PC": [
+              4,
+              38,
+              "问答与转场交替推进，华生结尾留下明确选择，节奏紧凑。"
+            ],
+            "IS": [
+              4,
+              15,
+              "石院地衣、磨凹石阶、门房打盹等细节有现场感，时代氛围较足。"
+            ],
+            "WQ": [
+              3,
+              9,
+              "表达简洁，但“笔屑的弧度估量笔杆有多粗”等句稍显生硬，部分对白偏功能化。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "symmetric": {
+    "sample": {
+      "source": "025cb65a2817388888cdbde2b2c389d2f33e3839e842825f91b4e274ed44f14d",
+      "edits": {
+        "2": "苏姆斯打开锁，取出三张校样给众人过目，随后把出示过的三条校样重新锁好。",
+        "5": "福尔摩斯俯身到小桌前，透过格窗朝院里望。从小桌前一抬头，便能望见横穿院子的人；至于苏姆斯回屋时是否打这儿经过，光看窗外可说不准。",
+        "8": "福尔摩斯让灯光斜照写字台的红皮面，灯影掠过，照出一道约三英寸长的割痕——起初只是一线，越往卧室门的方向越深，尽头的皮子竟豁了个洞。旁边有一小团黑泥，底宽顶尖，福尔摩斯把它翻过来，里面是空的，泥里嵌着些锯末似的细屑。",
+        "11": "福尔摩斯撩开衣帘，细查脚下的地板。帘子一掀，几件衣服跟着晃了晃，后面并没有人。福尔摩斯蹲下身去，帘脚边的地板上粘着一小团塔尖似的黑泥。",
+        "12": "福尔摩斯试一试里间的窗扇。卧室三扇铅框格窗中有一扇装着铰链，活动窗扇敞开后的空隙容得下一名成年人。卧室窗朝着院子的夹角，从院子对面看有一部分被墙遮住。",
+        "14": "福尔摩斯俯身细看窗下小桌的边缝，桌上留着一截断掉的软铅笔尖，深蓝漆的笔屑上留着银字NN，字母后面是一段空白。",
+        "24": "石院四周的墙上爬着地衣，拱门下的石阶已经磨得凹了下去，书房上方三层楼各有一扇亮着灯的窗，院门另一头一条小路通向运动场。守门人正将石院侧门闩上。",
+        "29": "福尔摩斯从笔屑的弧度估量笔杆有多粗，留下木屑的铅笔可能比常用的铅笔粗。"
+      },
+      "eligible": 13,
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.005769,
+        "reserved_cny": 0,
+        "input": 1848,
+        "output": 1589,
+        "thinking": 1024,
+        "ms": 16810
+      }
+    },
+    "reviews": {
+      "symmetric/students2/script_plain_joint": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "plain",
+          "joint"
+        ],
+        "input_sha256": "7acebe2cfbbed1d2f15e79bb5ba79fcca7a16141ec6485102727050ddbe17f88",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.01148,
+          "reserved_cny": 0,
+          "input": 3776,
+          "output": 491,
+          "thinking": 0,
+          "ms": 5091
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              10,
+              "福尔摩斯与华生主动转场查卧室，符合查案目标，但苏姆斯对细节的含糊略损其严谨教师形象。"
+            ],
+            "KB": [
+              3,
+              9,
+              "割痕与黑泥为新增线索，福尔摩斯凭观察推断，未越界；但泥中锯末来源未交代。"
+            ],
+            "CA": [
+              3,
+              9,
+              "校样位置、窗扇、椅子等前后呼应，但卧室窗可容人出入与苏姆斯锁门说法未形成明确因果链。"
+            ],
+            "CR": [
+              3,
+              10,
+              "主动查卧室、追问班尼斯特朝向，推进有新意，但部分行动如量笔杆粗细未产生后续后果。"
+            ],
+            "PC": [
+              3,
+              22,
+              "问答推动查证，但多次转场与重复取校样使节奏略散，部分对话未引出下一步。"
+            ],
+            "IS": [
+              4,
+              11,
+              "长帘垂地、铅条窗格、石院一角等细节营造出学院旧楼氛围，沉浸感较强。"
+            ],
+            "WQ": [
+              3,
+              4,
+              "文字准确，但同一请求重复两次（取校样）显得冗余，部分描写稍堆砌。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              20,
+              "班尼斯特承认忘拔钥匙并护主，符合其动机；但福尔摩斯借铅笔比对文具略显刻意。"
+            ],
+            "KB": [
+              3,
+              35,
+              "福尔摩斯借文具比对笔屑，来源合理；但苏姆斯对考生文具全无印象，与其主考身份略有不符。"
+            ],
+            "CA": [
+              3,
+              35,
+              "笔屑、钥匙、鞋等线索有延续，但借笔比对后未说明与窗边笔屑的具体差异，因果链稍弱。"
+            ],
+            "CR": [
+              3,
+              27,
+              "主动要求看鞋、借文具，推进有新意；但吉尔克里斯特拒绝拿鞋的理由较牵强，未形成强冲突。"
+            ],
+            "PC": [
+              3,
+              38,
+              "问答与转场交替，结尾留下选择，但中间班尼斯特问答略拖沓，部分对话未推动查证。"
+            ],
+            "IS": [
+              4,
+              24,
+              "石阶木拱、中世纪雕花、百叶帘格子等细节生动，场景感明确。"
+            ],
+            "WQ": [
+              3,
+              25,
+              "文字自然，但华生长段自述位置与视线，稍显啰嗦，部分对话标签化。"
+            ]
+          }
+        }
+      },
+      "symmetric/students2/script_joint_plain": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "joint",
+          "plain"
+        ],
+        "input_sha256": "ae956830ec435ac79abd1b878d60560dceac6a8d97e13c08e0db0173e1091c04",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011262,
+          "reserved_cny": 0,
+          "input": 3775,
+          "output": 464,
+          "thinking": 0,
+          "ms": 4580
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              28,
+              "吉尔克里斯特推说鞋不便拿，符合其遮掩过失的心态，但后续借铅笔比对略显刻意。"
+            ],
+            "KB": [
+              3,
+              12,
+              "福尔摩斯以身高与窗距推断，来源是先前踮脚观察，合理；但笔屑银字NN的推断稍显跳跃。"
+            ],
+            "CA": [
+              3,
+              6,
+              "断铅笔尖与窗边小桌的痕迹延续了校样散落的位置，但笔屑与考生文具的比对未形成闭环。"
+            ],
+            "CR": [
+              3,
+              27,
+              "福尔摩斯主动查鞋、借文具，推进有新意；但吉尔克里斯特的回避未引出新后果。"
+            ],
+            "PC": [
+              3,
+              38,
+              "问答与转场交替，华生提问推动下一步选择，但部分问答应答较平。"
+            ],
+            "IS": [
+              4,
+              24,
+              "石阶转弯、中世纪雕花门楣等细节营造出学院现场感。"
+            ],
+            "WQ": [
+              3,
+              9,
+              "文字准确，但“笔屑的弧度”“弧面最高点”等表述稍显堆砌。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              29,
+              "班尼斯特答话带“先生”并回避细节，符合其护主心态；但福尔摩斯问“头晕”缺乏前文铺垫。"
+            ],
+            "KB": [
+              2,
+              29,
+              "福尔摩斯突然问班尼斯特“头晕那阵子”，此前未交代班尼斯特头晕，角色获知来源不明。"
+            ],
+            "CA": [
+              3,
+              9,
+              "红皮面割痕与黑泥团延续了书房痕迹，但泥团与卧室帘脚泥团的关联未说明。"
+            ],
+            "CR": [
+              3,
+              19,
+              "吉尔克里斯特封好信交人带走，带来新动作；但未与主线查证形成明确因果。"
+            ],
+            "PC": [
+              2,
+              18,
+              "插入“楼上第一间，19:20”等时间标记后迅速切回，问答与行动衔接松散，节奏空转。"
+            ],
+            "IS": [
+              4,
+              11,
+              "卧室长帘、铅条格窗、石院一角等细节有现场感。"
+            ],
+            "WQ": [
+              3,
+              9,
+              "描写细致，但“底宽顶尖”“塔尖似的黑泥”重复意象，稍显堆砌。"
+            ]
+          }
+        }
+      },
+      "symmetric/students2/script_plain_final": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "plain",
+          "final"
+        ],
+        "input_sha256": "ba1d9ea001d08832a93e92a7300a6f5bc31c56515b33d9320a2f925e1b3bcddc",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010176,
+          "reserved_cny": 0,
+          "input": 3824,
+          "output": 316,
+          "thinking": 0,
+          "ms": 3532
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              22,
+              "福尔摩斯追问班尼斯特坐处，符合其查问先后远近的习惯。"
+            ],
+            "KB": [
+              4,
+              9,
+              "割痕与黑泥由现场发现，未越出角色视野。"
+            ],
+            "CA": [
+              4,
+              12,
+              "卧室帘脚再现塔尖黑泥，与书房痕迹形成可追溯链条。"
+            ],
+            "CR": [
+              4,
+              25,
+              "追问班尼斯特是否起身，主动制造新疑点。"
+            ],
+            "PC": [
+              3,
+              34,
+              "问答推进尚可，但多处转场仅以“动身前往”带过。"
+            ],
+            "IS": [
+              4,
+              28,
+              "石院地衣、磨凹石阶与亮灯窗，现场感明确。"
+            ],
+            "WQ": [
+              4,
+              9,
+              "割痕描写具体有力，个别转场句略平。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              26,
+              "同样追问班尼斯特坐处，人物语气可辨。"
+            ],
+            "KB": [
+              4,
+              12,
+              "割痕与黑泥来自现场勘查，未越界。"
+            ],
+            "CA": [
+              4,
+              16,
+              "帘脚黑泥与书房痕迹呼应，物证延续清楚。"
+            ],
+            "CR": [
+              3,
+              29,
+              "追问起身与否有新意，但整体推进较被动。"
+            ],
+            "PC": [
+              3,
+              40,
+              "问答与勘查交替，转场仍显机械。"
+            ],
+            "IS": [
+              4,
+              32,
+              "石院细节具体，但较A少守门人动作的现场感。"
+            ],
+            "WQ": [
+              4,
+              21,
+              "笔屑银字NN细节准确，部分句子偏碎。"
+            ]
+          }
+        }
+      },
+      "symmetric/students2/script_final_plain": {
+        "case": "students",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "final",
+          "plain"
+        ],
+        "input_sha256": "e4f6e47f1edd570ae409f91400dd08186e2b2f97c9c2b3aa487c92b399d97c4d",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011344,
+          "reserved_cny": 0,
+          "input": 3824,
+          "output": 462,
+          "thinking": 0,
+          "ms": 4095
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              13,
+              "福尔摩斯与华生主动转场查卧室，符合查案目标，但苏姆斯被反复要求还原校样，稍显被动。"
+            ],
+            "KB": [
+              3,
+              8,
+              "福尔摩斯由窗景推断苏姆斯是否经过，措辞谨慎，未把推测当事实。"
+            ],
+            "CA": [
+              3,
+              12,
+              "割痕、黑泥、锯末与卧室帘脚泥团形成物证链，但泥团来源与割痕成因尚未接上。"
+            ],
+            "CR": [
+              3,
+              7,
+              "福尔摩斯主动换角度查窗、查卧室，推进有新意，但多数线索仍由他单方发现。"
+            ],
+            "PC": [
+              3,
+              5,
+              "问答与转场交替，但第5条重复第1条要求，节奏略滞。"
+            ],
+            "IS": [
+              4,
+              14,
+              "卧室长帘、铅条窗、石院一角等细节具体，现场感较强。"
+            ],
+            "WQ": [
+              3,
+              12,
+              "割痕描写细致，但“底宽顶尖”与“塔尖似的”意象重复，稍显堆砌。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              10,
+              "福尔摩斯与华生转场查卧室，符合查案目标，但苏姆斯还原校样的要求被合并，人物反应略简。"
+            ],
+            "KB": [
+              3,
+              6,
+              "福尔摩斯由窗景推断苏姆斯是否经过，措辞谨慎，未越界。"
+            ],
+            "CA": [
+              3,
+              9,
+              "割痕、黑泥、锯末与卧室泥团形成物证链，但时间标注19:20与转场顺序有轻微冲突。"
+            ],
+            "CR": [
+              3,
+              10,
+              "福尔摩斯主动查卧室、查窗扇，推进合理，但新问题多由他单方提出。"
+            ],
+            "PC": [
+              3,
+              4,
+              "问答与转场交替，但第4条重复第1条要求，且时间标注插入打断节奏。"
+            ],
+            "IS": [
+              4,
+              11,
+              "卧室长帘、铅条窗、石院一角等细节具体，现场感较强。"
+            ],
+            "WQ": [
+              3,
+              9,
+              "割痕描写细致，但“底宽顶尖”与“塔尖似的”意象重复，稍显堆砌。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "historical": {
+    "scenes": [
+      {
+        "turns": 10,
+        "cast": 4,
+        "changes": 1,
+        "reflections": 0
+      }
+    ],
+    "public_digest": "7b5a1403c7cc32d4b62a9fa4feb06fc9c44c3f3a81beaf9398f0a4e8ddfba4c8",
+    "seed": 20,
+    "calls": 38,
+    "tasks": {
+      "scene_cast": 1,
+      "location_scenario": 1,
+      "motivation_update": 4,
+      "next_character": 10,
+      "interaction_gen": 10,
+      "world_update": 10
+    }
+  },
+  "upstream": {
+    "scenes": [
+      {
+        "turns": 8,
+        "cast": 4,
+        "changes": 2,
+        "reflections": 0
+      }
+    ],
+    "public_digest": "78479b7e0b8da05294d6b0e7944014abebcccf6ff41ea6bb6494fc221b5c23a7",
+    "seed": 8021,
+    "calls": 31,
+    "tasks": {
+      "scene_cast": 1,
+      "location_scenario": 1,
+      "motivation_update": 4,
+      "next_character": 8,
+      "interaction_gen": 8,
+      "world_update": 8
+    }
+  },
+  "intervention": {
+    "step": 1,
+    "cue": "E9",
+    "clock": "18:06",
+    "before": "e4600ca68038e209e0611e7ac78d6b10db18061c25525d4f4199aa1d2c33a2c1",
+    "extra_speech": 1,
+    "extra_testimony": [
+      "proofs.second_slip"
+    ],
+    "same_objects": true
+  }
+}

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360">
+<title>逐局比较场景调度与基础调度。横轴为同局换序后评分的差值</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="8" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="20" font-weight="700" text-anchor="start">配对分差</text>
+<text x="262" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">三个学生</text>
+<text x="186" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">−1</text>
+<text x="262" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="338" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">+1</text>
+<text x="464" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">红发会</text>
+<text x="388" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">−1</text>
+<text x="464" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="540" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">+1</text>
+<text x="666" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="middle">猎犬</text>
+<text x="590" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">−1</text>
+<text x="666" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="742" y="52" font-family="Arial" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">+1</text>
+<text x="836" y="25" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="middle">九局均值</text>
+<text x="836" y="52" font-family="Microsoft YaHei" fill="#445D6C" font-size="16" font-weight="400" text-anchor="middle">调度版减基础版</text>
+<path d="M7,61 L892,61" stroke="#17364A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="7" y="63" width="885" height="49" rx="0" fill="#F5F9FB" stroke="none" stroke-width="1"/>
+<text x="15" y="93" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">对白 · 八句</text>
+<path d="M186,87 L338,87" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M186,65 L186,109" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M262,65 L262,109" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M338,65 L338,109" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="338" cy="74" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="325.3333333333333" cy="87" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="338" cy="100" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<path d="M388,87 L540,87" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M388,65 L388,109" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M464,65 L464,109" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M540,65 L540,109" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<rect x="383" y="69" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="502.0" cy="87" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="514.6666666666666" cy="100" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<path d="M590,87 L742,87" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M590,65 L590,109" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M666,65 L666,109" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M742,65 L742,109" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="666.0" cy="74" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<circle cx="742" cy="87" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="597.6666666666666" y="95" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<text x="836" y="94" font-family="Arial" fill="#006B65" font-size="20" font-weight="700" text-anchor="middle">+0.35</text>
+<text x="15" y="143" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">对白 · 等字数</text>
+<path d="M186,137 L338,137" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M186,115 L186,159" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M262,115 L262,159" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M338,115 L338,159" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="312.6666666666667" cy="124" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="338.0" cy="137" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="312.6666666666667" cy="150" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<path d="M388,137 L540,137" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M388,115 L388,159" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M464,115 L464,159" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M540,115 L540,159" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<rect x="408.3333333333333" y="119" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="527.3333333333334" cy="137" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="527.3333333333334" cy="150" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<path d="M590,137 L742,137" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M590,115 L590,159" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M666,115 L666,159" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M742,115 L742,159" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="704.0" cy="124" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="729.3333333333334" cy="137" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="648.3333333333334" y="145" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<text x="836" y="144" font-family="Arial" fill="#006B65" font-size="20" font-weight="700" text-anchor="middle">+0.50</text>
+<rect x="7" y="163" width="885" height="49" rx="0" fill="#F5F9FB" stroke="none" stroke-width="1"/>
+<text x="15" y="193" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">互动节奏</text>
+<path d="M186,187 L338,187" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M186,165 L186,209" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M262,165 L262,209" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M338,165 L338,209" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<rect x="181" y="169" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="300.0" cy="187" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="219.0" y="195" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<path d="M388,187 L540,187" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M388,165 L388,209" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M464,165 L464,209" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M540,165 L540,209" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="464" cy="174" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<circle cx="464" cy="187" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<circle cx="464" cy="200" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<path d="M590,187 L742,187" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M590,165 L590,209" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M666,165 L666,209" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M742,165 L742,209" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="666" cy="174" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<circle cx="666" cy="187" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<rect x="623.0" y="195" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<text x="836" y="194" font-family="Arial" fill="#9E501C" font-size="20" font-weight="700" text-anchor="middle">−0.17</text>
+<text x="15" y="243" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">知识边界</text>
+<path d="M186,237 L338,237" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M186,215 L186,259" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M262,215 L262,259" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M338,215 L338,259" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<rect x="219.0" y="219" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="262" cy="237" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<rect x="219.0" y="245" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<path d="M388,237 L540,237" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M388,215 L388,259" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M464,215 L464,259" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M540,215 L540,259" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="502.0" cy="224" r="5.4" fill="#006B65" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="421.0" y="232" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="464" cy="250" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<path d="M590,237 L742,237" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M590,215 L590,259" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M666,215 L666,259" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M742,215 L742,259" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<rect x="585" y="219" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<circle cx="666" cy="237" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<circle cx="666" cy="250" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<text x="836" y="244" font-family="Arial" fill="#9E501C" font-size="20" font-weight="700" text-anchor="middle">−0.22</text>
+<rect x="7" y="263" width="885" height="49" rx="0" fill="#F5F9FB" stroke="none" stroke-width="1"/>
+<text x="15" y="293" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="start">世界因果</text>
+<path d="M186,287 L338,287" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M186,265 L186,309" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M262,265 L262,309" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M338,265 L338,309" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<rect x="219.0" y="269" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="181" y="282" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="219.0" y="295" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<path d="M388,287 L540,287" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M388,265 L388,309" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M464,265 L464,309" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M540,265 L540,309" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<circle cx="464" cy="274" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<circle cx="464" cy="287" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<circle cx="464" cy="300" r="4.6" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<path d="M590,287 L742,287" stroke="#B4C8CC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M590,265 L590,309" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<path d="M666,265 L666,309" stroke="#445D6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M742,265 L742,309" stroke="#B4C8CC" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 3"/>
+<rect x="585" y="269" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="623.0" y="282" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<rect x="585" y="295" width="10" height="10" rx="1" fill="#9E501C" stroke="#FFFFFF" stroke-width="0.7"/>
+<text x="836" y="294" font-family="Arial" fill="#9E501C" font-size="20" font-weight="700" text-anchor="middle">−0.50</text>
+<path d="M7,314 L892,314" stroke="#17364A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="27" cy="338" r="5.5" fill="#006B65" stroke="none" stroke-width="1.8"/>
+<text x="42" y="344" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="400" text-anchor="start">调度版较高</text>
+<rect x="167" y="333" width="11" height="11" rx="1" fill="#9E501C" stroke="none" stroke-width="1"/>
+<text x="190" y="344" font-family="Microsoft YaHei" fill="#9E501C" font-size="17" font-weight="400" text-anchor="start">基础版较高</text>
+<circle cx="325" cy="338" r="5" fill="#FFFFFF" stroke="#445D6C" stroke-width="1.8"/>
+<text x="342" y="344" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">相同</text>
+<text x="887" y="344" font-family="Microsoft YaHei" fill="#17364A" font-size="17" font-weight="400" text-anchor="end">每格从上到下为同一作品的第 1、2、3 次开局</text>
+</svg>

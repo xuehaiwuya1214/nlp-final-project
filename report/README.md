@@ -1,4 +1,22 @@
-# 面向交互式小说世界的事件驱动多智能体模拟
+# 面向交互式小说的多智能体系统设计与场景调度
+
+[新版 PDF](贝克街案卷-场景调度版.pdf) · [可编辑 Word](贝克街案卷-场景调度版.docx) · [第二轮实验](../results/tempo/README.md) · [核对原句](../results/tempo/index.html)
+
+新版沿用学校课程模板，将五方对照、场景调度的三方复测和配对干预放在同一份报告中。图 1 展示同一物件操作引起的两种记忆后果，图 3 展开角色智能体、世界智能体和引擎的交互。图 5、图 6 分别呈现每组直接分差和前 18 步的对话时序。原报告和两轮实验数据均保留。
+
+以下命令在项目根目录执行。准备 Python、python-docx、lxml，导出 PDF 还需 Windows 和 Microsoft Word。仓库已经包含图形。若需重新绘制四张新图，先运行 `python report/scene_art.py` 和 `node report/raster.js turn-motive turn-model turn-effect turn-pattern`。后者使用 Playwright 与 Chrome。
+
+```powershell
+python -B -X utf8 -m experiments.study
+python -B -X utf8 -m experiments.tempo
+python -B -X utf8 report/scene_paper.py
+./report/render.ps1 -Document './report/贝克街案卷-场景调度版.docx' -Output './report/贝克街案卷-场景调度版.pdf'
+python -B -X utf8 report/scene_check.py
+```
+
+`scene_check.py` 从两个结果目录核对八张表和各类评阅数量，并检查模板、原生公式、矢量配图和引用。安装 Poppler 后还会调用 pdftotext 检查页码与各节起始位置。重新构建会覆盖同名输出文件，编辑过的稿件请先另存。
+
+## 第一轮报告
 
 [阅读 PDF](贝克街案卷-课程报告.pdf) · [可编辑的 Word 版](贝克街案卷-课程报告.docx) · [实验数据](../results/study/README.md) · [按原句和行动查证](../results/study/index.html)
 

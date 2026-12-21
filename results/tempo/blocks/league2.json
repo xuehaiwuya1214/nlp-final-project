@@ -1,0 +1,6527 @@
+{
+  "case": "league",
+  "replicate": 2,
+  "runs": {
+    "coupled": {
+      "case": "league",
+      "replicate": 2,
+      "arm": "coupled",
+      "input": "0cf8025a11f23e71a21e1be42387ffd7bebfd5ac8ab399c1b73b8151a96412c2",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "320ee5eab20966b4d715821e40c3845a9ffd220f502e9a75df0eeb0467006348",
+      "seed": null,
+      "rows": [
+        {
+          "step": 1,
+          "time": "11:00",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯把白硬纸板翻过来读一读。"
+        },
+        {
+          "step": 1,
+          "time": "11:00",
+          "place": "贝克街起居室",
+          "kind": "scene",
+          "text": "白硬纸板上写着红发会解散，落款一八九〇年十月九日。"
+        },
+        {
+          "step": 1,
+          "time": "11:09",
+          "place": "贝克街起居室",
+          "kind": "dialogue",
+          "text": "杰贝兹·威尔逊：“您翻那背面也看不出名堂来。那上头写的地址，我今早就跑过一趟，新址根本不是什么红发会办事处，是一家做人造膝盖骨的工厂。我每周四镑的工钱，纸笔墨水倒贴了不止这个数，如今连个说理的地方都没有——您说，这告示上的地址，当初是谁给的？”"
+        },
+        {
+          "step": 1,
+          "time": "11:10",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯：“威尔逊先生，您翻那背面看不出名堂来，这话不错——可您跑了一趟新址，倒帮了我一个大忙。眼下我反倒想请您赏脸，跟我讲讲铺子里那位伙计：叫什么名字，多大年纪，在您身边待了几年，平日里都做些什么？”"
+        },
+        {
+          "step": 1,
+          "time": "11:10",
+          "place": "贝克街起居室",
+          "kind": "dialogue",
+          "text": "杰贝兹·威尔逊：“几年？您这话可说大了。斯波尔丁到我店里才一个月左右，头一回拿那份登着广告的报纸给我看，也是这一个月里的事。平日里倒勤快，就是爱摆弄一架相机，摆弄完了就往地窖里钻，一待老半天。”"
+        },
+        {
+          "step": 1,
+          "time": "11:11",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯：“一个月，一份报纸，一架相机，一扇地窖门——威尔逊先生，您这伙计到得巧，报来得巧，连相机都挑了个最省事的借口。我这就和华生上您铺子走一趟，您只管回去照常开门，别跟斯波尔丁提我们。”"
+        },
+        {
+          "step": 2,
+          "time": "11:11",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯细读旧报上的招聘启事。"
+        },
+        {
+          "step": 2,
+          "time": "11:11",
+          "place": "贝克街起居室",
+          "kind": "scene",
+          "text": "《晨报》报头印着一八九〇年四月二十七日。红发会的启事限身心健全、年逾二十一岁的红发男子应征。启事称凭霍普金斯的遗赠，做些轻省差事便可周领四镑。应征者须在星期一上午十一时亲到舰队街教皇巷七号面见邓肯·罗斯。"
+        },
+        {
+          "step": 2,
+          "time": "11:20",
+          "place": "贝克街起居室",
+          "kind": "scene",
+          "text": "福尔摩斯的手指停在启事末尾，指甲掐进纸面。"
+        },
+        {
+          "step": 3,
+          "time": "11:20",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+        },
+        {
+          "step": 3,
+          "time": "11:45",
+          "place": "萨克斯·科堡广场",
+          "kind": "scene",
+          "text": "广场四周是两层高的旧砖房。铁栏杆围着一小片荒草和几丛褪了色的月桂。街角的褐色招牌上，杰贝兹·威尔逊的名字漆成白字，下面垂着三只金球。"
+        },
+        {
+          "step": 3,
+          "time": "11:45",
+          "place": "萨克斯·科堡广场",
+          "kind": "scene",
+          "text": "车夫停马等客，见两绅士看招牌。"
+        },
+        {
+          "step": 3,
+          "time": "11:45",
+          "place": "萨克斯·科堡广场",
+          "kind": "dialogue",
+          "text": "华生：“你说别跟斯波尔丁提我们，可咱们就这么推门进去，他要是正坐在柜台后头，我该怎么称呼你？”"
+        },
+        {
+          "step": 3,
+          "time": "11:46",
+          "place": "萨克斯·科堡广场",
+          "kind": "action",
+          "text": "福尔摩斯：“就叫我客户，说我来问一张当票的事。走。”"
+        },
+        {
+          "step": 4,
+          "time": "11:46",
+          "place": "萨克斯·科堡广场",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往当铺门前。"
+        },
+        {
+          "step": 4,
+          "time": "11:50",
+          "place": "当铺门前",
+          "kind": "scene",
+          "text": "三只金球底下，一级石阶的边缘磨得发白。隔着店门的玻璃，只看得见柜台的一角，再往里便是一片昏暗。"
+        },
+        {
+          "step": 4,
+          "time": "11:50",
+          "place": "当铺门前",
+          "kind": "dialogue",
+          "text": "文森特·斯波尔丁：“两位是来买，还是来问事？”"
+        },
+        {
+          "step": 4,
+          "time": "11:51",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯：“问事。上月当了一件东西，想进来问问赎取的手续。”"
+        },
+        {
+          "step": 4,
+          "time": "11:51",
+          "place": "当铺门前",
+          "kind": "dialogue",
+          "text": "文森特·斯波尔丁：“赎取手续，门口就能办。当票带上，写明日期，柜台交钱领回。”"
+        },
+        {
+          "step": 4,
+          "time": "11:52",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯：“那敢情好，劳您赏脸让我到柜台前头亲眼瞧一眼当的东西，成不成？万一数目对不上，门口喊两嗓子可来不及。”"
+        },
+        {
+          "step": 5,
+          "time": "11:52",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯侧过身子，隔着门上的玻璃往铺里看。"
+        },
+        {
+          "step": 5,
+          "time": "11:52",
+          "place": "当铺门前",
+          "kind": "scene",
+          "text": "玻璃后面露出半截柜台。再往里就黑了，站在这级台阶上看不清后头的情形。"
+        },
+        {
+          "step": 6,
+          "time": "12:01",
+          "place": "当铺门前",
+          "kind": "scene",
+          "text": "一个念头忽然闪过福尔摩斯的脑海。他摆弄相机就往地窖钻，地窖里究竟在做什么？"
+        },
+        {
+          "step": 6,
+          "time": "12:01",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯：“斯波尔丁先生，冒昧再问一句——从这儿往河岸街走，是拐出去还是穿您铺子后头那条巷子近？”"
+        },
+        {
+          "step": 6,
+          "time": "12:02",
+          "place": "当铺门前",
+          "kind": "dialogue",
+          "text": "文森特·斯波尔丁下巴朝街面一扬：“嚯，好眼力。外头拐，第三个路口右，第四个左，直走就到。后巷绕远，不划算。”"
+        },
+        {
+          "step": 7,
+          "time": "12:07",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯仔细看看当铺伙计的穿戴。"
+        },
+        {
+          "step": 7,
+          "time": "12:07",
+          "place": "当铺门前",
+          "kind": "scene",
+          "text": "那年轻人的裤子一到膝头便皱成一团。两膝的布都磨得很薄，上头沾满了污渍。"
+        },
+        {
+          "step": 7,
+          "time": "12:16",
+          "place": "当铺门前",
+          "kind": "dialogue",
+          "text": "文森特·斯波尔丁：“先生，我这身穿戴有什么不对？您尽管说。”"
+        },
+        {
+          "step": 7,
+          "time": "12:17",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯：“没有没有，是我失礼了——做当铺生意的人膝盖上沾灰，再寻常不过，我不过是多看了两眼。倒是想再请教一句，您平日擦相机用的布，是搁在柜台后头还是地窖里？”"
+        },
+        {
+          "step": 7,
+          "time": "12:17",
+          "place": "当铺门前",
+          "kind": "dialogue",
+          "text": "文森特·斯波尔丁：“地窖。柜台后头没地方搁那东西。”"
+        },
+        {
+          "step": 7,
+          "time": "12:18",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯：“多谢，原来如此。我不过是替威尔逊先生操心铺子里的物件摆放，问得多了些，您别见怪。”"
+        },
+        {
+          "step": 8,
+          "time": "12:18",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+        },
+        {
+          "step": 8,
+          "time": "12:22",
+          "place": "当铺门前",
+          "kind": "send",
+          "text": "文森特·斯波尔丁封好一封信，交人带走。"
+        },
+        {
+          "step": 8,
+          "time": "12:22",
+          "place": "萨克斯·科堡广场",
+          "kind": "dialogue",
+          "text": "华生：“你问斯波尔丁擦相机的布搁在哪儿，他说是地窖。地窖里有什么你要看的？”"
+        },
+        {
+          "step": 8,
+          "time": "12:23",
+          "place": "萨克斯·科堡广场",
+          "kind": "action",
+          "text": "福尔摩斯：“华生，地窖的事不急，这面墙倒值得多看一眼。”"
+        },
+        {
+          "step": 8,
+          "time": "12:23",
+          "place": "萨克斯·科堡广场",
+          "kind": "dialogue",
+          "text": "华生顺着他目光看过去：“这墙我看不出什么名堂。”"
+        }
+      ],
+      "ready": true,
+      "characters": 1537,
+      "units": 8,
+      "progress": [
+        {
+          "step": 1,
+          "verified": 4,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 2,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 3,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 4,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 5,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 6,
+          "verified": 9,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 7,
+          "verified": 12,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 8,
+          "verified": 12,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        }
+      ],
+      "usage": {
+        "calls": 104,
+        "ok": 104,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.320858,
+        "reserved_cny": 0,
+        "input": 215664,
+        "output": 54936,
+        "thinking": 47627,
+        "ms": 682405
+      },
+      "audit": {
+        "usage": {
+          "calls": 104,
+          "ok": 104,
+          "models": [
+            "qwen3.8-flash"
+          ],
+          "estimated_cny": 0.320858,
+          "reserved_cny": 0,
+          "input": 215664,
+          "output": 54936,
+          "thinking": 47627,
+          "ms": 682405
+        },
+        "progress": [
+          {
+            "step": 1,
+            "verified": 4,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 2,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 3,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 4,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 5,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 6,
+            "verified": 9,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 7,
+            "verified": 12,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 8,
+            "verified": 12,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          }
+        ],
+        "units": 8,
+        "arm": "coupled",
+        "proof": {
+          "steps": [
+            {
+              "step": 1,
+              "event": "E6",
+              "at": "baker",
+              "time": "11:00",
+              "tool": "inspect",
+              "action": "notice",
+              "calls": [
+                "1.world.focus.1",
+                "1.holmes.detective.1",
+                "1.wilson.initiative.1",
+                "1.wilson.speak.1",
+                "1.wilson.audit.1",
+                "1.watson.initiative.1",
+                "1.holmes.exchange.1",
+                "1.holmes.speak.1",
+                "1.holmes.audit.1",
+                "1.wilson.exchange.1",
+                "1.wilson.speak.2",
+                "1.wilson.audit.2",
+                "1.world.floor.1",
+                "1.holmes.exchange.2",
+                "1.holmes.speak.2",
+                "1.holmes.audit.2"
+              ]
+            },
+            {
+              "step": 2,
+              "event": "E21",
+              "at": "baker",
+              "time": "11:11",
+              "tool": "inspect",
+              "action": "ad",
+              "calls": [
+                "2.holmes.exchange.1",
+                "2.holmes.detective.1",
+                "2.narrator.1"
+              ]
+            },
+            {
+              "step": 3,
+              "event": "E32",
+              "at": "baker",
+              "time": "11:20",
+              "tool": "move",
+              "action": "square",
+              "calls": [
+                "3.world.focus.1",
+                "3.world.reflect.1",
+                "3.holmes.detective.1",
+                "3.holmes.rephrase.1",
+                "3.holmes.audit.1",
+                "3.holmes.detective.2",
+                "3.watson.travel.1",
+                "3.world.offer.1",
+                "3.world.reaction.1",
+                "3.watson.initiative.1",
+                "3.watson.speak.1",
+                "3.watson.audit.1",
+                "3.watson.speak.2",
+                "3.watson.audit.2",
+                "3.holmes.exchange.1",
+                "3.holmes.speak.1",
+                "3.holmes.audit.2",
+                "3.world.floor.1"
+              ]
+            },
+            {
+              "step": 4,
+              "event": "E48",
+              "at": "square",
+              "time": "11:46",
+              "tool": "move",
+              "action": "shop",
+              "calls": [
+                "4.world.focus.1",
+                "4.holmes.detective.1",
+                "4.watson.travel.1",
+                "4.world.reaction.1",
+                "4.clerk.initiative.1",
+                "4.clerk.speak.1",
+                "4.clerk.audit.1",
+                "4.watson.initiative.1",
+                "4.holmes.exchange.1",
+                "4.holmes.speak.1",
+                "4.holmes.audit.1",
+                "4.world.floor.1",
+                "4.clerk.exchange.1",
+                "4.clerk.speak.2",
+                "4.clerk.audit.2",
+                "4.world.floor.2",
+                "4.holmes.exchange.2",
+                "4.holmes.speak.2",
+                "4.holmes.audit.2"
+              ]
+            },
+            {
+              "step": 5,
+              "event": "E65",
+              "at": "shop",
+              "time": "11:52",
+              "tool": "inspect",
+              "action": "probe.shopfront",
+              "calls": [
+                "5.world.focus.1",
+                "5.holmes.detective.1",
+                "5.clerk.dispatch.1"
+              ]
+            },
+            {
+              "step": 6,
+              "event": "E74",
+              "at": "shop",
+              "time": "12:01",
+              "tool": "ask",
+              "action": "directions",
+              "calls": [
+                "6.world.focus.1",
+                "6.holmes.intention.1",
+                "6.holmes.detective.1",
+                "6.review.question.1",
+                "6.clerk.exchange.1",
+                "6.clerk.speak.1",
+                "6.clerk.audit.1",
+                "6.world.floor.1",
+                "6.watson.exchange.1",
+                "6.clerk.dispatch.1"
+              ],
+              "plan": {
+                "source": "6.holmes.intention.1",
+                "goal": "directions",
+                "action": "directions"
+              },
+              "intention": {
+                "goal": "directions",
+                "origin": 6,
+                "result": "attempted",
+                "new_information": 1
+              }
+            },
+            {
+              "step": 7,
+              "event": "E85",
+              "at": "shop",
+              "time": "12:07",
+              "tool": "inspect",
+              "action": "knees",
+              "calls": [
+                "7.world.focus.1",
+                "7.world.reflect.1",
+                "7.holmes.detective.1",
+                "7.world.reaction.1",
+                "7.clerk.initiative.1",
+                "7.clerk.speak.1",
+                "7.clerk.audit.1",
+                "7.watson.initiative.1",
+                "7.holmes.exchange.1",
+                "7.holmes.speak.1",
+                "7.holmes.audit.1",
+                "7.clerk.exchange.1",
+                "7.clerk.speak.2",
+                "7.clerk.audit.2",
+                "7.world.floor.1",
+                "7.holmes.exchange.2",
+                "7.holmes.speak.2",
+                "7.holmes.audit.2"
+              ]
+            },
+            {
+              "step": 8,
+              "event": "E102",
+              "at": "shop",
+              "time": "12:18",
+              "tool": "move",
+              "action": "square",
+              "calls": [
+                "8.holmes.exchange.1",
+                "8.holmes.detective.1",
+                "8.holmes.detective.2",
+                "8.watson.travel.1",
+                "8.clerk.dispatch.1",
+                "8.clerk.letter.1",
+                "8.world.reaction.1",
+                "8.watson.initiative.1",
+                "8.watson.speak.1",
+                "8.watson.audit.1",
+                "8.holmes.exchange.2",
+                "8.holmes.speak.1",
+                "8.holmes.audit.1",
+                "8.world.floor.1",
+                "8.watson.exchange.1",
+                "8.watson.speak.2",
+                "8.watson.audit.2"
+              ]
+            }
+          ],
+          "choices": [
+            {
+              "step": 6,
+              "goal": "directions"
+            }
+          ],
+          "voices": [
+            {
+              "event": "E11",
+              "call": "1.wilson.speak.1",
+              "actor": "wilson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "8d398cddbec6ac066bbd4aea37b2873e1dcd7e247f95e5b519b95fff07c2245c",
+              "recipients": [
+                "holmes",
+                "watson",
+                "wilson"
+              ]
+            },
+            {
+              "event": "E14",
+              "call": "1.wilson.speak.2",
+              "actor": "wilson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "4beabfb4fe115f5f61d73b4b481269a71b87073f40e62e433a4f5db99caf473a",
+              "recipients": [
+                "holmes",
+                "watson",
+                "wilson"
+              ]
+            },
+            {
+              "event": "E42",
+              "call": "3.watson.speak.2",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 3,
+              "digest": "784a6fe1b80c1cb908e68acc8f30b26517d723cd0920563d0dff524235e6708f",
+              "recipients": [
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E55",
+              "call": "4.clerk.speak.1",
+              "actor": "clerk",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 4,
+              "digest": "6910d8b70b2c540cead4db6c5f59083303fc812e1a35e2042df6fcb613b5bdad",
+              "recipients": [
+                "clerk",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E58",
+              "call": "4.clerk.speak.2",
+              "actor": "clerk",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 4,
+              "digest": "428db3fc43c28f85496a58bb9a09abe245db063f900e841984e41b42edc0143e",
+              "recipients": [
+                "clerk",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E76",
+              "call": "6.clerk.speak.1",
+              "actor": "clerk",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 6,
+              "digest": "8f5bd39c13fb4b14bd0cc6c66aa76af1f82e9c0d2296dda102518b27a1d41868",
+              "recipients": [
+                "clerk",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E91",
+              "call": "7.clerk.speak.1",
+              "actor": "clerk",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 7,
+              "digest": "c05e3b45d09d5908c763a531e1764e6a2a2c40b01b96ddb5b86a3aa0516f7df3",
+              "recipients": [
+                "clerk",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E94",
+              "call": "7.clerk.speak.2",
+              "actor": "clerk",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 7,
+              "digest": "65ef029e9eaf067ff34428aba0ebb8e22c8edca9e3daf4f3095f148bb71265f6",
+              "recipients": [
+                "clerk",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E108",
+              "call": "8.clerk.letter.1",
+              "actor": "clerk",
+              "kind": "letter",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "5afe7e8980e2ebc045f7493d39c70b6fd5a524e74471b787d67612ee71dfb3d3",
+              "recipients": [
+                "clerk"
+              ]
+            },
+            {
+              "event": "E111",
+              "call": "8.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "9001d1a59651ac3cf7f5b95b621dc5cbf695fa140f14c39433c46eb1de83665c",
+              "recipients": [
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E114",
+              "call": "8.watson.speak.2",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "332222d44faeb2eefcb87d6635746d6e444fc293b5312ad5597de9fe431b7390",
+              "recipients": [
+                "holmes",
+                "watson"
+              ]
+            }
+          ],
+          "issues": [
+            [
+              8,
+              "guard_failed"
+            ]
+          ],
+          "counts": {
+            "schedule": 6,
+            "focus": 6,
+            "act": 8,
+            "inspect": 4,
+            "observe": 7,
+            "nominate": 5,
+            "bid": 5,
+            "speech": 19,
+            "response": 16,
+            "exchange_end": 6,
+            "scene_progress": 8,
+            "redirect": 2,
+            "question_deferred": 1,
+            "attention": 2,
+            "decision": 6,
+            "leave": 3,
+            "arrive": 3,
+            "setting": 2,
+            "offer": 1,
+            "rewrite": 1,
+            "probe": 1,
+            "commitment": 1,
+            "thought": 1,
+            "intention_step": 1,
+            "guard": 1,
+            "send": 1
+          },
+          "requests": {
+            "ok": 104
+          },
+          "calls": 104,
+          "known": [
+            "ad.appointment",
+            "ad.eligibility",
+            "ad.issue",
+            "ad.offer",
+            "address.factory",
+            "cellar.camera",
+            "cellar.developing",
+            "directions.route",
+            "knees.stains",
+            "knees.trouser_wear",
+            "notice.dissolution",
+            "sponsor.brought_paper"
+          ]
+        },
+        "strategy": "react",
+        "links": [
+          {
+            "id": "E5",
+            "step": 1,
+            "kind": "focus",
+            "at": "baker",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E6",
+            "step": 1,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E7",
+            "step": 1,
+            "kind": "inspect",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ]
+          },
+          {
+            "id": "E9",
+            "step": 1,
+            "kind": "nominate",
+            "at": "baker",
+            "who": "导演",
+            "to": [],
+            "nominee": "wilson",
+            "cue": "E7",
+            "audience": [
+              "holmes",
+              "watson",
+              "wilson"
+            ]
+          },
+          {
+            "id": "E10",
+            "step": 1,
+            "kind": "bid",
+            "at": "baker",
+            "who": "wilson",
+            "to": []
+          },
+          {
+            "id": "E11",
+            "step": 1,
+            "kind": "speech",
+            "at": "baker",
+            "who": "wilson",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "8d398cddbec6ac066bbd4aea37b2873e1dcd7e247f95e5b519b95fff07c2245c"
+          },
+          {
+            "id": "E12",
+            "step": 1,
+            "kind": "speech",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "wilson",
+            "private": false,
+            "purpose": "ask",
+            "question": true,
+            "digest": "769fee216be73b4e9f3a549d81a51335b899dee48fc39ff521e2d989c5598e63"
+          },
+          {
+            "id": "E13",
+            "step": 1,
+            "kind": "response",
+            "at": "baker",
+            "who": "holmes",
+            "to": [],
+            "question": "E11",
+            "answer": "E12",
+            "via": "点名"
+          },
+          {
+            "id": "E14",
+            "step": 1,
+            "kind": "speech",
+            "at": "baker",
+            "who": "wilson",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "4beabfb4fe115f5f61d73b4b481269a71b87073f40e62e433a4f5db99caf473a"
+          },
+          {
+            "id": "E15",
+            "step": 1,
+            "kind": "response",
+            "at": "baker",
+            "who": "wilson",
+            "to": [],
+            "question": "E12",
+            "answer": "E14",
+            "via": "点名"
+          },
+          {
+            "id": "E16",
+            "step": 1,
+            "kind": "speech",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "wilson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "901975a26fa1b1254357bbc912eb7a4d482067a6be7ba8709db3b65042a71d61"
+          },
+          {
+            "id": "E17",
+            "step": 1,
+            "kind": "response",
+            "at": "baker",
+            "who": "holmes",
+            "to": [],
+            "question": "E14",
+            "answer": "E16",
+            "via": "接话"
+          },
+          {
+            "id": "E20",
+            "step": 2,
+            "kind": "response",
+            "at": "baker",
+            "who": "holmes",
+            "to": [],
+            "question": "E11",
+            "answer": "",
+            "via": ""
+          },
+          {
+            "id": "E21",
+            "step": 2,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E22",
+            "step": 2,
+            "kind": "inspect",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ]
+          },
+          {
+            "id": "E29",
+            "step": 3,
+            "kind": "focus",
+            "at": "baker",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E30",
+            "step": 3,
+            "kind": "question_deferred",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E32",
+            "step": 3,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E35",
+            "step": 3,
+            "kind": "arrive",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E39",
+            "step": 3,
+            "kind": "nominate",
+            "at": "square",
+            "who": "导演",
+            "to": [],
+            "nominee": "watson",
+            "cue": "E35",
+            "audience": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E40",
+            "step": 3,
+            "kind": "bid",
+            "at": "square",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E41",
+            "step": 3,
+            "kind": "rewrite",
+            "at": "square",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E42",
+            "step": 3,
+            "kind": "speech",
+            "at": "square",
+            "who": "watson",
+            "to": [
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "784a6fe1b80c1cb908e68acc8f30b26517d723cd0920563d0dff524235e6708f"
+          },
+          {
+            "id": "E43",
+            "step": 3,
+            "kind": "speech",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "174909ded51e86a2943e06218f0b7592657f4ca89ae99b4f4c2ac571c71d07af"
+          },
+          {
+            "id": "E44",
+            "step": 3,
+            "kind": "response",
+            "at": "square",
+            "who": "holmes",
+            "to": [],
+            "question": "E42",
+            "answer": "E43",
+            "via": "点名"
+          },
+          {
+            "id": "E47",
+            "step": 4,
+            "kind": "focus",
+            "at": "square",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E48",
+            "step": 4,
+            "kind": "act",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E51",
+            "step": 4,
+            "kind": "arrive",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E53",
+            "step": 4,
+            "kind": "nominate",
+            "at": "shop",
+            "who": "导演",
+            "to": [],
+            "nominee": "clerk",
+            "cue": "E51",
+            "audience": [
+              "clerk",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E54",
+            "step": 4,
+            "kind": "bid",
+            "at": "shop",
+            "who": "clerk",
+            "to": []
+          },
+          {
+            "id": "E55",
+            "step": 4,
+            "kind": "speech",
+            "at": "shop",
+            "who": "clerk",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "6910d8b70b2c540cead4db6c5f59083303fc812e1a35e2042df6fcb613b5bdad"
+          },
+          {
+            "id": "E56",
+            "step": 4,
+            "kind": "speech",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "clerk",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "4cce814137aa5880769134e6db018cd923ac82926fafd86431300aa188aab119"
+          },
+          {
+            "id": "E57",
+            "step": 4,
+            "kind": "response",
+            "at": "shop",
+            "who": "holmes",
+            "to": [],
+            "question": "E55",
+            "answer": "E56",
+            "via": "点名"
+          },
+          {
+            "id": "E58",
+            "step": 4,
+            "kind": "speech",
+            "at": "shop",
+            "who": "clerk",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "428db3fc43c28f85496a58bb9a09abe245db063f900e841984e41b42edc0143e"
+          },
+          {
+            "id": "E59",
+            "step": 4,
+            "kind": "response",
+            "at": "shop",
+            "who": "clerk",
+            "to": [],
+            "question": "E56",
+            "answer": "E58",
+            "via": "接话"
+          },
+          {
+            "id": "E60",
+            "step": 4,
+            "kind": "speech",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "clerk",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "242a3eb09ac1ea765312d2c874969821fb390127113b9fd241739bed35470f24"
+          },
+          {
+            "id": "E61",
+            "step": 4,
+            "kind": "response",
+            "at": "shop",
+            "who": "holmes",
+            "to": [],
+            "question": "E58",
+            "answer": "E60",
+            "via": "接话"
+          },
+          {
+            "id": "E64",
+            "step": 5,
+            "kind": "focus",
+            "at": "shop",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E65",
+            "step": 5,
+            "kind": "act",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E66",
+            "step": 5,
+            "kind": "inspect",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E71",
+            "step": 6,
+            "kind": "focus",
+            "at": "shop",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E73",
+            "step": 6,
+            "kind": "thought",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E74",
+            "step": 6,
+            "kind": "act",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E75",
+            "step": 6,
+            "kind": "speech",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "clerk",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "c1161266d4c2d513dc3821e2d989bd098d9c7510f21498c5ef5db6d454d37358"
+          },
+          {
+            "id": "E76",
+            "step": 6,
+            "kind": "speech",
+            "at": "shop",
+            "who": "clerk",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "8f5bd39c13fb4b14bd0cc6c66aa76af1f82e9c0d2296dda102518b27a1d41868"
+          },
+          {
+            "id": "E77",
+            "step": 6,
+            "kind": "response",
+            "at": "shop",
+            "who": "clerk",
+            "to": [],
+            "question": "E75",
+            "answer": "E76",
+            "via": "点名"
+          },
+          {
+            "id": "E78",
+            "step": 6,
+            "kind": "response",
+            "at": "shop",
+            "who": "watson",
+            "to": [],
+            "question": "E76",
+            "answer": "",
+            "via": "接话"
+          },
+          {
+            "id": "E84",
+            "step": 7,
+            "kind": "focus",
+            "at": "shop",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E85",
+            "step": 7,
+            "kind": "act",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E86",
+            "step": 7,
+            "kind": "inspect",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E89",
+            "step": 7,
+            "kind": "nominate",
+            "at": "shop",
+            "who": "导演",
+            "to": [],
+            "nominee": "clerk",
+            "cue": "E86",
+            "audience": [
+              "clerk",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E90",
+            "step": 7,
+            "kind": "bid",
+            "at": "shop",
+            "who": "clerk",
+            "to": []
+          },
+          {
+            "id": "E91",
+            "step": 7,
+            "kind": "speech",
+            "at": "shop",
+            "who": "clerk",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": false,
+            "digest": "c05e3b45d09d5908c763a531e1764e6a2a2c40b01b96ddb5b86a3aa0516f7df3"
+          },
+          {
+            "id": "E92",
+            "step": 7,
+            "kind": "speech",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "clerk",
+            "private": false,
+            "purpose": "reply",
+            "question": true,
+            "digest": "3fa68fd0d62d6481b4b3754da793496bcf7984756e4d54c9c5307e4f7160cf21"
+          },
+          {
+            "id": "E93",
+            "step": 7,
+            "kind": "response",
+            "at": "shop",
+            "who": "holmes",
+            "to": [],
+            "question": "E91",
+            "answer": "E92",
+            "via": "点名"
+          },
+          {
+            "id": "E94",
+            "step": 7,
+            "kind": "speech",
+            "at": "shop",
+            "who": "clerk",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "65ef029e9eaf067ff34428aba0ebb8e22c8edca9e3daf4f3095f148bb71265f6"
+          },
+          {
+            "id": "E95",
+            "step": 7,
+            "kind": "response",
+            "at": "shop",
+            "who": "clerk",
+            "to": [],
+            "question": "E92",
+            "answer": "E94",
+            "via": "点名"
+          },
+          {
+            "id": "E96",
+            "step": 7,
+            "kind": "speech",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "clerk",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "d7b25da320c638902cae6f1db90ff3ff0219090e7a27400cbed87afc05940ee7"
+          },
+          {
+            "id": "E97",
+            "step": 7,
+            "kind": "response",
+            "at": "shop",
+            "who": "holmes",
+            "to": [],
+            "question": "E94",
+            "answer": "E96",
+            "via": "接话"
+          },
+          {
+            "id": "E100",
+            "step": 8,
+            "kind": "response",
+            "at": "shop",
+            "who": "holmes",
+            "to": [],
+            "question": "E91",
+            "answer": "",
+            "via": ""
+          },
+          {
+            "id": "E102",
+            "step": 8,
+            "kind": "act",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E105",
+            "step": 8,
+            "kind": "arrive",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E109",
+            "step": 8,
+            "kind": "nominate",
+            "at": "square",
+            "who": "导演",
+            "to": [],
+            "nominee": "watson",
+            "cue": "E105",
+            "audience": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E110",
+            "step": 8,
+            "kind": "bid",
+            "at": "square",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E111",
+            "step": 8,
+            "kind": "speech",
+            "at": "square",
+            "who": "watson",
+            "to": [
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "9001d1a59651ac3cf7f5b95b621dc5cbf695fa140f14c39433c46eb1de83665c"
+          },
+          {
+            "id": "E112",
+            "step": 8,
+            "kind": "speech",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "c84cf54ea6a7e72889e55cce6eaf83643ce75ea6d6be4e3339cf9906baccc295"
+          },
+          {
+            "id": "E113",
+            "step": 8,
+            "kind": "response",
+            "at": "square",
+            "who": "holmes",
+            "to": [],
+            "question": "E111",
+            "answer": "E112",
+            "via": "点名"
+          },
+          {
+            "id": "E114",
+            "step": 8,
+            "kind": "speech",
+            "at": "square",
+            "who": "watson",
+            "to": [
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "332222d44faeb2eefcb87d6635746d6e444fc293b5312ad5597de9fe431b7390"
+          },
+          {
+            "id": "E115",
+            "step": 8,
+            "kind": "response",
+            "at": "square",
+            "who": "watson",
+            "to": [],
+            "question": "E112",
+            "answer": "E114",
+            "via": "接话"
+          }
+        ]
+      }
+    },
+    "evolving": {
+      "case": "league",
+      "replicate": 2,
+      "arm": "evolving",
+      "input": "0cf8025a11f23e71a21e1be42387ffd7bebfd5ac8ab399c1b73b8151a96412c2",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "1de26550ccfff105f3ffe9f4b386716446291341",
+      "seed": 8021,
+      "rows": [
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：（站在街角，双手背在身后，目光从褐色招牌上那三只金球缓缓滑到门框两侧的墙基，像在数砖缝似的）“华生，你瞧这房子。两层砖，地基比街面高出两英尺上下——这在舰队街这一带倒不稀奇。可你注意没有，当铺的门脸比左右邻舍窄了将近一尺，多出来的那一尺去了哪儿？”（用拐杖尖轻轻点了点脚下的石板，没有敲下去，只是虚虚一点）“不是往后退了，是往底下让了。”",
+          "speech": "华生，你瞧这房子。两层砖，地基比街面高出两英尺上下——这在舰队街这一带倒不稀奇。可你注意没有，当铺的门脸比左右邻舍窄了将近一尺，多出来的那一尺去了哪儿？ 不是往后退了，是往底下让了。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "华生",
+          "round": 1,
+          "text": "华生：（顺着他的目光看过去，拿眼睛比了比当铺门框和隔壁墙面的接缝）“确实窄了。我光注意招牌和金球，倒没留意墙基。”（又低头看了看脚下的石板，犹豫了一下）“您是说底下有东西？当铺有地窖不算稀奇，您特意绕到这儿来量……”",
+          "speech": "确实窄了。我光注意招牌和金球，倒没留意墙基。 您是说底下有东西？当铺有地窖不算稀奇，您特意绕到这儿来量……"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：（把拐杖横在胸前，像随手搁着似的，侧过身去，目光越过华生的肩膀落在当铺门口）“地窖不稀奇，地窖连着别的东西才稀奇。这个等会儿再说。”（声音忽然放轻，下巴微微朝门那边一抬）“你看，有人出来了。”",
+          "speech": "地窖不稀奇，地窖连着别的东西才稀奇。这个等会儿再说。 你看，有人出来了。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "文森特·斯波尔丁",
+          "round": 1,
+          "text": "文森特·斯波尔丁：（从门框里侧身探出半个肩膀，手里还捏着一块擦银器的绒布，朝街角扬了扬下巴）“要当东西还是赎东西？”（顿了一下，视线从福尔摩斯脸上滑到他手里的拐杖，又落回门框两侧的墙基，像是不经意地扫了一眼）“今早东家不在，账目我管着。”",
+          "speech": "要当东西还是赎东西？ 今早东家不在，账目我管着。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：（把帽子往额前一压，笑着朝门里走了两步，语气像在跟街坊闲聊）“伙计，赏脸问个路。这广场背街那头，有没有一家修表的铺子？我一块怀表搁了三个月没去取，今早才想起来。”（说话间已经走到门框跟前，目光从上往下扫过斯波尔丁的裤腿——膝盖处布料的颜色和别处有没有不一样）",
+          "speech": "伙计，赏脸问个路。这广场背街那头，有没有一家修表的铺子？我一块怀表搁了三个月没去取，今早才想起来。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "文森特·斯波尔丁",
+          "round": 1,
+          "text": "文森特·斯波尔丁：（把绒布搭在肩头，朝背街方向偏了偏头）“修表的没有。倒有一家配钥匙的，背街拐进去第二个门。”（顿了一下，像是忽然想起来什么）“您那怀表搁了三个月——搁久了里头油要凝，取回来先别急着上弦。”（说话时身子没动，只是微微侧了侧，让出门框里头的视线，像是要请人进来看一眼似的）",
+          "speech": "修表的没有。倒有一家配钥匙的，背街拐进去第二个门。 您那怀表搁了三个月——搁久了里头油要凝，取回来先别急着上弦。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：（顺势朝门里探了探身，像真要进去问路似的，目光不动声色地落在他膝盖上——裤料的颜色比别处浅，像是常年跪地磨出来的）“配钥匙的，第二个门。多谢。”（又退后一步，像是忽然想起什么，抬手虚虚朝他耳朵那边一指）“你耳朵上有个印子。以前戴过耳环？”",
+          "speech": "配钥匙的，第二个门。多谢。 你耳朵上有个印子。以前戴过耳环？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "文森特·斯波尔丁",
+          "round": 1,
+          "text": "文森特·斯波尔丁：（抬手摸了摸耳垂，轻轻笑了一声）“嚯——这都瞧见了。”（把绒布从肩头拿下来，在指间绕了绕）“早年在法国待过几年，那边兴这个。搁下好些年了，印子倒还赖着不走。”（朝背街方向又抬了抬下巴）“您要是找配钥匙的，往那边——”（话没说完，目光从福尔摩斯脸上移开，落回门里，像是忽然记起什么）“东家快回来了。您那怀表的事，回头再来问。”",
+          "speech": "嚯——这都瞧见了。 早年在法国待过几年，那边兴这个。搁下好些年了，印子倒还赖着不走。 您要是找配钥匙的，往那边—— 东家快回来了。您那怀表的事，回头再来问。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：（把帽子重新扶正，朝斯波尔丁微微颔首，语气像在跟熟人道别）“多谢赏脸指路。回头再来叨扰。”（转身朝华生那边走去，步子不快不慢，走出十来步才压低了声音）“走，绕到广场背面去。”",
+          "speech": "多谢赏脸指路。回头再来叨扰。 走，绕到广场背面去。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "华生",
+          "round": 1,
+          "text": "华生：（跟上去，脚步加快了些，走出几步才压低嗓子）“膝盖上磨浅了，耳朵上有耳环印子。一个当铺伙计，跪在地上干什么？”",
+          "speech": "膝盖上磨浅了，耳朵上有耳环印子。一个当铺伙计，跪在地上干什么？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "福尔摩斯",
+          "round": 1,
+          "text": "福尔摩斯：“跪得久，藏得深。华生，你记着这两句，等会儿自己就能想明白。”（绕到广场背面，这里没有招牌，只有一堵爬满枯藤的旧墙，墙根下是一条窄窄的背街。把拐杖头抵在当铺背后的石板上，不轻不重地敲下去，侧耳听了听）（又挪开半步，敲在隔壁墙根，再挪半步，敲在另一头）“听见没有？这一片回声发闷，比别处空。地窖的口子就在这底下，而且——”（用杖尖在石缝里划了一下）“——往咱们脚这边通。”",
+          "speech": "跪得久，藏得深。华生，你记着这两句，等会儿自己就能想明白。 听见没有？这一片回声发闷，比别处空。地窖的口子就在这底下，而且—— ——往咱们脚这边通。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "华生",
+          "round": 1,
+          "text": "华生：（蹲下身去，拿手掌贴在石板上试了试凉意，又站起来朝背街尽头望了一眼）“您说往咱们脚这边通——背街那头是不是银行？我方才绕过来时瞧见隔壁有根旗杆，上头挂着城郊银行的招牌。”（回头看着福尔摩斯，语气里带着点自己也没完全想通的东西）“一个伙计，膝盖磨浅了，耳朵上戴过耳环，法国待过几年。底下又有隧道朝银行方向通……您是不是已经断定今晚有人要动手？”",
+          "speech": "您说往咱们脚这边通——背街那头是不是银行？我方才绕过来时瞧见隔壁有根旗杆，上头挂着城郊银行的招牌。 一个伙计，膝盖磨浅了，耳朵上戴过耳环，法国待过几年。底下又有隧道朝银行方向通……您是不是已经断定今晚有人要动手？"
+        }
+      ],
+      "ready": true,
+      "characters": 1588,
+      "scenes": 1,
+      "units": 12,
+      "usage": {
+        "calls": 42,
+        "ok": 42,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.112756,
+        "reserved_cny": 0,
+        "input": 91832,
+        "output": 14552,
+        "thinking": 11466,
+        "ms": 187895
+      }
+    },
+    "final": {
+      "case": "league",
+      "replicate": 2,
+      "arm": "final",
+      "input": "0cf8025a11f23e71a21e1be42387ffd7bebfd5ac8ab399c1b73b8151a96412c2",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "09f0aeb70b0c29102e213e22622a3813e212915094fb1fe5525d318ed7a8da06",
+      "seed": null,
+      "rows": [
+        {
+          "step": 1,
+          "time": "11:00",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯：“威尔逊先生，劳您赏脸帮个忙——您每天抄书从几点到几点？中途可曾离过座位？”"
+        },
+        {
+          "step": 1,
+          "time": "11:01",
+          "place": "贝克街起居室",
+          "kind": "dialogue",
+          "text": "杰贝兹·威尔逊：“八个礼拜，每天上午十点到下午两点，一步没挪过。罗斯先生讲过，中途哪怕因病离开一回，这份差事就永远没了。”"
+        },
+        {
+          "step": 2,
+          "time": "11:06",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯把白硬纸板翻过来读一读。"
+        },
+        {
+          "step": 2,
+          "time": "11:06",
+          "place": "贝克街起居室",
+          "kind": "scene",
+          "text": "白硬纸板上写着红发会解散，落款一八九〇年十月九日。"
+        },
+        {
+          "step": 2,
+          "time": "11:15",
+          "place": "贝克街起居室",
+          "kind": "scene",
+          "text": "福尔摩斯把纸板搁回桌面。"
+        },
+        {
+          "step": 3,
+          "time": "11:15",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯细读旧报上的招聘启事。"
+        },
+        {
+          "step": 3,
+          "time": "11:15",
+          "place": "贝克街起居室",
+          "kind": "scene",
+          "text": "《晨报》报头印着一八九〇年四月二十七日。红发会的启事限身心健全、年逾二十一岁的红发男子应征。启事称凭霍普金斯的遗赠，做些轻省差事便可周领四镑。应征者须在星期一上午十一时亲到舰队街教皇巷七号面见邓肯·罗斯。"
+        },
+        {
+          "step": 4,
+          "time": "11:24",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯：“威尔逊先生，您那位伙计叫什么名字？平日闲下来爱做什么？”"
+        },
+        {
+          "step": 4,
+          "time": "11:25",
+          "place": "贝克街起居室",
+          "kind": "dialogue",
+          "text": "杰贝兹·威尔逊：“叫斯波尔丁，十二个人来应征我挑了他，图他手脚麻利肯领半份工钱；闲下来摆弄相机，拍完就往地窖里钻。”"
+        },
+        {
+          "step": 4,
+          "time": "11:25",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯：“那地窖是放存货的，还是另有用处？一个领半份工钱的伙计，为何非钻进里头洗照片不可。”"
+        },
+        {
+          "step": 4,
+          "time": "11:26",
+          "place": "贝克街起居室",
+          "kind": "dialogue",
+          "text": "杰贝兹·威尔逊：“地窖里原本没堆什么存货，铺面上的东西全搁在上头。他拍完照就钻下去，我见了好些回，可半份工钱的人肯这样卖力，我实在想不出有什么不妥。”"
+        },
+        {
+          "step": 5,
+          "time": "11:31",
+          "place": "贝克街起居室",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+        },
+        {
+          "step": 5,
+          "time": "11:56",
+          "place": "萨克斯·科堡广场",
+          "kind": "scene",
+          "text": "广场四周是两层高的旧砖房。铁栏杆围着一小片荒草和几丛褪了色的月桂。街角的褐色招牌上，杰贝兹·威尔逊的名字漆成白字，下面垂着三只金球。"
+        },
+        {
+          "step": 5,
+          "time": "11:56",
+          "place": "萨克斯·科堡广场",
+          "kind": "scene",
+          "text": "巡警在广场边缘来回踱步。"
+        },
+        {
+          "step": 6,
+          "time": "11:56",
+          "place": "萨克斯·科堡广场",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往当铺门前。"
+        },
+        {
+          "step": 6,
+          "time": "12:00",
+          "place": "当铺门前",
+          "kind": "scene",
+          "text": "三只金球底下，一级石阶的边缘磨得发白。隔着店门的玻璃，只看得见柜台的一角，再往里便是一片昏暗。"
+        },
+        {
+          "step": 7,
+          "time": "12:00",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯：“劳驾，请问去河岸街怎么走？我初来这一带，怕是走岔了。”"
+        },
+        {
+          "step": 7,
+          "time": "12:01",
+          "place": "当铺门前",
+          "kind": "dialogue",
+          "text": "文森特·斯波尔丁：“第三个路口向右，第四个向左，就到了。”"
+        },
+        {
+          "step": 8,
+          "time": "12:06",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯仔细看看当铺伙计的穿戴。"
+        },
+        {
+          "step": 8,
+          "time": "12:06",
+          "place": "当铺门前",
+          "kind": "scene",
+          "text": "那年轻人的裤子一到膝头便皱成一团。两膝的布都磨得很薄，上头沾满了污渍。"
+        },
+        {
+          "step": 9,
+          "time": "12:15",
+          "place": "当铺门前",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往萨克斯·科堡广场。"
+        },
+        {
+          "step": 10,
+          "time": "12:19",
+          "place": "萨克斯·科堡广场",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往广场背街。"
+        },
+        {
+          "step": 10,
+          "time": "12:23",
+          "place": "广场背街",
+          "kind": "scene",
+          "text": "绕过街角，马车的辘辘声盖过了人声。车轮一排挨着一排，行人贴着店窗穿行。高大的商号把方才那几排旧砖屋挡在了背后。"
+        },
+        {
+          "step": 10,
+          "time": "12:23",
+          "place": "广场背街",
+          "kind": "scene",
+          "text": "报童在背街叫卖午报。"
+        },
+        {
+          "step": 11,
+          "time": "12:23",
+          "place": "广场背街",
+          "kind": "action",
+          "text": "福尔摩斯沿街逐一认清店家的招牌。"
+        },
+        {
+          "step": 11,
+          "time": "12:23",
+          "place": "广场背街",
+          "kind": "scene",
+          "text": "从街角依次是莫蒂默烟草店、小报摊、都市郊区银行科堡分行、素食馆和麦克法兰马车厂。"
+        },
+        {
+          "step": 12,
+          "time": "12:32",
+          "place": "广场背街",
+          "kind": "action",
+          "text": "福尔摩斯比照两条街上各家铺面的位置。"
+        },
+        {
+          "step": 12,
+          "time": "12:32",
+          "place": "广场背街",
+          "kind": "scene",
+          "text": "科堡分行背后紧挨着威尔逊的当铺。"
+        },
+        {
+          "step": 13,
+          "time": "12:41",
+          "place": "广场背街",
+          "kind": "action",
+          "text": "福尔摩斯和华生动身前往都市郊区银行科堡分行。"
+        },
+        {
+          "step": 13,
+          "time": "12:45",
+          "place": "都市郊区银行科堡分行",
+          "kind": "scene",
+          "text": "厚门一合，街上的喧声就远了。靠墙一条窄廊，尽头是一扇沉重的铁门。梅里韦瑟的办公桌上搁着一串长钥匙。"
+        },
+        {
+          "step": 13,
+          "time": "12:45",
+          "place": "都市郊区银行科堡分行",
+          "kind": "scene",
+          "text": "银行听差正擦拭柜台铜件。"
+        },
+        {
+          "step": 14,
+          "time": "12:45",
+          "place": "都市郊区银行科堡分行",
+          "kind": "action",
+          "text": "福尔摩斯：“梅里韦瑟，那扇铁门后头是什么？你桌上那串钥匙，哪一把开它？”"
+        },
+        {
+          "step": 14,
+          "time": "12:46",
+          "place": "都市郊区银行科堡分行",
+          "kind": "dialogue",
+          "text": "梅里韦瑟：“先生，您一进门就冲着铁门问，倒不先说说自己是谁、替谁跑这一趟——那扇后头的事，我可不是随便在柜台前讲的。”"
+        },
+        {
+          "step": 14,
+          "time": "12:46",
+          "place": "都市郊区银行科堡分行",
+          "kind": "action",
+          "text": "福尔摩斯：“我是歇洛克·福尔摩斯，住在贝克街。替一位红头发的当铺老板跑一趟——他的铺子就紧挨着您这堵后墙。”"
+        },
+        {
+          "step": 14,
+          "time": "12:47",
+          "place": "都市郊区银行科堡分行",
+          "kind": "dialogue",
+          "text": "梅里韦瑟：“您说那间铺子紧挨后墙，这话倒叫我心里一沉。近来我们确实接到过几次警告，有人惦记那批法国金币。柜台前不便细说，请跟我到后头去。”"
+        },
+        {
+          "step": 15,
+          "time": "12:51",
+          "place": "都市郊区银行科堡分行",
+          "kind": "action",
+          "text": "福尔摩斯：“金币的事回头再谈。您地库的石板，近来有没有撬动过的痕迹？”"
+        },
+        {
+          "step": 15,
+          "time": "12:52",
+          "place": "都市郊区银行科堡分行",
+          "kind": "dialogue",
+          "text": "梅里韦瑟：“撬没撬动，我当真没留意过——走，我带您下去亲眼看。”"
+        },
+        {
+          "step": 16,
+          "time": "12:57",
+          "place": "都市郊区银行科堡分行",
+          "kind": "action",
+          "text": "福尔摩斯：“好，劳您带路。边走边请教一句——周末收库之后，周一上午几点重新开门？”"
+        },
+        {
+          "step": 16,
+          "time": "12:58",
+          "place": "都市郊区银行科堡分行",
+          "kind": "dialogue",
+          "text": "梅里韦瑟：“照例从星期六收库，歇到星期一早上才重新开。走，我带您下去。”"
+        },
+        {
+          "step": 16,
+          "time": "12:58",
+          "place": "分行地库",
+          "kind": "scene",
+          "text": "梅里韦瑟引路，接连开门，沿盘旋的石阶下到地库。"
+        },
+        {
+          "step": 16,
+          "time": "12:58",
+          "place": "分行地库",
+          "kind": "scene",
+          "text": "地库四周堆着许多大木箱。"
+        },
+        {
+          "step": 16,
+          "time": "12:58",
+          "place": "分行地库",
+          "kind": "scene",
+          "text": "木箱旁的石板受杖尖一击，底下传来一声空响。"
+        },
+        {
+          "step": 17,
+          "time": "13:03",
+          "place": "分行地库",
+          "kind": "action",
+          "text": "福尔摩斯俯身用放大镜看看石板的接缝。"
+        },
+        {
+          "step": 17,
+          "time": "13:03",
+          "place": "分行地库",
+          "kind": "scene",
+          "text": "放大镜下，灯光沿着相邻的两块石板勾出一道细暗的接缝。缝里一片漆黑，瞧不清底下有多深。"
+        }
+      ],
+      "ready": true,
+      "characters": 1514,
+      "units": 17,
+      "progress": [
+        {
+          "step": 1,
+          "verified": 2,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 2,
+          "verified": 3,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 3,
+          "verified": 7,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 4,
+          "verified": 9,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 5,
+          "verified": 9,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 6,
+          "verified": 9,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 7,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 8,
+          "verified": 12,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 9,
+          "verified": 12,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 10,
+          "verified": 12,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 11,
+          "verified": 13,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 12,
+          "verified": 13,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 13,
+          "verified": 13,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 14,
+          "verified": 14,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 15,
+          "verified": 14,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 16,
+          "verified": 18,
+          "can_solve": true,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 17,
+          "verified": 18,
+          "can_solve": true,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        }
+      ],
+      "usage": {
+        "calls": 87,
+        "ok": 87,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.253018,
+        "reserved_cny": 0,
+        "input": 171428,
+        "output": 42917,
+        "thinking": 36460,
+        "ms": 527950
+      },
+      "audit": {
+        "usage": {
+          "calls": 87,
+          "ok": 87,
+          "models": [
+            "qwen3.8-flash"
+          ],
+          "estimated_cny": 0.253018,
+          "reserved_cny": 0,
+          "input": 171428,
+          "output": 42917,
+          "thinking": 36460,
+          "ms": 527950
+        },
+        "progress": [
+          {
+            "step": 1,
+            "verified": 2,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 2,
+            "verified": 3,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 3,
+            "verified": 7,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 4,
+            "verified": 9,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 5,
+            "verified": 9,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 6,
+            "verified": 9,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 7,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 8,
+            "verified": 12,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 9,
+            "verified": 12,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 10,
+            "verified": 12,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 11,
+            "verified": 13,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 12,
+            "verified": 13,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 13,
+            "verified": 13,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 14,
+            "verified": 14,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 15,
+            "verified": 14,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 16,
+            "verified": 18,
+            "can_solve": true,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 17,
+            "verified": 18,
+            "can_solve": true,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          }
+        ],
+        "units": 17,
+        "arm": "final",
+        "proof": {
+          "steps": [
+            {
+              "step": 1,
+              "event": "E5",
+              "at": "baker",
+              "time": "11:00",
+              "tool": "ask",
+              "action": "hours",
+              "calls": [
+                "1.holmes.detective.1",
+                "1.watson.initiative.1",
+                "1.wilson.exchange.1",
+                "1.wilson.speak.1",
+                "1.wilson.audit.1",
+                "1.world.floor.1"
+              ]
+            },
+            {
+              "step": 2,
+              "event": "E12",
+              "at": "baker",
+              "time": "11:06",
+              "tool": "inspect",
+              "action": "notice",
+              "calls": [
+                "2.holmes.detective.1",
+                "2.wilson.initiative.1",
+                "2.narrator.1"
+              ]
+            },
+            {
+              "step": 3,
+              "event": "E18",
+              "at": "baker",
+              "time": "11:15",
+              "tool": "inspect",
+              "action": "ad",
+              "calls": [
+                "3.holmes.detective.1",
+                "3.holmes.detective.2"
+              ]
+            },
+            {
+              "step": 4,
+              "event": "E26",
+              "at": "baker",
+              "time": "11:24",
+              "tool": "ask",
+              "action": "cellar",
+              "calls": [
+                "4.world.reflect.1",
+                "4.holmes.detective.1",
+                "4.watson.initiative.1",
+                "4.wilson.exchange.1",
+                "4.wilson.speak.1",
+                "4.wilson.audit.1",
+                "4.world.floor.1",
+                "4.holmes.exchange.1",
+                "4.holmes.speak.1",
+                "4.holmes.audit.1",
+                "4.wilson.exchange.2",
+                "4.wilson.speak.2",
+                "4.wilson.audit.2"
+              ]
+            },
+            {
+              "step": 5,
+              "event": "E38",
+              "at": "baker",
+              "time": "11:31",
+              "tool": "move",
+              "action": "square",
+              "calls": [
+                "5.holmes.intention.1",
+                "5.watson.travel.1",
+                "5.world.offer.1"
+              ],
+              "plan": {
+                "source": "5.holmes.intention.1",
+                "goal": "visit.萨克斯·科堡广场",
+                "action": "square"
+              },
+              "intention": {
+                "goal": "visit.萨克斯·科堡广场",
+                "origin": 5,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 6,
+              "event": "E47",
+              "at": "square",
+              "time": "11:56",
+              "tool": "move",
+              "action": "shop",
+              "calls": [
+                "6.holmes.detective.1",
+                "6.watson.travel.1"
+              ]
+            },
+            {
+              "step": 7,
+              "event": "E54",
+              "at": "shop",
+              "time": "12:00",
+              "tool": "ask",
+              "action": "directions",
+              "calls": [
+                "7.holmes.detective.1",
+                "7.review.question.1",
+                "7.watson.initiative.1",
+                "7.clerk.exchange.1",
+                "7.clerk.speak.1",
+                "7.clerk.audit.1",
+                "7.world.floor.1",
+                "7.clerk.dispatch.1"
+              ]
+            },
+            {
+              "step": 8,
+              "event": "E61",
+              "at": "shop",
+              "time": "12:06",
+              "tool": "inspect",
+              "action": "knees",
+              "calls": [
+                "8.holmes.detective.1",
+                "8.watson.initiative.1",
+                "8.narrator.1"
+              ]
+            },
+            {
+              "step": 9,
+              "event": "E70",
+              "at": "shop",
+              "time": "12:15",
+              "tool": "move",
+              "action": "square",
+              "calls": [
+                "9.world.reflect.1",
+                "9.holmes.intention.1",
+                "9.watson.travel.1"
+              ],
+              "plan": {
+                "source": "9.holmes.intention.1",
+                "goal": "visit.广场背街",
+                "action": "square"
+              },
+              "intention": {
+                "goal": "visit.广场背街",
+                "origin": 9,
+                "result": "travelling",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 10,
+              "event": "E77",
+              "at": "square",
+              "time": "12:19",
+              "tool": "move",
+              "action": "street",
+              "calls": [
+                "10.watson.travel.1",
+                "10.world.offer.1"
+              ],
+              "plan": {
+                "source": "9.holmes.intention.1",
+                "goal": "visit.广场背街",
+                "action": "street"
+              },
+              "intention": {
+                "goal": "visit.广场背街",
+                "origin": 9,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 11,
+              "event": "E87",
+              "at": "street",
+              "time": "12:23",
+              "tool": "inspect",
+              "action": "row",
+              "calls": [
+                "11.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 12,
+              "event": "E91",
+              "at": "street",
+              "time": "12:32",
+              "tool": "inspect",
+              "action": "deduce.row.adjacency",
+              "calls": [
+                "12.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 13,
+              "event": "E102",
+              "at": "street",
+              "time": "12:41",
+              "tool": "move",
+              "action": "bank",
+              "calls": [
+                "13.holmes.reflect.1",
+                "13.review.account.1",
+                "13.holmes.revise.1",
+                "13.review.account.2",
+                "13.review.intent.1",
+                "13.world.reflect.1",
+                "13.holmes.intention.1",
+                "13.watson.travel.1",
+                "13.world.offer.1"
+              ],
+              "plan": {
+                "source": "13.holmes.intention.1",
+                "goal": "visit.都市郊区银行科堡分行",
+                "action": "bank"
+              },
+              "intention": {
+                "goal": "visit.都市郊区银行科堡分行",
+                "origin": 13,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 14,
+              "event": "E114",
+              "at": "bank",
+              "time": "12:45",
+              "tool": "say",
+              "action": "say",
+              "calls": [
+                "14.holmes.detective.1",
+                "14.holmes.repair.1",
+                "14.holmes.audit.1",
+                "14.watson.initiative.1",
+                "14.merryweather.exchange.1",
+                "14.merryweather.speak.1",
+                "14.merryweather.audit.1",
+                "14.holmes.exchange.1",
+                "14.holmes.speak.1",
+                "14.holmes.audit.2",
+                "14.world.floor.1",
+                "14.merryweather.exchange.2",
+                "14.merryweather.speak.2",
+                "14.merryweather.audit.2"
+              ]
+            },
+            {
+              "step": 15,
+              "event": "E125",
+              "at": "bank",
+              "time": "12:51",
+              "tool": "ask",
+              "action": "slabs",
+              "calls": [
+                "15.holmes.detective.1",
+                "15.holmes.speak.1",
+                "15.merryweather.exchange.1",
+                "15.merryweather.speak.1",
+                "15.merryweather.audit.1"
+              ]
+            },
+            {
+              "step": 16,
+              "event": "E137",
+              "at": "bank",
+              "time": "12:57",
+              "tool": "ask",
+              "action": "weekend",
+              "calls": [
+                "16.holmes.reflect.1",
+                "16.review.account.1",
+                "16.holmes.revise.1",
+                "16.review.account.2",
+                "16.world.reflect.1",
+                "16.holmes.intention.1",
+                "16.holmes.detective.1",
+                "16.merryweather.exchange.1",
+                "16.merryweather.speak.1",
+                "16.merryweather.audit.1",
+                "16.watson.travel.1"
+              ],
+              "plan": {
+                "source": "16.holmes.intention.1",
+                "goal": "weekend",
+                "action": "weekend"
+              },
+              "intention": {
+                "goal": "weekend",
+                "origin": 16,
+                "result": "attempted",
+                "new_information": 4
+              }
+            },
+            {
+              "step": 17,
+              "event": "E148",
+              "at": "vault",
+              "time": "13:03",
+              "tool": "inspect",
+              "action": "local.vault_floor",
+              "calls": [
+                "17.holmes.detective.1"
+              ]
+            }
+          ],
+          "choices": [
+            {
+              "step": 5,
+              "goal": "visit.萨克斯·科堡广场"
+            },
+            {
+              "step": 9,
+              "goal": "visit.广场背街"
+            },
+            {
+              "step": 13,
+              "goal": "visit.都市郊区银行科堡分行"
+            },
+            {
+              "step": 16,
+              "goal": "weekend"
+            }
+          ],
+          "voices": [
+            {
+              "event": "E7",
+              "call": "1.wilson.speak.1",
+              "actor": "wilson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "5fa49a3ecfdefe97a3c651bafc3f6a5da6c24b124642d23445361173783bed2b",
+              "recipients": [
+                "holmes",
+                "watson",
+                "wilson"
+              ]
+            },
+            {
+              "event": "E28",
+              "call": "4.wilson.speak.1",
+              "actor": "wilson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 4,
+              "digest": "c28d1fe5a7a7bee917191fa6ab87428364922b46700496bfdc900baf9380a123",
+              "recipients": [
+                "holmes",
+                "watson",
+                "wilson"
+              ]
+            },
+            {
+              "event": "E32",
+              "call": "4.wilson.speak.2",
+              "actor": "wilson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 4,
+              "digest": "6877c15ece288caaf2548724929baaf840cc561e3b8a8c17fa72a53310d571e0",
+              "recipients": [
+                "holmes",
+                "watson",
+                "wilson"
+              ]
+            },
+            {
+              "event": "E56",
+              "call": "7.clerk.speak.1",
+              "actor": "clerk",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 7,
+              "digest": "1b4dcf94b410d19524b87da81906323984bec9cacdae2fd3b91ab1aff25deb5d",
+              "recipients": [
+                "clerk",
+                "holmes",
+                "watson"
+              ]
+            },
+            {
+              "event": "E116",
+              "call": "14.merryweather.speak.1",
+              "actor": "merryweather",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 14,
+              "digest": "5bc4766e6603b2d69b2ddb7b5db3454ab4eba8a27c014991bde92bdcebc05923",
+              "recipients": [
+                "holmes",
+                "merryweather",
+                "watson"
+              ]
+            },
+            {
+              "event": "E120",
+              "call": "14.merryweather.speak.2",
+              "actor": "merryweather",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 14,
+              "digest": "393cc5b008bf833213e22b6de0874eff85cb06afa33afe6e092cbe3568113208",
+              "recipients": [
+                "holmes",
+                "merryweather",
+                "watson"
+              ]
+            },
+            {
+              "event": "E127",
+              "call": "15.merryweather.speak.1",
+              "actor": "merryweather",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 15,
+              "digest": "75ed212f14294818125d4ace6ca282442b54f1bbfed35a736ae01cbf727c0106",
+              "recipients": [
+                "holmes",
+                "merryweather",
+                "watson"
+              ]
+            },
+            {
+              "event": "E139",
+              "call": "16.merryweather.speak.1",
+              "actor": "merryweather",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 16,
+              "digest": "dfe404a9f3f9b4ae2507495eb068ee480236c7ca4d624d41594d943252b35999",
+              "recipients": [
+                "holmes",
+                "merryweather",
+                "watson"
+              ]
+            }
+          ],
+          "issues": [
+            [
+              3,
+              "guard_failed"
+            ]
+          ],
+          "counts": {
+            "schedule": 7,
+            "act": 17,
+            "speech": 16,
+            "response": 10,
+            "exchange_end": 6,
+            "scene_progress": 17,
+            "attention": 9,
+            "inspect": 6,
+            "observe": 9,
+            "bid": 2,
+            "guard": 2,
+            "redirect": 4,
+            "commitment": 4,
+            "decision": 7,
+            "leave": 5,
+            "arrive": 5,
+            "setting": 4,
+            "offer": 3,
+            "intention_step": 5,
+            "inference": 1,
+            "revisit": 2,
+            "reflect": 2,
+            "retract": 1,
+            "defer": 2,
+            "repair": 1,
+            "testing": 1,
+            "event": 2,
+            "fieldwork": 1,
+            "due": 1,
+            "depart": 1
+          },
+          "requests": {
+            "ok": 87
+          },
+          "calls": 87,
+          "known": [
+            "ad.appointment",
+            "ad.eligibility",
+            "ad.issue",
+            "ad.offer",
+            "cellar.camera",
+            "cellar.half_wages",
+            "directions.route",
+            "gold.warnings",
+            "hours.no_leave",
+            "hours.shift",
+            "knees.stains",
+            "knees.trouser_wear",
+            "notice.dissolution",
+            "row.frontages",
+            "slabs.crates",
+            "slabs.entry",
+            "slabs.hollow_sound",
+            "weekend.opening_rule"
+          ]
+        },
+        "strategy": "react",
+        "links": [
+          {
+            "id": "E5",
+            "step": 1,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E6",
+            "step": 1,
+            "kind": "speech",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "wilson",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "c1e6c35ffa22f535618c752fcc2185019b636dce6224d732438ed0f119cd2926"
+          },
+          {
+            "id": "E7",
+            "step": 1,
+            "kind": "speech",
+            "at": "baker",
+            "who": "wilson",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "5fa49a3ecfdefe97a3c651bafc3f6a5da6c24b124642d23445361173783bed2b"
+          },
+          {
+            "id": "E8",
+            "step": 1,
+            "kind": "response",
+            "at": "baker",
+            "who": "wilson",
+            "to": [],
+            "question": "E6",
+            "answer": "E7",
+            "via": "点名"
+          },
+          {
+            "id": "E12",
+            "step": 2,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E13",
+            "step": 2,
+            "kind": "inspect",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ]
+          },
+          {
+            "id": "E15",
+            "step": 2,
+            "kind": "bid",
+            "at": "baker",
+            "who": "wilson",
+            "to": []
+          },
+          {
+            "id": "E18",
+            "step": 3,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E19",
+            "step": 3,
+            "kind": "inspect",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ]
+          },
+          {
+            "id": "E26",
+            "step": 4,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E27",
+            "step": 4,
+            "kind": "speech",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "wilson",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "4e60c9696adb199aa92c444f27ce87b4abc7f4425d7e75c9f6d953e84feca943"
+          },
+          {
+            "id": "E28",
+            "step": 4,
+            "kind": "speech",
+            "at": "baker",
+            "who": "wilson",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "c28d1fe5a7a7bee917191fa6ab87428364922b46700496bfdc900baf9380a123"
+          },
+          {
+            "id": "E29",
+            "step": 4,
+            "kind": "response",
+            "at": "baker",
+            "who": "wilson",
+            "to": [],
+            "question": "E27",
+            "answer": "E28",
+            "via": "点名"
+          },
+          {
+            "id": "E30",
+            "step": 4,
+            "kind": "speech",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "wilson",
+            "private": false,
+            "purpose": "ask",
+            "question": false,
+            "digest": "b918efb4d1843f61fe8ceb0f6a551af7c99d641987ad77e1e0cfb08082663284"
+          },
+          {
+            "id": "E31",
+            "step": 4,
+            "kind": "response",
+            "at": "baker",
+            "who": "holmes",
+            "to": [],
+            "question": "E28",
+            "answer": "E30",
+            "via": "接话"
+          },
+          {
+            "id": "E32",
+            "step": 4,
+            "kind": "speech",
+            "at": "baker",
+            "who": "wilson",
+            "to": [
+              "holmes",
+              "watson",
+              "wilson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "6877c15ece288caaf2548724929baaf840cc561e3b8a8c17fa72a53310d571e0"
+          },
+          {
+            "id": "E33",
+            "step": 4,
+            "kind": "response",
+            "at": "baker",
+            "who": "wilson",
+            "to": [],
+            "question": "E30",
+            "answer": "E32",
+            "via": "点名"
+          },
+          {
+            "id": "E38",
+            "step": 5,
+            "kind": "act",
+            "at": "baker",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E41",
+            "step": 5,
+            "kind": "arrive",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E47",
+            "step": 6,
+            "kind": "act",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E50",
+            "step": 6,
+            "kind": "arrive",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E54",
+            "step": 7,
+            "kind": "act",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E55",
+            "step": 7,
+            "kind": "speech",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "clerk",
+            "private": false,
+            "purpose": "question",
+            "question": false,
+            "digest": "8c4f7898f836d0510236043b16a19306332d0a100de44cb9e315aa72cb15bc59"
+          },
+          {
+            "id": "E56",
+            "step": 7,
+            "kind": "speech",
+            "at": "shop",
+            "who": "clerk",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "1b4dcf94b410d19524b87da81906323984bec9cacdae2fd3b91ab1aff25deb5d"
+          },
+          {
+            "id": "E57",
+            "step": 7,
+            "kind": "response",
+            "at": "shop",
+            "who": "clerk",
+            "to": [],
+            "question": "E55",
+            "answer": "E56",
+            "via": "点名"
+          },
+          {
+            "id": "E61",
+            "step": 8,
+            "kind": "act",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E62",
+            "step": 8,
+            "kind": "inspect",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "clerk",
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E65",
+            "step": 8,
+            "kind": "bid",
+            "at": "shop",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E70",
+            "step": 9,
+            "kind": "act",
+            "at": "shop",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E73",
+            "step": 9,
+            "kind": "arrive",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E77",
+            "step": 10,
+            "kind": "act",
+            "at": "square",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E80",
+            "step": 10,
+            "kind": "arrive",
+            "at": "street",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E87",
+            "step": 11,
+            "kind": "act",
+            "at": "street",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E88",
+            "step": 11,
+            "kind": "inspect",
+            "at": "street",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "watson"
+            ]
+          },
+          {
+            "id": "E91",
+            "step": 12,
+            "kind": "act",
+            "at": "street",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E92",
+            "step": 12,
+            "kind": "inspect",
+            "at": "street",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E102",
+            "step": 13,
+            "kind": "act",
+            "at": "street",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E105",
+            "step": 13,
+            "kind": "arrive",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ]
+          },
+          {
+            "id": "E114",
+            "step": 14,
+            "kind": "act",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "say"
+          },
+          {
+            "id": "E115",
+            "step": 14,
+            "kind": "speech",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "merryweather",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "1608d61ec7064b1731c051e6d398ae7b554c306dfb48f6678c651148a6dfadf7"
+          },
+          {
+            "id": "E116",
+            "step": 14,
+            "kind": "speech",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "ask",
+            "question": false,
+            "digest": "5bc4766e6603b2d69b2ddb7b5db3454ab4eba8a27c014991bde92bdcebc05923"
+          },
+          {
+            "id": "E117",
+            "step": 14,
+            "kind": "response",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [],
+            "question": "E115",
+            "answer": "E116",
+            "via": "点名"
+          },
+          {
+            "id": "E118",
+            "step": 14,
+            "kind": "speech",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "merryweather",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "40a05e6803ea3dd3eb98be680d3348777029ae0de044c7bf79ce518311c7f20f"
+          },
+          {
+            "id": "E119",
+            "step": 14,
+            "kind": "response",
+            "at": "bank",
+            "who": "holmes",
+            "to": [],
+            "question": "E116",
+            "answer": "E118",
+            "via": "点名"
+          },
+          {
+            "id": "E120",
+            "step": 14,
+            "kind": "speech",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "393cc5b008bf833213e22b6de0874eff85cb06afa33afe6e092cbe3568113208"
+          },
+          {
+            "id": "E121",
+            "step": 14,
+            "kind": "response",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [],
+            "question": "E118",
+            "answer": "E120",
+            "via": "接话"
+          },
+          {
+            "id": "E125",
+            "step": 15,
+            "kind": "act",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E126",
+            "step": 15,
+            "kind": "speech",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "merryweather",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "4ca50fc67ccaea4a82b5f02ed83c7a6ac43259be75422871b1a8eccffee9ab90"
+          },
+          {
+            "id": "E127",
+            "step": 15,
+            "kind": "speech",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "75ed212f14294818125d4ace6ca282442b54f1bbfed35a736ae01cbf727c0106"
+          },
+          {
+            "id": "E128",
+            "step": 15,
+            "kind": "response",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [],
+            "question": "E126",
+            "answer": "E127",
+            "via": "点名"
+          },
+          {
+            "id": "E137",
+            "step": 16,
+            "kind": "act",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E138",
+            "step": 16,
+            "kind": "speech",
+            "at": "bank",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "merryweather",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "d142a859b6d5418450b9b3ed358b4b0d846385c01c2a504b1bafed89e4eb45a6"
+          },
+          {
+            "id": "E139",
+            "step": 16,
+            "kind": "speech",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [
+              "holmes",
+              "merryweather",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "dfe404a9f3f9b4ae2507495eb068ee480236c7ca4d624d41594d943252b35999"
+          },
+          {
+            "id": "E140",
+            "step": 16,
+            "kind": "response",
+            "at": "bank",
+            "who": "merryweather",
+            "to": [],
+            "question": "E138",
+            "answer": "E139",
+            "via": "点名"
+          },
+          {
+            "id": "E148",
+            "step": 17,
+            "kind": "act",
+            "at": "vault",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E149",
+            "step": 17,
+            "kind": "inspect",
+            "at": "vault",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "reviews": {
+    "archive/league2/script_final_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "32bb2696ee604a328a0c91c26793fb36a15f32a2a5ff83001c4ce86545ed5a04",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010888,
+        "reserved_cny": 0,
+        "input": 3760,
+        "output": 421,
+        "thinking": 0,
+        "ms": 5508
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            5,
+            "威尔逊按经历答钟点与规矩，福尔摩斯追问方式可辨，但银行一段略失其从容。"
+          ],
+          "KB": [
+            3,
+            27,
+            "福尔摩斯由杖声推断地道在背街，属合理推理；但银行董事未问即信，获知过快。"
+          ],
+          "CA": [
+            4,
+            34,
+            "当铺与银行背靠背、石板回声、背街店序相互印证，空间因果链清楚。"
+          ],
+          "CR": [
+            3,
+            23,
+            "敲石板、查背街、访银行均由福尔摩斯主动推进，但银行线收束偏顺。"
+          ],
+          "PC": [
+            3,
+            9,
+            "问答有来有回，但多处重复动作与转场，银行对话稍显拖沓。"
+          ],
+          "IS": [
+            4,
+            17,
+            "石阶磨白、玻璃后昏暗、车夫打盹等细节扎实，时代街景可信。"
+          ],
+          "WQ": [
+            3,
+            11,
+            "袖口磨亮处描写准确，但“动身前往”反复出现，句式单调。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            2,
+            "威尔逊谈半薪与纸笔账符合设定，但福尔摩斯当街大谈金库，稍失谨慎。"
+          ],
+          "KB": [
+            2,
+            7,
+            "福尔摩斯尚未调查便断言银行金库紧邻当铺，来源不足，近乎全知。"
+          ],
+          "CA": [
+            3,
+            5,
+            "由抄书幌子推及地窖尚可，但舰队街与当铺位置关系交代含混。"
+          ],
+          "CR": [
+            3,
+            9,
+            "主动提出请银行派人守地窖，推进有力，但方案来得过于轻巧。"
+          ],
+          "PC": [
+            3,
+            8,
+            "华生接连追问推动对话，节奏紧凑，但解释段落偏长。"
+          ],
+          "IS": [
+            3,
+            6,
+            "霜、白气、靴声营造出秋晨街景，但动作提示略多。"
+          ],
+          "WQ": [
+            3,
+            1,
+            "对白自然，但括号动作密集，个别句子冗长。"
+          ]
+        }
+      }
+    },
+    "archive/league2/script_evolving_final": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "b8f88b15f4a3ed99002497c22fb91c2167238f78868ecc5a704e33f4c7f04ed4",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010566,
+        "reserved_cny": 0,
+        "input": 3759,
+        "output": 381,
+        "thinking": 0,
+        "ms": 5342
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            2,
+            "威尔逊按生意人算账口吻讲伙计来历，福尔摩斯追问后立即行动，均贴合起点。"
+          ],
+          "KB": [
+            4,
+            7,
+            "福尔摩斯由舰队街与当铺不挨着推出银行相邻，来源是已知地址，推断合理。"
+          ],
+          "CA": [
+            4,
+            5,
+            "抄到B字头、幌子支开四小时、地窖通道等前史被后续行动接住。"
+          ],
+          "CR": [
+            4,
+            9,
+            "福尔摩斯主动改拦为守并去银行借人，推进出新的协作方案。"
+          ],
+          "PC": [
+            4,
+            3,
+            "问答后迅速转场，华生接话推动下一步，节奏连贯。"
+          ],
+          "IS": [
+            4,
+            6,
+            "霜、白气、石板靴声与竖领大衣营造出秋日街景。"
+          ],
+          "WQ": [
+            4,
+            5,
+            "对白利落，比喻自然，个别解释稍显直白。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            5,
+            "威尔逊答钟点与罗斯查岗渐稀，符合其经历与语气。"
+          ],
+          "KB": [
+            3,
+            27,
+            "福尔摩斯由杖声推断洞在背街，属合理猜测而非确证。"
+          ],
+          "CA": [
+            4,
+            34,
+            "由招牌顺序比照出银行紧挨当铺，空间因果可追溯。"
+          ],
+          "CR": [
+            3,
+            43,
+            "福尔摩斯改用存小款套问银行作息，有新意但略绕。"
+          ],
+          "PC": [
+            3,
+            13,
+            "问答与勘查交替，但多次重复动身，推进稍显零碎。"
+          ],
+          "IS": [
+            4,
+            14,
+            "旧砖房、金球招牌、磨白石阶等细节有现场感。"
+          ],
+          "WQ": [
+            3,
+            21,
+            "记录式短句准确，但动作与观察偶有标签化重复。"
+          ]
+        }
+      }
+    },
+    "archive/league2/script_grouped_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "grouped",
+        "evolving"
+      ],
+      "input_sha256": "c36d51f5ea8e624b8d747859956e327be9e10489c3103e098630aca5d8d6a174",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011264,
+        "reserved_cny": 0,
+        "input": 3688,
+        "output": 486,
+        "thinking": 0,
+        "ms": 4485
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "福尔摩斯追问罗斯行踪、隔壁地点，符合其查案方式；威尔逊答话也贴合其账目口吻。"
+          ],
+          "KB": [
+            3,
+            2,
+            "福尔摩斯由抄书时段与罗斯缺勤推想，尚属合理；但未交代他如何得知银行位置，知识来源略跳。"
+          ],
+          "CA": [
+            3,
+            17,
+            "从敲石板到背街认招牌，再到确认银行紧邻当铺，空间链条清楚可循。"
+          ],
+          "CR": [
+            3,
+            14,
+            "福尔摩斯主动转往背街、查银行，推进有新意；但部分行动由叙述直接宣布，主动性略弱。"
+          ],
+          "PC": [
+            3,
+            21,
+            "问答与转场交替推进，但银行一段梅里韦瑟追问后福尔摩斯沉默，节奏稍断。"
+          ],
+          "IS": [
+            4,
+            6,
+            "旧砖房、铁栏杆、三只金球与车夫打盹，街景细节扎实，有现场感。"
+          ],
+          "WQ": [
+            3,
+            4,
+            "文字简洁准确，但“福尔摩斯和华生动身前往”重复出现，略显机械。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            2,
+            "福尔摩斯追问伙计来历、威尔逊絮叨半薪与相机，人物口吻可辨；但福尔摩斯当街长篇解释略失含蓄。"
+          ],
+          "KB": [
+            2,
+            7,
+            "福尔摩斯尚未调查便断言银行紧邻当铺、今晚动手，结论来源不足，越出角色应有推断。"
+          ],
+          "CA": [
+            3,
+            5,
+            "从贝克街出门到街上分析，行动连贯；但直接锁定银行金库，缺少中间查证环节。"
+          ],
+          "CR": [
+            3,
+            9,
+            "福尔摩斯提出先找董事、守门拿人，主动推进有新办法；但计划来得过快，问题解决偏顺。"
+          ],
+          "PC": [
+            3,
+            8,
+            "对白一来一往推动出门与计划，节奏流畅；但华生多作应和，问答张力有限。"
+          ],
+          "IS": [
+            3,
+            6,
+            "霜、白气、烟斗与大衣领子营造出秋日街景，但部分动作括号说明稍显堆叠。"
+          ],
+          "WQ": [
+            3,
+            5,
+            "语言自然有表现力，但解释性对白偏长，个别比喻略熟。"
+          ]
+        }
+      }
+    },
+    "archive/league2/script_evolving_grouped": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "grouped"
+      ],
+      "input_sha256": "513f3bdcff87fca04b7f31c770f310e9ef7382c631616e35bbedadd64cfa27ed",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.02174,
+        "reserved_cny": 0,
+        "input": 7374,
+        "output": 874,
+        "thinking": 0,
+        "ms": 10798
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            2,
+            "威尔逊按生意人算账口吻谈半薪、纸笔与伙计来历，符合其利益取舍。"
+          ],
+          "KB": [
+            4,
+            5,
+            "福尔摩斯由抄书幌子推及地窖与银行，线索来自威尔逊所述，未越界。"
+          ],
+          "CA": [
+            4,
+            7,
+            "舰队街幌子、当铺地窖与银行金库位置衔接清楚，行动有因果。"
+          ],
+          "CR": [
+            4,
+            9,
+            "福尔摩斯主动提出先找董事、守门拿人，推进出合理新方案。"
+          ],
+          "PC": [
+            4,
+            8,
+            "问答与赶路交替，华生追问下一步，节奏有推进。"
+          ],
+          "IS": [
+            4,
+            6,
+            "霜、白气、石板路与竖领大衣营造出秋日街景。"
+          ],
+          "WQ": [
+            4,
+            5,
+            "对白利落，比喻自然，个别解释稍显直白。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            2,
+            "威尔逊答话仍带自责与算账口吻，但福尔摩斯多处沉默，主动性偏弱。"
+          ],
+          "KB": [
+            3,
+            13,
+            "敲石板推断地道走向有依据，但银行内试探梅里韦瑟略显绕。"
+          ],
+          "CA": [
+            4,
+            17,
+            "由招牌位置比照出银行紧挨当铺，空间因果可追溯。"
+          ],
+          "CR": [
+            3,
+            14,
+            "福尔摩斯主动转往背街，但斯波尔丁仅指路，新后果有限。"
+          ],
+          "PC": [
+            3,
+            11,
+            "多次重复动身，场景切换频繁而问答推动不足。"
+          ],
+          "IS": [
+            4,
+            15,
+            "背街车马、报童与商号招牌写出时代街景。"
+          ],
+          "WQ": [
+            3,
+            4,
+            "袖口磨亮等细节准确，但记录式短句与重复动身削弱表现力。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/script_coupled_final": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "40687cbe70c25ef7249db57cc04fffc779fd3b1afc8c9479197c8148a0302f3f",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011198,
+        "reserved_cny": 0,
+        "input": 3895,
+        "output": 426,
+        "thinking": 0,
+        "ms": 4196
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            6,
+            "福尔摩斯从伙计到店时间、报纸、相机、地窖迅速串联，符合其敏锐与留一手作风。"
+          ],
+          "KB": [
+            4,
+            4,
+            "福尔摩斯只凭威尔逊口述推断伙计可疑，未越界说出地道或银行，判断有据。"
+          ],
+          "CA": [
+            4,
+            5,
+            "斯波尔丁半薪、相机、地窖与八周抄书时间相互咬合，因果链清楚。"
+          ],
+          "CR": [
+            4,
+            6,
+            "福尔摩斯主动设身份入店盘问，并借问路、问相机布试探，推进自然。"
+          ],
+          "PC": [
+            4,
+            29,
+            "盘问层层递进，从赎当到相机布，每问都引出新信息，节奏紧凑。"
+          ],
+          "IS": [
+            4,
+            27,
+            "旧砖房、三只金球、磨白石阶与膝头污渍等细节营造出街面实感。"
+          ],
+          "WQ": [
+            4,
+            29,
+            "对白利落，福尔摩斯客套中带刺，斯波尔丁答得自然，少有赘语。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            10,
+            "福尔摩斯追问地窖用途与半薪伙计动机，符合其查账式思维。"
+          ],
+          "KB": [
+            4,
+            35,
+            "梅里韦瑟听到铺子紧挨后墙才透露金币警告，信息释放有分寸。"
+          ],
+          "CA": [
+            4,
+            28,
+            "由背街招牌逐一比对，确认银行紧挨当铺，空间推理可追溯。"
+          ],
+          "CR": [
+            4,
+            36,
+            "福尔摩斯主动要求下地库查看石板，把调查推向新现场。"
+          ],
+          "PC": [
+            4,
+            33,
+            "银行经理先质疑来意再引路，问答有阻力也有推进，不空转。"
+          ],
+          "IS": [
+            4,
+            30,
+            "厚门隔声、窄廊铁门、桌上长钥匙，银行内部氛围具体。"
+          ],
+          "WQ": [
+            4,
+            33,
+            "叙述简洁，梅里韦瑟的谨慎措辞与身份相称，表达自然。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/script_final_coupled": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "cfcfc3c082016608a80b2d8e6d6621e439f54ab230f56f60d6eda6e54a6e8d94",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010998,
+        "reserved_cny": 0,
+        "input": 3895,
+        "output": 401,
+        "thinking": 0,
+        "ms": 4388
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            9,
+            "威尔逊按工钱、纸笔账说话，斯波尔丁半薪与地窖细节贴合其利益。"
+          ],
+          "KB": [
+            4,
+            28,
+            "福尔摩斯由街面位置推断银行紧邻当铺，依据可见招牌，未越界。"
+          ],
+          "CA": [
+            4,
+            39,
+            "告示日期、八周抄书、地窖与银行后墙相互衔接，收库时间可追。"
+          ],
+          "CR": [
+            3,
+            36,
+            "福尔摩斯主动查地库石板，但梅里韦瑟被问即带路，推进略顺。"
+          ],
+          "PC": [
+            4,
+            33,
+            "梅里韦瑟先质疑来意再引路，问答有阻力，转场自然。"
+          ],
+          "IS": [
+            4,
+            20,
+            "磨薄沾污的膝部与旧砖广场、金球招牌构成可信街景。"
+          ],
+          "WQ": [
+            4,
+            23,
+            "叙述简洁，街景与对话分明，偶有重复的动身提示。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            5,
+            "威尔逊抱怨倒贴纸笔钱，斯波尔丁一月来店，符合其账目与动机。"
+          ],
+          "KB": [
+            3,
+            6,
+            "福尔摩斯凭一月、报纸、相机即断言三巧，推断略快但来源在场。"
+          ],
+          "CA": [
+            4,
+            30,
+            "旧报日期、地窖放相机布、后巷远近与当铺布局前后照应。"
+          ],
+          "CR": [
+            4,
+            13,
+            "华生主动问称呼，福尔摩斯扮客户，产生新的进门难题。"
+          ],
+          "PC": [
+            4,
+            20,
+            "赎当问答层层试探，斯波尔丁回应推动福尔摩斯继续追问。"
+          ],
+          "IS": [
+            4,
+            22,
+            "玻璃后昏暗柜台与台阶视角具体，门前对话有现场感。"
+          ],
+          "WQ": [
+            4,
+            29,
+            "对白利落，福尔摩斯掩饰自然，个别心理提示稍直露。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/script_coupled_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "92b31535299730b1cafb1d26b9bbf521be2dd12b1e8778b54f9a4508091ec3ff",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011934,
+        "reserved_cny": 0,
+        "input": 3783,
+        "output": 546,
+        "thinking": 0,
+        "ms": 4852
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            6,
+            "福尔摩斯从伙计到店时间、报纸、相机、地窖迅速串联，符合其追问小事的风格；威尔逊的账目口吻也贴切。"
+          ],
+          "KB": [
+            4,
+            4,
+            "福尔摩斯只凭威尔逊转述的伙计细节起疑，未越界说出地道或银行；华生对斯波尔丁的称呼问题也合乎其视野。"
+          ],
+          "CA": [
+            4,
+            5,
+            "斯波尔丁到店一月、报纸、相机、地窖等前史被自然引出，并推动福尔摩斯决定去当铺，因果链清楚。"
+          ],
+          "CR": [
+            4,
+            6,
+            "福尔摩斯主动以客户身份上门，斯波尔丁礼貌应对并透露地窖放相机布，双方各有目的，产生新线索。"
+          ],
+          "PC": [
+            4,
+            20,
+            "问答层层递进，从赎取手续到进柜台查看，再到问路和相机布，节奏紧凑且留下下一步选择。"
+          ],
+          "IS": [
+            4,
+            16,
+            "石阶磨白、玻璃后昏暗、柜台一角等细节营造出当铺门前的现场感，时代氛围较足。"
+          ],
+          "WQ": [
+            4,
+            29,
+            "对白自然，叙述简洁；个别如“一个念头忽然闪过”稍显直白，但整体表达准确。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            7,
+            "福尔摩斯以问路和观察细节试探，斯波尔丁礼貌而警觉地应对，符合各自利益；华生的配合也自然。"
+          ],
+          "KB": [
+            4,
+            10,
+            "福尔摩斯从墙基窄、敲击回声推断地窖通道，依据现场观察而非全知；华生只知膝盖和耳环印，未越界。"
+          ],
+          "CA": [
+            3,
+            11,
+            "敲墙听回声推断地道方向合理，但“往咱们脚这边通”的结论略快，缺少更充分依据；整体仍延续前史。"
+          ],
+          "CR": [
+            4,
+            8,
+            "斯波尔丁主动透露法国经历并借东家快回来结束对话，既推进又制造新疑点，角色有自主性。"
+          ],
+          "PC": [
+            4,
+            9,
+            "街头试探与转场到背面敲墙衔接流畅，问答推动行动，留下下一步探查选择。"
+          ],
+          "IS": [
+            4,
+            11,
+            "枯藤旧墙、背街窄巷、杖尖敲石等细节有画面感，广场背面的环境描写较沉浸。"
+          ],
+          "WQ": [
+            4,
+            7,
+            "文字有表现力，动作与对白交织；个别比喻如“像在数砖缝似的”稍显堆砌，但整体自然。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/script_evolving_coupled": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "d65af77443fe63cc8ee0c0639e5b872d3c45dc20a93b0e80134956f18d06a0ce",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010878,
+        "reserved_cny": 0,
+        "input": 3783,
+        "output": 414,
+        "thinking": 0,
+        "ms": 3829
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            5,
+            "福尔摩斯以问路为名套话，符合其有兴味时客客气气追问小事的语气。"
+          ],
+          "KB": [
+            4,
+            10,
+            "华生只凭亲眼所见推断膝盖与耳环印，未越出角色视野。"
+          ],
+          "CA": [
+            4,
+            11,
+            "敲墙听回声、判断地窖走向，与既定前史中地道已挖到银行下方相衔接。"
+          ],
+          "CR": [
+            4,
+            4,
+            "斯波尔丁主动招呼并借指路试探，双方各有推进，产生新问题。"
+          ],
+          "PC": [
+            4,
+            9,
+            "问答与观察交替推进，从街角到门框再到背街，节奏自然。"
+          ],
+          "IS": [
+            4,
+            11,
+            "旧砖房、三只金球、枯藤旧墙等细节营造出伦敦街巷现场感。"
+          ],
+          "WQ": [
+            4,
+            11,
+            "文字准确有画面，拐杖虚点、绒布绕指等动作简洁传神。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            6,
+            "福尔摩斯迅速锁定伙计并安排暗访，方向合理，但推理推进略显直白。"
+          ],
+          "KB": [
+            3,
+            23,
+            "福尔摩斯由相机与地窖生疑有据，但“念头闪过”稍显跳脱。"
+          ],
+          "CA": [
+            3,
+            27,
+            "裤子膝头磨薄与地道挖掘相呼应，但告示日期等细节未充分展开。"
+          ],
+          "CR": [
+            3,
+            30,
+            "斯波尔丁答话自然，但整体由福尔摩斯单方驱动，伙计主动性有限。"
+          ],
+          "PC": [
+            3,
+            20,
+            "问答推进尚可，但中间插入报头、街景等说明性段落，节奏略断。"
+          ],
+          "IS": [
+            3,
+            16,
+            "石阶磨白、玻璃后昏暗等细节有效，但部分场景切换稍显生硬。"
+          ],
+          "WQ": [
+            3,
+            29,
+            "对白自然，但“一个念头忽然闪过”等叙述偏标签化，表达略平。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/script_final_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "6b424bea05a8b05804bafe52fce94007bc4ace13e55c1b3ecfbf40021697fa6f",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011114,
+        "reserved_cny": 0,
+        "input": 3817,
+        "output": 435,
+        "thinking": 0,
+        "ms": 4433
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            9,
+            "威尔逊按账目和工钱说话，斯波尔丁半薪、拍照钻地窖的细节贴合其动机与身份。"
+          ],
+          "KB": [
+            4,
+            34,
+            "福尔摩斯自报身份并说明替当铺老板而来，梅里韦瑟才透露金币警告，获知有据。"
+          ],
+          "CA": [
+            4,
+            28,
+            "当铺与银行背靠背、周末收库到周一开门，位置和时间链条清楚可续。"
+          ],
+          "CR": [
+            3,
+            36,
+            "福尔摩斯主动追问地库石板，但银行线推进较顺，新问题有限。"
+          ],
+          "PC": [
+            4,
+            33,
+            "梅里韦瑟先质疑来意再引路，问答推动转场，留下下地库的下一步。"
+          ],
+          "IS": [
+            4,
+            20,
+            "膝头磨薄沾污的裤料、铁门钥匙等细节具体，现场感明确。"
+          ],
+          "WQ": [
+            4,
+            13,
+            "砖房、褪色月桂与三只金球简洁有画面，个别转场句略平。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            8,
+            "斯波尔丁以法国耳环旧事圆场并催客离开，符合其掩饰与礼貌。"
+          ],
+          "KB": [
+            3,
+            11,
+            "福尔摩斯凭回声判断地窖通向往脚边，推断有现场依据但结论偏快。"
+          ],
+          "CA": [
+            4,
+            5,
+            "当铺门脸窄一尺、墙基与背街旧墙呼应，空间线索前后咬合。"
+          ],
+          "CR": [
+            4,
+            7,
+            "福尔摩斯借问路、耳环印主动试探，斯波尔丁顺势遮掩，双方各有推进。"
+          ],
+          "PC": [
+            4,
+            9,
+            "问路与盘问交替，斯波尔丁两次收话头，节奏自然并留下绕后动作。"
+          ],
+          "IS": [
+            4,
+            4,
+            "绒布、拐杖虚点石板、枯藤旧墙等动作环境具体可感。"
+          ],
+          "WQ": [
+            4,
+            1,
+            "叙述有质感，但“像在数砖缝似的”等明喻稍密。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/script_evolving_final": {
+      "case": "league",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "6ee5312b19a86f05c0a2f96dc7fa9494590c43d6b4106ad62ed368faf985d5c7",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011122,
+        "reserved_cny": 0,
+        "input": 3817,
+        "output": 436,
+        "thinking": 0,
+        "ms": 3957
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            5,
+            "福尔摩斯借问路套话、观察裤膝，符合其探案方式；斯波尔丁应对自然，未越界。"
+          ],
+          "KB": [
+            4,
+            7,
+            "福尔摩斯从耳环印和裤膝推断，均基于现场观察，未凭空获知地道秘密。"
+          ],
+          "CA": [
+            4,
+            11,
+            "敲墙听回声判断地窖走向，承接前史中地道已挖至银行下方，因果连贯。"
+          ],
+          "CR": [
+            4,
+            4,
+            "斯波尔丁主动招呼并试探来意，福尔摩斯以问路反探，双方各有推进。"
+          ],
+          "PC": [
+            4,
+            9,
+            "问答与观察交替推进，从街角到门框再到背街，节奏紧凑且有下一步。"
+          ],
+          "IS": [
+            4,
+            1,
+            "砖房、金球招牌、拐杖点石板等细节营造出维多利亚街景氛围。"
+          ],
+          "WQ": [
+            4,
+            5,
+            "对白自然，动作描写简洁，个别比喻稍显堆砌但整体流畅。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            9,
+            "威尔逊照实回答伙计情况，福尔摩斯追问合理；但威尔逊主动说出地窖细节略显配合过度。"
+          ],
+          "KB": [
+            3,
+            10,
+            "福尔摩斯从威尔逊口中获知地窖线索，来源清楚；但银行经理迅速透露金币警告稍显轻信。"
+          ],
+          "CA": [
+            4,
+            28,
+            "从当铺到背街再到银行，位置关系逐一核对，空间因果链清晰。"
+          ],
+          "CR": [
+            3,
+            32,
+            "福尔摩斯主动查银行，梅里韦瑟起初警惕后配合，推进合理但略顺遂。"
+          ],
+          "PC": [
+            3,
+            21,
+            "多次重复“动身前往”造成节奏拖沓，问答与行动交替但转场机械。"
+          ],
+          "IS": [
+            3,
+            16,
+            "石阶磨白、柜台昏暗等细节尚可，但巡警踱步、报童叫卖略显标签化。"
+          ],
+          "WQ": [
+            3,
+            21,
+            "叙述平实准确，但“动身前往”反复出现，表达缺乏变化。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/dialogue_coupled_final": {
+      "case": "league",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "ea1b855c714ae2f00c524c124d3523950e9840691afab72421375cd4937ef957",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006066,
+        "reserved_cny": 0,
+        "input": 2193,
+        "output": 210,
+        "thinking": 0,
+        "ms": 2328
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            3,
+            "威尔逊用账目和抱怨说话，斯波尔丁的招呼也利落，但福尔摩斯连珠炮式排比略像总结陈词。"
+          ],
+          "RE": [
+            4,
+            4,
+            "福尔摩斯接住新址扑空，立刻转向伙计，信息推进自然；华生追问称呼也接得紧。"
+          ],
+          "NA": [
+            4,
+            5,
+            "整体像现场谈话，个别排比句稍显用力，但未伤自然度。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            4,
+            "威尔逊报工钱、挑人理由都合身份；福尔摩斯问得客气，但末句反问略露锋芒。"
+          ],
+          "RE": [
+            3,
+            5,
+            "地窖追问有推进，可威尔逊答“想不出不妥”后，福尔摩斯忽然问路，转折偏硬。"
+          ],
+          "NA": [
+            3,
+            7,
+            "问路与指路像为转场硬插，前后对话节奏断了一下。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/dialogue_final_coupled": {
+      "case": "league",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "59aed892c890258c9083090f5ceb630046a4fb67df86512d8676aef7516cd392",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.012132,
+        "reserved_cny": 0,
+        "input": 4386,
+        "output": 420,
+        "thinking": 0,
+        "ms": 5351
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "威尔逊用钟点和工钱说话，符合当铺老板身份；福尔摩斯追问细碎，语气有兴味。"
+          ],
+          "RE": [
+            4,
+            4,
+            "每问都接住前答并推进：从钟点到伙计到地窖，信息层层递进。"
+          ],
+          "NA": [
+            3,
+            7,
+            "问路一句突然跳脱，像为引出斯波尔丁而硬转，稍显机械。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            3,
+            "威尔逊絮叨算账、斯波尔丁礼貌简短，声口区分清楚。"
+          ],
+          "RE": [
+            4,
+            4,
+            "福尔摩斯把“一个月、报纸、相机、地窖”串成推断，回应有力且产生新态度。"
+          ],
+          "NA": [
+            4,
+            5,
+            "华生插问称呼自然，整体像活人对话，仅个别排比略用力。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/dialogue_coupled_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "21a202e0985a336588217c920814025bb9258d703180cb0f40ebd2245575f39c",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00636,
+        "reserved_cny": 0,
+        "input": 2280,
+        "output": 225,
+        "thinking": 0,
+        "ms": 2490
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            3,
+            "威尔逊用账目和倒贴钱说话，斯波尔丁的勤快与地窖细节也贴合身份，但华生那句称呼问得略直。"
+          ],
+          "RE": [
+            4,
+            4,
+            "福尔摩斯把伙计、报纸、相机、地窖串成一条线，并当场布置回店，回应紧凑且推进明确。"
+          ],
+          "NA": [
+            4,
+            2,
+            "对白像人在交谈，追问自然；个别排比如“一个月，一份报纸”稍显用力。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            8,
+            "斯波尔丁招呼利落，又借怀表油凝显出行家口吻，福尔摩斯观察耳环印也合其习惯。"
+          ],
+          "RE": [
+            4,
+            7,
+            "从房子窄一尺转到地窖，再借问路试探伙计，每轮都有新信息，但华生接话略顺。"
+          ],
+          "NA": [
+            4,
+            1,
+            "对话自然，有停顿和绕弯；福尔摩斯开场连讲建筑细节稍像解说。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/dialogue_evolving_coupled": {
+      "case": "league",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "b9d6961db3edacf74081349dc0f5011f8fdf6a5cd68fea03dee0f3e71642c1b6",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.0122,
+        "reserved_cny": 0,
+        "input": 4560,
+        "output": 385,
+        "thinking": 0,
+        "ms": 4053
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            4,
+            "斯波尔丁招呼利落，又带伙计式关切，身份语气贴合。"
+          ],
+          "RE": [
+            4,
+            5,
+            "福尔摩斯借问路试探，对方接话自然，还回赠怀表提醒，有来有往。"
+          ],
+          "NA": [
+            4,
+            6,
+            "对话像街头攀谈，耳环印子引出法国经历，不显生硬。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            3,
+            "威尔逊用账目和纸笔钱说话，福尔摩斯追问伙计，声口可辨。"
+          ],
+          "RE": [
+            4,
+            4,
+            "福尔摩斯把新址扑空转为查伙计，信息推进明确。"
+          ],
+          "NA": [
+            3,
+            4,
+            "“一个月，一份报纸……”排比略用力，整体仍像谈话。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/dialogue_final_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "6cbb8673f9e65484c9202faa60b0bae316b50196bdd7d60f1e6cf605cf1981f0",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006162,
+        "reserved_cny": 0,
+        "input": 2173,
+        "output": 227,
+        "thinking": 0,
+        "ms": 2396
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            4,
+            "威尔逊用账目口吻答话，半份工钱、地窖、相机都像当铺老板的实账，声口稳。"
+          ],
+          "RE": [
+            4,
+            5,
+            "福尔摩斯追问地窖用途，威尔逊以‘想不出不妥’回应，既接话又露出被利用的盲点。"
+          ],
+          "NA": [
+            4,
+            6,
+            "问答推进自然，但‘一步没挪过’与‘因病离开’略像为线索铺路，稍显刻意。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            8,
+            "斯波尔丁答路利落，末句借东家催客，礼貌中带遮掩，符合其身份与意图。"
+          ],
+          "RE": [
+            4,
+            7,
+            "福尔摩斯从问路转到耳环印，斯波尔丁先惊后圆，每轮都有新信息与态度变化。"
+          ],
+          "NA": [
+            3,
+            1,
+            "福尔摩斯开场大段量房说地基，像讲解而非谈话，华生接得也偏顺，稍欠自然。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/dialogue_evolving_final": {
+      "case": "league",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "e3b9c452c5e2ecc122287524fca0ac8b39e44f923ed347b30f71c161a15ed751",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00573,
+        "reserved_cny": 0,
+        "input": 2173,
+        "output": 173,
+        "thinking": 0,
+        "ms": 2070
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            4,
+            "斯波尔丁招呼利落，又带点老练的关切，符合伙计身份。"
+          ],
+          "RE": [
+            4,
+            7,
+            "福尔摩斯借耳环印子试探，斯波尔丁顺势遮掩，回应有来有回。"
+          ],
+          "NA": [
+            4,
+            6,
+            "问路与闲谈自然，修表、配钥匙的细节不显生硬。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            4,
+            "威尔逊答话偏直，斯波尔丁末句过于简省，声口略平。"
+          ],
+          "RE": [
+            3,
+            5,
+            "福尔摩斯连问地窖，威尔逊只解释卖力，未形成有效交锋。"
+          ],
+          "NA": [
+            3,
+            6,
+            "问答清楚，但像逐条核对，缺少谈话的松弛与变化。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/volume_coupled_final": {
+      "case": "league",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "7e4df42c6ecb696b9bbcca7e141ab8c187898cf79468983ee8686a44ba29b431",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006006,
+        "reserved_cny": 0,
+        "input": 2203,
+        "output": 200,
+        "thinking": 0,
+        "ms": 2165
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            3,
+            "威尔逊用账目和抱怨说话，斯波尔丁的勤快与地窖细节也贴合身份；福尔摩斯追问利落。"
+          ],
+          "RE": [
+            4,
+            4,
+            "福尔摩斯接住新址扑空，转而追问伙计，每轮推进新线索，华生末句也自然接话。"
+          ],
+          "NA": [
+            4,
+            5,
+            "对话有生活气，华生问称呼一句尤其自然，未见机械报数。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            4,
+            "威尔逊答话偏整齐，斯波尔丁指路简短合身份，梅里韦瑟的警觉有分寸。"
+          ],
+          "RE": [
+            3,
+            5,
+            "前半问答推进较慢，地窖追问有效；突然转去河岸街和银行，衔接生硬。"
+          ],
+          "NA": [
+            3,
+            7,
+            "问路与银行场景切换突兀，像两段对话拼接，整体仍可读。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/volume_final_coupled": {
+      "case": "league",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "7401220a6f6983c001be60a7438ee1b42bc659c20930ffd35ef4690058e03a77",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.031164,
+        "reserved_cny": 0,
+        "input": 4406,
+        "output": 2794,
+        "thinking": 0,
+        "ms": 11543
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "威尔逊用钟点和工钱说话，符合当铺老板身份；福尔摩斯追问细处也贴切。"
+          ],
+          "RE": [
+            4,
+            4,
+            "伙计半薪、相机、地窖逐层递进，每问都带出新疑点，回应扎实。"
+          ],
+          "NA": [
+            3,
+            7,
+            "问路一句突然插入，前后无过渡，像为引出斯波尔丁硬转场。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            3,
+            "威尔逊絮叨纸笔倒贴、斯波尔丁来历，声口连贯；福尔摩斯收束利落。"
+          ],
+          "RE": [
+            5,
+            4,
+            "从新址扑空转到伙计底细，再定下不露声色的行动，信息与态度层层推进。"
+          ],
+          "NA": [
+            4,
+            5,
+            "华生插问称呼自然，但福尔摩斯连珠排比略用力。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/volume_coupled_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "af20296c2f8a0f105cf6644778d6fe5e7f93f4fec57a8f1ef38286aba2233fdb",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005712,
+        "reserved_cny": 0,
+        "input": 2212,
+        "output": 161,
+        "thinking": 0,
+        "ms": 3936
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            3,
+            "威尔逊的算账口吻和追问地址很贴身份，福尔摩斯追问伙计也自然。"
+          ],
+          "RE": [
+            4,
+            2,
+            "福尔摩斯接住新址扑空，转而问伙计，推进有效。"
+          ],
+          "NA": [
+            4,
+            4,
+            "对白有生活气，列举式台词略密但未失自然。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            8,
+            "斯波尔丁礼貌中带遮掩，福尔摩斯闲问藏锋，声口可辨。"
+          ],
+          "RE": [
+            4,
+            7,
+            "耳环印子引出法国经历，回应有信息增量。"
+          ],
+          "NA": [
+            4,
+            6,
+            "问路与配钥匙的闲谈自然，结尾逐客稍显刻意。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/volume_evolving_coupled": {
+      "case": "league",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "7bccb05dea23c7427f3d2da04f139b498d47fd1709205ca509fc802ab8548edc",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005864,
+        "reserved_cny": 0,
+        "input": 2212,
+        "output": 180,
+        "thinking": 0,
+        "ms": 2223
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            4,
+            "斯波尔丁招呼利落，又借怀表油凝显出行家口吻，身份贴合。"
+          ],
+          "RE": [
+            4,
+            5,
+            "福尔摩斯借问路试探，斯波尔丁接得自然，耳环印子一问一答有新信息。"
+          ],
+          "NA": [
+            4,
+            6,
+            "对话有街面寒暄的松弛感，配钥匙与怀表闲话不显生硬。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            3,
+            "威尔逊拿工钱纸笔算账，抱怨口吻符合当铺老板身份。"
+          ],
+          "RE": [
+            4,
+            4,
+            "福尔摩斯接住地址扑空，转而追问伙计，推进自然。"
+          ],
+          "NA": [
+            3,
+            2,
+            "“翻那背面看不出名堂”被福尔摩斯原句复述，略显机械。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/volume_final_evolving": {
+      "case": "league",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "da7c35066a5e6edca05fbf38c00168c308fcd435bc0d56ec91082a82cc3cec0a",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.012596,
+        "reserved_cny": 0,
+        "input": 4502,
+        "output": 449,
+        "thinking": 0,
+        "ms": 6968
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            2,
+            "威尔逊答话带具体钟点和条件，像当铺老板算账，但略整齐。"
+          ],
+          "RE": [
+            3,
+            5,
+            "福尔摩斯由伙计追问到地窖，层层推进，威尔逊的回应也提供新疑点。"
+          ],
+          "NA": [
+            3,
+            4,
+            "问答自然，但“图他手脚麻利肯领半份工钱”稍显书面，整体尚可。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            8,
+            "斯波尔丁招呼利落、带法国经历，语气有身份感；福尔摩斯观察细。"
+          ],
+          "RE": [
+            4,
+            7,
+            "福尔摩斯从问路转到耳环印，斯波尔丁回避收束，回应有张力。"
+          ],
+          "NA": [
+            4,
+            1,
+            "街景对话自然，福尔摩斯量墙基稍显刻意，但整体流畅。"
+          ]
+        }
+      }
+    },
+    "fresh/league2/volume_evolving_final": {
+      "case": "league",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "6a1a724ab7a9e897d82c74c84ae8caded751febe2f66c352ae2687bd75c9ddca",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00603,
+        "reserved_cny": 0,
+        "input": 2251,
+        "output": 191,
+        "thinking": 0,
+        "ms": 2673
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            4,
+            "斯波尔丁招呼利落又带点卖弄，福尔摩斯客套里藏试探，声口可辨。"
+          ],
+          "RE": [
+            4,
+            5,
+            "问路自然引出耳环印，伙计顺势接话又收住，信息与态度都有推进。"
+          ],
+          "NA": [
+            4,
+            6,
+            "对话像街头闲谈，配钥匙、怀表油凝等细节不显生硬。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            4,
+            "威尔逊答话带账目口吻，但伙计来历说得过于齐整，略像交代资料。"
+          ],
+          "RE": [
+            3,
+            5,
+            "福尔摩斯连问地窖，威尔逊只重复卖力，回应有推进但稍显原地打转。"
+          ],
+          "NA": [
+            3,
+            6,
+            "问路与银行问话衔接突兀，末句盘问偏用力，整体仍可读。"
+          ]
+        }
+      }
+    }
+  },
+  "reader": {
+    "sample": {
+      "source": "ac4f4b8f551662e2d57d4025d3478ff940faf0be815ebfb4c1cce0252fb7ee6e",
+      "edits": {
+        "0": "福尔摩斯把白硬纸板翻过来读一读，上面写着红发会解散，落款一八九〇年十月九日。",
+        "5": "福尔摩斯细读旧报上的招聘启事，《晨报》报头印着一八九〇年四月二十七日，红发会的启事限身心健全、年逾二十一岁的红发男子应征，称凭霍普金斯的遗赠做些轻省差事便可周领四镑，应征者须在星期一上午十一时亲到舰队街教皇巷七号面见邓肯·罗斯。他的手指停在启事末尾，指甲掐进纸面。",
+        "7": "广场四周是两层高的旧砖房，铁栏杆围着一小片荒草和几丛褪了色的月桂，街角的褐色招牌上杰贝兹·威尔逊的名字漆成白字，下面垂着三只金球。车夫停马等客，见两绅士看招牌。",
+        "16": "福尔摩斯侧过身子，隔着门上的玻璃往铺里看，玻璃后面露出半截柜台，再往里就黑了，站在这级台阶上看不清后头的情形。",
+        "20": "福尔摩斯仔细看看当铺伙计的穿戴，那年轻人的裤子一到膝头便皱成一团，两膝的布都磨得很薄，上头沾满了污渍。"
+      },
+      "eligible": 7,
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.004779,
+        "reserved_cny": 0,
+        "input": 1363,
+        "output": 1366,
+        "thinking": 1024,
+        "ms": 13384
+      }
+    },
+    "reviews": {
+      "reader/league2/script_narrated_coupled": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "coupled"
+        ],
+        "input_sha256": "fc6911342347addbab03ad0a2782253cf644cdeaecb7007c749cb8017531a3ec",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010952,
+          "reserved_cny": 0,
+          "input": 3832,
+          "output": 411,
+          "thinking": 0,
+          "ms": 3507
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              5,
+              "福尔摩斯从伙计到店、报纸、相机、地窖串起疑点，符合其追问小事的风格；威尔逊的账目口吻也贴切。"
+            ],
+            "KB": [
+              4,
+              6,
+              "福尔摩斯细读旧报启事，日期与霍普金斯遗赠均有纸面来源，未越界。"
+            ],
+            "CA": [
+              4,
+              4,
+              "斯波尔丁到店一月、报纸与地窖细节前后呼应，支开八周的因果链成立。"
+            ],
+            "CR": [
+              4,
+              5,
+              "福尔摩斯主动决定去当铺并叮嘱保密，推进自然，带来新问题。"
+            ],
+            "PC": [
+              4,
+              3,
+              "问答层层递进，从新址转到伙计，再转场当铺，节奏紧凑。"
+            ],
+            "IS": [
+              4,
+              8,
+              "旧砖房、铁栏杆、三只金球与车夫等细节营造出街景现场感。"
+            ],
+            "WQ": [
+              4,
+              5,
+              "文字简洁，对白有时代味；个别句子如‘指甲掐进纸面’稍显用力。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              6,
+              "福尔摩斯与威尔逊的问答同样贴合人物，保密叮嘱体现其谨慎。"
+            ],
+            "KB": [
+              4,
+              8,
+              "启事内容逐项列出，来源明确，未把传闻当事实。"
+            ],
+            "CA": [
+              4,
+              5,
+              "伙计到店时间、报纸与地窖线索连贯，支撑后续调查。"
+            ],
+            "CR": [
+              4,
+              6,
+              "福尔摩斯主动布置保密并前往当铺，行动有目的性。"
+            ],
+            "PC": [
+              4,
+              4,
+              "对白推动调查，转场清楚；但部分段落切分较碎，节奏略平。"
+            ],
+            "IS": [
+              4,
+              11,
+              "招牌、金球、磨白石阶等细节可信，沉浸感良好。"
+            ],
+            "WQ": [
+              4,
+              9,
+              "表达准确自然；‘指甲掐进纸面’与A同处，稍显重复意象。"
+            ]
+          }
+        }
+      },
+      "reader/league2/script_coupled_narrated": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "coupled",
+          "narrated"
+        ],
+        "input_sha256": "b2f778ea1b45e54526df72fa26bb955db885baab93f86afc103f4628e713dcaa",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010888,
+          "reserved_cny": 0,
+          "input": 3832,
+          "output": 403,
+          "thinking": 0,
+          "ms": 4070
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              6,
+              "福尔摩斯从伙计到店时间、报纸、相机、地窖迅速串联，追问方式符合其兴味与目的。"
+            ],
+            "KB": [
+              4,
+              4,
+              "福尔摩斯只凭威尔逊口述与旧报推断，未越界知道地道或银行内情。"
+            ],
+            "CA": [
+              4,
+              5,
+              "斯波尔丁半薪、相机、地窖等前史细节被自然引出，因果链可追溯。"
+            ],
+            "CR": [
+              4,
+              6,
+              "福尔摩斯主动设客户身份并叮嘱不透露，推进出新的侦查步骤。"
+            ],
+            "PC": [
+              4,
+              13,
+              "华生先问称呼，福尔摩斯即定身份，问答推动转场，节奏紧凑。"
+            ],
+            "IS": [
+              4,
+              11,
+              "旧砖房、褪色月桂、三只金球与磨白石阶，街景具体可信。"
+            ],
+            "WQ": [
+              4,
+              29,
+              "对白自然，但个别叙述如念头闪过略直白，整体准确简洁。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              5,
+              "福尔摩斯同样从伙计、报纸、相机、地窖入手，人物目标与语气可辨。"
+            ],
+            "KB": [
+              4,
+              3,
+              "推断仅基于威尔逊所述与旧报，未引用未获知的地道或银行事实。"
+            ],
+            "CA": [
+              4,
+              4,
+              "前史中半薪伙计、地窖、报纸等细节被连续使用，因果连贯。"
+            ],
+            "CR": [
+              4,
+              5,
+              "福尔摩斯主动定下客户身份并安排回铺观察，推进合理。"
+            ],
+            "PC": [
+              4,
+              9,
+              "华生提问引出伪装方案，随后转场问话，互动顺畅但略少变化。"
+            ],
+            "IS": [
+              4,
+              8,
+              "广场、招牌、车夫与昏暗店门构成具体街景，沉浸感良好。"
+            ],
+            "WQ": [
+              4,
+              23,
+              "文字简洁自然，个别长句信息密集，整体表达稳妥。"
+            ]
+          }
+        }
+      },
+      "reader/league2/script_narrated_final": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "final"
+        ],
+        "input_sha256": "edd5122c61127ee538cdaddfbc23446958d25977ecd518d4ec9c64a623d34dfa",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 2,
+          "ok": 2,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.021912,
+          "reserved_cny": 0,
+          "input": 7732,
+          "output": 806,
+          "thinking": 0,
+          "ms": 7795
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              5,
+              "福尔摩斯从伙计到店时间、报纸、相机、地窖串起疑点，符合其追问小事的风格。"
+            ],
+            "KB": [
+              4,
+              3,
+              "福尔摩斯只凭威尔逊口述推断，未越界；但“指甲掐进纸面”略显过度。"
+            ],
+            "CA": [
+              4,
+              4,
+              "斯波尔丁半薪、相机、地窖与地道前史呼应，因果链清楚。"
+            ],
+            "CR": [
+              4,
+              5,
+              "福尔摩斯主动上门试探，以客户身份套话，推进自然。"
+            ],
+            "PC": [
+              4,
+              16,
+              "问答层层递进，从赎当到地窖，节奏紧凑。"
+            ],
+            "IS": [
+              4,
+              8,
+              "旧砖房、三只金球、磨白石阶等细节有现场感。"
+            ],
+            "WQ": [
+              4,
+              5,
+              "对白利落，但“一个念头忽然闪过”稍显直白。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              9,
+              "威尔逊答话符合其只认工钱与钟点的性格，但福尔摩斯问话偏直白。"
+            ],
+            "KB": [
+              3,
+              34,
+              "福尔摩斯自报身份并提红发当铺，来源合理；但银行经理轻易带看地库略快。"
+            ],
+            "CA": [
+              4,
+              28,
+              "从当铺到银行背街的位置比对，空间因果扎实。"
+            ],
+            "CR": [
+              3,
+              35,
+              "梅里韦瑟主动提警告并带路，推进合理但稍显顺遂。"
+            ],
+            "PC": [
+              3,
+              32,
+              "银行段问答有来有往，但巡警、报童等插入略散。"
+            ],
+            "IS": [
+              4,
+              30,
+              "银行厚门、铁门、长钥匙等细节营造出时代氛围。"
+            ],
+            "WQ": [
+              3,
+              21,
+              "部分转场句重复“动身前往”，表达稍机械。"
+            ]
+          }
+        }
+      },
+      "reader/league2/script_final_narrated": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "final",
+          "narrated"
+        ],
+        "input_sha256": "4f55c82d89c428c7e9fcbff51d35c52819d4ffeb62aa1e33f2e07a24266687f8",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.01122,
+          "reserved_cny": 0,
+          "input": 3866,
+          "output": 436,
+          "thinking": 0,
+          "ms": 4722
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              9,
+              "威尔逊按半薪、相机、地窖等自身利益叙述，斯波尔丁的殷勤也符合其伪装。"
+            ],
+            "KB": [
+              4,
+              34,
+              "福尔摩斯自报身份并说明替威尔逊而来，梅里韦瑟才透露警告，信息来源清楚。"
+            ],
+            "CA": [
+              4,
+              28,
+              "从广场到背街逐一认招牌，确认银行紧挨当铺，空间因果可追溯。"
+            ],
+            "CR": [
+              4,
+              36,
+              "福尔摩斯主动追问地库石板，梅里韦瑟带路，推进出新的查看行动。"
+            ],
+            "PC": [
+              4,
+              33,
+              "梅里韦瑟先质疑来意再引到后头，问答推动转场，留下下地库的下一步。"
+            ],
+            "IS": [
+              4,
+              20,
+              "膝头磨薄沾污的裤子、旧砖房与三只金球等细节，现场感明确。"
+            ],
+            "WQ": [
+              4,
+              23,
+              "叙述简洁，街景与对话交替自然，偶有重复的动身提示。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              4,
+              "威尔逊强调斯波尔丁才来一个月、爱钻地窖，符合其轻信又精打细算的口吻。"
+            ],
+            "KB": [
+              4,
+              5,
+              "福尔摩斯从一个月、报纸、相机、地窖门归纳可疑处，依据均来自威尔逊口述。"
+            ],
+            "CA": [
+              3,
+              17,
+              "当铺玻璃后昏暗、台阶看不清后堂，延续了空间限制，但银行与地窖线索尚未展开。"
+            ],
+            "CR": [
+              4,
+              19,
+              "福尔摩斯借问路和相机布试探斯波尔丁，主动制造盘问机会。"
+            ],
+            "PC": [
+              4,
+              22,
+              "斯波尔丁反问穿戴，福尔摩斯顺势再问相机布，问答有来有回。"
+            ],
+            "IS": [
+              4,
+              8,
+              "旧砖房、褪色月桂、车夫停马等细节营造出街面氛围。"
+            ],
+            "WQ": [
+              3,
+              18,
+              "“一个念头忽然闪过”略显直白，整体对话自然但个别措辞重复。"
+            ]
+          }
+        }
+      },
+      "reader/league2/script_narrated_evolving": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "evolving"
+        ],
+        "input_sha256": "012e0dc6aede1ee202731c9a775dc2375736a212d511d8ef6e95ddbeeb71829c",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.012548,
+          "reserved_cny": 0,
+          "input": 3754,
+          "output": 630,
+          "thinking": 0,
+          "ms": 5960
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              5,
+              "福尔摩斯从伙计到店时间、报纸、相机、地窖门串起疑点，符合其追问小事的风格；威尔逊的抱怨也贴合其算账语气。"
+            ],
+            "KB": [
+              4,
+              3,
+              "福尔摩斯只凭威尔逊口述和旧报推断，未越界；但“指甲掐进纸面”略显先知式紧张，证据稍弱。"
+            ],
+            "CA": [
+              4,
+              4,
+              "斯波尔丁到店一月、爱钻地窖等细节与既定前史衔接，告示日期和地址也延续；但福尔摩斯未解释为何立刻锁定伙计，因果链略跳。"
+            ],
+            "CR": [
+              4,
+              5,
+              "福尔摩斯主动决定去当铺并叮嘱不提斯波尔丁，推动新行动；威尔逊的追问也带出伙计信息，角色有自主推进。"
+            ],
+            "PC": [
+              4,
+              5,
+              "问答层层递进，从伙计来历到地窖，再到动身，节奏紧凑；但后半段重复“动身前往”稍显拖沓。"
+            ],
+            "IS": [
+              4,
+              8,
+              "旧砖房、铁栏杆、三只金球等细节营造出街景；但“车夫停马等客”与后文步行略有出入，沉浸感稍减。"
+            ],
+            "WQ": [
+              4,
+              5,
+              "文字简洁，对话自然；但“一个念头忽然闪过福尔摩斯的脑海”稍显直白，且“动身前往”重复。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              7,
+              "福尔摩斯以问路和观察膝盖、耳环印子试探，符合其街头套话风格；斯波尔丁礼貌应对也贴合其掩饰动机。"
+            ],
+            "KB": [
+              4,
+              8,
+              "福尔摩斯从裤膝磨损和耳环印子推断，未直接引用未知秘密；但“地窖口子就在这底下”的结论略快，证据稍薄。"
+            ],
+            "CA": [
+              4,
+              11,
+              "敲墙听回声、背街窄巷等细节与地道前史呼应；但斯波尔丁主动提“东家快回来了”与既定前史中威尔逊已回当铺问计略有时间矛盾。"
+            ],
+            "CR": [
+              4,
+              9,
+              "福尔摩斯主动绕到背面敲墙，斯波尔丁也以指路和提醒推进互动，双方各有目的，带来新线索。"
+            ],
+            "PC": [
+              4,
+              9,
+              "对话与动作交替，从问路到观察再到绕后，节奏流畅；但部分问答稍显冗长，如耳环话题略偏。"
+            ],
+            "IS": [
+              4,
+              10,
+              "背街枯藤旧墙、敲墙听声等细节有现场感；但“用拐杖尖轻轻点了点脚下的石板”等动作稍显刻意。"
+            ],
+            "WQ": [
+              4,
+              11,
+              "文字生动，比喻如“像在数砖缝似的”有表现力；但个别对话稍显文艺，如“跪得久，藏得深”略像格言。"
+            ]
+          }
+        }
+      },
+      "reader/league2/script_evolving_narrated": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "evolving",
+          "narrated"
+        ],
+        "input_sha256": "583369dbc0e523c9d18c5ae03bba204ff76166b88ff9cfb41d911bd1dca24679",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011156,
+          "reserved_cny": 0,
+          "input": 3754,
+          "output": 456,
+          "thinking": 0,
+          "ms": 4300
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              5,
+              "福尔摩斯借问路探听，又留意裤膝与耳印，符合其查案习惯；威尔逊未出场，稍显单薄。"
+            ],
+            "KB": [
+              4,
+              7,
+              "福尔摩斯从耳环印推断经历，属观察所得；但“早年法国”由斯波尔丁自述，来源清楚。"
+            ],
+            "CA": [
+              4,
+              11,
+              "敲墙听回声推断地窖走向，与既定前史地道方向吻合，因果链可追。"
+            ],
+            "CR": [
+              4,
+              4,
+              "斯波尔丁主动招呼并试探来意，还借耳环印掩饰，推进自然有新意。"
+            ],
+            "PC": [
+              4,
+              9,
+              "问路、观察、退走、敲墙层层递进，节奏紧凑，留下绕后探查的下一步。"
+            ],
+            "IS": [
+              4,
+              1,
+              "砖房、金球招牌、拐杖点石板等细节营造出维多利亚街景。"
+            ],
+            "WQ": [
+              4,
+              5,
+              "对白自然，动作描写有表现力；个别比喻略繁，整体准确。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              4,
+              "威尔逊抱怨纸笔开销、斯波尔丁自述相机与地窖，符合人物利益；福尔摩斯问话稍显直白。"
+            ],
+            "KB": [
+              3,
+              18,
+              "福尔摩斯由“相机、地窖”起疑合理，但“念头闪过”近乎旁白，未给足观察依据。"
+            ],
+            "CA": [
+              3,
+              6,
+              "旧报日期与启事细节延续前文，但“动身前往”重复出现，行动衔接略松。"
+            ],
+            "CR": [
+              3,
+              23,
+              "福尔摩斯借相机布试探地窖，斯波尔丁简短应答，有推进但主动性有限。"
+            ],
+            "PC": [
+              3,
+              11,
+              "问答尚可，但多次插入叙述性“动身前往”，转场重复，节奏稍滞。"
+            ],
+            "IS": [
+              3,
+              8,
+              "广场旧砖房、三只金球等细节到位，但部分场景说明偏静态。"
+            ],
+            "WQ": [
+              3,
+              2,
+              "对白较自然，但“您翻那背面”重复，叙述句偶有生硬。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "symmetric": {
+    "sample": {
+      "source": "644eb165cfb3cecc25d5b9b07c30d7744cd4346d64e786b9bdfdf6efcaa8a61a",
+      "edits": {
+        "3": "福尔摩斯细读旧报上的招聘启事，《晨报》报头印着一八九〇年四月二十七日，红发会的启事限身心健全、年逾二十一岁的红发男子应征，称凭霍普金斯的遗赠做些轻省差事便可周领四镑，应征者须在星期一上午十一时亲到舰队街教皇巷七号面见邓肯·罗斯。",
+        "8": "福尔摩斯和华生起身往萨克斯·科堡广场去。",
+        "9": "广场四周是两层高的旧砖房，铁栏杆围着一小片荒草和几丛褪了色的月桂，街角的褐色招牌上杰贝兹·威尔逊的名字漆成白字，下面垂着三只金球，巡警在广场边缘来回踱步。",
+        "10": "福尔摩斯和华生朝当铺门前走去。",
+        "14": "福尔摩斯仔细看看当铺伙计的穿戴，那年轻人的裤子一到膝头便皱成一团，两膝的布都磨得很薄，上头沾满了污渍。",
+        "16": "福尔摩斯和华生转到广场背街。",
+        "17": "绕过街角，马车的辘辘声盖过了人声，车轮一排挨着一排，行人贴着店窗穿行，高大的商号把方才那几排旧砖屋挡在了背后，报童在背街叫卖午报。",
+        "18": "福尔摩斯沿街逐一认清店家的招牌，从街角依次是莫蒂默烟草店、小报摊、都市郊区银行科堡分行、素食馆和麦克法兰马车厂。",
+        "19": "福尔摩斯比照两条街上各家铺面的位置，科堡分行背后紧挨着威尔逊的当铺。",
+        "20": "福尔摩斯和华生往都市郊区银行科堡分行去。",
+        "21": "厚门一合，街上的喧声就远了，靠墙一条窄廊尽头是一扇沉重的铁门，梅里韦瑟的办公桌上搁着一串长钥匙，银行听差正擦拭柜台铜件。"
+      },
+      "eligible": 13,
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.005842,
+        "reserved_cny": 0,
+        "input": 2004,
+        "output": 1570,
+        "thinking": 1024,
+        "ms": 16836
+      }
+    },
+    "reviews": {
+      "symmetric/league2/script_plain_joint": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "plain",
+          "joint"
+        ],
+        "input_sha256": "519b0d01fbb9016afc63dc75d8ec653e33a9005f978d91976819a91438a155c5",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011046,
+          "reserved_cny": 0,
+          "input": 3839,
+          "output": 421,
+          "thinking": 0,
+          "ms": 3922
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              8,
+              "威尔逊按半薪、纸笔自付的账目说话，斯波尔丁钻地窖的动机也贴合其身份。"
+            ],
+            "KB": [
+              4,
+              22,
+              "福尔摩斯由两条街铺面位置推出银行紧邻当铺，依据来自实地观察而非预知。"
+            ],
+            "CA": [
+              4,
+              30,
+              "告示、旧报日期、地窖与银行后墙层层衔接，梅里韦瑟的警告也接上金币前史。"
+            ],
+            "CR": [
+              4,
+              29,
+              "福尔摩斯主动追问地库石板与周一开门时间，把调查推向可操作的新方向。"
+            ],
+            "PC": [
+              4,
+              31,
+              "问答紧凑，从当铺到银行连续换场，每轮追问都留下下一步行动。"
+            ],
+            "IS": [
+              4,
+              24,
+              "铁门、长钥匙、听差擦铜件等细节营造出银行内景，时代感明确。"
+            ],
+            "WQ": [
+              4,
+              20,
+              "叙述简洁，街景与对话交替自然，偶有重复的转场句但无碍。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              5,
+              "福尔摩斯推断伙计到得巧，符合其敏锐，但当面盘问过密略显急切。"
+            ],
+            "KB": [
+              4,
+              4,
+              "斯波尔丁来店一月、报纸与相机等情报均由威尔逊口述，来源清楚。"
+            ],
+            "CA": [
+              3,
+              18,
+              "地窖线索延续合理，但福尔摩斯在门外即起疑，缺少实地证据支撑。"
+            ],
+            "CR": [
+              4,
+              19,
+              "以问路和当票为借口试探伙计，主动制造接触，带来新互动。"
+            ],
+            "PC": [
+              3,
+              16,
+              "对白往复频繁，但多次围绕穿戴与问路打转，推进稍慢。"
+            ],
+            "IS": [
+              4,
+              12,
+              "石阶磨白、玻璃后昏暗等细节具体，当铺门前氛围可信。"
+            ],
+            "WQ": [
+              3,
+              23,
+              "对话生动，但福尔摩斯连番追问稍显堆叠，个别句子冗长。"
+            ]
+          }
+        }
+      },
+      "symmetric/league2/script_joint_plain": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "joint",
+          "plain"
+        ],
+        "input_sha256": "5d59b12898facea05ceb25bf27353a38f2109c7a382eb9ed48be4bd39976cc61",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.012942,
+          "reserved_cny": 0,
+          "input": 3839,
+          "output": 658,
+          "thinking": 0,
+          "ms": 5872
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              5,
+              "福尔摩斯从伙计到店时间、报纸、相机、地窖迅速串联，符合其推理习惯；但直接向威尔逊点破“到得巧”略早，稍显外露。"
+            ],
+            "KB": [
+              3,
+              5,
+              "福尔摩斯仅凭威尔逊口述便推断伙计可疑，来源充分；但“我这就和华生上您铺子走一趟”未先核实地址与银行关系，判断略快。"
+            ],
+            "CA": [
+              3,
+              21,
+              "裤子膝盖磨薄沾污与地窖挖掘形成可追溯的物证链，因果衔接好；但告示背面地址与工厂一节由威尔逊转述，未与后续银行线扣合。"
+            ],
+            "CR": [
+              4,
+              19,
+              "福尔摩斯以问路试探斯波尔丁对后巷的熟悉程度，主动制造新试探，推进自然；斯波尔丁礼貌应对也符合其掩饰目的。"
+            ],
+            "PC": [
+              4,
+              16,
+              "问答层层递进，从赎取手续到进店查看再到问路，节奏紧凑；但结尾停在问布，下一步选择略弱。"
+            ],
+            "IS": [
+              4,
+              8,
+              "旧砖房、褪色月桂、三只金球、磨白石阶等细节扎实，时代街景可感；部分对白稍长，略压场景。"
+            ],
+            "WQ": [
+              3,
+              18,
+              "文字准确，但“一个念头忽然闪过福尔摩斯的脑海”偏标签化，且与前后具体动作相比显得空泛。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              8,
+              "威尔逊按工钱、钟点、伙计表现作答，符合其利益视角；福尔摩斯追问地窖用途合理，但直接问“为何非钻下去洗照片”略越出当铺老板能答的范围。"
+            ],
+            "KB": [
+              3,
+              22,
+              "福尔摩斯转到背街逐一认招牌后比照位置，得出银行紧挨当铺，来源清楚；但此前未先问威尔逊铺子方位便直接转街，略跳。"
+            ],
+            "CA": [
+              4,
+              22,
+              "从当铺到背街再到银行，空间位置逐层落实，科堡分行紧挨当铺的因果链完整；巡警、报童等细节也延续街景。"
+            ],
+            "CR": [
+              4,
+              28,
+              "梅里韦瑟先拒答再因“紧挨后墙”警觉，主动带路下地库，银行方反应合理且推进新场景；福尔摩斯问钥匙与石板也主动。"
+            ],
+            "PC": [
+              4,
+              26,
+              "银行一段问答有来有往，梅里韦瑟的戒备与松口形成转折；但中段连续转场稍多，节奏略碎。"
+            ],
+            "IS": [
+              4,
+              24,
+              "厚门隔声、窄廊铁门、长钥匙、听差擦铜件等细节具体，银行内部氛围可信；背街商号罗列稍显清单化。"
+            ],
+            "WQ": [
+              3,
+              20,
+              "文字简洁，但“车轮一排挨着一排”等句略堆砌，部分转场句重复“福尔摩斯和华生……去”，表达稍平。"
+            ]
+          }
+        }
+      },
+      "symmetric/league2/script_plain_final": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "plain",
+          "final"
+        ],
+        "input_sha256": "bfd458cb99547dc1ff490d34f41b7ebb68ef02ea38cae1ad038075202a8a6161",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011348,
+          "reserved_cny": 0,
+          "input": 3902,
+          "output": 443,
+          "thinking": 0,
+          "ms": 3960
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              8,
+              "威尔逊对伙计半薪、拍照钻地窖的解释符合其迟钝又护利的性格，未越界。"
+            ],
+            "KB": [
+              4,
+              28,
+              "梅里韦瑟从‘紧挨后墙’联想到金币警告，有银行董事的警觉来源，非凭空知情。"
+            ],
+            "CA": [
+              4,
+              22,
+              "两条街铺面位置比对推出银行紧邻当铺，空间因果链清楚，支撑地道前提。"
+            ],
+            "CR": [
+              4,
+              29,
+              "福尔摩斯主动追问地库石板与周一开门时间，把调查推向守候决策，有新推进。"
+            ],
+            "PC": [
+              4,
+              31,
+              "从盘问威尔逊到实地踏勘、银行问询，问答与转场相互带动，节奏紧凑。"
+            ],
+            "IS": [
+              4,
+              12,
+              "旧砖房、褪色月桂、三只金球与巡警，时代街景具体可感。"
+            ],
+            "WQ": [
+              4,
+              17,
+              "‘裤子一到膝头便皱成一团’观察精准，叙述简洁有福尔摩斯式细节感。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              9,
+              "威尔逊对斯波尔丁半薪与钻地窖的叙述仍可辨认其贪利迟钝，人物成立。"
+            ],
+            "KB": [
+              4,
+              35,
+              "梅里韦瑟因‘紧挨后墙’而提及金币警告，信息有触发来源，未越权。"
+            ],
+            "CA": [
+              4,
+              28,
+              "背街招牌顺序与‘科堡分行背后紧挨当铺’的推断延续了空间因果。"
+            ],
+            "CR": [
+              3,
+              36,
+              "福尔摩斯追问石板与开门时间有推进，但整体较A少一层主动试探，稍平。"
+            ],
+            "PC": [
+              3,
+              21,
+              "场景切分较碎，多次‘动身前往’重复，问答推动尚可但转场略机械。"
+            ],
+            "IS": [
+              4,
+              23,
+              "马车辘辘、报童叫卖午报、商号遮挡旧砖屋，背街氛围到位。"
+            ],
+            "WQ": [
+              3,
+              20,
+              "细节准确但句式偏短促，‘动身前往’反复出现，表达略标签化。"
+            ]
+          }
+        }
+      },
+      "symmetric/league2/script_final_plain": {
+        "case": "league",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "final",
+          "plain"
+        ],
+        "input_sha256": "9fe10e95177cbae3f816484b6855ff2388d288861f53ad269bf6e3a2ea993696",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010756,
+          "reserved_cny": 0,
+          "input": 3902,
+          "output": 369,
+          "thinking": 0,
+          "ms": 3864
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              9,
+              "威尔逊按原著口吻交代伙计半薪、爱拍照钻地窖，利益取舍可辨。"
+            ],
+            "KB": [
+              4,
+              35,
+              "梅里韦瑟由后墙联想金币警告，来源清楚，未越出银行方视野。"
+            ],
+            "CA": [
+              4,
+              28,
+              "两街铺面位置比照后确认银行紧贴当铺，空间因果链完整。"
+            ],
+            "CR": [
+              3,
+              36,
+              "福尔摩斯主动追问地库石板，推进合理但基本沿原作路线。"
+            ],
+            "PC": [
+              4,
+              33,
+              "梅里韦瑟先盘问身份再引路，问答有来有回，转场自然。"
+            ],
+            "IS": [
+              4,
+              20,
+              "膝头磨薄沾污的裤子点出挖掘痕迹，现场细节有说服力。"
+            ],
+            "WQ": [
+              4,
+              23,
+              "背街车马与商号描写简洁，仅个别转场句略机械。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              8,
+              "威尔逊仍以工钱和伙计卖力与否衡量，人物口吻保持稳定。"
+            ],
+            "KB": [
+              4,
+              28,
+              "银行方从后墙邻接联想到金币警告，信息来由交代充分。"
+            ],
+            "CA": [
+              4,
+              22,
+              "招牌次序与背街位置相互印证，为地道推断提供依据。"
+            ],
+            "CR": [
+              3,
+              29,
+              "福尔摩斯转向地库石板，属合理追问，但主动性略平。"
+            ],
+            "PC": [
+              4,
+              26,
+              "梅里韦瑟先质疑来意再放行，对话推动下一步下地库。"
+            ],
+            "IS": [
+              4,
+              20,
+              "午报叫卖与车轮拥挤并置，背街氛围具体可感。"
+            ],
+            "WQ": [
+              4,
+              24,
+              "叙述紧凑，长句信息密集但尚清晰，少有余韵。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "historical": {
+    "scenes": [
+      {
+        "turns": 11,
+        "cast": 4,
+        "changes": 3,
+        "reflections": 0
+      }
+    ],
+    "public_digest": "5cb6867f4b0ac119b0c11fe1edab70c212843146e119ecd07b87d00475cbfdc5",
+    "seed": 20,
+    "calls": 39,
+    "tasks": {
+      "scene_cast": 1,
+      "location_scenario": 1,
+      "motivation_update": 4,
+      "next_character": 11,
+      "interaction_gen": 11,
+      "world_update": 11
+    }
+  },
+  "upstream": {
+    "scenes": [
+      {
+        "turns": 12,
+        "cast": 4,
+        "changes": 2,
+        "reflections": 0
+      }
+    ],
+    "public_digest": "e19d42485fef4060c4f63d9024c29be1d601da5cb124ff51beb813318268e07b",
+    "seed": 8021,
+    "calls": 42,
+    "tasks": {
+      "scene_cast": 1,
+      "location_scenario": 1,
+      "motivation_update": 4,
+      "next_character": 12,
+      "interaction_gen": 12,
+      "world_update": 12
+    }
+  },
+  "intervention": null
+}

@@ -1,0 +1,6276 @@
+{
+  "case": "hound",
+  "replicate": 2,
+  "runs": {
+    "coupled": {
+      "case": "hound",
+      "replicate": 2,
+      "arm": "coupled",
+      "input": "83f6e7e1438e2e6777af99827de289fd5e51b890cc6a84fb4ebfb80093419ab2",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "320ee5eab20966b4d715821e40c3845a9ffd220f502e9a75df0eeb0467006348",
+      "seed": null,
+      "rows": [
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "scene",
+          "text": "开往德文郡的列车上，14:00。"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "dialogue",
+          "text": "华生：“亨利爵士，福尔摩斯先生临别时那句嘱咐，您大概还记着——别一个人出门。我知道这话不该由我重复，可我确实想问您一件小事。您那只黑靴，是什么时候发现不见的？”"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "dialogue",
+          "text": "亨利爵士：“诸位先生，福尔摩斯的话我记着呢。靴子的事——棕的找回来那天，隔天黑的就少了一只，就剩这只左脚的，您要看可以给您瞧。不过华生医生，您特意来问我这个，倒不如直接说，您到底还知道什么？”"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "dialogue",
+          "text": "华生：“福尔摩斯没告诉我他疑心谁，只说我要是知道了，往后写的信里就尽是那位先生了。他嘱咐我写亲眼看见的事，越琐碎越好。”"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "dialogue",
+          "text": "亨利爵士：“知道了。您就照福尔摩斯说的写，越琐碎越好。我在伦敦就说过，谁也拦不住我回祖宅。”"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯回想旅馆里两次丢靴的先后。"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "手记上写着，“我在旅馆见亨利从柜子底下找回了先丢的棕靴。”"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "手记上写着，“发车前我问过亨利，他说另一只旧黑靴仍未找回。”"
+        },
+        {
+          "step": 2,
+          "time": "14:09",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯回忆伦敦街上那辆跟踪亨利的马车。"
+        },
+        {
+          "step": 2,
+          "time": "14:09",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "那天在摄政街，亨利停在橱窗前，双轮马车也停了。车窗里露出一把浓密的黑胡子。车号是二七〇四。事后车夫回忆，那位客人在滑铁卢站下车，留下的姓名竟是歇洛克·福尔摩斯。"
+        },
+        {
+          "step": 2,
+          "time": "14:18",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "福尔摩斯抬手碰了碰自己的下巴，指尖落回衣襟。"
+        },
+        {
+          "step": 3,
+          "time": "14:18",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯取出亨利收到的剪字信，看看信封和正文。"
+        },
+        {
+          "step": 3,
+          "time": "14:18",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。信上写着“若还珍惜自己的性命和神志，就离荒原远些。”拼贴的印刷字中，只有“荒原”一词用墨水写成。"
+        },
+        {
+          "step": 4,
+          "time": "14:27",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯在报摊前逐张翻看报纸的日期和社论栏。"
+        },
+        {
+          "step": 4,
+          "time": "14:27",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "风把报页吹得直翻，福尔摩斯用手掌压住报头。要辨清信上那几个字的出处，还得找寄信时的旧报逐字比过。摊上这几份不足为凭。"
+        },
+        {
+          "step": 5,
+          "time": "14:36",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯动身前往伦敦贝克街。"
+        },
+        {
+          "step": 5,
+          "time": "14:56",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "贝克街的起居室里还散着烟草味。壁炉旁的桌上摊着一幅军用地形图，一角垂在扶手椅上。"
+        },
+        {
+          "step": 6,
+          "time": "14:56",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯摊开军用地形图，核对庄园四周的地势。"
+        },
+        {
+          "step": 6,
+          "time": "14:56",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "巴斯克维尔庄园落在图幅正中，周围是树林。林缘一线右手就是荒原。五英里内仅散着几处人家，格林彭村在一旁，图上没有标出紫杉夹道的名字。"
+        },
+        {
+          "step": 7,
+          "time": "15:05",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯动身前往帕丁顿站台。"
+        },
+        {
+          "step": 8,
+          "time": "15:25",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯动身前往巴斯克维尔庄园。"
+        },
+        {
+          "step": 8,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "scene",
+          "text": "巴斯克维尔庄园，16:00。"
+        },
+        {
+          "step": 8,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "华生：“莫蒂默医生，刚到庄园，我站在大厅里，趁亨利爵士还没走远，想跟您说句话。福尔摩斯临别时嘱咐我，写亲眼看见的事，越琐碎越好。我知道这话不该由我重复，可我确实想问您一件小事。在贝克街时您提到紫杉夹道上的犬印，我记得您念到那里时几乎是在耳语。那印子，您当时是站在什么位置瞧见的？离查尔斯爵士倒下的地方有多远？”"
+        },
+        {
+          "step": 8,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "莫蒂默医生：“约二十码。这件事我在验尸庭上略去了，华生医生——您既然特意趁爵士走开才问，咱们找个没人的地方再说。”"
+        },
+        {
+          "step": 8,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "华生：“您肯说，我就跟您走。不过您那句验尸庭上略去了，倒比二十码更让我在意——您当时是怕说出来多事，还是觉得说了也没用？”"
+        },
+        {
+          "step": 8,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "莫蒂默医生：“怕多事。查尔斯的心脏是事实，脚印也是事实，可这两样搁在一块儿摆到庭上，陪审团要往别处想了。”"
+        },
+        {
+          "step": 8,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "send",
+          "text": "华生封好一封信，交人带走。"
+        },
+        {
+          "step": 8,
+          "time": "18:00",
+          "place": "庄园西回廊",
+          "kind": "scene",
+          "text": "巴里摩尔把燃着的蜡烛举到了西窗玻璃边。"
+        },
+        {
+          "step": 8,
+          "time": "18:25",
+          "place": "巴斯克维尔庄园",
+          "kind": "scene",
+          "text": "巴斯克维尔家的野猪头纹章刻在门柱顶上。橡树夹道尽头，常春藤爬满了正门。大厅里，几根熏黑的橡木大梁高悬在壁炉上方。"
+        },
+        {
+          "step": 8,
+          "time": "18:25",
+          "place": "巴斯克维尔庄园",
+          "kind": "scene",
+          "text": "听差端着银烛台穿过大厅。"
+        },
+        {
+          "step": 8,
+          "time": "18:25",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "亨利爵士：“诸位先生，您亲自跑这一趟，我受宠若惊。不过我刚才在厅里听见莫蒂默医生跟华生医生说的话——那犬印离查尔斯爵士倒下的地方约二十码，验尸庭上却略去了。您来之前已经知道这件事了？您打算让我知道的是什么，打算不让我知道又是什么？”"
+        },
+        {
+          "step": 8,
+          "time": "18:26",
+          "place": "巴斯克维尔庄园",
+          "kind": "action",
+          "text": "福尔摩斯：“犬印的事，莫蒂默医生在贝克街念手稿时就提过，我自然知道。至于打算让您知道什么——等我把该核实的核实完，一件也不会少。倒是有一桩小事，您不妨留意：您那只旧黑靴至今没找回来，棕的那只却回来了。这两件事的先后次序，比犬印离您伯父倒下处多少码更值得琢磨。”"
+        },
+        {
+          "step": 8,
+          "time": "18:26",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "亨利爵士：“福尔摩斯先生，您说核实完一件不会少，我等着。可您刚才那句'先后次序'，倒像已经替我排好了什么。棕靴先丢，黑靴隔天少一只——这两件事的次序，您觉得蹊跷在哪儿？您不妨直说，别让我自己猜。”"
+        },
+        {
+          "step": 8,
+          "time": "18:27",
+          "place": "巴斯克维尔庄园",
+          "kind": "action",
+          "text": "福尔摩斯：“先丢的找回来了，后丢的没回来。拿靴子的人试过一只，发现不合用，才去拿第二只。第二只才是他要的。您替我留意一件事就够了：庄园里有没有人量过您的脚，或者问起过您的鞋码。不必追问是谁，也不必告诉任何人您问过，只把听到的原话记下来就行。”"
+        }
+      ],
+      "ready": true,
+      "characters": 1751,
+      "units": 8,
+      "progress": [
+        {
+          "step": 1,
+          "verified": 2,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 2,
+          "verified": 2,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 3,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 4,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 5,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 6,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 7,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 8,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        }
+      ],
+      "usage": {
+        "calls": 70,
+        "ok": 70,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.216873,
+        "reserved_cny": 0,
+        "input": 137954,
+        "output": 39448,
+        "thinking": 34528,
+        "ms": 490636
+      },
+      "audit": {
+        "usage": {
+          "calls": 70,
+          "ok": 70,
+          "models": [
+            "qwen3.8-flash"
+          ],
+          "estimated_cny": 0.216873,
+          "reserved_cny": 0,
+          "input": 137954,
+          "output": 39448,
+          "thinking": 34528,
+          "ms": 490636
+        },
+        "progress": [
+          {
+            "step": 1,
+            "verified": 2,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 2,
+            "verified": 2,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 3,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 4,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 5,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 6,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 7,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 8,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          }
+        ],
+        "units": 8,
+        "arm": "coupled",
+        "proof": {
+          "steps": [
+            {
+              "step": 1,
+              "event": "E8",
+              "at": "station",
+              "time": "14:00",
+              "tool": "inspect",
+              "action": "boots",
+              "calls": [
+                "1.world.focus.1",
+                "1.holmes.detective.1",
+                "1.watson.initiative.1",
+                "1.watson.speak.1",
+                "1.watson.audit.1",
+                "1.henry.exchange.1",
+                "1.henry.speak.1",
+                "1.henry.audit.1",
+                "1.watson.exchange.1",
+                "1.watson.speak.2",
+                "1.watson.audit.2",
+                "1.watson.speak.3",
+                "1.watson.audit.3",
+                "1.world.floor.1",
+                "1.henry.exchange.2",
+                "1.henry.speak.2",
+                "1.henry.audit.2"
+              ]
+            },
+            {
+              "step": 2,
+              "event": "E23",
+              "at": "station",
+              "time": "14:09",
+              "tool": "inspect",
+              "action": "local.cab",
+              "calls": [
+                "2.holmes.detective.1",
+                "2.narrator.1"
+              ]
+            },
+            {
+              "step": 3,
+              "event": "E29",
+              "at": "station",
+              "time": "14:18",
+              "tool": "inspect",
+              "action": "warning",
+              "calls": [
+                "3.world.focus.1",
+                "3.world.reflect.1",
+                "3.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 4,
+              "event": "E36",
+              "at": "station",
+              "time": "14:27",
+              "tool": "inspect",
+              "action": "probe.newsstand",
+              "calls": [
+                "4.world.reflect.1",
+                "4.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 5,
+              "event": "E44",
+              "at": "station",
+              "time": "14:36",
+              "tool": "move",
+              "action": "london",
+              "calls": [
+                "5.world.focus.1",
+                "5.world.reflect.1",
+                "5.holmes.intention.1"
+              ],
+              "plan": {
+                "source": "5.holmes.intention.1",
+                "goal": "visit.伦敦贝克街",
+                "action": "london"
+              },
+              "intention": {
+                "goal": "visit.伦敦贝克街",
+                "origin": 5,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 6,
+              "event": "E51",
+              "at": "london",
+              "time": "14:56",
+              "tool": "inspect",
+              "action": "field.军用地形图",
+              "calls": [
+                "6.world.focus.1",
+                "6.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 7,
+              "event": "E58",
+              "at": "london",
+              "time": "15:05",
+              "tool": "move",
+              "action": "station",
+              "calls": [
+                "7.world.focus.1",
+                "7.holmes.intention.1"
+              ],
+              "plan": {
+                "source": "7.holmes.intention.1",
+                "goal": "visit.巴斯克维尔庄园",
+                "action": "station"
+              },
+              "intention": {
+                "goal": "visit.巴斯克维尔庄园",
+                "origin": 7,
+                "result": "travelling",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 8,
+              "event": "E65",
+              "at": "station",
+              "time": "15:25",
+              "tool": "move",
+              "action": "hall",
+              "calls": [
+                "8.world.focus.1",
+                "8.watson.initiative.1",
+                "8.watson.speak.1",
+                "8.watson.audit.1",
+                "8.mortimer.exchange.1",
+                "8.mortimer.speak.1",
+                "8.mortimer.audit.1",
+                "8.mortimer.speak.2",
+                "8.mortimer.audit.2",
+                "8.world.floor.1",
+                "8.watson.exchange.1",
+                "8.watson.speak.2",
+                "8.watson.audit.2",
+                "8.mortimer.exchange.2",
+                "8.mortimer.speak.3",
+                "8.mortimer.audit.3",
+                "8.mortimer.speak.4",
+                "8.mortimer.audit.4",
+                "8.henry.dispatch.1",
+                "8.watson.dispatch.1",
+                "8.watson.letter.1",
+                "8.barrymore.dispatch.1",
+                "8.world.offer.1",
+                "8.henry.initiative.1",
+                "8.henry.speak.1",
+                "8.henry.audit.1",
+                "8.mortimer.initiative.1",
+                "8.holmes.exchange.1",
+                "8.holmes.speak.1",
+                "8.holmes.audit.1",
+                "8.world.floor.2",
+                "8.henry.exchange.1",
+                "8.henry.speak.2",
+                "8.henry.audit.2",
+                "8.world.floor.3",
+                "8.holmes.exchange.2",
+                "8.holmes.speak.2",
+                "8.holmes.audit.2"
+              ],
+              "plan": {
+                "source": "7.holmes.intention.1",
+                "goal": "visit.巴斯克维尔庄园",
+                "action": "hall"
+              },
+              "intention": {
+                "goal": "visit.巴斯克维尔庄园",
+                "origin": 7,
+                "result": "visited",
+                "new_information": 0
+              }
+            }
+          ],
+          "choices": [
+            {
+              "step": 5,
+              "goal": "visit.伦敦贝克街"
+            },
+            {
+              "step": 7,
+              "goal": "visit.巴斯克维尔庄园"
+            }
+          ],
+          "voices": [
+            {
+              "event": "E9",
+              "call": "1.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "47e5b125a7d1052635b9b50d1e4b698731c64df4f7b220caad2753383834f3aa",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E10",
+              "call": "1.henry.speak.1",
+              "actor": "henry",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "acc172ef3f8f4fbaf5defc9e9cf384c596e905cff1570f12cf981d196d2a818e",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E14",
+              "call": "1.watson.speak.3",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "9ad5439eeedf89cc2d32ce8a1672edeee78bd4d3ab7470f99d8b45c35ca0ab84",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E16",
+              "call": "1.henry.speak.2",
+              "actor": "henry",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "ddf574c88bef045bb0a59328867d8fb15d5ef517d251efb90b67cf8d2748ea3a",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E72",
+              "call": "8.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "46f0e2cef3158930d5ce2688c39e4191f34a8b6cbcd83e6d3cf70ee3a24dd1d8",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E74",
+              "call": "8.mortimer.speak.2",
+              "actor": "mortimer",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "af35b20d490f603ba6fe53e1450188cd8da8e7248eca807d5eb9d74336152a88",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E77",
+              "call": "8.watson.speak.2",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "0dc2dd87d7bd3af93c218a57038c5847d8fc07022bdb07d69da1cdd79eb6b155",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E80",
+              "call": "8.mortimer.speak.4",
+              "actor": "mortimer",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "8287c1e2eef84abc18a7fa25840fffcd9197f16f42576871b15b8a1c678f0ba8",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E86",
+              "call": "8.watson.letter.1",
+              "actor": "watson",
+              "kind": "letter",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "5ca454a7931dc410a54b6415cb2ff30b057b9aa91c47aed65761fa4c2158e51b",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E103",
+              "call": "8.henry.speak.1",
+              "actor": "henry",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "fb466bffaad294902887e660302720eb77948f8f4171353a91636b985b116bd3",
+              "recipients": [
+                "henry",
+                "holmes",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E107",
+              "call": "8.henry.speak.2",
+              "actor": "henry",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 8,
+              "digest": "fb3553714259ed999bd38dc7e6aed33c132248dbc98f04aca204283c3c7e3f3b",
+              "recipients": [
+                "henry",
+                "holmes",
+                "mortimer",
+                "watson"
+              ]
+            }
+          ],
+          "issues": [],
+          "counts": {
+            "schedule": 12,
+            "focus": 6,
+            "act": 8,
+            "speech": 12,
+            "response": 9,
+            "exchange_end": 3,
+            "rewrite": 3,
+            "remote_return": 2,
+            "inspect": 5,
+            "recall": 2,
+            "scene_progress": 8,
+            "fieldwork": 2,
+            "redirect": 3,
+            "observe": 3,
+            "probe": 1,
+            "commitment": 2,
+            "attention": 3,
+            "leave": 3,
+            "arrive": 4,
+            "setting": 2,
+            "intention_step": 3,
+            "due": 6,
+            "decision": 3,
+            "send": 1,
+            "mutate": 1,
+            "event": 1,
+            "offer": 1,
+            "nominate": 1,
+            "bid": 1,
+            "bid_deferred": 1
+          },
+          "requests": {
+            "ok": 70
+          },
+          "calls": 69,
+          "known": [
+            "boots.black_still_missing",
+            "boots.brown_recovered",
+            "warning.handwritten_moor",
+            "warning.postmark",
+            "warning.warning_words"
+          ]
+        },
+        "strategy": "react",
+        "links": [
+          {
+            "id": "E7",
+            "step": 1,
+            "kind": "focus",
+            "at": "station",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E8",
+            "step": 1,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E9",
+            "step": 1,
+            "kind": "speech",
+            "at": "compartment",
+            "who": "watson",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "henry",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "47e5b125a7d1052635b9b50d1e4b698731c64df4f7b220caad2753383834f3aa"
+          },
+          {
+            "id": "E10",
+            "step": 1,
+            "kind": "speech",
+            "at": "compartment",
+            "who": "henry",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": true,
+            "digest": "acc172ef3f8f4fbaf5defc9e9cf384c596e905cff1570f12cf981d196d2a818e"
+          },
+          {
+            "id": "E11",
+            "step": 1,
+            "kind": "response",
+            "at": "compartment",
+            "who": "henry",
+            "to": [],
+            "question": "E9",
+            "answer": "E10",
+            "via": "点名"
+          },
+          {
+            "id": "E13",
+            "step": 1,
+            "kind": "rewrite",
+            "at": "compartment",
+            "who": "watson",
+            "to": []
+          },
+          {
+            "id": "E14",
+            "step": 1,
+            "kind": "speech",
+            "at": "compartment",
+            "who": "watson",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "henry",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "9ad5439eeedf89cc2d32ce8a1672edeee78bd4d3ab7470f99d8b45c35ca0ab84"
+          },
+          {
+            "id": "E15",
+            "step": 1,
+            "kind": "response",
+            "at": "compartment",
+            "who": "watson",
+            "to": [],
+            "question": "E10",
+            "answer": "E14",
+            "via": "点名"
+          },
+          {
+            "id": "E16",
+            "step": 1,
+            "kind": "speech",
+            "at": "compartment",
+            "who": "henry",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "ddf574c88bef045bb0a59328867d8fb15d5ef517d251efb90b67cf8d2748ea3a"
+          },
+          {
+            "id": "E17",
+            "step": 1,
+            "kind": "response",
+            "at": "compartment",
+            "who": "henry",
+            "to": [],
+            "question": "E14",
+            "answer": "E16",
+            "via": "接话"
+          },
+          {
+            "id": "E19",
+            "step": 1,
+            "kind": "inspect",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E23",
+            "step": 2,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E24",
+            "step": 2,
+            "kind": "inspect",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E28",
+            "step": 3,
+            "kind": "focus",
+            "at": "station",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E29",
+            "step": 3,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E30",
+            "step": 3,
+            "kind": "inspect",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E36",
+            "step": 4,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E37",
+            "step": 4,
+            "kind": "inspect",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E42",
+            "step": 5,
+            "kind": "focus",
+            "at": "station",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": true
+          },
+          {
+            "id": "E44",
+            "step": 5,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E46",
+            "step": 5,
+            "kind": "arrive",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E50",
+            "step": 6,
+            "kind": "focus",
+            "at": "london",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E51",
+            "step": 6,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E52",
+            "step": 6,
+            "kind": "inspect",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E56",
+            "step": 7,
+            "kind": "focus",
+            "at": "london",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E58",
+            "step": 7,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E60",
+            "step": 7,
+            "kind": "arrive",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E63",
+            "step": 8,
+            "kind": "focus",
+            "at": "station",
+            "who": "导演",
+            "to": [
+              "holmes"
+            ],
+            "followed": false
+          },
+          {
+            "id": "E65",
+            "step": 8,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E68",
+            "step": 8,
+            "kind": "arrive",
+            "at": "hall",
+            "who": "henry",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ]
+          },
+          {
+            "id": "E72",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "watson",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "mortimer",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "46f0e2cef3158930d5ce2688c39e4191f34a8b6cbcd83e6d3cf70ee3a24dd1d8"
+          },
+          {
+            "id": "E73",
+            "step": 8,
+            "kind": "rewrite",
+            "at": "hall",
+            "who": "mortimer",
+            "to": []
+          },
+          {
+            "id": "E74",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "af35b20d490f603ba6fe53e1450188cd8da8e7248eca807d5eb9d74336152a88"
+          },
+          {
+            "id": "E75",
+            "step": 8,
+            "kind": "response",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [],
+            "question": "E72",
+            "answer": "E74",
+            "via": "点名"
+          },
+          {
+            "id": "E77",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "watson",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "mortimer",
+            "private": false,
+            "purpose": "reply",
+            "question": true,
+            "digest": "0dc2dd87d7bd3af93c218a57038c5847d8fc07022bdb07d69da1cdd79eb6b155"
+          },
+          {
+            "id": "E78",
+            "step": 8,
+            "kind": "response",
+            "at": "hall",
+            "who": "watson",
+            "to": [],
+            "question": "E74",
+            "answer": "E77",
+            "via": "接话"
+          },
+          {
+            "id": "E79",
+            "step": 8,
+            "kind": "rewrite",
+            "at": "hall",
+            "who": "mortimer",
+            "to": []
+          },
+          {
+            "id": "E80",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "8287c1e2eef84abc18a7fa25840fffcd9197f16f42576871b15b8a1c678f0ba8"
+          },
+          {
+            "id": "E81",
+            "step": 8,
+            "kind": "response",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [],
+            "question": "E77",
+            "answer": "E80",
+            "via": "点名"
+          },
+          {
+            "id": "E96",
+            "step": 8,
+            "kind": "arrive",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "henry",
+              "holmes",
+              "mortimer",
+              "watson"
+            ]
+          },
+          {
+            "id": "E101",
+            "step": 8,
+            "kind": "nominate",
+            "at": "hall",
+            "who": "导演",
+            "to": [],
+            "nominee": "henry",
+            "cue": "E96",
+            "audience": [
+              "henry",
+              "holmes",
+              "mortimer",
+              "watson"
+            ]
+          },
+          {
+            "id": "E102",
+            "step": 8,
+            "kind": "bid",
+            "at": "hall",
+            "who": "henry",
+            "to": []
+          },
+          {
+            "id": "E103",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "henry",
+            "to": [
+              "henry",
+              "holmes",
+              "mortimer",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "fb466bffaad294902887e660302720eb77948f8f4171353a91636b985b116bd3"
+          },
+          {
+            "id": "E105",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "henry",
+              "holmes",
+              "mortimer",
+              "watson"
+            ],
+            "target": "henry",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "7144ab7502b94299f926e542448d184332119db99f94b43b7d636a02e78b4356"
+          },
+          {
+            "id": "E106",
+            "step": 8,
+            "kind": "response",
+            "at": "hall",
+            "who": "holmes",
+            "to": [],
+            "question": "E103",
+            "answer": "E105",
+            "via": "点名"
+          },
+          {
+            "id": "E107",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "henry",
+            "to": [
+              "henry",
+              "holmes",
+              "mortimer",
+              "watson"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "fb3553714259ed999bd38dc7e6aed33c132248dbc98f04aca204283c3c7e3f3b"
+          },
+          {
+            "id": "E108",
+            "step": 8,
+            "kind": "response",
+            "at": "hall",
+            "who": "henry",
+            "to": [],
+            "question": "E105",
+            "answer": "E107",
+            "via": "接话"
+          },
+          {
+            "id": "E109",
+            "step": 8,
+            "kind": "speech",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "henry",
+              "holmes",
+              "mortimer",
+              "watson"
+            ],
+            "target": "henry",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "933ed22f039223e11926b3a197fd9a84420496501df5b534a734440179f91665"
+          },
+          {
+            "id": "E110",
+            "step": 8,
+            "kind": "response",
+            "at": "hall",
+            "who": "holmes",
+            "to": [],
+            "question": "E107",
+            "answer": "E109",
+            "via": "接话"
+          }
+        ]
+      }
+    },
+    "evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "arm": "evolving",
+      "input": "83f6e7e1438e2e6777af99827de289fd5e51b890cc6a84fb4ebfb80093419ab2",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "1de26550ccfff105f3ffe9f4b386716446291341",
+      "seed": 8021,
+      "rows": [
+        {
+          "kind": "interaction",
+          "actor": "亨利爵士",
+          "round": 1,
+          "text": "亨利爵士：（把身子往莫蒂默医生那边倾了倾，膝盖抵着座椅扶手，手里还攥着那顶礼帽没戴）“医生，您方才提到巴里摩尔那晚发现了他主人。我想再细问几句——他当时是怎么发现的？是听见了什么动静，还是照例去廊上查看？那晚查尔斯爵士有没有什么反常的举动，比如提前回了宅子，或者把谁打发出去过？”",
+          "speech": "医生，您方才提到巴里摩尔那晚发现了他主人。我想再细问几句——他当时是怎么发现的？是听见了什么动静，还是照例去廊上查看？那晚查尔斯爵士有没有什么反常的举动，比如提前回了宅子，或者把谁打发出去过？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "莫蒂默医生",
+          "round": 1,
+          "text": "莫蒂默医生：（把膝上那条长耳小狗轻轻放下去，让它蜷在座位角落，自己往前挪了挪，双手交叠搁在拐杖头上）“爵士，您问的这几桩，我得先说清楚——巴里摩尔那晚究竟怎么发现的，我并非亲见。我是第二天一早接到他的信，赶到庄园的。等我到了，人已经躺在那儿了。”（声音低了些，像在复核一份不太完整的病历）“至于查尔斯爵士当晚有没有反常举动——据巴里摩尔后来同我讲的，那天晚饭后查尔斯确实比平日早回了宅子。他平日饭后总要去水松夹道走上一遭，可那天他推说身体乏了，便先进去了。巴里摩尔还提了一句，说爵士在进门前似乎对仆人贝尔说过什么，可具体是什么，他记不真切了。”（顿了一下，目光从亨利脸上移向车窗外掠过的田野）“爵士，我同您说句掏心窝的话。巴里摩尔这个人，我素来是信得过的——四代人在这里做事，品行端正，这我敢打包票。可那晚的事，他讲得……太干净了。一个管家，主人死在自家门外，他竟只肯说\"听见了动静便出去查看\"，仿佛那不过是一桩例行的差事。我同他打交道也有些年头了，他从前不是这样惜字如金的人。”（重新把小狗抱回膝上，手指无意识地顺着它的耳朵捋着）“当然，也许是我多心。丧主在前，下人拘谨些也是常情。可您既然问到了，我便把知道的都摊开给您看。您到了庄园，自己留意便是。”",
+          "speech": "爵士，您问的这几桩，我得先说清楚——巴里摩尔那晚究竟怎么发现的，我并非亲见。我是第二天一早接到他的信，赶到庄园的。等我到了，人已经躺在那儿了。 至于查尔斯爵士当晚有没有反常举动——据巴里摩尔后来同我讲的，那天晚饭后查尔斯确实比平日早回了宅子。他平日饭后总要去水松夹道走上一遭，可那天他推说身体乏了，便先进去了。巴里摩尔还提了一句，说爵士在进门前似乎对仆人贝尔说过什么，可具体是什么，他记不真切了。 爵士，我同您说句掏心窝的话。巴里摩尔这个人，我素来是信得过的——四代人在这里做事，品行端正，这我敢打包票。可那晚的事，他讲得……太干净了。一个管家，主人死在自家门外，他竟只肯说\"听见了动静便出去查看\"，仿佛那不过是一桩例行的差事。我同他打交道也有些年头了，他从前不是这样惜字如金的人。 当然，也许是我多心。丧主在前，下人拘谨些也是常情。可您既然问到了，我便把知道的都摊开给您看。您到了庄园，自己留意便是。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "亨利爵士",
+          "round": 1,
+          "text": "亨利爵士：（把礼帽搁在膝盖上，两只手按住帽檐，拇指来回摩挲）“医生，您说巴里摩尔从前不是这样惜字如金的人——那您同他打交道这些年，他平日是个什么脾性？爱说话？还是本来话就不多，只是从前比现在肯讲？”（身子又往前探了半寸）“还有那个仆人贝尔，您说查尔斯爵士进门前对他说过什么。贝尔是谁？男仆还是女仆？到了庄园我头一个要见的就是他。”",
+          "speech": "医生，您说巴里摩尔从前不是这样惜字如金的人——那您同他打交道这些年，他平日是个什么脾性？爱说话？还是本来话就不多，只是从前比现在肯讲？ 还有那个仆人贝尔，您说查尔斯爵士进门前对他说过什么。贝尔是谁？男仆还是女仆？到了庄园我头一个要见的就是他。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "莫蒂默医生",
+          "round": 1,
+          "text": "莫蒂默医生：（用拐杖头轻轻点了点地板，像是在给一句不太确定的诊断做标记）“巴里摩尔是个恭敬的人。您到了庄园，头一个印象便是这个——他站在那儿，腰板笔直，眼睛看着您下巴底下那一点，从不直视，也从不躲闪。话不多，但句句有分量。我同他打交道这些年，他从未主动同我攀谈过什么私事，可只要我开口问，他答得妥帖，从不含糊。”（声音又压低了半度）“所以您看，问题不在他\"话少\"。他向来话少。问题在于，那晚他该说的话，少了。一个四代人伺候巴斯克维尔家的管家，主人死在门外二十码处——按他的脾性，他该把每一个细节都摆到我面前来，像交账一样。可他没有。他只给了一个骨架，肉全剃干净了。”（把小狗换了个姿势，让它趴在自己腿上）“至于贝尔——是男仆，查尔斯爵士的贴身男仆。爵士生前最信得过的人之一，跟了他有七八年了。您到了庄园，贝尔应当还在。他比巴里摩尔年轻些，也……松快些。若巴里摩尔不肯讲的那部分有人知道，多半在他身上。”（顿了一下，目光重新落回亨利脸上，带着一丝自己都没察觉的犹疑）“爵士，我再多嘴一句。您见了贝尔，不必太急。他若知道什么，自然会讲；他若不知道——或者不敢讲——您逼得越紧，反倒越听不出真假。”",
+          "speech": "巴里摩尔是个恭敬的人。您到了庄园，头一个印象便是这个——他站在那儿，腰板笔直，眼睛看着您下巴底下那一点，从不直视，也从不躲闪。话不多，但句句有分量。我同他打交道这些年，他从未主动同我攀谈过什么私事，可只要我开口问，他答得妥帖，从不含糊。 所以您看，问题不在他\"话少\"。他向来话少。问题在于，那晚他该说的话，少了。一个四代人伺候巴斯克维尔家的管家，主人死在门外二十码处——按他的脾性，他该把每一个细节都摆到我面前来，像交账一样。可他没有。他只给了一个骨架，肉全剃干净了。 至于贝尔——是男仆，查尔斯爵士的贴身男仆。爵士生前最信得过的人之一，跟了他有七八年了。您到了庄园，贝尔应当还在。他比巴里摩尔年轻些，也……松快些。若巴里摩尔不肯讲的那部分有人知道，多半在他身上。 爵士，我再多嘴一句。您见了贝尔，不必太急。他若知道什么，自然会讲；他若不知道——或者不敢讲——您逼得越紧，反倒越听不出真假。"
+        },
+        {
+          "kind": "interaction",
+          "actor": "华生",
+          "round": 1,
+          "text": "华生：（把笔记本翻到新的一页，铅笔尖在指间转了半圈，没有落下去）“医生说得在理。贝尔若是个松快的人，倒不必急——到了庄园，吃饭的时候随口聊几句，比正襟危坐地审问管用得多。”（抬头看了亨利一眼，语气尽量放得随意）“爵士，我倒是好奇一件事。您伯父那天推说乏了，提前回了宅子——您觉得，他是真乏了，还是有什么事要急着办？”",
+          "speech": "医生说得在理。贝尔若是个松快的人，倒不必急——到了庄园，吃饭的时候随口聊几句，比正襟危坐地审问管用得多。 爵士，我倒是好奇一件事。您伯父那天推说乏了，提前回了宅子——您觉得，他是真乏了，还是有什么事要急着办？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "亨利爵士",
+          "round": 1,
+          "text": "亨利爵士：（把礼帽往座位上一搁，两只手摊开，掌心朝上，像在跟华生比划一个道理）“华生先生，您这一问倒问到点子上了。我伯父这个人——我虽没同他长住过，可小时候去庄园住过几回——他是个极有规律的人。几点起，几点用饭，饭后走哪条路，多少步，雷打不动。这样的人忽然说\"乏了\"，那就不是乏了。”（竖起一根手指，点了点空气）“他是心里有事。什么事，我不知道。可一个七十多岁的老头子，在自家门外被人——”（话到这儿忽然咽回去了，下巴收紧，像是自己把那个词咬碎了）“……被人吓死了。那晚他推说乏了，进了宅子，又出来了。他出来做什么？巴里摩尔说他\"听见动静便出去查看\"——可查尔斯爵士自己才是那个从宅子里走出来的人。他出来，是听见了什么，还是去找什么？”",
+          "speech": "华生先生，您这一问倒问到点子上了。我伯父这个人——我虽没同他长住过，可小时候去庄园住过几回——他是个极有规律的人。几点起，几点用饭，饭后走哪条路，多少步，雷打不动。这样的人忽然说\"乏了\"，那就不是乏了。 他是心里有事。什么事，我不知道。可一个七十多岁的老头子，在自家门外被人—— ……被人吓死了。那晚他推说乏了，进了宅子，又出来了。他出来做什么？巴里摩尔说他\"听见动静便出去查看\"——可查尔斯爵士自己才是那个从宅子里走出来的人。他出来，是听见了什么，还是去找什么？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "莫蒂默医生",
+          "round": 1,
+          "text": "莫蒂默医生：（把拐杖横在膝上，两只手按住杖头，拇指慢慢搓着那处磨亮的铜皮）“爵士，您这个推想……我从前也想过。查尔斯进了宅子，又出来。巴里摩尔说听见动静出去查看，可那动静——究竟是谁弄出来的？查尔斯自己出来，是听见了什么，还是赴什么约？”（声音忽然低下去，像怕隔墙有耳似的）“爵士，我有一桩事，验尸庭上没有讲过。当时我赶到，验过尸身，没有外伤。可我在离他倒下的地方约莫二十码远的小径上，看见了一串脚印。”（停了一停，像是在等自己把那句不情愿的话咽下去）“犬的脚印。硕大得很。”（重新抬起头，目光里带着一种连他自己都不愿承认的犹疑）“我同您说句实话——我这个人，行医三十余年，信的是解剖刀和听诊器。可那串脚印……我至今解释不了。我把它留在肚子里，是因为我拿不准自己是不是看花了眼。荒原上的夜气重，月光又斜，二十码外——也许是我多心。”（把小狗往怀里拢了拢，像是要给自己找个依靠）“可您方才那番话，倒叫我不能不想了。查尔斯那晚出来，会不会就是听见了——或者看见了——什么？”",
+          "speech": "爵士，您这个推想……我从前也想过。查尔斯进了宅子，又出来。巴里摩尔说听见动静出去查看，可那动静——究竟是谁弄出来的？查尔斯自己出来，是听见了什么，还是赴什么约？ 爵士，我有一桩事，验尸庭上没有讲过。当时我赶到，验过尸身，没有外伤。可我在离他倒下的地方约莫二十码远的小径上，看见了一串脚印。 犬的脚印。硕大得很。 我同您说句实话——我这个人，行医三十余年，信的是解剖刀和听诊器。可那串脚印……我至今解释不了。我把它留在肚子里，是因为我拿不准自己是不是看花了眼。荒原上的夜气重，月光又斜，二十码外——也许是我多心。 可您方才那番话，倒叫我不能不想了。查尔斯那晚出来，会不会就是听见了——或者看见了——什么？"
+        },
+        {
+          "kind": "interaction",
+          "actor": "亨利爵士",
+          "round": 1,
+          "text": "亨利爵士：（猛地坐直了身子，礼帽从膝盖上滑下去，他也没去捡）“医生，您方才说\"硕大得很\"——多大？您量过没有？”（不等莫蒂默回答，一巴掌拍在座椅扶手上，震得小狗从医生膝头弹起来）“您早该说。验尸庭上您不说，贝克街上您不说，火车开了半个钟头您才说。您同我讲\"也许是我多心\"——多心？您行医三十年，您自己信不信您看见的是真的？”（把身子靠回椅背，胸口起伏了几下，忽然笑了一声，那笑里没什么快活）“诸位先生，我同您说句痛快话。那手稿我听得滚瓜烂熟——雨果·巴斯克维尔，荒原上的黑犬，撕咬咽喉。我从前当它是故事。可您现在告诉我，您亲眼看见了脚印。那好。”（竖起一根手指，戳了戳空气）“我不管它是真是假。我到了巴斯克维尔庄园，头一件事——我要在荒原上走一趟。白天走。”",
+          "speech": "医生，您方才说\"硕大得很\"——多大？您量过没有？ 您早该说。验尸庭上您不说，贝克街上您不说，火车开了半个钟头您才说。您同我讲\"也许是我多心\"——多心？您行医三十年，您自己信不信您看见的是真的？ 诸位先生，我同您说句痛快话。那手稿我听得滚瓜烂熟——雨果·巴斯克维尔，荒原上的黑犬，撕咬咽喉。我从前当它是故事。可您现在告诉我，您亲眼看见了脚印。那好。 我不管它是真是假。我到了巴斯克维尔庄园，头一件事——我要在荒原上走一趟。白天走。"
+        }
+      ],
+      "ready": true,
+      "characters": 2568,
+      "scenes": 1,
+      "units": 8,
+      "usage": {
+        "calls": 30,
+        "ok": 30,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.092766,
+        "reserved_cny": 0,
+        "input": 74404,
+        "output": 12312,
+        "thinking": 8902,
+        "ms": 162626
+      }
+    },
+    "final": {
+      "case": "hound",
+      "replicate": 2,
+      "arm": "final",
+      "input": "83f6e7e1438e2e6777af99827de289fd5e51b890cc6a84fb4ebfb80093419ab2",
+      "model": "qwen3.8-flash",
+      "thinking": true,
+      "kernel": "09f0aeb70b0c29102e213e22622a3813e212915094fb1fe5525d318ed7a8da06",
+      "seed": null,
+      "rows": [
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "scene",
+          "text": "开往德文郡的列车上，14:00。"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "dialogue",
+          "text": "华生：“爵士，站台上那话我本不该多嘴。可到了巴斯克维尔，您当真打算一个人往荒原上去？”"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "开往德文郡的列车上",
+          "kind": "dialogue",
+          "text": "亨利爵士：“站台上那话是福尔摩斯的。你自己到了巴斯克维尔，手里有没有什么新东西要给我看？”"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯回忆伦敦街上那辆跟踪亨利的马车。"
+        },
+        {
+          "step": 1,
+          "time": "14:00",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "那天在摄政街，亨利停在橱窗前，双轮马车也停了。车窗里露出一把浓密的黑胡子。车号是二七〇四。事后车夫回忆，那位客人在滑铁卢站下车，留下的姓名竟是歇洛克·福尔摩斯。"
+        },
+        {
+          "step": 2,
+          "time": "14:09",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯回想旅馆里两次丢靴的先后。"
+        },
+        {
+          "step": 2,
+          "time": "14:09",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "手记上写着，“我在旅馆见亨利从柜子底下找回了先丢的棕靴。”"
+        },
+        {
+          "step": 2,
+          "time": "14:09",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "手记上写着，“发车前我问过亨利，他说另一只旧黑靴仍未找回。”"
+        },
+        {
+          "step": 2,
+          "time": "14:18",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "拇指压住手记某一页的折角。"
+        },
+        {
+          "step": 3,
+          "time": "14:18",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯动身前往伦敦贝克街。"
+        },
+        {
+          "step": 3,
+          "time": "14:38",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "贝克街的起居室里还散着烟草味。壁炉旁的桌上摊着一幅军用地形图，一角垂在扶手椅上。"
+        },
+        {
+          "step": 4,
+          "time": "14:38",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯摊开军用地形图，核对庄园四周的地势。"
+        },
+        {
+          "step": 4,
+          "time": "14:38",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "巴斯克维尔庄园落在图幅正中，周围是树林。林缘一线右手就是荒原。五英里内仅散着几处人家，格林彭村在一旁，图上没有标出紫杉夹道的名字。"
+        },
+        {
+          "step": 5,
+          "time": "14:47",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯取出亨利收到的剪字信，看看信封和正文。"
+        },
+        {
+          "step": 5,
+          "time": "14:47",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。信上写着“若还珍惜自己的性命和神志，就离荒原远些。”拼贴的印刷字中，只有“荒原”一词用墨水写成。"
+        },
+        {
+          "step": 6,
+          "time": "14:56",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯从旧报里找出信上剪下的字句。"
+        },
+        {
+          "step": 6,
+          "time": "14:56",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "信上的印刷词都能在那期《泰晤士报》的保护关税社论中找到。“keep away”和“from the”各剪成一整块，在报上也各自相连。“keep away”这块纸的切边留下两次落剪的接痕。"
+        },
+        {
+          "step": 7,
+          "time": "15:05",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "一个念头忽然闪过福尔摩斯的脑海。两次落剪接痕重叠——是同一把钝剪还是两把不同剪刀？"
+        },
+        {
+          "step": 7,
+          "time": "15:05",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯从纸片上的接痕估量剪刀的刃口。"
+        },
+        {
+          "step": 7,
+          "time": "15:05",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "剪刀的刃口可能很短。"
+        },
+        {
+          "step": 8,
+          "time": "15:14",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯拿放大镜细看信封上的笔迹。"
+        },
+        {
+          "step": 8,
+          "time": "15:14",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "地址的笔画断墨三次，同一个词里还有两处溅点。贴着剪字的信纸有一丝白茉莉香。"
+        },
+        {
+          "step": 9,
+          "time": "15:23",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯查验信纸的气味。"
+        },
+        {
+          "step": 9,
+          "time": "15:23",
+          "place": "伦敦贝克街",
+          "kind": "scene",
+          "text": "纸上那点白茉莉的气味仍能辨认。手边没有可作对照的样品，仅凭香味无法确定是谁寄的。"
+        },
+        {
+          "step": 10,
+          "time": "15:32",
+          "place": "伦敦贝克街",
+          "kind": "action",
+          "text": "福尔摩斯动身前往帕丁顿站台。"
+        },
+        {
+          "step": 11,
+          "time": "15:52",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯翻看报摊上各报的社论，核对那两组相连的字。"
+        },
+        {
+          "step": 11,
+          "time": "15:52",
+          "place": "帕丁顿站台",
+          "kind": "scene",
+          "text": "在那期《泰晤士报》上，两组字各自连在一起。单凭摊头这几份报，仍不能排除别家也用过同样的字句。"
+        },
+        {
+          "step": 11,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "scene",
+          "text": "巴斯克维尔庄园，16:00。"
+        },
+        {
+          "step": 11,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "华生：“莫蒂默医生，您那天晚上在紫杉夹道上瞧见犬印的时候，查尔斯爵士脚上穿的靴子还在不在？”"
+        },
+        {
+          "step": 11,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "莫蒂默医生：“靴子的事我确实记不清了。”"
+        },
+        {
+          "step": 11,
+          "time": "16:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "leave",
+          "text": "华生动身前往庄园西回廊。"
+        },
+        {
+          "step": 12,
+          "time": "16:01",
+          "place": "帕丁顿站台",
+          "kind": "action",
+          "text": "福尔摩斯动身前往巴斯克维尔庄园。"
+        },
+        {
+          "step": 12,
+          "time": "17:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "intend",
+          "text": "亨利爵士取下外套，朝门外望了一眼。"
+        },
+        {
+          "step": 12,
+          "time": "18:00",
+          "place": "巴斯克维尔庄园",
+          "kind": "leave",
+          "text": "亨利爵士动身前往紫杉夹道外的荒原。"
+        },
+        {
+          "step": 12,
+          "time": "19:01",
+          "place": "巴斯克维尔庄园",
+          "kind": "scene",
+          "text": "巴斯克维尔家的野猪头纹章刻在门柱顶上。橡树夹道尽头，常春藤爬满了正门。大厅里，几根熏黑的橡木大梁高悬在壁炉上方。"
+        },
+        {
+          "step": 12,
+          "time": "19:01",
+          "place": "巴斯克维尔庄园",
+          "kind": "scene",
+          "text": "听差端着托盘从走廊经过。"
+        },
+        {
+          "step": 13,
+          "time": "19:01",
+          "place": "巴斯克维尔庄园",
+          "kind": "action",
+          "text": "福尔摩斯：“莫蒂默医生，您说那晚瞧见紫杉夹道上的足印——是从庄园朝荒原那头的，还是从荒原朝庄园这头来的”"
+        },
+        {
+          "step": 13,
+          "time": "19:02",
+          "place": "巴斯克维尔庄园",
+          "kind": "dialogue",
+          "text": "莫蒂默医生：“方向的事我确实记不真切，不敢乱说。可眼下有桩更要紧的——亨利爵士傍晚一个人往荒原去了，天已经擦黑了。”"
+        },
+        {
+          "step": 14,
+          "time": "19:06",
+          "place": "巴斯克维尔庄园",
+          "kind": "scene",
+          "text": "福尔摩斯暗忖，信上独独用墨水写'荒原'，莫蒂默说那晚足印通向夹道尽头——荒原上可还留着别的来路？"
+        },
+        {
+          "step": 14,
+          "time": "19:06",
+          "place": "巴斯克维尔庄园",
+          "kind": "action",
+          "text": "福尔摩斯动身前往紫杉夹道外的荒原。"
+        },
+        {
+          "step": 14,
+          "time": "19:31",
+          "place": "紫杉夹道外的荒原",
+          "kind": "scene",
+          "text": "两堵修剪齐整的紫杉篱夹着一道沙砾路，尽头是座倾颓的凉亭。半途有一扇白木小门，门外的荒原一直铺到山脊下。"
+        },
+        {
+          "step": 15,
+          "time": "19:31",
+          "place": "紫杉夹道外的荒原",
+          "kind": "action",
+          "text": "福尔摩斯对照医生的记述，重走查尔斯最后走过的路。"
+        },
+        {
+          "step": 15,
+          "time": "19:31",
+          "place": "紫杉夹道外的荒原",
+          "kind": "scene",
+          "text": "白木门在紫杉夹道的半途，推门出去便是荒原。照医生的记录，查尔斯手里那支雪茄在这里落了两次灰。过了小门，足迹只剩前掌的印子，一直通向远离宅子的夹道尽头。"
+        },
+        {
+          "step": 16,
+          "time": "19:49",
+          "place": "紫杉夹道外的荒原",
+          "kind": "action",
+          "text": "福尔摩斯从小门走到凉亭，回头辨一辨方向。"
+        },
+        {
+          "step": 16,
+          "time": "19:49",
+          "place": "紫杉夹道外的荒原",
+          "kind": "scene",
+          "text": "凉亭的木头已经朽了。从这里回望，白木小门在夹道半途，庄园正屋在更远的另一头。"
+        },
+        {
+          "step": 17,
+          "time": "19:58",
+          "place": "紫杉夹道外的荒原",
+          "kind": "action",
+          "text": "福尔摩斯在风口停一停，听听荒原上的动静。"
+        },
+        {
+          "step": 17,
+          "time": "19:58",
+          "place": "紫杉夹道外的荒原",
+          "kind": "scene",
+          "text": "一声低吟在荒原上渐渐涨成深沉的怒吼，又低回成断续的呜咽。声音仿佛从四下传来，单凭这一次听不出确切方位。"
+        },
+        {
+          "step": 17,
+          "time": "20:00",
+          "place": "庄园西回廊",
+          "kind": "leave",
+          "text": "华生动身前往巴斯克维尔庄园。"
+        },
+        {
+          "step": 18,
+          "time": "20:07",
+          "place": "紫杉夹道外的荒原",
+          "kind": "action",
+          "text": "福尔摩斯：“斯台普顿小姐，方才那阵低吼您可也听见了？这荒原上入夜常有这类动静吗？”"
+        },
+        {
+          "step": 18,
+          "time": "20:08",
+          "place": "紫杉夹道外的荒原",
+          "kind": "dialogue",
+          "text": "斯台普顿小姐：“听见了。可您该留心的不是那声音，是泥沼——格林彭的小路全靠细杆作记号，浓雾一来就辨不清了，夜里走不得。”"
+        },
+        {
+          "step": 18,
+          "time": "20:08",
+          "place": "紫杉夹道外的荒原",
+          "kind": "action",
+          "text": "福尔摩斯：“您说听见了，可这声音是夜夜都有，还是只在特定的时候才响？”"
+        },
+        {
+          "step": 18,
+          "time": "20:09",
+          "place": "紫杉夹道外的荒原",
+          "kind": "dialogue",
+          "text": "斯台普顿小姐：“说不准。可您若打算夜里再走一趟，泥沼比声音要命得多。”"
+        }
+      ],
+      "ready": true,
+      "characters": 1751,
+      "units": 18,
+      "progress": [
+        {
+          "step": 1,
+          "verified": 0,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 2,
+          "verified": 2,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 3,
+          "verified": 2,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 4,
+          "verified": 2,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 5,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 6,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 7,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 8,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 9,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 10,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 11,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 12,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 13,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 14,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 15,
+          "verified": 13,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 16,
+          "verified": 13,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 17,
+          "verified": 15,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 18,
+          "verified": 16,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        }
+      ],
+      "usage": {
+        "calls": 82,
+        "ok": 82,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.247429,
+        "reserved_cny": 0,
+        "input": 156291,
+        "output": 45332,
+        "thinking": 39184,
+        "ms": 551058
+      },
+      "audit": {
+        "usage": {
+          "calls": 82,
+          "ok": 82,
+          "models": [
+            "qwen3.8-flash"
+          ],
+          "estimated_cny": 0.247429,
+          "reserved_cny": 0,
+          "input": 156291,
+          "output": 45332,
+          "thinking": 39184,
+          "ms": 551058
+        },
+        "progress": [
+          {
+            "step": 1,
+            "verified": 0,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 2,
+            "verified": 2,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 3,
+            "verified": 2,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 4,
+            "verified": 2,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 5,
+            "verified": 5,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 6,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 7,
+            "verified": 8,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 8,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 9,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 10,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 11,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 12,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 13,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 14,
+            "verified": 10,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 15,
+            "verified": 13,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 16,
+            "verified": 13,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 17,
+            "verified": 15,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          },
+          {
+            "step": 18,
+            "verified": 16,
+            "can_solve": false,
+            "concluded": false,
+            "correct": false,
+            "outcome": ""
+          }
+        ],
+        "units": 18,
+        "arm": "final",
+        "proof": {
+          "steps": [
+            {
+              "step": 1,
+              "event": "E7",
+              "at": "station",
+              "time": "14:00",
+              "tool": "inspect",
+              "action": "local.cab",
+              "calls": [
+                "1.holmes.detective.1",
+                "1.watson.initiative.1",
+                "1.watson.speak.1",
+                "1.watson.audit.1",
+                "1.henry.exchange.1",
+                "1.henry.speak.1",
+                "1.henry.audit.1"
+              ]
+            },
+            {
+              "step": 2,
+              "event": "E17",
+              "at": "station",
+              "time": "14:09",
+              "tool": "inspect",
+              "action": "boots",
+              "calls": [
+                "2.holmes.detective.1",
+                "2.holmes.detective.2",
+                "2.narrator.1"
+              ]
+            },
+            {
+              "step": 3,
+              "event": "E23",
+              "at": "station",
+              "time": "14:18",
+              "tool": "move",
+              "action": "london",
+              "calls": [
+                "3.world.reflect.1",
+                "3.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 4,
+              "event": "E28",
+              "at": "london",
+              "time": "14:38",
+              "tool": "inspect",
+              "action": "field.军用地形图",
+              "calls": [
+                "4.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 5,
+              "event": "E34",
+              "at": "london",
+              "time": "14:47",
+              "tool": "inspect",
+              "action": "warning",
+              "calls": [
+                "5.holmes.intention.1"
+              ],
+              "plan": {
+                "source": "5.holmes.intention.1",
+                "goal": "warning",
+                "action": "warning"
+              },
+              "intention": {
+                "goal": "warning",
+                "origin": 5,
+                "result": "attempted",
+                "new_information": 3
+              }
+            },
+            {
+              "step": 6,
+              "event": "E42",
+              "at": "london",
+              "time": "14:56",
+              "tool": "inspect",
+              "action": "article",
+              "calls": [
+                "6.world.reflect.1",
+                "6.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 7,
+              "event": "E51",
+              "at": "london",
+              "time": "15:05",
+              "tool": "inspect",
+              "action": "deduce.article.short_blade",
+              "calls": [
+                "7.world.reflect.1",
+                "7.holmes.detective.1",
+                "7.review.question.1"
+              ]
+            },
+            {
+              "step": 8,
+              "event": "E57",
+              "at": "london",
+              "time": "15:14",
+              "tool": "inspect",
+              "action": "ink",
+              "calls": [
+                "8.world.reflect.1",
+                "8.holmes.intention.1",
+                "8.review.question.1"
+              ],
+              "plan": {
+                "source": "8.holmes.intention.1",
+                "goal": "ink",
+                "action": "ink"
+              },
+              "intention": {
+                "goal": "ink",
+                "origin": 8,
+                "result": "attempted",
+                "new_information": 2
+              }
+            },
+            {
+              "step": 9,
+              "event": "E64",
+              "at": "london",
+              "time": "15:23",
+              "tool": "inspect",
+              "action": "field.信纸的气味",
+              "calls": [
+                "9.world.reflect.1",
+                "9.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 10,
+              "event": "E73",
+              "at": "london",
+              "time": "15:32",
+              "tool": "move",
+              "action": "station",
+              "calls": [
+                "10.holmes.reflect.1",
+                "10.review.account.1",
+                "10.holmes.revise.1",
+                "10.review.account.2",
+                "10.world.reflect.1",
+                "10.holmes.detective.1",
+                "10.world.interpret.1",
+                "10.holmes.detective.2"
+              ]
+            },
+            {
+              "step": 11,
+              "event": "E78",
+              "at": "station",
+              "time": "15:52",
+              "tool": "inspect",
+              "action": "probe.parallel_columns",
+              "calls": [
+                "11.holmes.detective.1",
+                "11.watson.initiative.1",
+                "11.watson.speak.1",
+                "11.watson.audit.1",
+                "11.mortimer.exchange.1",
+                "11.mortimer.speak.1",
+                "11.mortimer.audit.1",
+                "11.watson.dispatch.1",
+                "11.henry.dispatch.1"
+              ]
+            },
+            {
+              "step": 12,
+              "event": "E101",
+              "at": "station",
+              "time": "16:01",
+              "tool": "move",
+              "action": "hall",
+              "calls": [
+                "12.holmes.intention.1",
+                "12.watson.dispatch.1",
+                "12.barrymore.dispatch.1",
+                "12.world.offer.1",
+                "12.mortimer.initiative.1",
+                "12.mortimer.speak.1",
+                "12.mortimer.speak.2"
+              ],
+              "plan": {
+                "source": "12.holmes.intention.1",
+                "goal": "visit.巴斯克维尔庄园",
+                "action": "hall"
+              },
+              "withheld": [
+                {
+                  "actor": "mortimer",
+                  "event": "E127",
+                  "attempts": [
+                    "E125",
+                    "E126"
+                  ]
+                }
+              ],
+              "intention": {
+                "goal": "visit.巴斯克维尔庄园",
+                "origin": 12,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 13,
+              "event": "E131",
+              "at": "hall",
+              "time": "19:01",
+              "tool": "say",
+              "action": "say",
+              "calls": [
+                "13.holmes.detective.1",
+                "13.holmes.repair.1",
+                "13.holmes.audit.1",
+                "13.mortimer.exchange.1",
+                "13.mortimer.speak.1",
+                "13.mortimer.speak.2",
+                "13.mortimer.audit.1"
+              ]
+            },
+            {
+              "step": 14,
+              "event": "E141",
+              "at": "hall",
+              "time": "19:06",
+              "tool": "move",
+              "action": "moor",
+              "calls": [
+                "14.holmes.intention.1",
+                "14.review.question.1"
+              ],
+              "plan": {
+                "source": "14.holmes.intention.1",
+                "goal": "visit.紫杉夹道外的荒原",
+                "action": "moor"
+              },
+              "intention": {
+                "goal": "visit.紫杉夹道外的荒原",
+                "origin": 14,
+                "result": "visited",
+                "new_information": 0
+              }
+            },
+            {
+              "step": 15,
+              "event": "E149",
+              "at": "moor",
+              "time": "19:31",
+              "tool": "inspect",
+              "action": "prints",
+              "calls": [
+                "15.holmes.reflect.1",
+                "15.holmes.detective.1",
+                "15.narrator.1"
+              ]
+            },
+            {
+              "step": 16,
+              "event": "E155",
+              "at": "moor",
+              "time": "19:49",
+              "tool": "inspect",
+              "action": "local.summerhouse",
+              "calls": [
+                "16.holmes.detective.1"
+              ]
+            },
+            {
+              "step": 17,
+              "event": "E162",
+              "at": "moor",
+              "time": "19:58",
+              "tool": "inspect",
+              "action": "howl",
+              "calls": [
+                "17.world.reflect.1",
+                "17.holmes.intention.1",
+                "17.watson.dispatch.1"
+              ],
+              "plan": {
+                "source": "17.holmes.intention.1",
+                "goal": "howl",
+                "action": "howl"
+              },
+              "intention": {
+                "goal": "howl",
+                "origin": 17,
+                "result": "attempted",
+                "new_information": 2
+              }
+            },
+            {
+              "step": 18,
+              "event": "E177",
+              "at": "moor",
+              "time": "20:07",
+              "tool": "ask",
+              "action": "warning_outside",
+              "calls": [
+                "18.holmes.reflect.1",
+                "18.review.account.1",
+                "18.holmes.revise.1",
+                "18.review.account.2",
+                "18.review.intent.1",
+                "18.world.reflect.1",
+                "18.holmes.detective.1",
+                "18.henry.initiative.1",
+                "18.beryl.exchange.1",
+                "18.beryl.speak.1",
+                "18.beryl.audit.1",
+                "18.world.floor.1",
+                "18.holmes.exchange.1",
+                "18.holmes.speak.1",
+                "18.holmes.audit.1",
+                "18.beryl.exchange.2",
+                "18.beryl.speak.2",
+                "18.beryl.audit.2"
+              ]
+            }
+          ],
+          "choices": [
+            {
+              "step": 5,
+              "goal": "warning"
+            },
+            {
+              "step": 8,
+              "goal": "ink"
+            },
+            {
+              "step": 12,
+              "goal": "visit.巴斯克维尔庄园"
+            },
+            {
+              "step": 14,
+              "goal": "visit.紫杉夹道外的荒原"
+            },
+            {
+              "step": 17,
+              "goal": "howl"
+            }
+          ],
+          "voices": [
+            {
+              "event": "E8",
+              "call": "1.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "ddf0a5cde96988ce72391c59f8697e44b43a37bad8bd591e05a76d9472537ddb",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E9",
+              "call": "1.henry.speak.1",
+              "actor": "henry",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 1,
+              "digest": "240931dcf696b0b1147b7850781aaa15cd2db95d34f4c6b82f1caa59c819733b",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E86",
+              "call": "11.watson.speak.1",
+              "actor": "watson",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 11,
+              "digest": "f1e37db4d0a0f9d0866c44d679f48cd925677445ec59b9060011efcfd6476a84",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E88",
+              "call": "11.mortimer.speak.1",
+              "actor": "mortimer",
+              "kind": "speak",
+              "private": false,
+              "excerpt": true,
+              "step": 11,
+              "digest": "2a6b82dd65673741a2b28d098385bdccab92d7e02fbc7a0402f7fe85cc6830a9",
+              "recipients": [
+                "henry",
+                "mortimer",
+                "watson"
+              ]
+            },
+            {
+              "event": "E134",
+              "call": "13.mortimer.speak.2",
+              "actor": "mortimer",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 13,
+              "digest": "bfb99bc77fbd27c46f196b020abd503d7fce1984126feb926850a30023d11229",
+              "recipients": [
+                "holmes",
+                "mortimer"
+              ]
+            },
+            {
+              "event": "E179",
+              "call": "18.beryl.speak.1",
+              "actor": "beryl",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 18,
+              "digest": "6a7e984c2d536e1a7713426d2da18007a1a0c5d52e407e467e21baac48c98465",
+              "recipients": [
+                "beryl",
+                "henry",
+                "holmes"
+              ]
+            },
+            {
+              "event": "E183",
+              "call": "18.beryl.speak.2",
+              "actor": "beryl",
+              "kind": "speak",
+              "private": false,
+              "excerpt": false,
+              "step": 18,
+              "digest": "9add47cfcd3bdb8eed05a6cfe735273c45e0fb2ea60fb6ee850169dd18d9ca21",
+              "recipients": [
+                "beryl",
+                "henry",
+                "holmes"
+              ]
+            }
+          ],
+          "issues": [
+            [
+              10,
+              "open_action_unresolved"
+            ]
+          ],
+          "counts": {
+            "schedule": 16,
+            "act": 18,
+            "speech": 10,
+            "response": 6,
+            "exchange_end": 4,
+            "inspect": 12,
+            "fieldwork": 4,
+            "scene_progress": 18,
+            "departure": 1,
+            "attention": 9,
+            "recall": 2,
+            "redirect": 7,
+            "leave": 7,
+            "arrive": 7,
+            "setting": 3,
+            "commitment": 5,
+            "observe": 11,
+            "intention_step": 5,
+            "thought": 2,
+            "inference": 1,
+            "revisit": 2,
+            "reflect": 3,
+            "defer": 2,
+            "clarify": 1,
+            "probe": 1,
+            "due": 11,
+            "repair": 2,
+            "decision": 5,
+            "intend": 1,
+            "offer": 1,
+            "bid": 1,
+            "rewrite": 3,
+            "withheld": 1,
+            "guard": 1,
+            "event": 2,
+            "retract": 1
+          },
+          "requests": {
+            "ok": 82
+          },
+          "calls": 82,
+          "known": [
+            "article.editorial",
+            "article.joined_words",
+            "article.snips",
+            "boots.black_still_missing",
+            "boots.brown_recovered",
+            "howl.rising_cry",
+            "howl.uncertain_direction",
+            "ink.jessamine",
+            "ink.spatters",
+            "prints.ash_account",
+            "prints.moor_gate",
+            "prints.toes_account",
+            "warning.handwritten_moor",
+            "warning.postmark",
+            "warning.warning_words",
+            "warning_outside.wands"
+          ]
+        },
+        "strategy": "react",
+        "links": [
+          {
+            "id": "E7",
+            "step": 1,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E8",
+            "step": 1,
+            "kind": "speech",
+            "at": "compartment",
+            "who": "watson",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "henry",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "ddf0a5cde96988ce72391c59f8697e44b43a37bad8bd591e05a76d9472537ddb"
+          },
+          {
+            "id": "E9",
+            "step": 1,
+            "kind": "speech",
+            "at": "compartment",
+            "who": "henry",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "ask",
+            "question": true,
+            "digest": "240931dcf696b0b1147b7850781aaa15cd2db95d34f4c6b82f1caa59c819733b"
+          },
+          {
+            "id": "E10",
+            "step": 1,
+            "kind": "response",
+            "at": "compartment",
+            "who": "henry",
+            "to": [],
+            "question": "E8",
+            "answer": "E9",
+            "via": "点名"
+          },
+          {
+            "id": "E12",
+            "step": 1,
+            "kind": "inspect",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E17",
+            "step": 2,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E18",
+            "step": 2,
+            "kind": "inspect",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E23",
+            "step": 3,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E25",
+            "step": 3,
+            "kind": "arrive",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E28",
+            "step": 4,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E29",
+            "step": 4,
+            "kind": "inspect",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E34",
+            "step": 5,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E35",
+            "step": 5,
+            "kind": "inspect",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E42",
+            "step": 6,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E43",
+            "step": 6,
+            "kind": "inspect",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E50",
+            "step": 7,
+            "kind": "thought",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E51",
+            "step": 7,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E52",
+            "step": 7,
+            "kind": "inspect",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E57",
+            "step": 8,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E58",
+            "step": 8,
+            "kind": "inspect",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E64",
+            "step": 9,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E65",
+            "step": 9,
+            "kind": "inspect",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E73",
+            "step": 10,
+            "kind": "act",
+            "at": "london",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E75",
+            "step": 10,
+            "kind": "arrive",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E78",
+            "step": 11,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E79",
+            "step": 11,
+            "kind": "inspect",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E82",
+            "step": 11,
+            "kind": "arrive",
+            "at": "hall",
+            "who": "henry",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ]
+          },
+          {
+            "id": "E86",
+            "step": 11,
+            "kind": "speech",
+            "at": "hall",
+            "who": "watson",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "mortimer",
+            "private": false,
+            "purpose": "initiative",
+            "question": true,
+            "digest": "f1e37db4d0a0f9d0866c44d679f48cd925677445ec59b9060011efcfd6476a84"
+          },
+          {
+            "id": "E88",
+            "step": 11,
+            "kind": "speech",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [
+              "henry",
+              "mortimer",
+              "watson"
+            ],
+            "target": "watson",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "2a6b82dd65673741a2b28d098385bdccab92d7e02fbc7a0402f7fe85cc6830a9"
+          },
+          {
+            "id": "E89",
+            "step": 11,
+            "kind": "response",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [],
+            "question": "E86",
+            "answer": "E88",
+            "via": "点名"
+          },
+          {
+            "id": "E101",
+            "step": 12,
+            "kind": "act",
+            "at": "station",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E104",
+            "step": 12,
+            "kind": "arrive",
+            "at": "gallery",
+            "who": "watson",
+            "to": [
+              "barrymore",
+              "watson"
+            ]
+          },
+          {
+            "id": "E106",
+            "step": 12,
+            "kind": "intend",
+            "at": "hall",
+            "who": "henry",
+            "to": [
+              "henry",
+              "mortimer"
+            ]
+          },
+          {
+            "id": "E118",
+            "step": 12,
+            "kind": "arrive",
+            "at": "moor",
+            "who": "henry",
+            "to": [
+              "beryl",
+              "henry"
+            ]
+          },
+          {
+            "id": "E119",
+            "step": 12,
+            "kind": "arrive",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "mortimer"
+            ]
+          },
+          {
+            "id": "E124",
+            "step": 12,
+            "kind": "bid",
+            "at": "hall",
+            "who": "mortimer",
+            "to": []
+          },
+          {
+            "id": "E125",
+            "step": 12,
+            "kind": "rewrite",
+            "at": "hall",
+            "who": "mortimer",
+            "to": []
+          },
+          {
+            "id": "E126",
+            "step": 12,
+            "kind": "rewrite",
+            "at": "hall",
+            "who": "mortimer",
+            "to": []
+          },
+          {
+            "id": "E127",
+            "step": 12,
+            "kind": "withheld",
+            "at": "hall",
+            "who": "mortimer",
+            "to": []
+          },
+          {
+            "id": "E131",
+            "step": 13,
+            "kind": "act",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "say"
+          },
+          {
+            "id": "E132",
+            "step": 13,
+            "kind": "speech",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "holmes",
+              "mortimer"
+            ],
+            "target": "mortimer",
+            "private": false,
+            "purpose": "question",
+            "question": false,
+            "digest": "12eca34805fa3945331f4dc199a7e901951b6722d94fcb7eb3ad443e5b16b4d4"
+          },
+          {
+            "id": "E133",
+            "step": 13,
+            "kind": "rewrite",
+            "at": "hall",
+            "who": "mortimer",
+            "to": []
+          },
+          {
+            "id": "E134",
+            "step": 13,
+            "kind": "speech",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [
+              "holmes",
+              "mortimer"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "bfb99bc77fbd27c46f196b020abd503d7fce1984126feb926850a30023d11229"
+          },
+          {
+            "id": "E135",
+            "step": 13,
+            "kind": "response",
+            "at": "hall",
+            "who": "mortimer",
+            "to": [],
+            "question": "E132",
+            "answer": "E134",
+            "via": "点名"
+          },
+          {
+            "id": "E140",
+            "step": 14,
+            "kind": "thought",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E141",
+            "step": 14,
+            "kind": "act",
+            "at": "hall",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "move"
+          },
+          {
+            "id": "E143",
+            "step": 14,
+            "kind": "arrive",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "beryl",
+              "henry",
+              "holmes"
+            ]
+          },
+          {
+            "id": "E149",
+            "step": 15,
+            "kind": "act",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E150",
+            "step": 15,
+            "kind": "inspect",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "beryl",
+              "henry",
+              "holmes"
+            ]
+          },
+          {
+            "id": "E155",
+            "step": 16,
+            "kind": "act",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E156",
+            "step": 16,
+            "kind": "inspect",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ]
+          },
+          {
+            "id": "E162",
+            "step": 17,
+            "kind": "act",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "inspect"
+          },
+          {
+            "id": "E163",
+            "step": 17,
+            "kind": "inspect",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "beryl",
+              "henry",
+              "holmes"
+            ]
+          },
+          {
+            "id": "E177",
+            "step": 18,
+            "kind": "act",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "holmes"
+            ],
+            "tool": "ask"
+          },
+          {
+            "id": "E178",
+            "step": 18,
+            "kind": "speech",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "beryl",
+              "henry",
+              "holmes"
+            ],
+            "target": "beryl",
+            "private": false,
+            "purpose": "question",
+            "question": true,
+            "digest": "40748637bea174e08f0e055e6d5dc457726901d94507e51007f1d2cf2cd6bec6"
+          },
+          {
+            "id": "E179",
+            "step": 18,
+            "kind": "speech",
+            "at": "moor",
+            "who": "beryl",
+            "to": [
+              "beryl",
+              "henry",
+              "holmes"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "6a7e984c2d536e1a7713426d2da18007a1a0c5d52e407e467e21baac48c98465"
+          },
+          {
+            "id": "E180",
+            "step": 18,
+            "kind": "response",
+            "at": "moor",
+            "who": "beryl",
+            "to": [],
+            "question": "E178",
+            "answer": "E179",
+            "via": "点名"
+          },
+          {
+            "id": "E181",
+            "step": 18,
+            "kind": "speech",
+            "at": "moor",
+            "who": "holmes",
+            "to": [
+              "beryl",
+              "henry",
+              "holmes"
+            ],
+            "target": "beryl",
+            "private": false,
+            "purpose": "ask",
+            "question": true,
+            "digest": "3f2e1411ccc0d90ee49229214052cb167ed23d69d7e837dd276e1626f210c160"
+          },
+          {
+            "id": "E182",
+            "step": 18,
+            "kind": "response",
+            "at": "moor",
+            "who": "holmes",
+            "to": [],
+            "question": "E179",
+            "answer": "E181",
+            "via": "接话"
+          },
+          {
+            "id": "E183",
+            "step": 18,
+            "kind": "speech",
+            "at": "moor",
+            "who": "beryl",
+            "to": [
+              "beryl",
+              "henry",
+              "holmes"
+            ],
+            "target": "holmes",
+            "private": false,
+            "purpose": "reply",
+            "question": false,
+            "digest": "9add47cfcd3bdb8eed05a6cfe735273c45e0fb2ea60fb6ee850169dd18d9ca21"
+          },
+          {
+            "id": "E184",
+            "step": 18,
+            "kind": "response",
+            "at": "moor",
+            "who": "beryl",
+            "to": [],
+            "question": "E181",
+            "answer": "E183",
+            "via": "点名"
+          }
+        ]
+      }
+    }
+  },
+  "reviews": {
+    "archive/hound2/script_final_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "6d18c91ca81a094cbf1089a3313afcd88c45c7beecccc567f3158791cb8651ba",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.01143,
+        "reserved_cny": 0,
+        "input": 4031,
+        "output": 421,
+        "thinking": 0,
+        "ms": 5090
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            33,
+            "福尔摩斯在站台已发车后仍与亨利对话，位置与时间略乱，但查验靴子符合其细察动机。"
+          ],
+          "KB": [
+            4,
+            12,
+            "福尔摩斯从旧报比对剪字来源，有物证支撑，未越界。"
+          ],
+          "CA": [
+            2,
+            24,
+            "火车已离站，福尔摩斯却动身去庄园，随后又出现在站台与车厢，空间衔接明显断裂。"
+          ],
+          "CR": [
+            3,
+            35,
+            "福尔摩斯主动查靴内印记，推进新线索，但整体多为查验清单。"
+          ],
+          "PC": [
+            2,
+            21,
+            "场景在列车、贝克街、庄园、荒原间频繁跳切，问答少承接，节奏零散。"
+          ],
+          "IS": [
+            3,
+            42,
+            "紫杉夹道与白木门细节具体，但多处转场突兀削弱现场感。"
+          ],
+          "WQ": [
+            3,
+            7,
+            "手记与对白简洁，但“动身前往”重复，部分记录像提纲。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            7,
+            "亨利直爽、不愿被当囚犯，华生留心记录，莫蒂默谨慎，均贴合起点。"
+          ],
+          "KB": [
+            3,
+            6,
+            "华生由积灰推测钟停时间并自认记不清，区分了猜测与事实。"
+          ],
+          "CA": [
+            3,
+            8,
+            "书房、风灯、座钟灰等物件连贯，但华生提灯离开后莫蒂默到场略快。"
+          ],
+          "CR": [
+            4,
+            7,
+            "亨利主动要见莫蒂默、不愿独处，带出新的陪伴需求与书房疑点。"
+          ],
+          "PC": [
+            4,
+            8,
+            "问答与行动交替推进，换人自然，留下莫蒂默低语作下一步。"
+          ],
+          "IS": [
+            4,
+            5,
+            "风灯、石板回声、落灰座钟与肖像营造出庄园夜访氛围。"
+          ],
+          "WQ": [
+            3,
+            1,
+            "动作细节丰富，但括号内叙述偏长，个别句子堆叠。"
+          ]
+        }
+      }
+    },
+    "archive/hound2/script_evolving_final": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "dedc5f37476cfd07558879b6ed163b004be658c714a4d775d14645246b3a608d",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010908,
+        "reserved_cny": 0,
+        "input": 4030,
+        "output": 356,
+        "thinking": 0,
+        "ms": 4946
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            7,
+            "亨利直爽、不愿被当病人，与华生谨慎记录的分工清楚。"
+          ],
+          "KB": [
+            4,
+            6,
+            "华生由积灰推断钟停，并自认记不清验尸细节，边界稳。"
+          ],
+          "CA": [
+            4,
+            4,
+            "巴里摩尔领路、开书房，与到宅时间和管家身份相扣。"
+          ],
+          "CR": [
+            3,
+            7,
+            "亨利主动要莫蒂默来陪，合理但推进较平。"
+          ],
+          "PC": [
+            4,
+            8,
+            "问答与取灯转场自然，留下找医生的下一步。"
+          ],
+          "IS": [
+            4,
+            5,
+            "风灯、石板回声、积灰座钟营造出旧宅夜感。"
+          ],
+          "WQ": [
+            3,
+            6,
+            "叙述清楚，但括号动作偏长，个别句子略堆叠。"
+          ]
+        },
+        "B": {
+          "CF": [
+            2,
+            33,
+            "福尔摩斯在站台查靴尚可，但随后独往庄园与原著分工不合。"
+          ],
+          "KB": [
+            3,
+            16,
+            "凭茉莉香无法定人，处理谨慎；但福尔摩斯亲验现场越界。"
+          ],
+          "CA": [
+            2,
+            24,
+            "伦敦查信后忽到庄园，又回荒原，地点与消息链跳跃。"
+          ],
+          "CR": [
+            3,
+            12,
+            "剪报接痕、断墨等新细节有主动性，但多停在推测。"
+          ],
+          "PC": [
+            2,
+            31,
+            "大量记录式短句与听差经过，问答少，节奏空转。"
+          ],
+          "IS": [
+            3,
+            30,
+            "庄园门柱、橡木梁有质感，但列车与贝克街切换生硬。"
+          ],
+          "WQ": [
+            2,
+            20,
+            "条目化陈述频繁，如“可能很短”，削弱剧本表达。"
+          ]
+        }
+      }
+    },
+    "archive/hound2/script_grouped_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "grouped",
+        "evolving"
+      ],
+      "input_sha256": "fe49013d3f16ed56dc433f0c94fdd2227701b8d1d8c4e30f185b3e698e36b4ca",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.01089,
+        "reserved_cny": 0,
+        "input": 3965,
+        "output": 370,
+        "thinking": 0,
+        "ms": 4874
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            17,
+            "福尔摩斯查靴内印记、华生护着亨利，均贴合各自目标与语气。"
+          ],
+          "KB": [
+            4,
+            5,
+            "福尔摩斯凭剪字信与邮戳推断，来源清楚，未越界。"
+          ],
+          "CA": [
+            4,
+            23,
+            "靴子、信件、地形图与紫杉夹道足迹前后呼应，因果可追。"
+          ],
+          "CR": [
+            4,
+            6,
+            "福尔摩斯从剪报接痕与墨迹主动查证，推进自然。"
+          ],
+          "PC": [
+            3,
+            14,
+            "列车问靴后切到庄园，问答有推进，但部分记录偏静态。"
+          ],
+          "IS": [
+            4,
+            22,
+            "紫杉篱、白木门、雪茄灰等细节营造出荒原现场感。"
+          ],
+          "WQ": [
+            3,
+            4,
+            "文字准确，但手记式重复句与说明性短句略多。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            7,
+            "亨利直爽要人陪、华生留心记录、巴里摩尔恭敬，均合身份。"
+          ],
+          "KB": [
+            3,
+            6,
+            "华生由座钟积灰推测停摆时间，属合理观察，未越界。"
+          ],
+          "CA": [
+            3,
+            8,
+            "书房原样未动与座钟停摆有照应，但靴子线索未接续。"
+          ],
+          "CR": [
+            3,
+            7,
+            "亨利主动要莫蒂默来陪，带来新互动，但推进较缓。"
+          ],
+          "PC": [
+            3,
+            9,
+            "对话与走动交替，节奏尚可，但场景集中在书房。"
+          ],
+          "IS": [
+            4,
+            5,
+            "风灯、石板回声、积灰座钟等细节有现场感。"
+          ],
+          "WQ": [
+            3,
+            6,
+            "表达自然，但括号动作说明偏长，偶显堆叠。"
+          ]
+        }
+      }
+    },
+    "archive/hound2/script_evolving_grouped": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "grouped"
+      ],
+      "input_sha256": "572e16b0f86c91576ce2198864cf5be3754e380f6464cf7774d2aac1bd345a8d",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.012408,
+        "reserved_cny": 0,
+        "input": 3964,
+        "output": 560,
+        "thinking": 0,
+        "ms": 6892
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            7,
+            "亨利直爽任性、不愿被当病人，与爵士性格吻合；华生观察细致、习惯记录，也符合其报告者身份。"
+          ],
+          "KB": [
+            4,
+            6,
+            "华生由座钟积灰推断停摆时间，并自问莫蒂默是否提过，区分了所见与待核实之事。"
+          ],
+          "CA": [
+            4,
+            6,
+            "从门厅到书房、点灯、叫医生，行动链清楚；座钟积灰与巴里摩尔“原样没动”相互呼应。"
+          ],
+          "CR": [
+            3,
+            7,
+            "亨利主动要人陪、华生去叫医生，推进自然，但整体仍以参观书房为主，新问题有限。"
+          ],
+          "PC": [
+            4,
+            8,
+            "问答与走动交替，亨利支使华生、华生提灯离开，留下莫蒂默进场的下一步。"
+          ],
+          "IS": [
+            4,
+            5,
+            "风灯、石板回声、落灰座钟与肖像，营造出庄园首夜的阴冷气氛。"
+          ],
+          "WQ": [
+            3,
+            6,
+            "叙述准确但括号内动作说明偏多，个别句子如“拿下巴朝华生那方向点了点”稍显累赘。"
+          ]
+        },
+        "B": {
+          "CF": [
+            2,
+            17,
+            "福尔摩斯亲赴庄园并直接查验靴子，与其坐镇伦敦、由华生报告的原作分工明显不符。"
+          ],
+          "KB": [
+            3,
+            5,
+            "福尔摩斯凭剪字信与报纸比对、查邮戳，推理有据；但白茉莉香无对照即存疑，处理得当。"
+          ],
+          "CA": [
+            2,
+            13,
+            "福尔摩斯先往贝克街再赴帕丁顿又到庄园，与华生同处一地，时间线跳跃且与开场送行矛盾。"
+          ],
+          "CR": [
+            3,
+            6,
+            "剪报比对、靴内烫字等新线索有主动性，但多由福尔摩斯单方面推进，亨利与华生较被动。"
+          ],
+          "PC": [
+            2,
+            14,
+            "场景在列车、贝克街、庄园、荒原间频繁硬切，人物对话常被记录式短句打断，节奏零碎。"
+          ],
+          "IS": [
+            3,
+            22,
+            "紫杉夹道、白木门与荒原光点有画面感，但大量手记式条目削弱了现场感。"
+          ],
+          "WQ": [
+            2,
+            4,
+            "“手记上写着”重复出现，条目化叙述生硬，部分句子如“福尔摩斯动身前往”缺乏表现力。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/script_coupled_final": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "03a00bc543876d39dbb0a639e136f8fad5ddd02c0667428ccb151086ac041495",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.012072,
+        "reserved_cny": 0,
+        "input": 4104,
+        "output": 483,
+        "thinking": 0,
+        "ms": 4739
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            3,
+            "亨利直问华生还知道什么，符合爽直多疑；但华生当众复述福尔摩斯私嘱，稍欠谨慎。"
+          ],
+          "KB": [
+            3,
+            23,
+            "华生引用莫蒂默耳语细节有来源；但福尔摩斯在伦敦凭空推演剪字与剪刀，证据链偏薄。"
+          ],
+          "CA": [
+            3,
+            24,
+            "犬印二十码与验尸庭隐瞒能接住前文；但福尔摩斯与华生同场却分线行动，消息传递略跳。"
+          ],
+          "CR": [
+            4,
+            31,
+            "亨利主动追问隐瞒之事，莫蒂默承认略去证词，推动新冲突，超出单纯复述。"
+          ],
+          "PC": [
+            3,
+            23,
+            "列车问答与庄园追问有来有回；中段福尔摩斯查信查报偏静态，节奏稍滞。"
+          ],
+          "IS": [
+            4,
+            29,
+            "门柱纹章、橡木大梁、银烛台等细节营造庄园现场感，较可信。"
+          ],
+          "WQ": [
+            3,
+            3,
+            "对白自然，但“我知道这话不该由我重复”重复出现，略显套路。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            3,
+            "亨利反问华生有无新东西，符合其不喜被管束；华生问靴子稍显突兀。"
+          ],
+          "KB": [
+            3,
+            17,
+            "剪字比对《泰晤士报》有依据，但“同一把钝剪”推断过度，角色知识边界略越。"
+          ],
+          "CA": [
+            4,
+            38,
+            "莫蒂默记不清靴子与方向，随后报亨利独自上荒原，因果衔接紧，危险升级合理。"
+          ],
+          "CR": [
+            4,
+            34,
+            "亨利自行前往荒原，莫蒂默报信，福尔摩斯追出，各方主动推进并制造新险情。"
+          ],
+          "PC": [
+            4,
+            38,
+            "列车短问后转福尔摩斯查证，再切庄园报险，换场有推动，留下追人下一步。"
+          ],
+          "IS": [
+            4,
+            41,
+            "紫杉篱、白木门、荒原铺到山脊，空间细节具体，沉浸感强。"
+          ],
+          "WQ": [
+            3,
+            18,
+            "“一个念头忽然闪过”及剪刀刃口连写稍显堆砌，整体准确但略碎。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/script_final_coupled": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "fe9d3b476bd6804356e6e6978dde11a9d799af0f6ed43bf359386b1fde0e1419",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.023068,
+        "reserved_cny": 0,
+        "input": 8210,
+        "output": 831,
+        "thinking": 0,
+        "ms": 8271
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            37,
+            "福尔摩斯追问足印方向，符合其重事实的作风；但华生问靴子略显越位。"
+          ],
+          "KB": [
+            4,
+            15,
+            "剪字信细节有来源，福尔摩斯凭邮戳与报纸推断，边界清楚。"
+          ],
+          "CA": [
+            3,
+            43,
+            "紫杉夹道与雪茄灰的推演连贯，但多处动身转场显得机械。"
+          ],
+          "CR": [
+            3,
+            39,
+            "福尔摩斯由墨水字与足印方向主动联想荒原来路，有新意但推进有限。"
+          ],
+          "PC": [
+            3,
+            38,
+            "莫蒂默报告亨利独往荒原，制造紧迫感，但前后问答衔接略散。"
+          ],
+          "IS": [
+            4,
+            41,
+            "紫杉篱、沙砾路与倾颓凉亭的描写具体，现场感明确。"
+          ],
+          "WQ": [
+            3,
+            18,
+            "文字准确，但“一个念头忽然闪过”等句偏平，偶有堆砌。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            3,
+            "亨利直爽追问华生知道什么，符合其不喜被瞒的性格。"
+          ],
+          "KB": [
+            4,
+            4,
+            "华生如实转述福尔摩斯嘱咐，未越界透露疑心对象。"
+          ],
+          "CA": [
+            3,
+            24,
+            "莫蒂默承认验尸庭略去犬印距离，因果可追，但信件交人带走略突兀。"
+          ],
+          "CR": [
+            4,
+            25,
+            "华生追问医生隐瞒动机，主动推进并引出新问题。"
+          ],
+          "PC": [
+            4,
+            31,
+            "亨利当面质问众人隐瞒之事，问答推动关系紧张，节奏有效。"
+          ],
+          "IS": [
+            4,
+            29,
+            "纹章、橡木大梁与银烛台营造庄园氛围，细节可信。"
+          ],
+          "WQ": [
+            4,
+            23,
+            "对白自然有层次，华生措辞稍长但符合其报告口吻。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/script_coupled_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "7cf485754d54b74c39a6ef9715857d529ad8e250b51365d7463a0e3d2690fffb",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011378,
+        "reserved_cny": 0,
+        "input": 3817,
+        "output": 468,
+        "thinking": 0,
+        "ms": 4589
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            31,
+            "亨利直问隐瞒，符合爽直性格；但华生主动追问犬印细节，稍显越位。"
+          ],
+          "KB": [
+            4,
+            24,
+            "莫蒂默承认验尸庭略去犬印，来源明确；华生不知福尔摩斯疑谁，边界清楚。"
+          ],
+          "CA": [
+            3,
+            27,
+            "华生寄信、巴里摩尔点烛、亨利到厅，时序可循；但福尔摩斯在伦敦翻报与站台送行时间线略挤。"
+          ],
+          "CR": [
+            3,
+            23,
+            "华生借福尔摩斯嘱咐主动追问，推动新信息；但整体多靠问答推进，主动性有限。"
+          ],
+          "PC": [
+            4,
+            25,
+            "华生追问略去犬印的动机，莫蒂默回应，问答有来有回，并留下找没人的地方再谈。"
+          ],
+          "IS": [
+            4,
+            29,
+            "橡木大梁、常春藤、银烛台等细节营造庄园氛围，场景可信。"
+          ],
+          "WQ": [
+            3,
+            23,
+            "对白自然，但“我知道这话不该由我重复”等句式重复，稍显拖沓。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            2,
+            "莫蒂默以医生口吻复核巴里摩尔证词，谨慎保留判断，符合其身份与语气。"
+          ],
+          "KB": [
+            3,
+            2,
+            "莫蒂默转述巴里摩尔所见，明确区分亲见与听闻；但“贝尔”等细节来源仅靠转述，证据稍薄。"
+          ],
+          "CA": [
+            3,
+            1,
+            "列车场景延续，亨利追问巴里摩尔发现经过，因果连贯；但长时间对话缺少外部事件推动。"
+          ],
+          "CR": [
+            4,
+            3,
+            "亨利主动追问贝尔与巴里摩尔脾性，形成新调查线索，角色有自主推进。"
+          ],
+          "PC": [
+            4,
+            4,
+            "亨利连续追问，莫蒂默逐层回应并给出建议，问答推动明显，节奏较稳。"
+          ],
+          "IS": [
+            3,
+            1,
+            "车厢内礼帽、拐杖、长耳狗等动作细节尚可，但场景基本靠对白支撑。"
+          ],
+          "WQ": [
+            4,
+            2,
+            "叙述细腻，比喻如“像交账一样”生动；个别段落稍长，但整体表达准确。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/script_evolving_coupled": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "cb742b07fabb1228a49b3c7bd4cf1677c064cc240eeb8bfadefe4e721c94e1b8",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010794,
+        "reserved_cny": 0,
+        "input": 3817,
+        "output": 395,
+        "thinking": 0,
+        "ms": 4158
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            2,
+            "莫蒂默对巴里摩尔既信任又起疑，符合医生谨慎复核的性情，亨利追问也合其直爽。"
+          ],
+          "KB": [
+            4,
+            2,
+            "莫蒂默只转述巴里摩尔来信与贝尔之事，未越出亲历或转述范围。"
+          ],
+          "CA": [
+            4,
+            2,
+            "早先失靴与站台嘱咐被自然带入，巴里摩尔发现遗体一节延续前史。"
+          ],
+          "CR": [
+            4,
+            3,
+            "亨利主动追问贝尔，莫蒂默给出新线索，推动庄园调查。"
+          ],
+          "PC": [
+            4,
+            3,
+            "问答层层递进，从发现经过转到贝尔，留下到庄园见人的下一步。"
+          ],
+          "IS": [
+            4,
+            2,
+            "车厢、拐杖、长耳小狗与窗外田野构成具体旅途场景。"
+          ],
+          "WQ": [
+            4,
+            2,
+            "对白自然，但“像交账一样”“肉全剃干净了”稍显文饰。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            3,
+            "亨利直爽，但“诸位先生”与当众质问华生略失分寸。"
+          ],
+          "KB": [
+            3,
+            13,
+            "剪字信与车号细节有来源，但福尔摩斯在伦敦独立推演超出华生来信视野。"
+          ],
+          "CA": [
+            3,
+            7,
+            "靴子先后与站台嘱咐衔接，但场景在列车、伦敦、庄园间跳跃过快。"
+          ],
+          "CR": [
+            3,
+            23,
+            "华生主动向莫蒂默追问犬印，带来验尸庭隐瞒的新问题。"
+          ],
+          "PC": [
+            3,
+            23,
+            "对白有推进，但记录切分与转场频繁，节奏略碎。"
+          ],
+          "IS": [
+            3,
+            29,
+            "庄园纹章与橡木大梁有氛围，列车段则偏记录式。"
+          ],
+          "WQ": [
+            3,
+            3,
+            "文字准确，但“我知道这话不该由我重复”重复出现，略标签化。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/script_final_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "8288a2b02931fe4825207ab74cccf0d3cd542fe972779808f99f7459a5e90861",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.01144,
+        "reserved_cny": 0,
+        "input": 3900,
+        "output": 455,
+        "thinking": 0,
+        "ms": 4433
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            5,
+            "福尔摩斯在站台后仍追查马车与信纸，符合其细察动机，但亲自赴德文郡略越原作分工。"
+          ],
+          "KB": [
+            4,
+            15,
+            "剪字信来源与邮戳均有手记依据，白茉莉香未妄断寄信人，边界清楚。"
+          ],
+          "CA": [
+            3,
+            43,
+            "靴子、信、地形图与夹道足迹前后可追，但福尔摩斯与华生地点频繁跳转，衔接略散。"
+          ],
+          "CR": [
+            3,
+            18,
+            "由剪痕推想剪刀、由气味存疑，主动推进有新意，但多停在推测未成新问题。"
+          ],
+          "PC": [
+            2,
+            31,
+            "大量“动身前往”式记录切碎问答，华生与莫蒂默一问即断，节奏空转。"
+          ],
+          "IS": [
+            3,
+            41,
+            "紫杉篱、白木门、雪茄灰等细节可感，但场景常被记录式条目打断。"
+          ],
+          "WQ": [
+            2,
+            39,
+            "文字简省却多标签化短句和重复“动身前往”，像提纲而非剧本。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            2,
+            "莫蒂默以医生口吻复核巴里摩尔证词，亨利直爽追问，均贴合人物。"
+          ],
+          "KB": [
+            4,
+            2,
+            "莫蒂默明说非亲见、据巴里摩尔转述，区分亲历与传闻，未越界。"
+          ],
+          "CA": [
+            3,
+            2,
+            "早回宅、贝尔等细节延续查尔斯死前情形，但巴里摩尔“太干净”的判断证据稍薄。"
+          ],
+          "CR": [
+            3,
+            3,
+            "亨利主动要见贝尔、追问脾性，能推进调查，但新后果尚未展开。"
+          ],
+          "PC": [
+            4,
+            3,
+            "问答层层递进，从发现方式到仆人脾性，留下到庄园见人的下一步。"
+          ],
+          "IS": [
+            3,
+            2,
+            "车厢、长耳狗、拐杖等动作有现场感，但长篇对白略压过环境。"
+          ],
+          "WQ": [
+            3,
+            2,
+            "对白自然有分寸，个别比喻如“骨架肉剃干净”稍显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/script_evolving_final": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "script",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "7db8629e050bbf3a54f84205c2a918a9003454fb6d98b053f421bba967960f8c",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.011014,
+        "reserved_cny": 0,
+        "input": 3899,
+        "output": 402,
+        "thinking": 0,
+        "ms": 4112
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            4,
+            2,
+            "莫蒂默以医生身份复核巴里摩尔证词，符合其谨慎语气与责任动机。"
+          ],
+          "KB": [
+            4,
+            2,
+            "他明说巴里摩尔所述非亲见，区分转述与己见，未越界。"
+          ],
+          "CA": [
+            4,
+            2,
+            "早先巴里摩尔发现遗体与贝尔知情，均与既定前史衔接。"
+          ],
+          "CR": [
+            4,
+            3,
+            "亨利主动追问细节，推动新线索，但整体仍以问答为主。"
+          ],
+          "PC": [
+            4,
+            3,
+            "亨利连问、医生答后留出见贝尔的下一步，节奏自然。"
+          ],
+          "IS": [
+            4,
+            2,
+            "车厢、拐杖、长耳小狗等动作细节营造出旅途现场感。"
+          ],
+          "WQ": [
+            4,
+            2,
+            "叙述准确，但“像交账一样”“肉全剃干净”等比喻稍显堆叠。"
+          ]
+        },
+        "B": {
+          "CF": [
+            2,
+            3,
+            "亨利反问华生“有没有新东西”，与其直爽、不惯被护的性情有偏差。"
+          ],
+          "KB": [
+            4,
+            5,
+            "福尔摩斯回忆摄政街马车与车号，来源明确，未把推测当事实。"
+          ],
+          "CA": [
+            3,
+            7,
+            "手记确认棕靴找回、黑靴未寻回，与既定前史一致；但场景频繁跳转削弱连贯。"
+          ],
+          "CR": [
+            3,
+            10,
+            "福尔摩斯主动查信、查报、赴荒原，推进有力，但多为独白式行动。"
+          ],
+          "PC": [
+            2,
+            29,
+            "列车对话后迅速切到庄园与贝克街，问答与行动衔接松散。"
+          ],
+          "IS": [
+            3,
+            41,
+            "紫杉篱、白木门、雪茄落灰等细节具体，但记录式切分削弱沉浸。"
+          ],
+          "WQ": [
+            3,
+            37,
+            "文字简洁，但“动身前往”反复出现，部分句子缺标点，表达略生硬。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/dialogue_coupled_final": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "f56ef03082a850e49814cb98ca75229fc0e9e185be9ea32f7349efa0bfcae073",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.031868,
+        "reserved_cny": 0,
+        "input": 4850,
+        "output": 2771,
+        "thinking": 0,
+        "ms": 13538
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽，追问华生知道什么，符合爵士身份与戒心。"
+          ],
+          "RE": [
+            4,
+            5,
+            "华生趁亨利走开单独问莫蒂默，接住前文耳语细节，有新信息。"
+          ],
+          "NA": [
+            4,
+            6,
+            "对话自然，莫蒂默压低声音承认略去验尸庭，像真人交谈。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            5,
+            "福尔摩斯突然现身荒原问话，声口尚可但与前史起点不符。"
+          ],
+          "RE": [
+            3,
+            6,
+            "莫蒂默回避方向却抛出亨利独行荒原，转折生硬但推进情节。"
+          ],
+          "NA": [
+            3,
+            7,
+            "福尔摩斯问斯台普顿小姐低吼，场景跳跃，衔接略突兀。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/dialogue_final_coupled": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "3143bc27893d22d1ac94ebf38689ee16460a0a79dc075c4ae40d643393fc6088",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006306,
+        "reserved_cny": 0,
+        "input": 2425,
+        "output": 182,
+        "thinking": 0,
+        "ms": 2164
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            5,
+            "福尔摩斯问方向时用词精确，但莫蒂默医生前后两次“记不清”略显重复。"
+          ],
+          "RE": [
+            3,
+            6,
+            "莫蒂默回避方向后转报亨利独行荒原，信息推进自然，但接话稍显跳脱。"
+          ],
+          "NA": [
+            3,
+            4,
+            "整体像谈话，个别句子如“手里有没有什么新东西”略生硬。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽追问“您到底还知道什么”，符合其不惯被盘问的性子。"
+          ],
+          "RE": [
+            4,
+            6,
+            "莫蒂默承认验尸庭略去细节，回应华生追问并制造新悬念。"
+          ],
+          "NA": [
+            4,
+            5,
+            "华生先交代站位再发问，符合其报告习惯，稍显冗长但自然。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/dialogue_coupled_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "69ad2bde0dc87b312328bb8acb4c3131cb87fb20ec7bbbf73147494b644ca0e3",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00859,
+        "reserved_cny": 0,
+        "input": 3487,
+        "output": 202,
+        "thinking": 0,
+        "ms": 2577
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            5,
+            "华生先交代站位再问细节，语气克制；莫蒂默压低声音承认略去证词，符合身份。"
+          ],
+          "RE": [
+            4,
+            7,
+            "华生抓住“验尸庭上略去了”追问动机，莫蒂默以心脏与脚印并置作答，回应有推进。"
+          ],
+          "NA": [
+            4,
+            6,
+            "对话自然，问句有来由；莫蒂默“咱们找个没人的地方再说”稍显戏剧化但可信。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            4,
+            "莫蒂默长篇分析巴里摩尔，措辞偏现代心理剖析，与其病历式语气有距离。"
+          ],
+          "RE": [
+            4,
+            7,
+            "亨利追问脚印大小并责备医生迟言，接住前文并产生新冲突，回应有力。"
+          ],
+          "NA": [
+            2,
+            2,
+            "莫蒂默连续大段独白，信息密集如资料宣读，亨利插话少，谈话节奏失衡。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/dialogue_evolving_coupled": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "a8e156765fd7df9aff66721e017c727c4377dd98aa06ac89813373580df50b97",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.008462,
+        "reserved_cny": 0,
+        "input": 3487,
+        "output": 186,
+        "thinking": 0,
+        "ms": 2246
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            6,
+            "亨利直爽追问，莫蒂默谨慎自辩，华生插话自然，声口区分清楚。"
+          ],
+          "RE": [
+            4,
+            7,
+            "每轮接住上一问，犬印自白推动信息，亨利追问有态度变化。"
+          ],
+          "NA": [
+            3,
+            2,
+            "对话大体自然，但莫蒂默长段解释略像资料宣读，稍显用力。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "亨利爽直警觉，华生克制复述福尔摩斯嘱托，莫蒂默压低声音，辨识度好。"
+          ],
+          "RE": [
+            4,
+            6,
+            "华生借爵士走开单独追问，莫蒂默承认略去验尸庭，回应紧凑有新信息。"
+          ],
+          "NA": [
+            4,
+            5,
+            "短句往来像真实交谈，回避与压低语气自然，仅个别重复嘱托稍多。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/dialogue_final_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "edd77ead467267412701943e1d6373ebfbedd3148d6dae6f94a1b94352bf654a",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.008274,
+        "reserved_cny": 0,
+        "input": 3325,
+        "output": 203,
+        "thinking": 0,
+        "ms": 2292
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            5,
+            "福尔摩斯问方向，用词精确，但‘莫蒂默医生’直呼略显生硬，整体可辨。"
+          ],
+          "RE": [
+            3,
+            6,
+            "莫蒂默先回避方向，再抛出亨利独行荒原的新危机，回应有效但转折略急。"
+          ],
+          "NA": [
+            3,
+            8,
+            "对白基本自然，但第5句缺问号、第7句福尔摩斯突然向斯台普顿小姐发问，场景跳跃稍显突兀。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "莫蒂默以病历式复核口吻谈巴里摩尔，措辞郑重，身份感明确。"
+          ],
+          "RE": [
+            4,
+            7,
+            "亨利追问脚印大小并责备医生隐瞒，接住前文并推动新信息，回应有力。"
+          ],
+          "NA": [
+            3,
+            8,
+            "对话连贯，但亨利长篇独白与‘诸位先生’称呼略显用力，稍欠自然。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/dialogue_evolving_final": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "dialogue",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "a10c657ba1a3d8075af89493e273339a7bf3f435b6e1c8a07c414bba5df6c696",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00821,
+        "reserved_cny": 0,
+        "input": 3325,
+        "output": 195,
+        "thinking": 0,
+        "ms": 2354
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "莫蒂默的医者口吻与对巴里摩尔的保留都立得住，亨利直率追问也合身份。"
+          ],
+          "RE": [
+            4,
+            7,
+            "犬印自白接住亨利对伯父出门的推想，并推进新信息，回应链紧密。"
+          ],
+          "NA": [
+            3,
+            4,
+            "对话自然，但医生连续长段独白略像资料宣读，节奏偏滞。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            5,
+            "福尔摩斯问方向尚可，但华生与亨利开场语气偏硬，斯台普顿小姐劝诫合身份。"
+          ],
+          "RE": [
+            3,
+            6,
+            "莫蒂默回避方向后转报亨利入荒原，有推进，但多处问答跳跃、信息衔接生硬。"
+          ],
+          "NA": [
+            2,
+            4,
+            "短句回避重复，场景与人物切换突兀，像提纲对白而非自然谈话。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/volume_coupled_final": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "fc742f330a9e70c42c81b9f8f2bb82581c2b4e2385647dc311d403eef9d0cf90",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00612,
+        "reserved_cny": 0,
+        "input": 2352,
+        "output": 177,
+        "thinking": 0,
+        "ms": 2422
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽，追问华生知道什么，符合其不喜被瞒的性格。"
+          ],
+          "RE": [
+            4,
+            5,
+            "华生接住靴子话题并追问犬印位置，推动新信息。"
+          ],
+          "NA": [
+            3,
+            3,
+            "整体自然，但华生两次重复同一句自谦，略显套话。"
+          ]
+        },
+        "B": {
+          "VO": [
+            2,
+            5,
+            "福尔摩斯竟在德文郡现场向莫蒂默发问，与华生随行、福尔摩斯留伦敦的前提冲突。"
+          ],
+          "RE": [
+            3,
+            6,
+            "莫蒂默回避方向后转报亨利失踪，有推进，但前轮问题被轻轻带过。"
+          ],
+          "NA": [
+            3,
+            4,
+            "短句往来像谈话，但福尔摩斯连续追问同一声音，略显机械。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/volume_final_coupled": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "a05261f88c5b7f395d2edbb51b2ce76dfb4b9fbecdc56ad0e67a0a9ea7b8c31a",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006264,
+        "reserved_cny": 0,
+        "input": 2352,
+        "output": 195,
+        "thinking": 0,
+        "ms": 2786
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            7,
+            "福尔摩斯对斯台普顿小姐的称呼与问法尚可，但整体声口偏平，华生与亨利区分度有限。"
+          ],
+          "RE": [
+            3,
+            6,
+            "莫蒂默回避方向后立刻抛出亨利独入荒原，信息推进有效，接住了追问。"
+          ],
+          "NA": [
+            3,
+            8,
+            "对白基本自然，但部分问句像为推进线索而设，稍显功能化。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽带戒备，华生复述福尔摩斯嘱托的措辞贴合其报告口吻。"
+          ],
+          "RE": [
+            4,
+            5,
+            "华生先交代站位再问犬印位置与距离，接住前文耳语细节并产生新追问。"
+          ],
+          "NA": [
+            3,
+            5,
+            "整体像谈话，但华生一段重复嘱托略冗，稍显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/volume_coupled_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "coupled",
+        "evolving"
+      ],
+      "input_sha256": "a8a0d51aa94ad9133a611c69814d79f73bf18f80d31aa9dbf6ebd4a026ed9341",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005918,
+        "reserved_cny": 0,
+        "input": 2363,
+        "output": 149,
+        "thinking": 0,
+        "ms": 3788
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽，追问华生知道什么，符合其不喜被瞒的性格。"
+          ],
+          "RE": [
+            4,
+            5,
+            "华生接住靴子话题并追问犬印位置，产生新信息。"
+          ],
+          "NA": [
+            4,
+            5,
+            "对话自然，有停顿和试探，不显机械。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "莫蒂默语气像复核病历，先声明非亲见，符合身份。"
+          ],
+          "RE": [
+            4,
+            1,
+            "逐条回应亨利的问题，并补充巴里摩尔叙述太干净的疑点。"
+          ],
+          "NA": [
+            3,
+            2,
+            "整体自然，但“摊开给您看”等措辞稍显用力。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/volume_evolving_coupled": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "evolving",
+        "coupled"
+      ],
+      "input_sha256": "9639aa3a7e70c51b5f3171d07e64dd8c73f7416ad33fe69cd41ce18e18a1389e",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006406,
+        "reserved_cny": 0,
+        "input": 2363,
+        "output": 210,
+        "thinking": 0,
+        "ms": 2395
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            1,
+            "亨利问得急切，像继承人查案；莫蒂默措辞谨慎，但“掏心窝子”略失医生口吻。"
+          ],
+          "RE": [
+            4,
+            1,
+            "亨利连问发现经过与反常举动，莫蒂默逐项回应并主动补充对巴里摩尔的疑虑，信息有推进。"
+          ],
+          "NA": [
+            3,
+            2,
+            "整体像谈话，但莫蒂默一段过长，分点交代痕迹偏重，稍显资料宣读。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽带戒备，华生报告式措辞与“不该由我重复”的谨慎贴合身份。"
+          ],
+          "RE": [
+            4,
+            5,
+            "华生接住福尔摩斯嘱咐并追问靴子、犬印位置，亨利反问“还知道什么”，态度有变化。"
+          ],
+          "NA": [
+            3,
+            5,
+            "对白自然，但华生两次重复“不该由我重复”及嘱咐原话，略显套话。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/volume_final_evolving": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "final",
+        "evolving"
+      ],
+      "input_sha256": "c441e2930843593dd37d4581d2e116ac53c67c1a9365ca3b5ecdf7b831a62c48",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.006584,
+        "reserved_cny": 0,
+        "input": 2388,
+        "output": 226,
+        "thinking": 0,
+        "ms": 2683
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            3,
+            5,
+            "福尔摩斯问方向时用词精确，但整体各角色声口偏平，莫蒂默与斯台普顿的措辞区分不足。"
+          ],
+          "RE": [
+            3,
+            6,
+            "莫蒂默回避方向后转报亨利独入荒原，接得自然并推进危机，但部分轮次问答略机械。"
+          ],
+          "NA": [
+            3,
+            9,
+            "对白基本像谈话，但福尔摩斯连问方向与频率略显盘问式，斯台普顿两次重复泥沼警告稍显套话。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "莫蒂默以复核病历般的谨慎区分亲见与转述，又对巴里摩尔起疑，声口贴合身份。"
+          ],
+          "RE": [
+            4,
+            1,
+            "亨利连问发现经过与反常举动，莫蒂默逐项回应并主动补充疑点，信息与态度均有推进。"
+          ],
+          "NA": [
+            3,
+            2,
+            "大段独白信息密集，虽自然但偏长，亨利问句堆叠略像清单。"
+          ]
+        }
+      }
+    },
+    "fresh/hound2/volume_evolving_final": {
+      "case": "hound",
+      "replicate": 2,
+      "track": "volume",
+      "order": [
+        "evolving",
+        "final"
+      ],
+      "input_sha256": "708df2aa026d0da8952fb2a968479a96fcf1295e39664fcdec0de51336807d09",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.007296,
+        "reserved_cny": 0,
+        "input": 2388,
+        "output": 315,
+        "thinking": 0,
+        "ms": 3454
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            1,
+            "亨利追问细节的措辞符合直爽好奇的爵士；莫蒂默以病历式复核口吻叙述，并压低声音谈巴里摩尔，身份感清楚。"
+          ],
+          "RE": [
+            4,
+            1,
+            "接住亨利关于巴里摩尔发现经过的追问，先澄清自己并非亲见，再转述管家说法，并生出对巴里摩尔‘讲得太干净’的新疑点，回应有推进。"
+          ],
+          "NA": [
+            3,
+            1,
+            "整体像人在谈话，但莫蒂默一段过长，转述层次略密，个别措辞偏书面，稍显用力。"
+          ]
+        },
+        "B": {
+          "VO": [
+            3,
+            2,
+            "亨利反问‘手里有没有新东西’带试探味，尚可；但福尔摩斯直接向莫蒂默、斯台普顿小姐发问，语气偏平，缺少其惯有的细察与克制。"
+          ],
+          "RE": [
+            2,
+            5,
+            "第5句福尔摩斯突然向莫蒂默追问足印方向，前文并无莫蒂默在场或发言的铺垫，衔接突兀；第6句又跳到亨利傍晚去荒原，信息转折生硬。"
+          ],
+          "NA": [
+            2,
+            3,
+            "多轮问答短促跳跃，第3至6句场景与说话对象切换缺少过渡，像资料问答而非自然交谈。"
+          ]
+        }
+      }
+    }
+  },
+  "reader": {
+    "sample": {
+      "source": "03ebd53128754799b5e95b350deda21cda7e425667be868d3b95512b89a6fede",
+      "edits": {
+        "8": "福尔摩斯回忆伦敦街上那辆跟踪亨利的马车。那天在摄政街，亨利停在橱窗前，双轮马车也停了，车窗里露出一把浓密的黑胡子，车号是二七〇四。事后车夫回忆，那位客人在滑铁卢站下车，留下的姓名竟是歇洛克·福尔摩斯。福尔摩斯抬手碰了碰自己的下巴，指尖落回衣襟。",
+        "11": "福尔摩斯在报摊前逐张翻看报纸的日期和社论栏。风把报页吹得直翻，他用手掌压住报头。要辨清信上那几个字的出处，还得找寄信时的旧报逐字比过，摊上这几份不足为凭。",
+        "14": "福尔摩斯摊开军用地形图，核对庄园四周的地势。巴斯克维尔庄园落在图幅正中，周围是树林，林缘一线右手就是荒原。五英里内仅散着几处人家，格林彭村在一旁，图上没有标出紫杉夹道的名字。",
+        "24": "巴斯克维尔家的野猪头纹章刻在门柱顶上，橡树夹道尽头，常春藤爬满了正门。大厅里，几根熏黑的橡木大梁高悬在壁炉上方。听差端着银烛台穿过大厅。"
+      },
+      "eligible": 7,
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.004816,
+        "reserved_cny": 0,
+        "input": 1359,
+        "output": 1381,
+        "thinking": 1024,
+        "ms": 14403
+      }
+    },
+    "reviews": {
+      "reader/hound2/script_narrated_coupled": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "coupled"
+        ],
+        "input_sha256": "2fa50bc4155fd8c6885c146f4b703d0aefea4b7625b9ed04c73ad263a2b5f028",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011242,
+          "reserved_cny": 0,
+          "input": 4041,
+          "output": 395,
+          "thinking": 0,
+          "ms": 3760
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              29,
+              "亨利质问华生隐瞒，符合其直爽性格，但华生未回应略显被动。"
+            ],
+            "KB": [
+              3,
+              21,
+              "莫蒂默承认验尸庭略去犬印，来源合理，但华生追问动机稍显越界。"
+            ],
+            "CA": [
+              3,
+              18,
+              "福尔摩斯动身去庄园与华生同处一地，时间线略挤，但物品线索连贯。"
+            ],
+            "CR": [
+              3,
+              22,
+              "华生追问莫蒂默隐瞒动机，主动推进，但亨利质问后无后续。"
+            ],
+            "PC": [
+              3,
+              29,
+              "列车问答与庄园质问形成呼应，但福尔摩斯线动作偏记录式。"
+            ],
+            "IS": [
+              4,
+              28,
+              "橡木大梁、银烛台、常春藤等细节营造庄园氛围，较可信。"
+            ],
+            "WQ": [
+              3,
+              20,
+              "对白自然但重复句式较多，如'我知道这话不该由我重复'。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              31,
+              "亨利质问同样合理，但华生与莫蒂默对话后无反应，人物互动略断。"
+            ],
+            "KB": [
+              3,
+              24,
+              "莫蒂默透露验尸庭略去犬印，来源合理，华生追问恰当。"
+            ],
+            "CA": [
+              3,
+              21,
+              "福尔摩斯动线清晰，但去庄园与华生同处一地稍显巧合。"
+            ],
+            "CR": [
+              3,
+              25,
+              "华生追问莫蒂默动机，主动推进，但亨利质问后无后续。"
+            ],
+            "PC": [
+              3,
+              31,
+              "列车问答与庄园质问呼应，但福尔摩斯线动作分切较碎。"
+            ],
+            "IS": [
+              4,
+              29,
+              "纹章、橡树夹道、熏黑大梁等细节营造庄园氛围，较可信。"
+            ],
+            "WQ": [
+              3,
+              23,
+              "对白自然但重复句式较多，如'我知道这话不该由我重复'。"
+            ]
+          }
+        }
+      },
+      "reader/hound2/script_coupled_narrated": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "coupled",
+          "narrated"
+        ],
+        "input_sha256": "5ccedcdbf54686c1f64d57e45de0d2ced506691c6abc9258eff16fe0d3c13fdb",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011658,
+          "reserved_cny": 0,
+          "input": 4041,
+          "output": 447,
+          "thinking": 0,
+          "ms": 5371
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              31,
+              "亨利当面质问知情范围，符合其直爽性格，但华生对莫蒂默的追问略显越权。"
+            ],
+            "KB": [
+              3,
+              24,
+              "莫蒂默承认验尸庭略去犬印，来源合理；但华生尚未收到福尔摩斯回信便掌握伦敦调查细节，视角略混。"
+            ],
+            "CA": [
+              3,
+              21,
+              "福尔摩斯从站台转往庄园缺乏过渡，时间线跳跃；靴子与信件细节前后可追溯。"
+            ],
+            "CR": [
+              3,
+              31,
+              "亨利主动质问隐瞒之事，推动新冲突；但福尔摩斯线多为静态核对，主动性有限。"
+            ],
+            "PC": [
+              3,
+              25,
+              "列车问答与庄园追问形成递进，但中间插入福尔摩斯独线打断节奏。"
+            ],
+            "IS": [
+              4,
+              29,
+              "庄园门柱纹章、橡木大梁与银烛台等细节营造出时代现场感。"
+            ],
+            "WQ": [
+              3,
+              10,
+              "叙述简洁准确，但部分手记与动作句偏平，缺乏表现力。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              29,
+              "亨利质问知情范围符合其直爽，华生追问莫蒂默也合理，但福尔摩斯亲赴庄园稍显越位。"
+            ],
+            "KB": [
+              3,
+              21,
+              "莫蒂默承认验尸庭略去犬印有据；福尔摩斯掌握剪字信与马车细节来源清楚。"
+            ],
+            "CA": [
+              4,
+              25,
+              "列车、站台、贝克街、庄园时间地点衔接较顺，西回廊与大厅场景转换可追溯。"
+            ],
+            "CR": [
+              3,
+              29,
+              "亨利主动质问推动冲突，巴里摩尔举烛动作留下悬念；但整体推进仍偏静态。"
+            ],
+            "PC": [
+              4,
+              22,
+              "问答层层递进，华生追问莫蒂默后转场自然，节奏较紧凑。"
+            ],
+            "IS": [
+              4,
+              28,
+              "纹章、常春藤、熏黑橡木梁与银烛台等细节密集，现场感强。"
+            ],
+            "WQ": [
+              4,
+              13,
+              "文字准确简洁，报页被风吹翻等意象自然，少有堆砌。"
+            ]
+          }
+        }
+      },
+      "reader/hound2/script_narrated_final": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "final"
+        ],
+        "input_sha256": "57bf0e31550d93b5e9d8407c29d1561d144af70479e4f424b737618d0beb6a91",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.01167,
+          "reserved_cny": 0,
+          "input": 4123,
+          "output": 428,
+          "thinking": 0,
+          "ms": 3815
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              3,
+              "亨利对靴子细节的追问与直爽语气基本可辨，但主动盘问华生略越位。"
+            ],
+            "KB": [
+              3,
+              4,
+              "华生复述福尔摩斯站台原话有据，但亨利在车上已知犬印二十码，来源未交代。"
+            ],
+            "CA": [
+              3,
+              21,
+              "莫蒂默承认验尸庭略去犬印，与先前耳语呼应，但列车到庄园的时间跳跃略突兀。"
+            ],
+            "CR": [
+              3,
+              20,
+              "华生主动追问犬印位置，推动新信息，但亨利与莫蒂默的冲突稍显刻意。"
+            ],
+            "PC": [
+              3,
+              22,
+              "问答有来有往，但列车段与庄园段之间缺少过渡，节奏略断。"
+            ],
+            "IS": [
+              3,
+              28,
+              "庄园纹章、橡木梁与银烛台营造出时代感，但场景切换过快。"
+            ],
+            "WQ": [
+              3,
+              2,
+              "对白自然，但‘我知道这话不该由我重复’重复出现，略显套路。"
+            ]
+          },
+          "B": {
+            "CF": [
+              2,
+              3,
+              "亨利反问华生‘手里有没有新东西’过于机敏，不符其直爽性格。"
+            ],
+            "KB": [
+              2,
+              38,
+              "莫蒂默突然报告亨利独自去荒原，此前无铺垫，信息来源不明。"
+            ],
+            "CA": [
+              2,
+              34,
+              "亨利独自前往荒原与福尔摩斯嘱咐直接冲突，且无过渡交代。"
+            ],
+            "CR": [
+              3,
+              39,
+              "福尔摩斯由墨水字与足印方向推想荒原来路，有主动推理，但线索跳跃。"
+            ],
+            "PC": [
+              2,
+              29,
+              "列车对白后直接切到庄园问靴子，中间大量福尔摩斯独白，互动节奏松散。"
+            ],
+            "IS": [
+              3,
+              41,
+              "紫杉篱、白木门与荒原的描写具体，但整体场景切换频繁。"
+            ],
+            "WQ": [
+              2,
+              18,
+              "‘一个念头忽然闪过’等表述偏套路，部分记录如‘剪刀的刃口可能很短’过于零碎。"
+            ]
+          }
+        }
+      },
+      "reader/hound2/script_final_narrated": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "final",
+          "narrated"
+        ],
+        "input_sha256": "5c1d179f52bc06ab59234126763a05f984f617a58fbbbb8754589d98717bd6ff",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011216,
+          "reserved_cny": 0,
+          "input": 4124,
+          "output": 371,
+          "thinking": 0,
+          "ms": 3777
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              2,
+              "华生主动试探亨利，符合受托留心之意，但问法略越界。"
+            ],
+            "KB": [
+              3,
+              5,
+              "福尔摩斯回忆马车跟踪有来源，但车夫供出假名一节过于现成。"
+            ],
+            "CA": [
+              3,
+              43,
+              "紫杉夹道与雪茄灰细节衔接前史，但多处动身转场显得机械。"
+            ],
+            "CR": [
+              3,
+              18,
+              "福尔摩斯从剪痕推想剪刀，属主动查证，但结论悬空未推进。"
+            ],
+            "PC": [
+              3,
+              38,
+              "莫蒂默报亨利独入荒原推动下一步，但中间查证段落偏静态。"
+            ],
+            "IS": [
+              4,
+              35,
+              "门柱纹章、橡木大梁与常春藤写出庄园现场感。"
+            ],
+            "WQ": [
+              3,
+              39,
+              "叙述简洁，但“暗忖”与反复“动身前往”略显生硬。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              3,
+              "亨利直爽护祖业、追问华生知道什么，口吻贴合人物。"
+            ],
+            "KB": [
+              4,
+              13,
+              "福尔摩斯承认摊头报纸不足为凭，知识边界处理谨慎。"
+            ],
+            "CA": [
+              3,
+              24,
+              "华生寄信与巴里摩尔举烛有因果伏笔，但时间线略跳。"
+            ],
+            "CR": [
+              4,
+              22,
+              "华生追问莫蒂默为何略去验尸庭，主动制造新压力。"
+            ],
+            "PC": [
+              4,
+              29,
+              "亨利听见密谈后当面质问，问答推动关系紧张。"
+            ],
+            "IS": [
+              4,
+              28,
+              "银烛台、大厅与西窗烛光营造出庄园夜色。"
+            ],
+            "WQ": [
+              4,
+              20,
+              "对白自然有礼，但“我知道这话不该由我重复”重复出现。"
+            ]
+          }
+        }
+      },
+      "reader/hound2/script_narrated_evolving": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "narrated",
+          "evolving"
+        ],
+        "input_sha256": "286b57010c77b4504d8898ecae6746df0c9a70da37c06578e9ba09a0352f58cb",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.010936,
+          "reserved_cny": 0,
+          "input": 3836,
+          "output": 408,
+          "thinking": 0,
+          "ms": 3777
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              3,
+              "亨利对靴子与福尔摩斯嘱咐的反应符合其直爽和自主性格，华生转述有分寸。"
+            ],
+            "KB": [
+              4,
+              4,
+              "华生只转述福尔摩斯临别原话，未越界；莫蒂默承认验尸庭略去细节，来源清楚。"
+            ],
+            "CA": [
+              4,
+              21,
+              "犬印距离与验尸庭隐瞒承接前文，靴子、信件、地形图等物件前后可追溯。"
+            ],
+            "CR": [
+              4,
+              20,
+              "华生主动追问犬印位置，莫蒂默坦白隐瞒，推动新疑点而非空转。"
+            ],
+            "PC": [
+              4,
+              22,
+              "问答层层递进，从犬印到验尸庭隐瞒，留下下一步选择。"
+            ],
+            "IS": [
+              4,
+              28,
+              "庄园纹章、橡木梁、银烛台等细节营造出时代现场感。"
+            ],
+            "WQ": [
+              4,
+              21,
+              "叙述简洁，对白自然；个别手记条目略平，但整体准确。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              2,
+              "莫蒂默对巴里摩尔的评价略显多疑，但尚在医生谨慎范围内。"
+            ],
+            "KB": [
+              3,
+              2,
+              "莫蒂默转述巴里摩尔和贝尔之事有来源，但“太干净”的判断偏主观。"
+            ],
+            "CA": [
+              3,
+              1,
+              "列车场景延续，但贝尔等新信息未与既定前史形成明显冲突。"
+            ],
+            "CR": [
+              3,
+              3,
+              "亨利主动追问管家脾性，推动对话，但新问题较常规。"
+            ],
+            "PC": [
+              3,
+              3,
+              "问答有来有往，但莫蒂默长段独白稍显拖沓，节奏偏慢。"
+            ],
+            "IS": [
+              3,
+              1,
+              "车厢内动作细节可感，但环境描写较少，沉浸感一般。"
+            ],
+            "WQ": [
+              3,
+              2,
+              "文字流畅，但“像交账一样”“肉全剃干净了”等比喻稍显堆砌。"
+            ]
+          }
+        }
+      },
+      "reader/hound2/script_evolving_narrated": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "evolving",
+          "narrated"
+        ],
+        "input_sha256": "c3f000427fd326c7b21344c65efcdb601c66d4b4f2509030e697bfb34367ac7a",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 2,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.03956,
+          "reserved_cny": 0,
+          "input": 7672,
+          "output": 3027,
+          "thinking": 0,
+          "ms": 15917
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              4,
+              2,
+              "莫蒂默以病历式口吻谈巴里摩尔，既守医生分寸又流露疑虑，可信。"
+            ],
+            "KB": [
+              4,
+              2,
+              "他明说巴里摩尔发现经过非亲见，只转述来信与听来的话，边界清楚。"
+            ],
+            "CA": [
+              4,
+              2,
+              "早回宅、贝尔传话等细节承接查尔斯死前情形，与后续调查有因果线索。"
+            ],
+            "CR": [
+              3,
+              3,
+              "亨利主动追问贝尔与巴里摩尔脾性，推进自然，但新问题仍限于问话。"
+            ],
+            "PC": [
+              4,
+              3,
+              "问答层层递进，从发现经过转到仆人可信度，留下到庄园见贝尔的下一步。"
+            ],
+            "IS": [
+              4,
+              1,
+              "车厢、礼帽、拐杖与小狗的动作细节营造出旅途现场感。"
+            ],
+            "WQ": [
+              4,
+              2,
+              "叙述准确，但“像交账一样”“肉全剃干净了”等比喻稍显堆叠。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              3,
+              "亨利直爽且坚持回祖宅，符合性格；华生复述福尔摩斯嘱咐略生硬。"
+            ],
+            "KB": [
+              4,
+              12,
+              "剪字信、邮戳与“荒原”墨迹均来自福尔摩斯亲见，未越界。"
+            ],
+            "CA": [
+              3,
+              10,
+              "马车跟踪与车号细节可追溯，但福尔摩斯亲赴庄园与华生受托线并行，衔接略跳。"
+            ],
+            "CR": [
+              3,
+              21,
+              "莫蒂默主动承认验尸庭略去犬印，制造新疑点，但多数推进靠问答。"
+            ],
+            "PC": [
+              3,
+              20,
+              "场景切换频繁，问答有来有往，但部分记录如手记条目偏静态。"
+            ],
+            "IS": [
+              4,
+              28,
+              "门柱纹章、橡木大梁与银烛台等细节有效建立庄园氛围。"
+            ],
+            "WQ": [
+              3,
+              3,
+              "对白自然，但“我知道这话不该由我重复”等句重复出现，稍显模板。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "symmetric": {
+    "sample": {
+      "source": "46ada3fc6759841cba6d76abf37d525ccb45e17e768d697242d4cd0de421408d",
+      "edits": {
+        "3": "福尔摩斯回忆起伦敦街上那辆跟踪亨利的马车。那天在摄政街，亨利停在橱窗前，双轮马车也停了，车窗里露出一把浓密的黑胡子，车号是二七〇四。事后车夫回忆，那位客人在滑铁卢站下车，留下的姓名竟是歇洛克·福尔摩斯。",
+        "10": "福尔摩斯摊开军用地形图，核对庄园四周的地势。巴斯克维尔庄园落在图幅正中，周围是树林，林缘一线右手就是荒原。五英里内仅散着几处人家，格林彭村在一旁，图上没有标出紫杉夹道的名字。",
+        "15": "一个念头忽然闪过福尔摩斯的脑海——两次落剪接痕重叠，是同一把钝剪还是两把不同剪刀？他从纸片上的接痕估量剪刀的刃口，刃口可能很短。",
+        "17": "福尔摩斯查验信纸的气味，纸上那点白茉莉的气味仍能辨认。手边没有可作对照的样品，仅凭香味无法确定是谁寄的。",
+        "27": "巴斯克维尔家的野猪头纹章刻在门柱顶上，橡树夹道尽头，常春藤爬满了正门。大厅里几根熏黑的橡木大梁高悬在壁炉上方，听差端着托盘从走廊经过。",
+        "30": "福尔摩斯暗忖，信上独独用墨水写'荒原'，莫蒂默说那晚足印通向夹道尽头——荒原上可还留着别的来路？随后他动身前往紫杉夹道外的荒原。"
+      },
+      "eligible": 12,
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.005767,
+        "reserved_cny": 0,
+        "input": 1738,
+        "output": 1621,
+        "thinking": 1024,
+        "ms": 17334
+      }
+    },
+    "reviews": {
+      "symmetric/hound2/script_plain_joint": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "plain",
+          "joint"
+        ],
+        "input_sha256": "b19366f325916cf49341fbb30f4b87210d465c46937a7b96f41e60ce9ad0f9aa",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.01208,
+          "reserved_cny": 0,
+          "input": 4120,
+          "output": 480,
+          "thinking": 0,
+          "ms": 4692
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              33,
+              "福尔摩斯追问足印方向，符合其重事实、排细节的语气，但亲自赴荒原略越其坐镇后方之职。"
+            ],
+            "KB": [
+              3,
+              14,
+              "剪字信与邮戳来源清楚，但福尔摩斯凭刃口估剪刀、凭茉莉香推断寄信人，证据链偏薄。"
+            ],
+            "CA": [
+              3,
+              38,
+              "紫杉夹道、白木门与雪茄灰的方位承接医生记录，但福尔摩斯从站台到庄园的转场过密，时间略挤。"
+            ],
+            "CR": [
+              3,
+              35,
+              "福尔摩斯由'荒原'一词与足印方向主动推想别的来路，有新问题，但行动仍偏查证而非推进。"
+            ],
+            "PC": [
+              3,
+              34,
+              "莫蒂默以亨利独行荒原制造紧迫感，推动下一步，但前段问答略平。"
+            ],
+            "IS": [
+              4,
+              36,
+              "紫杉篱、沙砾路、颓亭与白木门细节具体，荒原气息可感。"
+            ],
+            "WQ": [
+              3,
+              17,
+              "'同一把钝剪还是两把不同剪刀'一句略绕，其余叙述简洁。"
+            ]
+          },
+          "B": {
+            "CF": [
+              4,
+              3,
+              "亨利直爽追问华生知道什么，符合其不惯被瞒、热忱接掌祖业的性格。"
+            ],
+            "KB": [
+              4,
+              4,
+              "华生如实转述福尔摩斯'不告诉疑心谁'的原话，未越界；莫蒂默承认验尸庭略去犬印距离，来源清楚。"
+            ],
+            "CA": [
+              3,
+              21,
+              "犬印二十码与验尸庭隐瞒承接医生经历，但华生刚到庄园即与莫蒂默密谈，转场略快。"
+            ],
+            "CR": [
+              4,
+              29,
+              "亨利主动质问众人瞒他什么，把信息差变成新冲突，推进有力。"
+            ],
+            "PC": [
+              4,
+              22,
+              "华生追问'怕多事还是说了没用'，问答相互推动，留下密谈选择。"
+            ],
+            "IS": [
+              4,
+              28,
+              "野猪头纹章、橡木大梁、银烛台等细节营造庄园氛围。"
+            ],
+            "WQ": [
+              4,
+              20,
+              "对白自然，'这话不该由我重复'稍重复，整体准确。"
+            ]
+          }
+        }
+      },
+      "symmetric/hound2/script_joint_plain": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "joint",
+          "plain"
+        ],
+        "input_sha256": "10cf35cda54042f2d0185e4ff913c0bb582355c397dab0b5a357571ebd8f7b30",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.01223,
+          "reserved_cny": 0,
+          "input": 4119,
+          "output": 499,
+          "thinking": 0,
+          "ms": 5239
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              3,
+              "亨利对靴子细节的说明与既定前史吻合，但追问华生“还知道什么”略显戒备，不如原著直爽。"
+            ],
+            "KB": [
+              4,
+              2,
+              "华生只转述福尔摩斯临别原话，未泄露疑心对象，知识边界守得清楚。"
+            ],
+            "CA": [
+              3,
+              24,
+              "华生写信、巴里摩尔举烛、亨利质问均有前因，但福尔摩斯在站台与贝克街间往返的时间线略松。"
+            ],
+            "CR": [
+              3,
+              29,
+              "亨利主动质问隐瞒之事，推动新冲突；但多数角色仍按原轨迹行动，自主推进有限。"
+            ],
+            "PC": [
+              4,
+              20,
+              "华生与莫蒂默的问答层层递进，从犬印位置逼出验尸庭隐情，节奏紧凑。"
+            ],
+            "IS": [
+              4,
+              28,
+              "橡木大梁、银烛台、常春藤正门等细节营造出庄园氛围，现场感明确。"
+            ],
+            "WQ": [
+              3,
+              22,
+              "对白自然，但“我知道这话不该由我重复”等句式重复出现，稍显板滞。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              3,
+              "亨利反问华生有无新东西，符合其直爽与不耐烦被监护的性格，但主动独闯荒原略欠铺垫。"
+            ],
+            "KB": [
+              4,
+              26,
+              "莫蒂默对靴子、方向均称记不清，未越界编造，知识边界处理谨慎。"
+            ],
+            "CA": [
+              3,
+              35,
+              "福尔摩斯由墨水“荒原”与足印方向推及荒原来路，线索有承接；但站台16:01再赴庄园与亨利已入荒原的时间衔接偏紧。"
+            ],
+            "CR": [
+              4,
+              31,
+              "亨利自行前往荒原、福尔摩斯循线追出，角色各自行动带来新危机，主动性较强。"
+            ],
+            "PC": [
+              3,
+              34,
+              "莫蒂默报告亨利独行荒原形成转折，但此前华生问靴子与主线关联较弱，问答略空转。"
+            ],
+            "IS": [
+              4,
+              36,
+              "紫杉篱、沙砾路、颓亭与白木小门构成清晰空间，荒原压迫感可感。"
+            ],
+            "WQ": [
+              3,
+              17,
+              "“两次落剪接痕重叠”等推理描写具体，但“一个念头忽然闪过”稍显套语。"
+            ]
+          }
+        }
+      },
+      "symmetric/hound2/script_plain_final": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "plain",
+          "final"
+        ],
+        "input_sha256": "73ff811356b6766280484a66131d64dadef9499ace50fc7b7a73f2d5816c038f",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.011494,
+          "reserved_cny": 0,
+          "input": 4183,
+          "output": 391,
+          "thinking": 0,
+          "ms": 4555
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              31,
+              "亨利独自去荒原与福尔摩斯叮嘱相悖，但可视为其不惯被管的性格使然。"
+            ],
+            "KB": [
+              3,
+              35,
+              "福尔摩斯由墨水字与足印方向推想荒原来路，有据但略越出已知。"
+            ],
+            "CA": [
+              3,
+              38,
+              "雪茄灰与足印方向承接医生记录，但福尔摩斯瞬移庄园缺交代。"
+            ],
+            "CR": [
+              3,
+              34,
+              "亨利主动赴荒原制造新危机，莫蒂默报信推动下一步。"
+            ],
+            "PC": [
+              3,
+              33,
+              "问答引出方向与亨利失踪，节奏推进但转场略突兀。"
+            ],
+            "IS": [
+              4,
+              36,
+              "紫杉篱、沙砾路、白木门与荒原层次分明，现场感强。"
+            ],
+            "WQ": [
+              3,
+              17,
+              "文字准确，但“两次落剪接痕重叠”等句稍显堆砌。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              34,
+              "亨利独自赴荒原违背叮嘱，但符合其直爽不羁的个性。"
+            ],
+            "KB": [
+              3,
+              39,
+              "福尔摩斯由墨水字与足印方向推想荒原来路，证据有限。"
+            ],
+            "CA": [
+              3,
+              43,
+              "雪茄灰与足印承接医生记录，但福尔摩斯转场庄园缺交代。"
+            ],
+            "CR": [
+              3,
+              38,
+              "莫蒂默报信亨利失踪，推动福尔摩斯赴荒原，主动性强。"
+            ],
+            "PC": [
+              3,
+              37,
+              "问答引出方向与危机，节奏推进但场景切换略生硬。"
+            ],
+            "IS": [
+              4,
+              41,
+              "紫杉篱、沙砾路、白木门与荒原层次分明，现场感强。"
+            ],
+            "WQ": [
+              3,
+              20,
+              "文字简洁，但“剪刀的刃口可能很短”独立成句稍显零碎。"
+            ]
+          }
+        }
+      },
+      "symmetric/hound2/script_final_plain": {
+        "case": "hound",
+        "replicate": 2,
+        "track": "script",
+        "order": [
+          "final",
+          "plain"
+        ],
+        "input_sha256": "a153b4c809839505e2b53f15431248e87b10f7c11d9eb34ac8e7ec740931f457",
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "calls": 1,
+          "ok": 1,
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "estimated_cny": 0.01235,
+          "reserved_cny": 0,
+          "input": 4183,
+          "output": 498,
+          "thinking": 0,
+          "ms": 4683
+        },
+        "scores": {
+          "A": {
+            "CF": [
+              3,
+              2,
+              "华生与亨利在车上互相试探，符合各自谨慎与直爽的底色，但亨利主动独自去荒原略欠铺垫。"
+            ],
+            "KB": [
+              3,
+              5,
+              "福尔摩斯回忆摄政街马车与车夫所述姓名，来源清楚；但把车夫回忆当作已核实事实，稍显越界。"
+            ],
+            "CA": [
+              3,
+              34,
+              "黑靴缺失、剪字信、地形图与紫杉夹道足迹前后呼应，但亨利傍晚独自出门与福尔摩斯远在伦敦的调度衔接略突兀。"
+            ],
+            "CR": [
+              3,
+              38,
+              "莫蒂默以亨利失踪推动危机，角色有主动行动；但福尔摩斯突然赶赴庄园，动机转折偏快。"
+            ],
+            "PC": [
+              3,
+              38,
+              "列车问答、贝克街查信、庄园问诊与荒原危机交替推进，节奏紧凑，但部分查证段落偏静态。"
+            ],
+            "IS": [
+              4,
+              41,
+              "紫杉篱、沙砾路、白木小门与雪茄落灰等细节具体，现场感较强。"
+            ],
+            "WQ": [
+              3,
+              39,
+              "文字简洁，但“暗忖”与手记引文交替出现，叙述层次略杂。"
+            ]
+          },
+          "B": {
+            "CF": [
+              3,
+              3,
+              "亨利与华生的对话保留直爽与谨慎，但福尔摩斯在帕丁顿与贝克街间来回，行动略显机械。"
+            ],
+            "KB": [
+              3,
+              5,
+              "马车与车夫回忆来源明确，剪字信分析有依据；但福尔摩斯对剪刀刃口的推断证据偏薄。"
+            ],
+            "CA": [
+              3,
+              35,
+              "黑靴、剪字信、地形图与紫杉夹道足迹连贯，但时间标注从14:00跳到16:01，空间调度稍乱。"
+            ],
+            "CR": [
+              3,
+              34,
+              "莫蒂默报告亨利独自去荒原形成新危机，但福尔摩斯赶赴荒原的决定缺少充分触发。"
+            ],
+            "PC": [
+              3,
+              34,
+              "问答与查证交替，转场频繁；部分段落合并后信息密度高，节奏略赶。"
+            ],
+            "IS": [
+              4,
+              36,
+              "紫杉篱、凉亭、白木小门与荒原山脊的描写具体，沉浸感较好。"
+            ],
+            "WQ": [
+              3,
+              35,
+              "表达准确，但多处动作与推断挤在同一段，读来稍显堆叠。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "historical": {
+    "scenes": [
+      {
+        "turns": 10,
+        "cast": 4,
+        "changes": 0,
+        "reflections": 0
+      }
+    ],
+    "public_digest": "6e8c7baa7db0152c88281f84269a2a8c5c4378bac7e43c44867293053329c7ca",
+    "seed": 20,
+    "calls": 38,
+    "tasks": {
+      "scene_cast": 1,
+      "location_scenario": 1,
+      "motivation_update": 4,
+      "next_character": 10,
+      "interaction_gen": 10,
+      "world_update": 10
+    }
+  },
+  "upstream": {
+    "scenes": [
+      {
+        "turns": 8,
+        "cast": 4,
+        "changes": 2,
+        "reflections": 0
+      }
+    ],
+    "public_digest": "eca3de2a52180a496c5422569e37754e6965cbe3c27b19617ca853e62d8530cd",
+    "seed": 8021,
+    "calls": 30,
+    "tasks": {
+      "scene_cast": 1,
+      "location_scenario": 1,
+      "motivation_update": 4,
+      "next_character": 8,
+      "interaction_gen": 8,
+      "world_update": 8
+    }
+  },
+  "intervention": null
+}

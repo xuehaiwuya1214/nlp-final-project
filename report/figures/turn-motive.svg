@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 355" width="900" height="355">
+<title>同一场展示中的物件状态与证人记忆</title>
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="20" cy="20" r="13" fill="#285F92" stroke="none" stroke-width="1.8"/>
+<text x="20" y="26" font-family="Arial" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">A</text>
+<text x="42" y="27" font-family="Microsoft YaHei" fill="#285F92" font-size="20" font-weight="700" text-anchor="start">共同起点</text>
+<circle cx="345" cy="20" r="13" fill="#006B65" stroke="none" stroke-width="1.8"/>
+<text x="345" y="26" font-family="Arial" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">B</text>
+<text x="367" y="27" font-family="Microsoft YaHei" fill="#006B65" font-size="20" font-weight="700" text-anchor="start">固定展示事件，只改变说明机会</text>
+<path d="M7,44 L288,44" stroke="#285F92" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M333,44 L891,44" stroke="#006B65" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="translate(47 99) scale(0.85)">
+<circle cx="0" cy="0" r="35" fill="#E4EFF8" stroke="none" stroke-width="1.8"/>
+<path d="M-29 19 Q-19 14 -13 13 L-12 3 C-19 -5 -15 -18 -9 -22 Q1 -29 12 -17 L14 -9 L18 -3 14 -2 Q14 7 10 8 L5 8 6 13 Q18 17 24 23 A34 34 0 0 1 -29 19Z" stroke="#285F92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#285F92"/>
+<path d="M-12 10 L0 18 6 13 14 17 5 31 -5 20 Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<path d="M-5 17 L2 19 7 18 4 22 8 31 4 33 0 24 -6 21 Z" stroke="#285F92" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" fill="#285F92"/>
+<path d="M-17 14 L-13 20 -17 22 -6 31 M12 16 L16 22 13 23 12 30" stroke="#E4EFF8" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M-22 -12 Q-17 -27 -2 -27 Q8 -26 15 -18 L26 -14 Q22 -10 13 -12 Q1 -16 -23 -9Z" stroke="#285F92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#285F92"/>
+<path d="M-11 -23 L-13 -13 M1 -26 Q6 -23 9 -16 M-22 -11 Q1 -19 14 -13" stroke="#E4EFF8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M13 2 Q26 9 26 -1 L24 -5 31 -4 Q32 13 13 3" stroke="#285F92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#285F92"/>
+</g>
+<text x="92" y="85" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="start">请求按记忆摆放校样</text>
+<text x="92" y="114" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">证人同意，开锁展示</text>
+<rect x="21" y="147" width="238" height="115" rx="12" fill="#F5F9FB" stroke="none" stroke-width="1"/>
+<rect x="41" y="160" width="60" height="62" rx="0" fill="#E4EFF8" stroke="#285F92" stroke-width="2"/>
+<path d="M71 160 V221 M41 190 H101 M36 223 H106" stroke="#285F92" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M34 211 L120 211 109 222 H23 Z" stroke="#17364A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#FFFFFF"/>
+<path d="M33 223 V249 M105 223 V249" stroke="#17364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M139 192 H241 L229 206 H127 Z" stroke="#17364A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#F1D9B6"/>
+<path d="M131 206 V252 M224 206 V252 M132 231 H223 V207" stroke="#17364A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M168,218 L184,218" stroke="#9E501C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="translate(167 163) scale(0.42)">
+<path d="M12 12 h45 l10 10 v54 h-55Z" stroke="#17364A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<path d="M6 6 h45 l10 10 v54 h-55Z" stroke="#17364A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<path d="M0 0 h45 l10 10 v54 h-55Z" stroke="#17364A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<path d="M45 0 V10 H55 M9 13 H34 M9 21 H45 M9 29 H44 M9 37 H34 M9 45 H44 M9 53 H29" stroke="#445D6C" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g transform="translate(238 169) scale(0.55)">
+<g transform="translate(0 0) scale(1)">
+<path d="M-13 -5 V-16 A13 13 0 0 1 13 -16 V-14" stroke="#17364A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="-21" y="-9" width="42" height="32" rx="4" fill="#FAEDD7" stroke="#9E501C" stroke-width="2"/>
+<circle cx="0" cy="2" r="4" fill="#9E501C" stroke="none" stroke-width="1.8"/>
+<path d="M0,4 L0,12" stroke="#9E501C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+</g>
+<text x="142" y="290" font-family="Microsoft YaHei" fill="#285F92" font-size="18" font-weight="700" text-anchor="middle">E18　众人看到三张校样</text>
+<text x="142" y="319" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">听者尚未获得位置证词</text>
+<path d="M262 207 H302 V94 H336 M302 207 V235 H336" stroke="#445D6C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M336 94 L327.0 89.05 L327.0 98.95Z" stroke="#445D6C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#445D6C"/>
+<path d="M336 235 L327.0 230.05 L327.0 239.95Z" stroke="#445D6C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#445D6C"/>
+<circle cx="302" cy="207" r="5" fill="#FFFFFF" stroke="#445D6C" stroke-width="2"/>
+<g transform="translate(377 94) scale(0.85)">
+<circle cx="0" cy="0" r="35" fill="#D9EEEA" stroke="none" stroke-width="1.8"/>
+<path d="M-29 19 Q-19 14 -13 13 L-12 3 C-19 -5 -15 -18 -9 -22 Q1 -29 12 -17 L14 -9 L18 -3 14 -2 Q14 7 10 8 L5 8 6 13 Q18 17 24 23 A34 34 0 0 1 -29 19Z" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-12 10 L0 18 6 13 14 17 5 31 -5 20 Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<path d="M-5 17 L2 19 7 18 4 22 8 31 4 33 0 24 -6 21 Z" stroke="#006B65" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-17 14 L-13 20 -17 22 -6 31 M12 16 L16 22 13 23 12 30" stroke="#D9EEEA" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M-16 -12 Q-24 -22 -8 -26 Q7 -30 15 -16 M-16 -9 L-10 -15 -5 -22" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-7 -7 L8 -8 M12 -6 L16 -6" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="10" cy="-6" r="4" fill="none" stroke="white" stroke-width="1.5"/>
+<path d="M-5 2 L5 5 14 1 Q16 13 8 16 Q-5 12 -5 2" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-3 4 L3 10 M4 7 L9 12" stroke="white" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="422" y="83" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="start">展示后直接收回</text>
+<text x="422" y="113" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="start">新增位置证词</text>
+<text x="555" y="114" font-family="Microsoft YaHei" fill="#17364A" font-size="19" font-weight="700" text-anchor="start">0 条</text>
+<path d="M635 95 H735" stroke="#445D6C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 6"/>
+<path d="M735 95 L726.0 90.05 L726.0 99.95Z" stroke="#445D6C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#445D6C"/>
+<path d="M338,146 L731,146" stroke="#B4C8CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 5"/>
+<g transform="translate(377 230) scale(0.85)">
+<circle cx="0" cy="0" r="35" fill="#D9EEEA" stroke="none" stroke-width="1.8"/>
+<path d="M-29 19 Q-19 14 -13 13 L-12 3 C-19 -5 -15 -18 -9 -22 Q1 -29 12 -17 L14 -9 L18 -3 14 -2 Q14 7 10 8 L5 8 6 13 Q18 17 24 23 A34 34 0 0 1 -29 19Z" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-12 10 L0 18 6 13 14 17 5 31 -5 20 Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<path d="M-5 17 L2 19 7 18 4 22 8 31 4 33 0 24 -6 21 Z" stroke="#006B65" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-17 14 L-13 20 -17 22 -6 31 M12 16 L16 22 13 23 12 30" stroke="#D9EEEA" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M-16 -12 Q-24 -22 -8 -26 Q7 -30 15 -16 M-16 -9 L-10 -15 -5 -22" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-7 -7 L8 -8 M12 -6 L16 -6" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="10" cy="-6" r="4" fill="none" stroke="white" stroke-width="1.5"/>
+<path d="M-5 2 L5 5 14 1 Q16 13 8 16 Q-5 12 -5 2" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<path d="M-3 4 L3 10 M4 7 L9 12" stroke="white" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="422" y="188" font-family="Microsoft YaHei" fill="#006B65" font-size="19" font-weight="700" text-anchor="start">证人自愿补充亲历</text>
+<text x="422" y="219" font-family="Microsoft YaHei" fill="#17364A" font-size="17" font-weight="400" text-anchor="start">“第一条掉在地上……”</text>
+<g transform="translate(451 257) scale(1)">
+<path d="M-12 -16 H7 L13 -10 V16 H-12 Z" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#FFFFFF"/>
+<path d="M7 -15 V-10 H12" stroke="#006B65" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="0" y="7" font-family="Arial" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">1</text>
+</g>
+<text x="451" y="301" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">地上</text>
+<g transform="translate(555 257) scale(1)">
+<path d="M-12 -16 H7 L13 -10 V16 H-12 Z" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#FFFFFF"/>
+<path d="M7 -15 V-10 H12" stroke="#006B65" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="0" y="7" font-family="Arial" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">2</text>
+</g>
+<text x="555" y="301" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">窗下</text>
+<g transform="translate(659 257) scale(1)">
+<path d="M-12 -16 H7 L13 -10 V16 H-12 Z" stroke="#006B65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#FFFFFF"/>
+<path d="M7 -15 V-10 H12" stroke="#006B65" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="0" y="7" font-family="Arial" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">3</text>
+</g>
+<text x="659" y="301" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="700" text-anchor="middle">写字台</text>
+<path d="M696,235 L735,235" stroke="#006B65" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M735 235 L726.0 230.05 L726.0 239.95Z" stroke="#006B65" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#006B65"/>
+<rect x="747" y="61" width="144" height="248" rx="14" fill="#F0F5F6" stroke="none" stroke-width="1"/>
+<g transform="translate(819 105) scale(1)">
+<path d="M-13 -5 V-16 A13 13 0 0 1 13 -16 V-5" stroke="#17364A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="-21" y="-9" width="42" height="32" rx="4" fill="#FAEDD7" stroke="#9E501C" stroke-width="2"/>
+<circle cx="0" cy="2" r="4" fill="#9E501C" stroke="none" stroke-width="1.8"/>
+<path d="M0,4 L0,12" stroke="#9E501C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="819" y="158" font-family="Microsoft YaHei" fill="#17364A" font-size="18" font-weight="700" text-anchor="middle">均重新上锁</text>
+<circle cx="819" cy="208" r="25" fill="white" stroke="#17364A" stroke-width="2"/>
+<path d="M819.0,187.25 L819.0,185.0" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M829.3749920524856,190.02996828297563 L830.4999911907069,188.08141062691277" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M836.970017951522,197.6249841049772 L838.91857411494,196.49998238142052" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M839.7499999999817,207.99997246900588 L841.9999999999798,207.99996948371736" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M836.970045482495,218.37496820993005 L838.9186046311993,219.49996476281402" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M829.3750397375418,225.97000418598807 L830.5000440464319,227.91855885675787" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M819.0000550619882,228.74999999992696 L819.0000610325652,230.99999999991903" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M808.6250556326437,225.9700592479341 L807.5000616650991,227.91861988927636" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M801.0300095795775,218.3750635800425 L799.0814564014594,219.50007047426396" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M798.2500000001644,208.0000825929823 L796.0000000001822,208.00009154884785" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M801.0299269866584,197.62507947523576 L799.0813648526816,196.5000880930324" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M808.624912577475,190.03002334517475 L807.4999030979242,188.08147165971175" stroke="#73868B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M819,208 L817.7457545023635,219.93427284050682" stroke="#17364A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M819,208 L836.3567754363451,202.36042142954918" stroke="#006B65" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="819" cy="208" r="2.7" fill="#17364A" stroke="none" stroke-width="1.8"/>
+<text x="819" y="262" font-family="Arial" fill="#17364A" font-size="20" font-weight="700" text-anchor="middle">18:12</text>
+<text x="819" y="289" font-family="Microsoft YaHei" fill="#445D6C" font-size="17" font-weight="400" text-anchor="middle">时钟相同</text>
+<text x="337" y="342" font-family="Microsoft YaHei" fill="#006B65" font-size="17" font-weight="400" text-anchor="start">证词写入听者记忆，物件状态由引擎单独维护。</text>
+</svg>

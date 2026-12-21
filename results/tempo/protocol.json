@@ -1,0 +1,325 @@
+{
+  "volume": true,
+  "reader": true,
+  "symmetric": true,
+  "manual": [
+    {
+      "case": "students",
+      "input": [
+        "苏姆斯先生，劳您取出校样，请照您回来时看到的位置摆一摆。",
+        "您回来时，门上插着的是谁的钥匙？"
+      ],
+      "kernel": "320ee5eab20966b4d715821e40c3845a9ffd220f502e9a75df0eeb0467006348",
+      "steps": [
+        {
+          "text": "苏姆斯先生，劳您取出校样，请照您回来时看到的位置摆一摆。",
+          "action": "proofs",
+          "visible": [
+            {
+              "time": "18:00",
+              "place": "学院书房",
+              "kind": "action",
+              "text": "福尔摩斯：“苏姆斯先生，劳您取出校样，请照您回来时看到的位置摆一摆。”"
+            },
+            {
+              "time": "18:01",
+              "place": "学院书房",
+              "kind": "dialogue",
+              "text": "苏姆斯：“好，我这就摆给您看”"
+            },
+            {
+              "time": "18:01",
+              "place": "学院书房",
+              "kind": "scene",
+              "text": "苏姆斯打开锁，取出三张校样给众人过目。"
+            },
+            {
+              "time": "18:01",
+              "place": "学院书房",
+              "kind": "dialogue",
+              "text": "苏姆斯：“我依稀记得，回来时第一条掉在地上，第二条在窗边小桌上，第三条仍留在写字台上。”"
+            },
+            {
+              "time": "18:01",
+              "place": "学院书房",
+              "kind": "scene",
+              "text": "苏姆斯把出示过的三条校样重新锁好。"
+            }
+          ],
+          "remote": 0
+        },
+        {
+          "text": "您回来时，门上插着的是谁的钥匙？",
+          "action": "local.sparekey",
+          "visible": [
+            {
+              "time": "18:06",
+              "place": "学院书房",
+              "kind": "action",
+              "text": "福尔摩斯：“您回来时，门上插着的是谁的钥匙？”"
+            },
+            {
+              "time": "18:07",
+              "place": "学院书房",
+              "kind": "dialogue",
+              "text": "苏姆斯：“据我所知，外门只有一把配钥匙，门上插着的正是班尼斯特那一把。”"
+            },
+            {
+              "time": "18:07",
+              "place": "学院书房",
+              "kind": "dialogue",
+              "text": "华生：“您说‘据我所知’，那这唯一的配钥匙平时由谁保管？若是班尼斯特小姐随身带着，外人如何能轻易取用？”"
+            },
+            {
+              "time": "18:08",
+              "place": "学院书房",
+              "kind": "dialogue",
+              "text": "苏姆斯：“班尼斯特替我照管房间十年，从未出过岔子。钥匙平日就挂在他腰间，除非他有意递出去，外人断难轻易取用。”"
+            }
+          ],
+          "remote": 0
+        }
+      ],
+      "voices": 5,
+      "usage": {
+        "calls": 21,
+        "ok": 21,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.041042,
+        "reserved_cny": 0,
+        "input": 40773,
+        "output": 3120,
+        "thinking": 1792,
+        "ms": 47769
+      },
+      "replay": "51c87f9a56219baabc34b3cfe2ca0f2c372db5a81a7a8a9d94ec8aa31ddf4fae",
+      "requests": [
+        "1.soames.audit.1",
+        "1.soames.audit.2",
+        "1.soames.audit.3",
+        "1.soames.demonstrate.1",
+        "1.soames.exchange.1",
+        "1.soames.speak.1",
+        "1.soames.speak.2",
+        "1.soames.speak.3",
+        "1.watson.initiative.1",
+        "2.soames.audit.1",
+        "2.soames.audit.2",
+        "2.soames.exchange.1",
+        "2.soames.exchange.2",
+        "2.soames.speak.1",
+        "2.soames.speak.2",
+        "2.watson.audit.1",
+        "2.watson.audit.2",
+        "2.watson.exchange.1",
+        "2.watson.speak.1",
+        "2.watson.speak.2",
+        "2.world.floor.1"
+      ]
+    },
+    {
+      "case": "league",
+      "input": [
+        "威尔逊先生，您每天去抄书时，铺子交给谁照看？",
+        "翻过那张硬纸板，看看上面写了什么。"
+      ],
+      "kernel": "320ee5eab20966b4d715821e40c3845a9ffd220f502e9a75df0eeb0467006348",
+      "steps": [
+        {
+          "text": "威尔逊先生，您每天去抄书时，铺子交给谁照看？",
+          "action": "hours",
+          "visible": [
+            {
+              "time": "11:00",
+              "place": "贝克街起居室",
+              "kind": "action",
+              "text": "福尔摩斯：“威尔逊先生，您每天去抄书时，铺子交给谁照看？”"
+            },
+            {
+              "time": "11:01",
+              "place": "贝克街起居室",
+              "kind": "dialogue",
+              "text": "杰贝兹·威尔逊：“交给斯波尔丁。他自告奋勇替我看店，我付他半薪。”"
+            }
+          ],
+          "remote": 0
+        },
+        {
+          "text": "翻过那张硬纸板，看看上面写了什么。",
+          "action": "notice",
+          "visible": [
+            {
+              "time": "11:06",
+              "place": "贝克街起居室",
+              "kind": "action",
+              "text": "福尔摩斯把白硬纸板翻过来读一读。"
+            },
+            {
+              "time": "11:06",
+              "place": "贝克街起居室",
+              "kind": "scene",
+              "text": "白硬纸板上写着红发会解散，落款一八九〇年十月九日。"
+            },
+            {
+              "time": "11:15",
+              "place": "贝克街起居室",
+              "kind": "dialogue",
+              "text": "杰贝兹·威尔逊：“先生，您翻来覆去瞧这纸板，可是看出什么名堂了？我今早十点去上工，门锁着，这块牌子就钉在门板正中。这每礼拜四镑的进项，难道就这么不明不白地没了？”"
+            }
+          ],
+          "remote": 0
+        }
+      ],
+      "voices": 2,
+      "usage": {
+        "calls": 7,
+        "ok": 7,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.013284,
+        "reserved_cny": 0,
+        "input": 13108,
+        "output": 1036,
+        "thinking": 512,
+        "ms": 17350
+      },
+      "replay": "caa2b35777bee5ff790f7406c826f03583bfed73bdc44fa22b4e8030daeaaabe",
+      "requests": [
+        "1.watson.initiative.1",
+        "1.wilson.audit.1",
+        "1.wilson.exchange.1",
+        "1.wilson.speak.1",
+        "2.wilson.audit.1",
+        "2.wilson.initiative.1",
+        "2.wilson.speak.1"
+      ]
+    },
+    {
+      "case": "hound",
+      "input": [
+        "取出亨利收到的剪字信，查看信封和正文。",
+        "乘火车去巴斯克维尔庄园。"
+      ],
+      "kernel": "320ee5eab20966b4d715821e40c3845a9ffd220f502e9a75df0eeb0467006348",
+      "steps": [
+        {
+          "text": "取出亨利收到的剪字信，查看信封和正文。",
+          "action": "warning",
+          "visible": [
+            {
+              "time": "14:00",
+              "place": "帕丁顿站台",
+              "kind": "action",
+              "text": "福尔摩斯取出亨利收到的剪字信，看看信封和正文。"
+            },
+            {
+              "time": "14:00",
+              "place": "帕丁顿站台",
+              "kind": "scene",
+              "text": "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。信上写着“若还珍惜自己的性命和神志，就离荒原远些。”拼贴的印刷字中，只有“荒原”一词用墨水写成。"
+            }
+          ],
+          "remote": 4
+        },
+        {
+          "text": "乘火车去巴斯克维尔庄园。",
+          "action": "hall",
+          "visible": [
+            {
+              "time": "14:09",
+              "place": "帕丁顿站台",
+              "kind": "action",
+              "text": "福尔摩斯动身前往巴斯克维尔庄园。"
+            },
+            {
+              "time": "17:09",
+              "place": "巴斯克维尔庄园",
+              "kind": "scene",
+              "text": "巴斯克维尔家的野猪头纹章刻在门柱顶上。橡树夹道尽头，常春藤爬满了正门。大厅里，几根熏黑的橡木大梁高悬在壁炉上方。"
+            },
+            {
+              "time": "17:09",
+              "place": "巴斯克维尔庄园",
+              "kind": "dialogue",
+              "text": "亨利爵士：“福尔摩斯先生，您这一到，倒像是怕我独自在这祖宅里待不住。莫蒂默医生和华生刚才还在争论那脚印是不是真能吓死人，您却突然现身。我当初在伦敦就说过，谁也拦不住我回巴斯克维尔。如今您来了，是打算亲自替我丈量这荒原上的每一步，还是说，有什么具体的危险让您觉得连我都不能单独待在屋里？”"
+            }
+          ],
+          "remote": 3
+        }
+      ],
+      "voices": 9,
+      "usage": {
+        "calls": 39,
+        "ok": 39,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.081565,
+        "reserved_cny": 0,
+        "input": 82111,
+        "output": 5880,
+        "thinking": 2560,
+        "ms": 97445
+      },
+      "replay": "f3917288b4c12213d7c0eaf86a853374713f9c60a84b7145cd30c42560956c73",
+      "requests": [
+        "1.henry.audit.1",
+        "1.henry.exchange.1",
+        "1.henry.speak.1",
+        "1.mortimer.audit.1",
+        "1.mortimer.audit.2",
+        "1.mortimer.exchange.1",
+        "1.mortimer.speak.1",
+        "1.mortimer.speak.2",
+        "1.watson.audit.1",
+        "1.watson.audit.2",
+        "1.watson.exchange.1",
+        "1.watson.initiative.1",
+        "1.watson.speak.1",
+        "1.watson.speak.2",
+        "1.world.floor.1",
+        "1.world.floor.2",
+        "2.henry.audit.1",
+        "2.henry.dispatch.1",
+        "2.henry.initiative.1",
+        "2.henry.speak.1",
+        "2.mortimer.audit.1",
+        "2.mortimer.audit.2",
+        "2.mortimer.exchange.1",
+        "2.mortimer.exchange.2",
+        "2.mortimer.initiative.1",
+        "2.mortimer.speak.1",
+        "2.mortimer.speak.2",
+        "2.mortimer.speak.3",
+        "2.watson.audit.1",
+        "2.watson.audit.2",
+        "2.watson.dispatch.1",
+        "2.watson.exchange.1",
+        "2.watson.initiative.1",
+        "2.watson.letter.1",
+        "2.watson.speak.1",
+        "2.watson.speak.2",
+        "2.world.floor.1",
+        "2.world.floor.2",
+        "2.world.offer.1"
+      ]
+    }
+  ],
+  "usage": {
+    "calls": 3524,
+    "ok": 3492,
+    "models": [
+      "deepseek-v4.1-flash-1017",
+      "qwen3.8-flash"
+    ],
+    "estimated_cny": 13.882896,
+    "reserved_cny": 0,
+    "input": 7792571,
+    "output": 1778936,
+    "thinking": 1320744,
+    "ms": 21105224
+  }
+}
