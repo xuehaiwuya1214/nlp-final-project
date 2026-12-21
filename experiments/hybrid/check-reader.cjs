@@ -25,6 +25,16 @@ fs.mkdirSync(out,{recursive:true});
       $("books").children[ci].click();
       const width=c.timeline.final.length;
       must($("storytitle").textContent.includes(c.title),"wrong timeline");
+      $("incoming").click();
+      for(const [ai,a] of spec.arms.entries()){
+        const all=spec.cases.flatMap(b=>b.timeline[a].slice(0,spec.horizon||width));
+        must($("coverage").textContent.includes(all.filter(r=>r.incoming).length+"/"+all.length+" 步"),"coverage totals");
+        for(const [s,r] of c.timeline[a].entries()){
+          const b=$("plot").querySelectorAll("button")[ai*width+s];
+          must(b.textContent===String(r.incoming||"–")&&b.dataset.audio===(r.incoming?"heard":"silent"),"audience filter");
+        }
+      }
+      $("incoming").click();
       for(let s=0;s<width;s++){
         const column=s%3;
         $("plot").querySelectorAll("button")[column*width+s].click();

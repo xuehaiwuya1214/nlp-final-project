@@ -28,9 +28,10 @@ def timeline(case, rep, horizon):
         for i, point in enumerate(audit["proof"]["steps"][:stop], 1):
             speech = [e for e in audit["links"] if e["step"] == i and e["kind"] == "speech"]
             heard = sum("holmes" in e["to"] for e in speech)
+            incoming = sum("holmes" in e["to"] and e["who"] != "holmes" for e in speech)
             text = reading([r for r in rows if r["step"] == i])
             require(text and point["step"] == i, "missing story action")
-            out.append(dict(heard=heard, other=len(speech)-heard, text=text, tool=point["tool"],
+            out.append(dict(heard=heard, incoming=incoming, other=len(speech)-heard, text=text, tool=point["tool"],
                             calls=len(point["calls"]), records=audit["progress"][i-1]["verified"]))
         result[arm] = out
     return result

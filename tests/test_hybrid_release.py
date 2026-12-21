@@ -71,10 +71,23 @@ class Release(unittest.TestCase):
                 run = c["timeline"][a][:data["horizon"]]
                 gap = longest = 0
                 for r in run:
+                    self.assertTrue(0 <= r["incoming"] <= r["heard"])
                     gap = gap+1 if r["heard"] == 0 else 0
                     longest = max(longest, gap)
                 self.assertEqual(longest, c["stats"][a]["max_silent"])
+                self.assertEqual(sum(r["incoming"] + r["other"] for r in run), c["stats"][a]["npc"])
         self.assertEqual(len(audit()), self.summary["behavior"]["hybrid"]["nominated"])
+
+    def test_player_view_table(self):
+        data = package()
+        report = (PUBLIC / "README.md").read_text(encoding="utf8")
+        for a, label in zip(ARMS, ("原版", "场景调度版", "混合版")):
+            groups = [c["timeline"][a][:data["horizon"]] for c in data["cases"]]
+            steps = [sum(r["incoming"] > 0 for r in g) for g in groups]
+            n = sum(len(g) for g in groups)
+            spoken = sum(r["incoming"] for g in groups for r in g)
+            parts = [label, *map(str, steps), f"{sum(steps)}/{n}", str(spoken)]
+            self.assertIn("| " + " | ".join(parts) + " |", report)
 
 
 if __name__ == "__main__":

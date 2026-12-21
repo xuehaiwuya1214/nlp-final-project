@@ -40,6 +40,7 @@ details{margin-top:13px;padding:10px 17px}summary{cursor:pointer;color:var(--edg
 #plot button[data-audio="other"]{background:#f5e5c9;color:#7c481c;border-color:#e5c18a}
 #plot button[aria-pressed=true]{outline:2px solid #203737;outline-offset:0}
 #plot .extra{border-left:2px dashed #a67c47}#plot button:hover{filter:brightness(.91)}
+#listen{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:4px 0}#listen label{cursor:pointer}#listen input{accent-color:#14655d;width:16px;height:16px;vertical-align:middle}#coverage{font-size:14px;color:var(--soft)}
 #storylines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 #storylines article{padding:10px 14px;color:var(--ink);border-top:3px solid var(--tone)}#storylines b{color:var(--tone)}
 #storylines p{font:16px/1.75 "Songti SC",SimSun,serif;margin:5px 0}#storylines small{margin:3px 0 6px}
@@ -57,7 +58,8 @@ details{margin-top:13px;padding:10px 17px}summary{cursor:pointer;color:var(--edg
 <section id="grid" aria-label="三份剧本与评语"></section>
 <section class="panel" id="story">
 <div class="row"><h2 id="storytitle">逐步复盘</h2><div class="buttons"><button id="prev">上一步</button><b id="now" aria-live="polite"></b><button id="next">下一步</button></div></div>
-<p class="desc">点击任一格，查看三版的同一步。绿色数字为福尔摩斯参与或听到的发言数，浅棕色数字表示只有其他角色听见，短横线表示无人发言。</p>
+<div id="listen"><label><input id="incoming" type="checkbox"> 只统计福尔摩斯听到的其他角色发言</label><span id="coverage"></span></div>
+<p id="legend" class="desc"></p>
 <div id="plot" role="group" aria-label="发言分布"></div>
 <p id="boundary" class="desc"></p>
 <section id="storylines" aria-label="行动记录"></section>
@@ -107,6 +109,15 @@ function showStep(n){
  plot.style.gridTemplateColumns="auto repeat("+total+",minmax(22px,1fr))";
  plot.replaceChildren(el("span","主角行动"));$("storylines").replaceChildren();
  let extra=db.horizon>0&&total>db.horizon;
+ const listen=$("incoming").checked,limit=db.horizon||total;
+ const stats=db.arms.map(a=>{
+   const rows=db.cases.flatMap(b=>b.timeline[a].slice(0,limit));
+   return names[a]+" "+rows.filter(r=>r.incoming>0).length+"/"+rows.length+" 步";
+ });
+ $("coverage").textContent="三案有其他角色发言传达给主角的步数　"+stats.join("　");
+ $("legend").textContent="点击任一格，查看三版的同一步。"+(listen?
+   "绿色数字只计算福尔摩斯能听到的其他角色发言，短横线表示没有这样的发言。下方保留完整剧本供核对。":
+   "绿色数字为福尔摩斯参与或听到的发言数，浅棕色数字表示只有其他角色听见，短横线表示无人发言。");
  const border=i=>extra&&i===db.horizon;
  for(let i=0;i<total;i++)plot.append(el("span",String(i+1),border(i)?"extra":""));
  $("boundary").textContent=(extra?"第 "+(db.horizon+1)+" 步起为续读，所有评分只用前 "+db.horizon+" 步内的材料。":"")+"下方为读者视角。查验记录为累计去重数，调用量仅统计本步。";
@@ -114,19 +125,20 @@ function showStep(n){
  for(const a of db.arms){
   const label=el("b",names[a]);label.style.color=colors[a][0];plot.append(label);
   traces[a].forEach((r,i)=>{
-   const b=button(String(r.heard||r.other||"–"),step===i+1,()=>{showStep(i+1);$("plot").querySelectorAll("button[aria-pressed=true]")[db.arms.indexOf(a)].focus({preventScroll:true})});
+   const b=button(String((listen?r.incoming:r.heard||r.other)||"–"),step===i+1,()=>{showStep(i+1);$("plot").querySelectorAll("button[aria-pressed=true]")[db.arms.indexOf(a)].focus({preventScroll:true})});
    if(border(i))b.classList.add("extra");
-   b.dataset.audio=r.heard?"heard":r.other?"other":"silent";
-   b.title=names[a]+"第 "+(i+1)+" 步，主角可听 "+r.heard+" 次，其他地点或私下 "+r.other+" 次";
+   b.dataset.audio=(listen?r.incoming:r.heard)?"heard":!listen&&r.other?"other":"silent";
+   b.title=names[a]+"第 "+(i+1)+" 步，主角发言 "+(r.heard-r.incoming)+" 次，听到他人发言 "+r.incoming+" 次，未听到 "+r.other+" 次";
    b.setAttribute("aria-label",b.title);plot.append(b);
   });
   const rec=traces[a][step-1],box=el("article");box.style.setProperty("--tone",colors[a][0]);
   box.append(el("b",names[a]+" · "+(actions[rec.tool]||rec.tool)),
-             el("small","主角可听 "+rec.heard+" · 其他发言 "+rec.other+" · 记录 "+rec.records+" · 调用 "+rec.calls));
+             el("small","本人说 "+(rec.heard-rec.incoming)+" · 听他人说 "+rec.incoming+" · 未听见 "+rec.other+" · 记录 "+rec.records+" · 调用 "+rec.calls));
   for(const s of rec.text)box.append(el("p",s));
   $("storylines").append(box);
  }
 }
+$("incoming").onchange=()=>showStep(step);
 $("prev").onclick=()=>showStep(step-1);$("next").onclick=()=>showStep(step+1);
 function render(){
  const table=db.board[view],keys=Object.keys(table.final);
