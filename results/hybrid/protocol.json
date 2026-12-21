@@ -1,0 +1,28 @@
+{
+  "arms": [
+    "final",
+    "coupled",
+    "hybrid"
+  ],
+  "horizon": 8,
+  "views": [
+    "steps",
+    "length",
+    "turns"
+  ],
+  "repetitions": 1,
+  "usage": {
+    "calls": 204,
+    "ok": 204,
+    "models": [
+      "deepseek-v4.1-flash-1017",
+      "qwen3.8-flash"
+    ],
+    "estimated_cny": 0.924793,
+    "reserved_cny": 0,
+    "input": 463153,
+    "output": 98304,
+    "thinking": 67808,
+    "ms": 1268737
+  }
+}

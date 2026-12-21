@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none'">
+<title>贝克街案卷 · 三版对读</title>
+<style>
+:root{color-scheme:light;--ink:#172e2e;--soft:#54615d;--line:#d9dfd8;--edge:#115d55;--paper:#f7f6f1;--white:#fffefa}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+header{background:#173e3b;color:#f8f6e9}header div,main{width:min(1440px,95%);margin:auto}header div,nav,.top,.row,.switch,.buttons{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header div{padding:13px 0}header b{font-size:17px;letter-spacing:.08em}nav{gap:18px}a{color:inherit;font-size:14px;text-decoration-color:#8abaa6;text-underline-offset:4px}
+main{padding-bottom:20px}h1,h2,p{margin:0}h1{font:700 clamp(25px,3vw,35px)/1.3 "Songti SC",SimSun,serif;letter-spacing:.04em}
+h2{font-size:18px}.top{margin:24px 0 16px}.top p,#reason,footer,.desc,summary{font-size:14px;color:var(--soft)}.top p{margin-top:6px}
+button,select{background:var(--white);color:var(--ink);font:inherit;border:1px solid #b6c9bf;min-height:37px;border-radius:7px;padding:6px 11px;cursor:pointer}button:hover,select:hover{background:#eef7ee}
+button:focus-visible,select:focus-visible,.lines:focus-visible{outline:3px solid #a45f27;outline-offset:2px}
+button[aria-pressed=true]{color:white;background:var(--edge);border-color:var(--edge)}.switch{gap:5px}
+.panel,article{border:1px solid var(--line);border-radius:10px;background:var(--white);overflow:hidden}
+.overview{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:center;white-space:nowrap;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;border-bottom:1px solid #e4e7df}th{font-weight:500;color:var(--soft);font-size:14px}
+th button,td button{border:none;padding:1px 7px;min-height:27px;font-size:14px}td:first-child,th:first-child{text-align:left;padding-left:21px;font-weight:700}
+td.high{background:#e6f2e9;color:#105149;font-weight:700}td.selected{box-shadow:inset 1px 0 #abc6c0,inset -1px 0 #abc6c0}td:last-child{font-weight:700}
+.dot{display:inline-block;background:var(--tone);width:10px;height:10px;border-radius:50%;margin-right:9px}.desc{padding:9px 20px}
+.row{margin:18px 0 8px}.buttons{gap:6px}.row label{color:var(--soft);font-size:14px}.row label select{margin-left:8px;font-size:15px}
+#reason{margin:0 0 12px}#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{border-top:4px solid var(--tone);display:flex;flex-direction:column}.cardhead{display:flex;align-items:center;justify-content:space-between;color:var(--tone);padding:12px 15px 4px}
+strong{font-size:24px;font-variant-numeric:tabular-nums}small{font-size:13px;font-weight:400;color:var(--soft)}
+.local{color:var(--soft);font-size:13px;margin:0 15px 10px;display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap}.local select{padding:4px 5px;font-size:13px;min-height:32px;max-width:100%}
+.note{background:var(--tint);font-size:14px;min-height:108px;padding:9px 15px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.note button{font-weight:700;color:var(--tone);padding:0;min-height:22px;border:none;background:transparent;text-decoration:underline;text-underline-offset:3px;margin-right:8px}
+.lines{height:clamp(340px,46vh,670px);overflow:auto;position:relative;scrollbar-gutter:stable;list-style:none;margin:0;padding:8px 2px 18px}
+li{display:flex;gap:9px;padding:7px 6px;border-left:4px solid transparent;white-space:pre-line;font:17px/1.8 "Songti SC",SimSun,serif;overflow-wrap:anywhere}
+li.current{border-color:var(--tone);background:var(--tint)}li i{font:12px/2.65 Consolas,monospace;color:var(--soft);flex:0 0 23px;text-align:right}
+details{margin-top:13px;padding:10px 17px}summary{cursor:pointer;color:var(--edge)}details p{margin:9px 0}footer{margin:16px 0}
+#story{margin-top:16px;padding:13px 16px}#story .row{margin:0 0 8px}#story .desc{padding:5px 0 9px}
+#plot{display:grid;gap:4px;overflow-x:auto;align-items:center;font-size:14px;font-variant-numeric:tabular-nums;padding:3px}
+#plot b{white-space:nowrap}#plot span{text-align:center;color:var(--soft);font-size:13px}
+#plot button{background:#f1f0ea;color:#596761;border:1px solid #dde1d8;border-radius:4px;line-height:1;padding:3px 0;font-size:14px;min-height:30px}
+#plot button[data-audio="heard"]{background:#14655d;color:white;border-color:#14655d}
+#plot button[data-audio="other"]{background:#f5e5c9;color:#7c481c;border-color:#e5c18a}
+#plot button[aria-pressed=true]{outline:2px solid #203737;outline-offset:0}
+#plot .extra{border-left:2px dashed #a67c47}#plot button:hover{filter:brightness(.91)}
+#storylines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#storylines article{padding:10px 14px;color:var(--ink);border-top:3px solid var(--tone)}#storylines b{color:var(--tone)}
+#storylines p{font:16px/1.75 "Songti SC",SimSun,serif;margin:5px 0}#storylines small{margin:3px 0 6px}
+@media(max-width:950px){#storylines{grid-template-columns:1fr}#story{padding:11px 7px}#plot{font-size:12px;gap:3px}#plot span,#plot button{font-size:12px}}
+@media(max-width:950px){#grid{grid-template-columns:1fr}.note{min-height:auto}.lines{height:315px}.top{margin-top:15px}.buttons{gap:4px}.buttons button{padding:5px 8px}th,td{padding:7px 5px}td:first-child,th:first-child{padding-left:10px}.switch button{font-size:14px}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header><div><b>贝克街案卷　／　三版对读</b><nav><a href="../tempo/index.html">上一轮对照</a><a href="summary.json">分数与胜负</a><a href="protocol.json">实验记录</a></nav></div></header>
+<main>
+<section class="top"><div><h1>同一个开场，三种演化方式</h1><p id="intro"></p></div><div class="switch" id="views" role="group" aria-label="评测口径"></div></section>
+<section class="panel"><div class="overview"><table id="board" aria-label="全部样本的评分均值"></table></div><p class="desc" id="explain"></p></section>
+<div class="row"><div class="buttons" id="books" role="group" aria-label="选择开局"></div><label>核对评分依据<select id="dim"></select></label></div>
+<p id="reason"></p>
+<section id="grid" aria-label="三份剧本与评语"></section>
+<section class="panel" id="story">
+<div class="row"><h2 id="storytitle">逐步复盘</h2><div class="buttons"><button id="prev">上一步</button><b id="now" aria-live="polite"></b><button id="next">下一步</button></div></div>
+<p class="desc">点击任一格，查看三版的同一步。绿色数字为福尔摩斯参与或听到的发言数，浅棕色数字表示只有其他角色听见，短横线表示无人发言。</p>
+<div id="plot" role="group" aria-label="发言分布"></div>
+<p id="boundary" class="desc"></p>
+<section id="storylines" aria-label="行动记录"></section>
+</section>
+<details class="panel"><summary>怎么看这次比较</summary>
+<p>表格是全部开局的均分。点击表头或切换评分依据，可以看到每部作品对应的原句和评语。三栏标题分数是本局在该维度上的四次评分均值，每版分别与另两版比较两次，交换左右顺序。下拉框可逐一核对。点击评语中的行号可返回原文。</p>
+<p>各场均从相同的三段开场出发。原版、调度版复用已保存的 Qwen 轨迹，混合版单独从头生成。每次盲评只给评委两段文字，保留人物资料和前史。读者剧本包含异地事件。实际玩家只看到自己亲历或收到的消息。</p>
+<p>不同口径共用原始轨迹。深色表头标明选中维度，浅绿色是该列最高均分。逐步复盘的旁白和事件采用读者视角，发言是否可听按世界引擎记录的收听者名单判定。少量开局会受模型随机性影响，分差仅描述当前样本。</p></details>
+<footer>离线文件，包含剧情细节。所有分数采用 1 至 5 分量表。评语为 DeepSeek V4.1 Flash 的原始输出。</footer>
+</main>
+<script id="data" type="application/json">/*REVIEW_DATA*/</script>
+<script>
+"use strict";
+const $=k=>document.getElementById(k),db=JSON.parse($("data").textContent),names={final:"原版",coupled:"场景调度版",hybrid:"混合版"};
+const colors={final:["#5f6557","#f0f1e8"],coupled:["#305e8b","#e7f0fa"],hybrid:["#0b6859","#e1f3eb"]};
+const views={steps:"等行动步数",length:"近似等篇幅",turns:"等发言次数",volume:"近似等对白篇幅"};
+const dims={CF:"人物",KB:"知识边界",CA:"世界因果",CR:"自主与新意",PC:"互动节奏",IS:"沉浸",WQ:"表达",VO:"声口",RE:"回应",NA:"自然度",mean:"均分"};
+const el=(tag,text="",cls="")=>{const x=document.createElement(tag);x.textContent=text;x.className=cls;return x};
+const button=(label,active,click)=>{const b=el("button",label);b.setAttribute("aria-pressed",String(active));b.onclick=click;return b};
+let view=db.views[0],dim="CA",ix=0,step=1;
+$("intro").textContent=db.cases.length+" 组配对开局，共 "+db.n+" 份匿名评阅。点击表头，核对评委引用的原句。";
+function card(a){
+ const c=db.cases[ix],s=c.scenes[view],all=s.judgments[a],lines=s.text[a],avg=all.reduce((n,j)=>n+j.scores[dim][0],0)/all.length;
+ const box=el("article"),head=el("div","","cardhead"),score=el("strong",avg.toFixed(2)+" "),sub=el("div","","local"),sel=el("select");
+ box.style.setProperty("--tone",colors[a][0]);box.style.setProperty("--tint",colors[a][1]);
+ score.append(el("small","本局均分"));head.append(el("h2",names[a]),score);sel.setAttribute("aria-label",names[a]+"评阅顺序");
+ all.forEach((r,i)=>sel.add(new Option("对 "+names[r.against]+" · 本版"+(r.pos?"后评":"先评"),i)));
+ sub.append(el("span",s.measure.chars[a]+" 字 · "+lines.length+" 条"),sel);
+ const note=el("div","","note"),list=el("ol","","lines");list.tabIndex=0;list.setAttribute("aria-label",names[a]+"剧本");
+ lines.forEach((t,i)=>{const li=el("li");li.append(el("i",String(i+1).padStart(2,"0")),el("span",t));list.append(li)});
+ box.append(head,sub,note,list);$("grid").append(box);
+ function locate(){
+  const [value,no,reason]=all[Number(sel.value)].scores[dim],target=list.children[Number(no)-1];
+  Array.from(list.children).forEach(x=>x.classList.toggle("current",x===target));
+  const jump=el("button",value+" 分 · 第 "+no+" 条");jump.onclick=()=>{list.scrollTop=Math.max(0,target.offsetTop-list.clientHeight*.28)};
+  note.replaceChildren(jump,document.createTextNode(reason));jump.onclick();
+ }
+ sel.onchange=locate;locate();
+}
+function showStep(n){
+ const c=db.cases[ix],traces=c.timeline,total=traces.final.length;
+ step=Math.max(1,Math.min(n,total));
+ $("storytitle").textContent=c.title+" · 逐步复盘";
+ $("now").textContent="第 "+step+" 步";
+ $("prev").disabled=step===1;$("next").disabled=step===total;
+ const plot=$("plot");
+ plot.style.gridTemplateColumns="auto repeat("+total+",minmax(22px,1fr))";
+ plot.replaceChildren(el("span","主角行动"));$("storylines").replaceChildren();
+ let extra=db.horizon>0&&total>db.horizon;
+ const border=i=>extra&&i===db.horizon;
+ for(let i=0;i<total;i++)plot.append(el("span",String(i+1),border(i)?"extra":""));
+ $("boundary").textContent=(extra?"第 "+(db.horizon+1)+" 步起为续读，所有评分只用前 "+db.horizon+" 步内的材料。":"")+"下方为读者视角。查验记录为累计去重数，调用量仅统计本步。";
+ const actions={inspect:"查验",move:"移动",read:"阅读",ask:"询问",say:"交谈",wait:"等待",conclude:"提交判断"};
+ for(const a of db.arms){
+  const label=el("b",names[a]);label.style.color=colors[a][0];plot.append(label);
+  traces[a].forEach((r,i)=>{
+   const b=button(String(r.heard||r.other||"–"),step===i+1,()=>{showStep(i+1);$("plot").querySelectorAll("button[aria-pressed=true]")[db.arms.indexOf(a)].focus({preventScroll:true})});
+   if(border(i))b.classList.add("extra");
+   b.dataset.audio=r.heard?"heard":r.other?"other":"silent";
+   b.title=names[a]+"第 "+(i+1)+" 步，主角可听 "+r.heard+" 次，其他地点或私下 "+r.other+" 次";
+   b.setAttribute("aria-label",b.title);plot.append(b);
+  });
+  const rec=traces[a][step-1],box=el("article");box.style.setProperty("--tone",colors[a][0]);
+  box.append(el("b",names[a]+" · "+(actions[rec.tool]||rec.tool)),
+             el("small","主角可听 "+rec.heard+" · 其他发言 "+rec.other+" · 记录 "+rec.records+" · 调用 "+rec.calls));
+  for(const s of rec.text)box.append(el("p",s));
+  $("storylines").append(box);
+ }
+}
+$("prev").onclick=()=>showStep(step-1);$("next").onclick=()=>showStep(step+1);
+function render(){
+ const table=db.board[view],keys=Object.keys(table.final);
+ if(!keys.includes(dim))dim=keys.includes("CA")?"CA":"RE";
+ $("views").replaceChildren(...db.views.map(k=>button(views[k],view===k,()=>{view=k;render()})));
+ $("books").replaceChildren(...db.cases.map((c,i)=>button(c.title+(db.cases.length>3?" · "+c.start:""),ix===i,()=>{ix=i;render()})));
+ $("board").replaceChildren();const h=$("board").createTHead().insertRow();h.append(el("th","全部开局"));
+ $("dim").replaceChildren();
+ for(const k of keys){
+  if(k==="mean"){h.append(el("th",dims[k]));continue}
+  $("dim").add(new Option(dims[k],k));const th=el("th");
+  th.append(button(dims[k],k===dim,()=>{dim=k;render()}));h.append(th);
+ }
+ $("dim").value=dim;
+ const tbody=$("board").createTBody();
+ for(const a of db.arms){
+  const row=tbody.insertRow(),label=row.insertCell(),dot=el("i","","dot");
+  dot.style.setProperty("--tone",colors[a][0]);label.append(dot,document.createTextNode(names[a]));
+  for(const k of keys){
+   const td=row.insertCell();td.textContent=table[a][k].toFixed(2);
+   if(table[a][k]===Math.max(...db.arms.map(t=>table[t][k])))td.classList.add("high");
+   if(k===dim)td.classList.add("selected");
+  }
+ }
+ const t=db.cases[ix].scenes[view];
+ const notes={steps:"每版各取前 "+db.horizon+" 次主角行动及期间全部角色事件，允许字数不同。",length:"每案以三版共同可用的最短篇幅为准，上限约 1,400 字，保留完整记录。",turns:"每案三版对齐可用发言次数，最多八次。当前作品每版 "+t.text.final.length+" 次。",volume:"以三版可用对白篇幅的最小值为准，最多约 450 字，保留完整发言。"};
+ $("explain").textContent=notes[view]+"　表格按开局等权统计，各维度满分 5 分。";
+ $("reason").textContent=db.rubric[dim];$("grid").replaceChildren();db.arms.forEach(card);
+ showStep(step);
+}
+$("dim").onchange=e=>{dim=e.target.value;render()};render();
+</script>
+</body>
+</html>

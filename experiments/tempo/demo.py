@@ -10,6 +10,9 @@ from .coupled import CoupledGame
 
 
 class SceneServer(Server):
+    live_type = CoupledGame
+    tag = "scene"
+
     def create(self, k, recording=None):
         if recording is not None and not isinstance(recording, bool):
             raise ValueError("请选择实时调查或历史回放。")
@@ -17,7 +20,7 @@ class SceneServer(Server):
             return super().create(k, recording)
         if not isinstance(k, str) or k not in {item["id"] for item in self.catalog}:
             raise ValueError("没有这份委托。")
-        game = CoupledGame(k, ask=ModelProgress(self.ask), tag="scene", strict=True)
+        game = self.live_type(k, ask=ModelProgress(self.ask), tag=self.tag, strict=True)
         # Match Server.create's archive metadata. The live game has no tape.
         game.playback = ({"league": "stage04", "hound": "stage06", "students": "return1"}[k]
                          if self.playback == "showcase" else self.playback)
@@ -28,7 +31,7 @@ class SceneServer(Server):
         return public_view(game)
 
 
-def main():
+def main(server=SceneServer, title="场景调度实验"):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--port", type=int, default=0)
     p.add_argument("--open", action="store_true")
@@ -41,9 +44,9 @@ def main():
         caller = choose_client(args)
     except ValueError as e:
         p.error(str(e))
-    with SceneServer(args.port, caller) as srv:
+    with server(args.port, caller) as srv:
         address = f"http://127.0.0.1:{srv.server_port}/"
-        print("BakerWorld", address, "场景调度实验 · Qwen 实时调查" if caller else "只读原版历史回放", flush=True)
+        print("BakerWorld", address, title + " · Qwen 实时调查" if caller else "只读原版历史回放", flush=True)
         if args.open:
             webbrowser.open(address)
         try:

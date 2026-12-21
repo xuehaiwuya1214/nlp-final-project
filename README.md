@@ -2,13 +2,27 @@
 
 贝克街案卷是一个面向交互式小说世界的多智能体系统。我们以三部福尔摩斯小说为例，保留开场前已经发生的事实，让人物从各自掌握的信息出发行动。你可以扮演福尔摩斯，也可以让模型接替调查。**两种方式共用一局世界，只切换福尔摩斯的控制者。** 其余人物依据各自的记忆、所见与目标决定怎样行动、是否开口、透露哪些信息。
 
-[新版课程报告 PDF](report/贝克街案卷-场景调度版.pdf) · [可编辑 Word](report/贝克街案卷-场景调度版.docx) · [场景调度实验](results/tempo/README.md) · [逐句对照阅读](results/tempo/index.html)
+## 混合版与三版对照
 
-新版将一次交互分为提名、角色回应和实际执行。世界智能体根据在场者的共同经历提名下一位参与者，角色可以拒绝，世界引擎核对物件、许可和时间。三部作品的九组自主模拟中，调度版对定向问题的获答率由 77.4% 提高到 96.6%，近似等字数对白直接比较提高 0.50 分。基础版在固定篇幅内的因果评分更高，因此保留两种启动方式及原有前端。
+在 `hybrid` 分支，双击 **[Start-Hybrid.cmd](Start-Hybrid.cmd)** 进入实时调查。世界智能体在人物共同目击一次行动后提名回应者，角色可以追问、补充或保持沉默。侦探沿自己的调查计划移动和查验，世界引擎根据实际发生的事件更新各人的记录。
+
+| 目的 | 入口 |
+|---|---|
+| 使用混合版实时交互或自主调查 | [Start-Hybrid.cmd](Start-Hybrid.cmd) 或 `python -B -X utf8 -m experiments.hybrid.demo --online --open`。需要百炼密钥，按量计费 |
+| 离线对比三个版本 | 下载后在浏览器打开 [三版对照页](results/hybrid/index.html)。点击评语中的行号核对原句，页面下方可逐步查看福尔摩斯能听到哪些发言 |
+| 核对三版分数与机制 | [评测结果与复现](results/hybrid/README.md) · [内核](experiments/hybrid/game.py) · [逐次取消提名](results/hybrid/probes.json) |
+
+三篇各取一次开局。近似等篇幅下，混合版剧本均分为 3.60，世界因果为 3.75。按前八步比较，场景调度版的互动节奏领先。两种口径下的剧情进度不同，详细分数和逐案差异见对照页。以下课程报告与前两轮实验保留原有结果。
+
+## 上一轮场景调度实验
+
+[场景调度版课程报告 PDF](report/贝克街案卷-场景调度版.pdf) · [可编辑 Word](report/贝克街案卷-场景调度版.docx) · [场景调度实验](results/tempo/README.md) · [逐句对照阅读](results/tempo/index.html)
+
+场景调度版将一次交互分为提名、角色回应和实际执行。世界智能体根据在场者的共同经历提名下一位参与者，角色可以拒绝，世界引擎核对物件、许可和时间。三部作品的九组自主模拟中，调度版对定向问题的获答率由 77.4% 提高到 96.6%，近似等字数对白直接比较提高 0.50 分。基础版在固定篇幅内的因果评分更高，因此保留两种启动方式及原有前端。
 
 | 用途 | 入口 |
 |---|---|
-| 体验新架构 | [Start-Scene-Lab.cmd](Start-Scene-Lab.cmd) 或 `python -B -X utf8 -m experiments.tempo.demo --online --open`。需配置模型密钥 |
+| 体验场景调度版 | [Start-Scene-Lab.cmd](Start-Scene-Lab.cmd) 或 `python -B -X utf8 -m experiments.tempo.demo --online --open`。需配置模型密钥 |
 | 运行基础版 | [Start-Demo.cmd](Start-Demo.cmd)，下方的启动说明适用于基础版 |
 | 不调用模型，阅读第二轮轨迹 | 下载仓库后打开 [results/tempo/index.html](results/tempo/index.html)，可以核对两次换序、评语与对应原句 |
 | 复核第一轮 | [第一轮报告](report/贝克街案卷-课程报告.pdf) · [五方实验](results/study/README.md) · [逐句评审和长程轨迹](results/study/index.html) |

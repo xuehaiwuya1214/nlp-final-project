@@ -1,0 +1,2494 @@
+{
+  "hybrid": {
+    "case": "hound",
+    "replicate": 1,
+    "arm": "hybrid",
+    "input": "83f6e7e1438e2e6777af99827de289fd5e51b890cc6a84fb4ebfb80093419ab2",
+    "kernel": "a2e8d524215a32b5afd834e8bb7771d5a42e51ec2c059db752f37b131f7f1f6c",
+    "model": "qwen3.8-flash",
+    "thinking": true,
+    "seed": null,
+    "rows": [
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "开往德文郡的列车上",
+        "kind": "scene",
+        "text": "开往德文郡的列车上，14:00。"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "开往德文郡的列车上",
+        "kind": "dialogue",
+        "text": "华生：“福尔摩斯刚才在站台上说的那话，我本来不该再提——只是到了庄园，您要是想出去走走，能不能捎上我？”"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "开往德文郡的列车上",
+        "kind": "dialogue",
+        "text": "亨利爵士：“华生先生，福尔摩斯的好意我领，可我回祖宅不是去坐牢。您要是真发现了什么，不妨直说。”"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "帕丁顿站台",
+        "kind": "scene",
+        "text": "帕丁顿站台，14:00。"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "帕丁顿站台",
+        "kind": "action",
+        "text": "福尔摩斯回忆伦敦街上那辆跟踪亨利的马车。"
+      },
+      {
+        "step": 1,
+        "time": "14:00",
+        "place": "帕丁顿站台",
+        "kind": "scene",
+        "text": "那天在摄政街，亨利停在橱窗前，双轮马车也停了。车窗里露出一把浓密的黑胡子。车号是二七〇四。事后车夫回忆，那位客人在滑铁卢站下车，留下的姓名竟是歇洛克·福尔摩斯。"
+      },
+      {
+        "step": 2,
+        "time": "14:09",
+        "place": "帕丁顿站台",
+        "kind": "action",
+        "text": "福尔摩斯回想旅馆里两次丢靴的先后。"
+      },
+      {
+        "step": 2,
+        "time": "14:09",
+        "place": "帕丁顿站台",
+        "kind": "scene",
+        "text": "手记上写着，“我在旅馆见亨利从柜子底下找回了先丢的棕靴。”"
+      },
+      {
+        "step": 2,
+        "time": "14:09",
+        "place": "帕丁顿站台",
+        "kind": "scene",
+        "text": "手记上写着，“发车前我问过亨利，他说另一只旧黑靴仍未找回。”"
+      },
+      {
+        "step": 2,
+        "time": "14:18",
+        "place": "帕丁顿站台",
+        "kind": "scene",
+        "text": "福尔摩斯低头瞥了一眼自己的靴尖。"
+      },
+      {
+        "step": 3,
+        "time": "14:18",
+        "place": "帕丁顿站台",
+        "kind": "action",
+        "text": "福尔摩斯取出亨利收到的剪字信，看看信封和正文。"
+      },
+      {
+        "step": 3,
+        "time": "14:18",
+        "place": "帕丁顿站台",
+        "kind": "scene",
+        "text": "寄往诺森伯兰旅馆的信封盖着亨利入住当晚的查令十字街邮戳。信上写着“若还珍惜自己的性命和神志，就离荒原远些。”拼贴的印刷字中，只有“荒原”一词用墨水写成。"
+      },
+      {
+        "step": 4,
+        "time": "14:27",
+        "place": "帕丁顿站台",
+        "kind": "action",
+        "text": "福尔摩斯在报摊前逐张翻看报纸的日期和社论栏。"
+      },
+      {
+        "step": 4,
+        "time": "14:27",
+        "place": "帕丁顿站台",
+        "kind": "scene",
+        "text": "风把报页吹得直翻，福尔摩斯用手掌压住报头。要辨清信上那几个字的出处，还得找寄信时的旧报逐字比过。摊上这几份不足为凭。"
+      },
+      {
+        "step": 5,
+        "time": "14:36",
+        "place": "帕丁顿站台",
+        "kind": "action",
+        "text": "福尔摩斯动身前往伦敦贝克街。"
+      },
+      {
+        "step": 5,
+        "time": "14:56",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "14:56，福尔摩斯到了伦敦贝克街。"
+      },
+      {
+        "step": 5,
+        "time": "14:56",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "贝克街的起居室里还散着烟草味。壁炉旁的桌上摊着一幅军用地形图，一角垂在扶手椅上。"
+      },
+      {
+        "step": 6,
+        "time": "14:56",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯摊开军用地形图，核对庄园四周的地势。"
+      },
+      {
+        "step": 6,
+        "time": "14:56",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "巴斯克维尔庄园落在图幅正中，周围是树林。林缘一线右手就是荒原。五英里内仅散着几处人家，格林彭村在一旁，图上没有标出紫杉夹道的名字。"
+      },
+      {
+        "step": 7,
+        "time": "15:05",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯从旧报里找出信上剪下的字句。"
+      },
+      {
+        "step": 7,
+        "time": "15:05",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "信上的印刷词都能在那期《泰晤士报》的保护关税社论中找到。“keep away”和“from the”各剪成一整块，在报上也各自相连。“keep away”这块纸的切边留下两次落剪的接痕。"
+      },
+      {
+        "step": 8,
+        "time": "15:14",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯从纸片上的接痕估量剪刀的刃口。"
+      },
+      {
+        "step": 8,
+        "time": "15:14",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "剪刀的刃口可能很短。"
+      },
+      {
+        "step": 9,
+        "time": "15:23",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯拿放大镜细看信封上的笔迹。"
+      },
+      {
+        "step": 9,
+        "time": "15:23",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "地址的笔画断墨三次，同一个词里还有两处溅点。贴着剪字的信纸有一丝白茉莉香。"
+      },
+      {
+        "step": 10,
+        "time": "15:32",
+        "place": "伦敦贝克街",
+        "kind": "action",
+        "text": "福尔摩斯比一比地址上几处断墨和溅点。"
+      },
+      {
+        "step": 10,
+        "time": "15:32",
+        "place": "伦敦贝克街",
+        "kind": "scene",
+        "text": "这行字可能出自旅馆公用写字台上缺墨的旧笔。"
+      }
+    ],
+    "ready": false,
+    "characters": 888,
+    "units": 10,
+    "progress": [
+      {
+        "step": 1,
+        "verified": 0,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 2,
+        "verified": 2,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 3,
+        "verified": 5,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 4,
+        "verified": 5,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 5,
+        "verified": 5,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 6,
+        "verified": 5,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 7,
+        "verified": 8,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 8,
+        "verified": 8,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 9,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      },
+      {
+        "step": 10,
+        "verified": 10,
+        "can_solve": false,
+        "concluded": false,
+        "correct": false,
+        "outcome": ""
+      }
+    ],
+    "complete": true,
+    "usage": {
+      "calls": 28,
+      "ok": 28,
+      "models": [
+        "qwen3.8-flash"
+      ],
+      "estimated_cny": 0.079388,
+      "reserved_cny": 0,
+      "input": 46707,
+      "output": 15564,
+      "thinking": 13843,
+      "ms": 193401
+    },
+    "tail": [],
+    "audit": {
+      "arm": "hybrid",
+      "units": 10,
+      "progress": [
+        {
+          "step": 1,
+          "verified": 0,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 2,
+          "verified": 2,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 3,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 4,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 5,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 6,
+          "verified": 5,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 7,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 8,
+          "verified": 8,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 9,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        },
+        {
+          "step": 10,
+          "verified": 10,
+          "can_solve": false,
+          "concluded": false,
+          "correct": false,
+          "outcome": ""
+        }
+      ],
+      "usage": {
+        "calls": 28,
+        "ok": 28,
+        "models": [
+          "qwen3.8-flash"
+        ],
+        "estimated_cny": 0.079388,
+        "reserved_cny": 0,
+        "input": 46707,
+        "output": 15564,
+        "thinking": 13843,
+        "ms": 193401
+      },
+      "strategy": "react",
+      "links": [
+        {
+          "id": "E7",
+          "step": 1,
+          "kind": "act",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E8",
+          "step": 1,
+          "kind": "speech",
+          "at": "compartment",
+          "who": "watson",
+          "to": [
+            "henry",
+            "mortimer",
+            "watson"
+          ],
+          "target": "henry",
+          "private": false,
+          "purpose": "initiative",
+          "question": true,
+          "digest": "fa4940c83d3d71c887d1b241d02342fc70f600cce10063ba8693b3a9e5ee00a3"
+        },
+        {
+          "id": "E9",
+          "step": 1,
+          "kind": "speech",
+          "at": "compartment",
+          "who": "henry",
+          "to": [
+            "henry",
+            "mortimer",
+            "watson"
+          ],
+          "target": "watson",
+          "private": false,
+          "purpose": "reply",
+          "question": false,
+          "digest": "9bea9f007da2652b7262bf6630024a556fa07c3eb45cd9e23f8d29d62c001939"
+        },
+        {
+          "id": "E10",
+          "step": 1,
+          "kind": "response",
+          "at": "compartment",
+          "who": "henry",
+          "to": [],
+          "question": "E8",
+          "answer": "E9",
+          "via": "点名"
+        },
+        {
+          "id": "E12",
+          "step": 1,
+          "kind": "inspect",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E16",
+          "step": 2,
+          "kind": "act",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E17",
+          "step": 2,
+          "kind": "inspect",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E22",
+          "step": 3,
+          "kind": "act",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E23",
+          "step": 3,
+          "kind": "inspect",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E29",
+          "step": 4,
+          "kind": "act",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E30",
+          "step": 4,
+          "kind": "inspect",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E36",
+          "step": 5,
+          "kind": "act",
+          "at": "station",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "move"
+        },
+        {
+          "id": "E38",
+          "step": 5,
+          "kind": "arrive",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E42",
+          "step": 6,
+          "kind": "act",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E43",
+          "step": 6,
+          "kind": "inspect",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E48",
+          "step": 7,
+          "kind": "act",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E49",
+          "step": 7,
+          "kind": "inspect",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E57",
+          "step": 8,
+          "kind": "act",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E58",
+          "step": 8,
+          "kind": "inspect",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E62",
+          "step": 9,
+          "kind": "act",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E63",
+          "step": 9,
+          "kind": "inspect",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        },
+        {
+          "id": "E74",
+          "step": 10,
+          "kind": "act",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ],
+          "tool": "inspect"
+        },
+        {
+          "id": "E75",
+          "step": 10,
+          "kind": "inspect",
+          "at": "london",
+          "who": "holmes",
+          "to": [
+            "holmes"
+          ]
+        }
+      ],
+      "proof": {
+        "steps": [
+          {
+            "step": 1,
+            "event": "E7",
+            "at": "station",
+            "time": "14:00",
+            "tool": "inspect",
+            "action": "local.cab",
+            "calls": [
+              "1.holmes.detective.1",
+              "1.watson.initiative.1",
+              "1.watson.speak.1",
+              "1.watson.audit.1",
+              "1.henry.exchange.1",
+              "1.henry.speak.1",
+              "1.henry.audit.1"
+            ]
+          },
+          {
+            "step": 2,
+            "event": "E16",
+            "at": "station",
+            "time": "14:09",
+            "tool": "inspect",
+            "action": "boots",
+            "calls": [
+              "2.holmes.detective.1",
+              "2.narrator.1"
+            ]
+          },
+          {
+            "step": 3,
+            "event": "E22",
+            "at": "station",
+            "time": "14:18",
+            "tool": "inspect",
+            "action": "warning",
+            "calls": [
+              "3.world.reflect.1",
+              "3.holmes.detective.1"
+            ]
+          },
+          {
+            "step": 4,
+            "event": "E29",
+            "at": "station",
+            "time": "14:27",
+            "tool": "inspect",
+            "action": "probe.newsstand",
+            "calls": [
+              "4.world.reflect.1",
+              "4.holmes.detective.1"
+            ]
+          },
+          {
+            "step": 5,
+            "event": "E36",
+            "at": "station",
+            "time": "14:36",
+            "tool": "move",
+            "action": "london",
+            "calls": [
+              "5.world.reflect.1",
+              "5.holmes.intention.1"
+            ],
+            "plan": {
+              "source": "5.holmes.intention.1",
+              "goal": "visit.伦敦贝克街",
+              "action": "london"
+            },
+            "intention": {
+              "goal": "visit.伦敦贝克街",
+              "origin": 5,
+              "result": "visited",
+              "new_information": 0
+            }
+          },
+          {
+            "step": 6,
+            "event": "E42",
+            "at": "london",
+            "time": "14:56",
+            "tool": "inspect",
+            "action": "field.军用地形图",
+            "calls": [
+              "6.holmes.detective.1"
+            ]
+          },
+          {
+            "step": 7,
+            "event": "E48",
+            "at": "london",
+            "time": "15:05",
+            "tool": "inspect",
+            "action": "article",
+            "calls": [
+              "7.holmes.intention.1"
+            ],
+            "plan": {
+              "source": "7.holmes.intention.1",
+              "goal": "article",
+              "action": "article"
+            },
+            "intention": {
+              "goal": "article",
+              "origin": 7,
+              "result": "attempted",
+              "new_information": 3
+            }
+          },
+          {
+            "step": 8,
+            "event": "E57",
+            "at": "london",
+            "time": "15:14",
+            "tool": "inspect",
+            "action": "deduce.article.short_blade",
+            "calls": [
+              "8.world.reflect.1",
+              "8.holmes.detective.1"
+            ]
+          },
+          {
+            "step": 9,
+            "event": "E62",
+            "at": "london",
+            "time": "15:23",
+            "tool": "inspect",
+            "action": "ink",
+            "calls": [
+              "9.world.reflect.1",
+              "9.holmes.detective.1"
+            ]
+          },
+          {
+            "step": 10,
+            "event": "E74",
+            "at": "london",
+            "time": "15:32",
+            "tool": "inspect",
+            "action": "deduce.ink.hotel_desk",
+            "calls": [
+              "10.holmes.reflect.1",
+              "10.review.account.1",
+              "10.holmes.revise.1",
+              "10.review.account.2",
+              "10.review.intent.1",
+              "10.world.reflect.1",
+              "10.holmes.intention.1"
+            ],
+            "plan": {
+              "source": "10.holmes.intention.1",
+              "goal": "deduce.ink.hotel_desk",
+              "action": "deduce.ink.hotel_desk"
+            },
+            "intention": {
+              "goal": "deduce.ink.hotel_desk",
+              "origin": 10,
+              "result": "attempted",
+              "new_information": 0
+            }
+          }
+        ],
+        "choices": [
+          {
+            "step": 5,
+            "goal": "visit.伦敦贝克街"
+          },
+          {
+            "step": 7,
+            "goal": "article"
+          },
+          {
+            "step": 10,
+            "goal": "deduce.ink.hotel_desk"
+          }
+        ],
+        "voices": [
+          {
+            "event": "E8",
+            "call": "1.watson.speak.1",
+            "actor": "watson",
+            "kind": "speak",
+            "private": false,
+            "excerpt": false,
+            "step": 1,
+            "digest": "fa4940c83d3d71c887d1b241d02342fc70f600cce10063ba8693b3a9e5ee00a3",
+            "recipients": [
+              "henry",
+              "mortimer",
+              "watson"
+            ]
+          },
+          {
+            "event": "E9",
+            "call": "1.henry.speak.1",
+            "actor": "henry",
+            "kind": "speak",
+            "private": false,
+            "excerpt": false,
+            "step": 1,
+            "digest": "9bea9f007da2652b7262bf6630024a556fa07c3eb45cd9e23f8d29d62c001939",
+            "recipients": [
+              "henry",
+              "mortimer",
+              "watson"
+            ]
+          }
+        ],
+        "issues": [],
+        "counts": {
+          "schedule": 6,
+          "act": 10,
+          "speech": 2,
+          "response": 1,
+          "exchange_end": 1,
+          "inspect": 9,
+          "fieldwork": 2,
+          "scene_progress": 10,
+          "attention": 5,
+          "recall": 2,
+          "redirect": 6,
+          "observe": 8,
+          "probe": 1,
+          "commitment": 3,
+          "leave": 1,
+          "arrive": 1,
+          "setting": 1,
+          "intention_step": 3,
+          "inference": 2,
+          "revisit": 1,
+          "reflect": 1,
+          "retract": 1,
+          "defer": 1
+        },
+        "requests": {
+          "ok": 28
+        },
+        "calls": 28,
+        "known": [
+          "article.editorial",
+          "article.joined_words",
+          "article.snips",
+          "boots.black_still_missing",
+          "boots.brown_recovered",
+          "ink.jessamine",
+          "ink.spatters",
+          "warning.handwritten_moor",
+          "warning.postmark",
+          "warning.warning_words"
+        ],
+        "follow_up": []
+      }
+    }
+  },
+  "reviews": {
+    "hound1/steps8_final_coupled": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "baf905daf4194489131fba7ef923a7706b679d286124b1c0c890091cdbd9011a",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010932,
+        "reserved_cny": 0,
+        "input": 3514,
+        "output": 488,
+        "thinking": 0,
+        "ms": 6343
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "华生直接追问亨利是否独行，符合受托保护与直率性格，但少了报告口吻的谨慎。"
+          ],
+          "KB": [
+            3,
+            7,
+            "手记只记棕靴找回与黑靴未寻回，未越界；但福尔摩斯在伦敦凭地形图推断庄园细节，来源略薄。"
+          ],
+          "CA": [
+            3,
+            5,
+            "马车跟踪与车号细节延续伦敦线索，但福尔摩斯回忆自己化名乘车，与站台送行时间线衔接稍显跳跃。"
+          ],
+          "CR": [
+            3,
+            12,
+            "福尔摩斯主动核对地形与剪字信，推进查案，但多为整理已知材料，新问题不多。"
+          ],
+          "PC": [
+            3,
+            9,
+            "列车对话后切回福尔摩斯独查，场景转换清楚，但两线之间缺少呼应钩子。"
+          ],
+          "IS": [
+            4,
+            11,
+            "贝克街烟草味、地形图垂在扶手椅等细节扎实，时代感明确。"
+          ],
+          "WQ": [
+            4,
+            17,
+            "剪报接痕、刃口估量等描写准确简洁，偶有“手记上写着”重复。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            5,
+            "亨利强调不是被审的人，符合其爽直与不喜被寸步不离的性格；华生坦白受托也贴合。"
+          ],
+          "KB": [
+            3,
+            30,
+            "亨利由邮戳推知莫蒂默知情，推理有据；但福尔摩斯亲赴庄园与开场“来信拆阅”的委托方式略有出入。"
+          ],
+          "CA": [
+            3,
+            23,
+            "莫蒂默对足印支吾，延续其压低声音的目击；但福尔摩斯从报摊到贝克街再到庄园的转场较急。"
+          ],
+          "CR": [
+            4,
+            30,
+            "亨利主动从邮戳反推消息来源，制造新疑点，推动力强。"
+          ],
+          "PC": [
+            4,
+            22,
+            "列车问答后转庄园，华生再问莫蒂默，问答与行动交替推进。"
+          ],
+          "IS": [
+            4,
+            26,
+            "门柱纹章、常春藤正门、熏黑橡木梁等环境细节有现场感。"
+          ],
+          "WQ": [
+            4,
+            31,
+            "对白自然，福尔摩斯“窄不等于只有一头”的措辞有特色，个别“我不过是替他记着”重复。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/steps8_final_hybrid": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "final",
+        "hybrid"
+      ],
+      "input_sha256": "d30a105036414d99cc29e5104dd44995581c2dc90c940d62ac67c7b3cb0d11d6",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00911,
+        "reserved_cny": 0,
+        "input": 3055,
+        "output": 375,
+        "thinking": 0,
+        "ms": 5209
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "华生主动试探亨利，符合受托留心其行踪的职责，但语气略像盘问。"
+          ],
+          "KB": [
+            3,
+            15,
+            "福尔摩斯凭邮戳和剪字推断来源，有物证支撑，未越界。"
+          ],
+          "CA": [
+            3,
+            10,
+            "列车对话后切到福尔摩斯回贝克街查图查信，时间地点可追踪。"
+          ],
+          "CR": [
+            3,
+            12,
+            "福尔摩斯主动核对地形与信件，推进调查但多为整理旧线索。"
+          ],
+          "PC": [
+            3,
+            3,
+            "亨利反问推动对话，随后转场查案，节奏尚可但衔接略硬。"
+          ],
+          "IS": [
+            4,
+            11,
+            "烟草味、地形图垂在扶手椅上，贝克街场景具体可感。"
+          ],
+          "WQ": [
+            3,
+            19,
+            "文字干净，但“可能很短”等推断句偏平，缺表现力。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            3,
+            "亨利拒绝被看管、要求直言，爽直性格比A更鲜明可信。"
+          ],
+          "KB": [
+            3,
+            14,
+            "福尔摩斯承认报摊旧报不足为凭，知识边界处理谨慎。"
+          ],
+          "CA": [
+            3,
+            16,
+            "插入14:56到贝克街，时间明确，但站台与列车时间线略挤。"
+          ],
+          "CR": [
+            3,
+            13,
+            "福尔摩斯翻报求证受挫，产生新阻碍，主动性尚可。"
+          ],
+          "PC": [
+            4,
+            2,
+            "华生委婉请求同行、亨利反问，问答有来有回且留张力。"
+          ],
+          "IS": [
+            4,
+            14,
+            "风翻报页、手掌压报头，报摊细节生动有现场感。"
+          ],
+          "WQ": [
+            4,
+            14,
+            "叙述简洁自然，“不足为凭”贴合时代口吻，表达较佳。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/steps8_coupled_final": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "868c3f602e5e698e6773c9081529a8a4ed150a6c13727e18935689a351ffcecd",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010298,
+        "reserved_cny": 0,
+        "input": 3513,
+        "output": 409,
+        "thinking": 0,
+        "ms": 4830
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            5,
+            "亨利强调自己不是被审的人，符合其直爽与自主，但华生开场绕弯略显生硬。"
+          ],
+          "KB": [
+            4,
+            30,
+            "亨利由邮戳与旅馆信息推断莫蒂默知情，来源清楚且区分了推测。"
+          ],
+          "CA": [
+            3,
+            23,
+            "莫蒂默回避足印细节与验尸庭未提相呼应，但福尔摩斯突然现身庄园缺少行程交代。"
+          ],
+          "CR": [
+            4,
+            30,
+            "亨利主动追问消息泄露，把调查推向莫蒂默，产生合理新问题。"
+          ],
+          "PC": [
+            4,
+            31,
+            "问答层层推进，从试探到直说再到新线索，节奏紧凑。"
+          ],
+          "IS": [
+            4,
+            26,
+            "橡木大梁、常春藤正门与马夫牵车等细节营造出庄园现场感。"
+          ],
+          "WQ": [
+            3,
+            4,
+            "对白自然但“我不过是替他记着”重复出现，稍显标签化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            3,
+            "亨利对华生多嘴的回应符合其直爽，但华生直接追问显得冒失。"
+          ],
+          "KB": [
+            4,
+            17,
+            "福尔摩斯从旧报比对剪字来源，证据链具体，未越出调查者视野。"
+          ],
+          "CA": [
+            3,
+            5,
+            "马车跟踪与车夫回忆提供线索，但“姓名竟是福尔摩斯”与既定前史衔接略突兀。"
+          ],
+          "CR": [
+            3,
+            19,
+            "福尔摩斯由接痕估量刃口是主动推进，但结论停留在可能，后续动力稍弱。"
+          ],
+          "PC": [
+            3,
+            9,
+            "列车对白后转入福尔摩斯独查，场景切换清楚但互动感偏弱。"
+          ],
+          "IS": [
+            4,
+            11,
+            "烟草味、地形图垂在扶手椅等细节让贝克街场景可信。"
+          ],
+          "WQ": [
+            4,
+            17,
+            "文字简洁，剪报接痕与茉莉香等意象具体而不堆砌。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/steps8_coupled_hybrid": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "coupled",
+        "hybrid"
+      ],
+      "input_sha256": "4c6b3cfa971ac9df7f3e0f19cdf58fdcc4f8afb387b2591877e1d502303d19ba",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.01029,
+        "reserved_cny": 0,
+        "input": 3565,
+        "output": 395,
+        "thinking": 0,
+        "ms": 4769
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            5,
+            "亨利强调自己不是被审的人，符合其直爽与自主，但华生追问略越界。"
+          ],
+          "KB": [
+            4,
+            29,
+            "福尔摩斯由邮戳推断写信人知亨利落脚处，来源清楚，未越界。"
+          ],
+          "CA": [
+            3,
+            20,
+            "福尔摩斯先赴贝克街又转庄园，时间地点跳跃，但靴与信线索延续。"
+          ],
+          "CR": [
+            4,
+            30,
+            "亨利主动指出旅馆消息只有莫蒂默知道，推进新疑点，合理。"
+          ],
+          "PC": [
+            4,
+            31,
+            "问答层层推进，从绕弯到直说，留下追查消息来源的下一步。"
+          ],
+          "IS": [
+            4,
+            26,
+            "门柱纹章、常春藤与熏黑橡梁营造庄园现场感，细节可信。"
+          ],
+          "WQ": [
+            4,
+            4,
+            "对白自然，华生报告口吻清楚，个别说明句稍显直白。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            3,
+            "亨利拒绝被看管符合性格，但华生开场请求陪同略显生硬。"
+          ],
+          "KB": [
+            4,
+            21,
+            "福尔摩斯从旧报比对剪字来源，证据链明确，未越界。"
+          ],
+          "CA": [
+            3,
+            6,
+            "插入马车跟踪与车号，但时间线从列车切回站台再切伦敦，衔接稍乱。"
+          ],
+          "CR": [
+            4,
+            22,
+            "由纸片接痕估量剪刀刃口，是主动推进的新办法，有侦探趣味。"
+          ],
+          "PC": [
+            3,
+            23,
+            "前半对白有张力，后半转为福尔摩斯独查记录，互动节奏偏断。"
+          ],
+          "IS": [
+            3,
+            17,
+            "贝克街烟草味与地形图有氛围，但报摊风翻页等细节较平常。"
+          ],
+          "WQ": [
+            4,
+            21,
+            "叙述简洁准确，剪报比对写得具体，个别记录句偏碎。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/steps8_hybrid_final": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "hybrid",
+        "final"
+      ],
+      "input_sha256": "6feba3ab96e5603ecded71c74a8fa2b134b9a27f75435877b103bc90f9923a02",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.009518,
+        "reserved_cny": 0,
+        "input": 3055,
+        "output": 426,
+        "thinking": 0,
+        "ms": 5120
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "华生主动请缨同行符合受托保护亨利的目标，但亨利对福尔摩斯安排的反应略显戒备，尚可辨认。"
+          ],
+          "KB": [
+            4,
+            8,
+            "手记区分棕靴已找回、黑靴未找回，与既定前史一致，未见越权获知。"
+          ],
+          "CA": [
+            4,
+            6,
+            "马车车号与滑铁卢站细节延续跟踪线索，靴子先后与手记互证，因果链清楚。"
+          ],
+          "CR": [
+            3,
+            18,
+            "福尔摩斯主动核对地形与剪字来源，推进合理，但多为查证而非新问题。"
+          ],
+          "PC": [
+            3,
+            3,
+            "列车对话有来有往，随后切回站台与贝克街查证，节奏尚可但转场略突兀。"
+          ],
+          "IS": [
+            4,
+            17,
+            "烟草味、地形图垂在扶手椅等细节营造出贝克街现场感。"
+          ],
+          "WQ": [
+            4,
+            21,
+            "剪字接痕与报纸社论比对写得具体，文字准确，偶有重复意象。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            3,
+            "亨利直问福尔摩斯交代了什么，符合其爽直性格，但华生措辞稍显迂回。"
+          ],
+          "KB": [
+            4,
+            7,
+            "手记记录棕靴找回、黑靴未找回，来源明确，未把传闻当事实。"
+          ],
+          "CA": [
+            4,
+            17,
+            "剪字信与《泰晤士报》社论对应，纸片接痕延续到剪刀推断，物品链条连贯。"
+          ],
+          "CR": [
+            3,
+            20,
+            "福尔摩斯查信与放大镜看笔迹属主动查证，但新意有限。"
+          ],
+          "PC": [
+            3,
+            2,
+            "列车对话后直接跳入福尔摩斯回忆，缺少过渡，问答推动尚可。"
+          ],
+          "IS": [
+            4,
+            11,
+            "贝克街烟草味与地形图细节到位，场景可信。"
+          ],
+          "WQ": [
+            4,
+            21,
+            "白茉莉香与断墨溅点描写细腻，表达自然，个别处稍显堆叠。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/steps8_hybrid_coupled": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "hybrid",
+        "coupled"
+      ],
+      "input_sha256": "d698edde0ebffabecf6db18da7fb2222d6ad8f07f7c3bdaa0657716a5f5cdca4",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.010356,
+        "reserved_cny": 0,
+        "input": 3566,
+        "output": 403,
+        "thinking": 0,
+        "ms": 4693
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "华生主动请求同行，符合受托照看亨利的目标，但亨利对福尔摩斯的抵触略显生硬。"
+          ],
+          "KB": [
+            4,
+            12,
+            "福尔摩斯核对邮戳与剪字来源，均来自已有信件与旧报，知识边界清楚。"
+          ],
+          "CA": [
+            4,
+            19,
+            "地形图与庄园方位、格林彭村相互对应，靴子与信件线索延续自然。"
+          ],
+          "CR": [
+            3,
+            6,
+            "福尔摩斯追查马车与剪报来源有新推进，但多为独自查证，缺少新问题。"
+          ],
+          "PC": [
+            3,
+            2,
+            "列车对话后转入福尔摩斯独查，场景切换清楚但互动推进较平。"
+          ],
+          "IS": [
+            4,
+            17,
+            "贝克街烟草味、地形图垂在扶手椅等细节营造出可信的现场感。"
+          ],
+          "WQ": [
+            4,
+            21,
+            "剪报接痕与刃口推断写得准确简洁，个别记录略显清单化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            3,
+            "亨利强调不是被审的人，符合其直爽与不愿被寸步不离的性格。"
+          ],
+          "KB": [
+            4,
+            30,
+            "亨利由邮戳与旅馆信息推断消息来源，依据均在前文出现，推理有据。"
+          ],
+          "CA": [
+            3,
+            20,
+            "福尔摩斯先往贝克街又往庄园，时间线略跳跃，但信件与靴子线索延续。"
+          ],
+          "CR": [
+            4,
+            30,
+            "亨利主动质疑消息泄露，把调查推向莫蒂默，产生合理新问题。"
+          ],
+          "PC": [
+            4,
+            4,
+            "华生坦白受托内容后亨利回应，问答推动关系与调查，节奏紧凑。"
+          ],
+          "IS": [
+            4,
+            26,
+            "门柱纹章、常春藤正门与熏黑橡木梁勾勒出庄园氛围。"
+          ],
+          "WQ": [
+            4,
+            5,
+            "对白自然有分寸，亨利“不是被审的人”一句生动，个别记录稍冗。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/length8_final_coupled": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "e888bf737fb91fac7581654848a8c101cc5adc49877a85c10e81f1fc900b6575",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.009366,
+        "reserved_cny": 0,
+        "input": 2991,
+        "output": 423,
+        "thinking": 0,
+        "ms": 13753
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            3,
+            "亨利对华生试探的回应符合其直爽与不愿被看管的性格，但华生开场问法略显绕。"
+          ],
+          "KB": [
+            4,
+            15,
+            "福尔摩斯对剪字信来源的追查有据，但回忆马车跟踪一段来源未在材料中交代。"
+          ],
+          "CA": [
+            3,
+            7,
+            "手记与靴子线索衔接清楚，但福尔摩斯在站台后瞬移贝克街、又回忆伦敦跟踪，时空跳跃略突兀。"
+          ],
+          "CR": [
+            4,
+            17,
+            "从剪字接痕推断剪刀刃口，是主动推进的新办法，带来合理新问题。"
+          ],
+          "PC": [
+            3,
+            2,
+            "列车对话有来有往，但随后转入福尔摩斯独线，场景切换略生硬。"
+          ],
+          "IS": [
+            4,
+            11,
+            "贝克街烟草味、地形图垂在扶手椅等细节有现场感。"
+          ],
+          "WQ": [
+            4,
+            17,
+            "文字简洁，剪报比对段落具体有力，偶有手记标签化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            5,
+            "亨利强调自己是客人不是被审者，符合其爽直与自主性格，华生坦白也贴合报告职责。"
+          ],
+          "KB": [
+            3,
+            7,
+            "福尔摩斯回想家族手稿内容有来源，但报摊翻报一段未获新证便收束，知识推进有限。"
+          ],
+          "CA": [
+            3,
+            14,
+            "报摊查证因报纸不足而中止，因果合理，但随后直接回贝克街，线索延续稍弱。"
+          ],
+          "CR": [
+            3,
+            4,
+            "华生主动坦白福尔摩斯交代，推动信任建立，但整体新问题较少。"
+          ],
+          "PC": [
+            4,
+            5,
+            "列车问答层层推进，人物关系有变化，节奏自然。"
+          ],
+          "IS": [
+            3,
+            13,
+            "报页被风吹翻、手掌压报头有画面，但场景细节较简。"
+          ],
+          "WQ": [
+            4,
+            4,
+            "对白自然有分寸，叙述准确，但报摊段稍显平淡。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/length8_final_hybrid": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "final",
+        "hybrid"
+      ],
+      "input_sha256": "8ec505425dbcfec6a8e24029793bd22d3418e67353b6681c05a312de365e5423",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.009282,
+        "reserved_cny": 0,
+        "input": 3025,
+        "output": 404,
+        "thinking": 0,
+        "ms": 4679
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "华生主动试探亨利，符合受托留心其行踪的职责，但语气略像盘问。"
+          ],
+          "KB": [
+            2,
+            5,
+            "福尔摩斯回忆马车跟踪细节，来源未交代，且车夫供出假名一节超出其已知范围。"
+          ],
+          "CA": [
+            3,
+            9,
+            "手记折角与站台问靴衔接自然，但福尔摩斯从站台瞬移贝克街缺过渡。"
+          ],
+          "CR": [
+            3,
+            12,
+            "福尔摩斯主动核地图、查信源，推进合理，但多为独自查案，亨利线停滞。"
+          ],
+          "PC": [
+            2,
+            4,
+            "列车对话后直接切福尔摩斯回忆，场景跳跃频繁，问答未形成连续推动。"
+          ],
+          "IS": [
+            3,
+            11,
+            "贝克街烟草味与垂落地图有现场感，但列车段环境几乎空白。"
+          ],
+          "WQ": [
+            3,
+            17,
+            "剪报比对写得具体，但“手记上写着”重复，部分句子偏干。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            2,
+            "华生措辞谨慎、亨利直率拒绝被看管，两人性格可辨。"
+          ],
+          "KB": [
+            3,
+            14,
+            "福尔摩斯承认报摊旧报不足为凭，知识边界处理较谨慎。"
+          ],
+          "CA": [
+            3,
+            16,
+            "站台到贝克街标出时间，衔接清楚，但14:00出发14:56即到贝克街略快。"
+          ],
+          "CR": [
+            3,
+            13,
+            "福尔摩斯主动查报源并自我设限，有新意但推进幅度小。"
+          ],
+          "PC": [
+            3,
+            4,
+            "列车对话后切回站台同一时刻，结构清楚但重复开场信息。"
+          ],
+          "IS": [
+            3,
+            14,
+            "报页被风吹翻、手掌压报头，动作细节有现场感。"
+          ],
+          "WQ": [
+            3,
+            14,
+            "文字干净，报摊一段有画面，但整体仍偏记录式。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/length8_coupled_final": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "fac315458847f5fe3bb37f7e1edc314595e7ea7f604299af693d1cdb90e8e1f4",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.009198,
+        "reserved_cny": 0,
+        "input": 2991,
+        "output": 402,
+        "thinking": 0,
+        "ms": 4399
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            5,
+            "亨利强调自己不是被审的人，符合其直爽与自主，但华生开场绕弯稍显生硬。"
+          ],
+          "KB": [
+            4,
+            7,
+            "华生引用莫蒂默念过的手稿内容，来源明确，未越界。"
+          ],
+          "CA": [
+            3,
+            9,
+            "棕靴找回、黑靴未寻回的手记与既定前史一致，但列车场景与福尔摩斯在贝克街的回想切换略突兀。"
+          ],
+          "CR": [
+            3,
+            4,
+            "华生主动坦白受托事项，亨利以客人身份回应，推进有限但合理。"
+          ],
+          "PC": [
+            3,
+            5,
+            "问答有来有往，但列车段结束后直接切到福尔摩斯回想，缺少过渡。"
+          ],
+          "IS": [
+            3,
+            1,
+            "列车时间地点明确，但环境细节少，沉浸感一般。"
+          ],
+          "WQ": [
+            3,
+            3,
+            "对白自然，但“替他记着”重复出现，略显单调。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            3,
+            "亨利直接追问福尔摩斯交代了什么，符合其爽直性格，华生问法也贴合受托身份。"
+          ],
+          "KB": [
+            4,
+            5,
+            "福尔摩斯回忆摄政街马车跟踪，细节具体且来源可溯，未越界。"
+          ],
+          "CA": [
+            4,
+            7,
+            "棕靴与黑靴的手记与既定前史吻合，地形图核对庄园地势也延续了调查逻辑。"
+          ],
+          "CR": [
+            4,
+            3,
+            "亨利主动反问，推动华生亮出底牌，产生新的互动张力。"
+          ],
+          "PC": [
+            4,
+            3,
+            "问答直接推动信息交换，随后转入福尔摩斯调查线，节奏较紧凑。"
+          ],
+          "IS": [
+            4,
+            1,
+            "列车场景有具体对话动作，贝克街起居室烟草味与地形图细节增强现场感。"
+          ],
+          "WQ": [
+            4,
+            17,
+            "剪报来源与剪刀接痕的描写准确简洁，富有表现力。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/length8_coupled_hybrid": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "coupled",
+        "hybrid"
+      ],
+      "input_sha256": "cbd62394771f0734f692bc352e0b1dbef7a1cdffc5f6cd24d0b5b37e3a5da42a",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.019084,
+        "reserved_cny": 0,
+        "input": 6026,
+        "output": 879,
+        "thinking": 0,
+        "ms": 11251
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            5,
+            "亨利强调自己不是被审的人，符合其直爽与自主性格，但华生开场绕弯略显生硬。"
+          ],
+          "KB": [
+            4,
+            9,
+            "华生手记只记录亲眼所见棕靴找回，未越界推断，知识来源清晰。"
+          ],
+          "CA": [
+            3,
+            6,
+            "列车对话后突然切到福尔摩斯回想手稿，地点与视角跳转缺少过渡。"
+          ],
+          "CR": [
+            3,
+            4,
+            "华生主动坦白受托事项，亨利以客人身份回应，推进有限但合理。"
+          ],
+          "PC": [
+            3,
+            5,
+            "问答有来有往，但两轮后即转场，未留下明确下一步选择。"
+          ],
+          "IS": [
+            3,
+            1,
+            "列车时间地点明确，但车厢环境与动作细节稀少，沉浸感平常。"
+          ],
+          "WQ": [
+            3,
+            3,
+            "对白自然，但“替他记着”重复出现，措辞略标签化。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            3,
+            "亨利拒绝被看管符合性格，但华生直接请求同行略显急切。"
+          ],
+          "KB": [
+            4,
+            6,
+            "福尔摩斯回忆马车跟踪有具体车号与姓名，来源明确且未越界。"
+          ],
+          "CA": [
+            4,
+            16,
+            "列车对话后切回帕丁顿站台并标注14:56到贝克街，时间线可追溯。"
+          ],
+          "CR": [
+            4,
+            6,
+            "马车线索由福尔摩斯主动追查，带来新疑点，推动调查。"
+          ],
+          "PC": [
+            3,
+            4,
+            "列车对话与站台回忆交替，但场景切换频繁，节奏略碎。"
+          ],
+          "IS": [
+            4,
+            19,
+            "军用地形图与庄园周边地势描写具体，营造出调查现场感。"
+          ],
+          "WQ": [
+            4,
+            21,
+            "剪报切边接痕等细节准确有力，文字简洁，仅个别转场稍突兀。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/length8_hybrid_final": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "hybrid",
+        "final"
+      ],
+      "input_sha256": "d649ba351587c3790fe3681a09976c907ccbb7c105d0124dfb5da749f168fe1e",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00937,
+        "reserved_cny": 0,
+        "input": 3025,
+        "output": 415,
+        "thinking": 0,
+        "ms": 5050
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "华生主动请求同行符合保护职责，亨利拒绝被看管也贴合其直爽性格。"
+          ],
+          "KB": [
+            3,
+            8,
+            "手记只记华生亲见之事，未越界；但福尔摩斯在站台后立即回忆马车细节，来源未交代。"
+          ],
+          "CA": [
+            3,
+            6,
+            "马车线索与丢靴先后衔接前史，但车夫供出福尔摩斯姓名过于巧合，缺乏铺垫。"
+          ],
+          "CR": [
+            3,
+            2,
+            "华生以同行请求试探亨利，引出亨利对监视的反感，主动制造了新张力。"
+          ],
+          "PC": [
+            3,
+            3,
+            "列车对话有来有往，但随后切回站台回忆，时间线回跳稍显生硬。"
+          ],
+          "IS": [
+            3,
+            17,
+            "贝克街烟草味与地形图营造出时代氛围，但报摊翻报一段略简。"
+          ],
+          "WQ": [
+            3,
+            14,
+            "叙述简洁准确，'不足为凭'等措辞自然，但部分记录偏干。"
+          ]
+        },
+        "B": {
+          "CF": [
+            3,
+            3,
+            "亨利对华生多嘴的反问直爽，符合其不愿被寸步不离的性格。"
+          ],
+          "KB": [
+            3,
+            7,
+            "手记内容限于华生所见，未越权；福尔摩斯对剪刀刃口的推断有依据。"
+          ],
+          "CA": [
+            3,
+            15,
+            "剪字信与邮戳、旧报比对形成可追溯的物证链，但马车线索仍显突兀。"
+          ],
+          "CR": [
+            3,
+            3,
+            "亨利主动追问福尔摩斯交代了什么，推动华生表明立场，互动有新意。"
+          ],
+          "PC": [
+            3,
+            2,
+            "列车对话紧凑，但随后连续切到回忆与贝克街，节奏略碎。"
+          ],
+          "IS": [
+            3,
+            11,
+            "贝克街起居室细节到位，但整体场景转换频繁，沉浸感稍弱。"
+          ],
+          "WQ": [
+            3,
+            19,
+            "'剪刀的刃口可能很短'一句过于简略，其余文字干净。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/length8_hybrid_coupled": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "script",
+      "order": [
+        "hybrid",
+        "coupled"
+      ],
+      "input_sha256": "141deee0fc1f25614fcf7bfb53bcc77a80151000f39dc182ccc2e0ba7b786126",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 2,
+        "ok": 2,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.017868,
+        "reserved_cny": 0,
+        "input": 6026,
+        "output": 727,
+        "thinking": 0,
+        "ms": 11576
+      },
+      "scores": {
+        "A": {
+          "CF": [
+            3,
+            2,
+            "华生主动请求同行符合受托保护亨利的目标，但措辞略显试探，不如原著直率。"
+          ],
+          "KB": [
+            4,
+            12,
+            "福尔摩斯核对剪字信来源，依据信封邮戳与报纸比对，知识来源清晰。"
+          ],
+          "CA": [
+            4,
+            6,
+            "马车跟踪与车号二七〇四的细节延续了伦敦线索，与丢靴记录相互衔接。"
+          ],
+          "CR": [
+            4,
+            18,
+            "福尔摩斯主动查地形图与旧报，推进调查，带来新线索而非空转。"
+          ],
+          "PC": [
+            3,
+            2,
+            "列车对话有来有往，但福尔摩斯线多为独白式记录，互动稍弱。"
+          ],
+          "IS": [
+            4,
+            17,
+            "贝克街烟草味与地形图垂角等细节营造出时代现场感。"
+          ],
+          "WQ": [
+            4,
+            21,
+            "剪报切边接痕的描写准确简洁，富有表现力。"
+          ]
+        },
+        "B": {
+          "CF": [
+            4,
+            4,
+            "华生坦白受托事项，亨利强调自主，双方立场符合各自目标。"
+          ],
+          "KB": [
+            3,
+            7,
+            "福尔摩斯回想手稿内容有来源，但手稿细节在开场已由莫蒂默念过，属合理复述。"
+          ],
+          "CA": [
+            3,
+            9,
+            "丢靴记录与开场衔接，但福尔摩斯线在贝克街前缺少行动过渡。"
+          ],
+          "CR": [
+            3,
+            5,
+            "亨利拒绝被审问带来合理张力，但福尔摩斯线推进较被动。"
+          ],
+          "PC": [
+            4,
+            4,
+            "列车对话层层推进，从试探到坦白，节奏自然。"
+          ],
+          "IS": [
+            3,
+            1,
+            "列车场景靠对白支撑，环境细节较少。"
+          ],
+          "WQ": [
+            4,
+            5,
+            "对白口语自然，亨利“不是被审的人”一句有力。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/turns8_final_coupled": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "coupled"
+      ],
+      "input_sha256": "6d45e8d1b815decbd41e2d70651ab673f5948f89416299203ea4ade6e98c044c",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005104,
+        "reserved_cny": 0,
+        "input": 1880,
+        "output": 168,
+        "thinking": 0,
+        "ms": 2659
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽带刺，用‘先生’和反问显出被盘问的不耐，声口贴合。"
+          ],
+          "RE": [
+            4,
+            2,
+            "接住‘多嘴’一词反将一军，追问福尔摩斯交代，产生新压力。"
+          ],
+          "NA": [
+            4,
+            2,
+            "像车厢里真会发生的试探，略紧但自然，无资料宣读感。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "亨利先划清界限再表态，语气爽直有礼，符合爵士身份。"
+          ],
+          "RE": [
+            4,
+            1,
+            "回应华生‘不过替他记着’，明确拒绝交代日常，态度变化清楚。"
+          ],
+          "NA": [
+            4,
+            1,
+            "对话顺畅，华生措辞稍显绕，但整体像人在谈话。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/turns8_final_hybrid": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "dialogue",
+      "order": [
+        "final",
+        "hybrid"
+      ],
+      "input_sha256": "07c65fa5a3138393475004803503782ee73021aabba8d9e16dfd285cf1550d89",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00508,
+        "reserved_cny": 0,
+        "input": 1848,
+        "output": 173,
+        "thinking": 0,
+        "ms": 2788
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            2,
+            "亨利直爽警觉，用‘不妨直说’逼问，符合爵士身份与不满。"
+          ],
+          "RE": [
+            4,
+            1,
+            "华生以‘多嘴’自谦并追问出行安排，接住站台嘱咐，产生新态度。"
+          ],
+          "NA": [
+            4,
+            2,
+            "对话自然，有试探和反问，不机械；略直白但可信。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            2,
+            "亨利以‘不是去坐牢’表达抗拒，爽直有孩子气，声口贴切。"
+          ],
+          "RE": [
+            4,
+            1,
+            "华生用‘捎上我’委婉请求同行，回应站台嘱咐并推进关系。"
+          ],
+          "NA": [
+            4,
+            2,
+            "‘好意我领’与‘不妨直说’衔接自然，像真人交谈。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/turns8_coupled_final": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "final"
+      ],
+      "input_sha256": "dffddef760bd61bc87ea2045518445bb1b831d7b209d5b8ad8a2ea7b609aa670",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.00524,
+        "reserved_cny": 0,
+        "input": 1880,
+        "output": 185,
+        "thinking": 0,
+        "ms": 3471
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            1,
+            "华生措辞客气，先提福尔摩斯再问日常，符合受托记录又怕冒犯的分寸。"
+          ],
+          "RE": [
+            4,
+            2,
+            "亨利不答日常，反点破记录意图，并重申回祖宅的决心，回应有推进。"
+          ],
+          "NA": [
+            4,
+            1,
+            "问话带试探和解释，像同行者间的谨慎交谈，略正式但不生硬。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            1,
+            "华生用“多嘴”自谦，直接复述站台嘱咐，口吻贴近随行医生。"
+          ],
+          "RE": [
+            4,
+            2,
+            "亨利抓住“多嘴”反问来意，逼问福尔摩斯交代，态度变化明确。"
+          ],
+          "NA": [
+            4,
+            2,
+            "对话有来有往，反问自然；但“这一路坐在这儿”稍显刻意。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/turns8_coupled_hybrid": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "dialogue",
+      "order": [
+        "coupled",
+        "hybrid"
+      ],
+      "input_sha256": "25d52f9fd238b3d1bee5bfe8ce68abdcff54a3a59f8a8f53b270540267265832",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005106,
+        "reserved_cny": 0,
+        "input": 1877,
+        "output": 169,
+        "thinking": 0,
+        "ms": 3586
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            1,
+            "华生措辞谨慎，用“冒昧”“别见怪”贴合其身份与受托立场。"
+          ],
+          "RE": [
+            4,
+            2,
+            "亨利直接回绝盘问，点明与福尔摩斯嘱咐无关，态度变化自然。"
+          ],
+          "NA": [
+            4,
+            1,
+            "问话带迂回和解释，像真实交谈，略偏正式但符合时代。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            1,
+            "华生以“本来不该再提”自抑，语气自然，符合其谨慎性格。"
+          ],
+          "RE": [
+            4,
+            2,
+            "亨利领情却立即划界，“不是去坐牢”有力回应了随行请求。"
+          ],
+          "NA": [
+            4,
+            2,
+            "对白简洁流畅，反问与拒绝衔接自然，无生硬感。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/turns8_hybrid_final": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "dialogue",
+      "order": [
+        "hybrid",
+        "final"
+      ],
+      "input_sha256": "da0ef82f1bcbdf957255812d9d9c219c84c73aecfd13b7d37f2cd613a5b394ca",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.005024,
+        "reserved_cny": 0,
+        "input": 1848,
+        "output": 166,
+        "thinking": 0,
+        "ms": 2617
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            1,
+            "华生措辞谨慎，先自贬再提请求，符合其身份与受托分寸。"
+          ],
+          "RE": [
+            4,
+            2,
+            "亨利以坐牢作比，直率回绝又留余地，接住并推进了话题。"
+          ],
+          "NA": [
+            4,
+            1,
+            "对话自然，像旅途中压低声音的试探，无生硬报数感。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            1,
+            "华生用多嘴自谦，语气礼貌而带试探，贴合其报告习惯。"
+          ],
+          "RE": [
+            4,
+            2,
+            "亨利抓住多嘴一词反问，逼问福尔摩斯交代，回应有力。"
+          ],
+          "NA": [
+            4,
+            2,
+            "对白流畅，反问自然，但略多解释性重复，稍欠含蓄。"
+          ]
+        }
+      },
+      "reused": false
+    },
+    "hound1/turns8_hybrid_coupled": {
+      "case": "hound",
+      "replicate": 1,
+      "track": "dialogue",
+      "order": [
+        "hybrid",
+        "coupled"
+      ],
+      "input_sha256": "c5e399ebed41beb5209db5e0611582fd3728bee2be5e121b2abc86f4b5e3848c",
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "calls": 1,
+        "ok": 1,
+        "models": [
+          "deepseek-v4.1-flash-1017"
+        ],
+        "estimated_cny": 0.004954,
+        "reserved_cny": 0,
+        "input": 1877,
+        "output": 150,
+        "thinking": 0,
+        "ms": 2906
+      },
+      "scores": {
+        "A": {
+          "VO": [
+            4,
+            1,
+            "华生措辞谨慎，先提站台又转请求，符合受托随行的身份。"
+          ],
+          "RE": [
+            4,
+            2,
+            "亨利直接点破坐牢感，并追问发现，回应有力且推进关系。"
+          ],
+          "NA": [
+            4,
+            1,
+            "对话自然，有试探和退让，像真实交谈。"
+          ]
+        },
+        "B": {
+          "VO": [
+            4,
+            1,
+            "华生先复述交代再问日常，语气客气但略显冗长。"
+          ],
+          "RE": [
+            3,
+            2,
+            "亨利重复伦敦旧话并反问，接住了但信息增量有限。"
+          ],
+          "NA": [
+            3,
+            1,
+            "问法偏盘问，亨利回应稍显重复，自然度一般。"
+          ]
+        }
+      },
+      "reused": false
+    }
+  }
+}

@@ -1,0 +1,1495 @@
+{
+  "samples": 3,
+  "kernel": "a2e8d524215a32b5afd834e8bb7771d5a42e51ec2c059db752f37b131f7f1f6c",
+  "horizon": 8,
+  "views": {
+    "steps": {
+      "board": {
+        "final": {
+          "CF": 3.333333,
+          "KB": 3.583333,
+          "CA": 3.333333,
+          "CR": 3,
+          "PC": 3.166667,
+          "IS": 3.75,
+          "WQ": 3.666667,
+          "mean": 3.404762
+        },
+        "coupled": {
+          "CF": 3.666667,
+          "KB": 3.666667,
+          "CA": 3.416667,
+          "CR": 3.666667,
+          "PC": 3.75,
+          "IS": 4,
+          "WQ": 3.5,
+          "mean": 3.666667
+        },
+        "hybrid": {
+          "CF": 3.5,
+          "KB": 3.666667,
+          "CA": 3.416667,
+          "CR": 3.25,
+          "PC": 3.166667,
+          "IS": 3.916667,
+          "WQ": 3.583333,
+          "mean": 3.5
+        }
+      },
+      "pairs": {
+        "hybrid-coupled": {
+          "CF": {
+            "left": 3.5,
+            "right": 3.833333,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": -0.5
+            },
+            "first": -0.666667,
+            "second": 0
+          },
+          "KB": {
+            "left": 3.833333,
+            "right": 3.833333,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "CA": {
+            "left": 3.333333,
+            "right": 3.5,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1,
+              "hound": 0.5
+            },
+            "first": 0.333333,
+            "second": -0.666667
+          },
+          "CR": {
+            "left": 3.333333,
+            "right": 3.666667,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": -0.5
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "PC": {
+            "left": 3.166667,
+            "right": 3.833333,
+            "delta": -0.666667,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1,
+              "hound": -1
+            },
+            "first": -0.333333,
+            "second": -1
+          },
+          "IS": {
+            "left": 3.833333,
+            "right": 4,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": -0.5
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "WQ": {
+            "left": 3.666667,
+            "right": 3.666667,
+            "delta": 0,
+            "wtl": [
+              0,
+              3,
+              0
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.52381,
+            "right": 3.761905,
+            "delta": -0.238095,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": 0.071429,
+              "league": -0.5,
+              "hound": -0.285714
+            },
+            "first": -0.142857,
+            "second": -0.333333
+          }
+        },
+        "hybrid-final": {
+          "CF": {
+            "left": 3.5,
+            "right": 3.666667,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1,
+              "hound": 0.5
+            },
+            "first": -0.333333,
+            "second": 0
+          },
+          "KB": {
+            "left": 3.5,
+            "right": 3.833333,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1,
+              "hound": 0
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "CA": {
+            "left": 3.5,
+            "right": 3.666667,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -1,
+              "hound": 0
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "CR": {
+            "left": 3.166667,
+            "right": 3.166667,
+            "delta": 0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 0
+            },
+            "first": -0.333333,
+            "second": 0.333333
+          },
+          "PC": {
+            "left": 3.166667,
+            "right": 3.333333,
+            "delta": -0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -1.5,
+              "hound": 0.5
+            },
+            "first": -0.333333,
+            "second": 0
+          },
+          "IS": {
+            "left": 4,
+            "right": 3.833333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "WQ": {
+            "left": 3.5,
+            "right": 3.833333,
+            "delta": -0.333333,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -1,
+              "hound": 0.5
+            },
+            "first": -0.333333,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.47619,
+            "right": 3.619048,
+            "delta": -0.142857,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.285714,
+              "league": -0.928571,
+              "hound": 0.214286
+            },
+            "first": -0.190476,
+            "second": -0.095238
+          }
+        },
+        "coupled-final": {
+          "CF": {
+            "left": 3.5,
+            "right": 3,
+            "delta": 0.5,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0.5
+            },
+            "first": 0.666667,
+            "second": 0.333333
+          },
+          "KB": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "CA": {
+            "left": 3.333333,
+            "right": 3,
+            "delta": 0.333333,
+            "wtl": [
+              2,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0
+            },
+            "first": 0.666667,
+            "second": 0
+          },
+          "CR": {
+            "left": 3.666667,
+            "right": 2.833333,
+            "delta": 0.833333,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0.5,
+              "hound": 1
+            },
+            "first": 1,
+            "second": 0.666667
+          },
+          "PC": {
+            "left": 3.666667,
+            "right": 3,
+            "delta": 0.666667,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 1
+            },
+            "first": 1,
+            "second": 0.333333
+          },
+          "IS": {
+            "left": 4,
+            "right": 3.666667,
+            "delta": 0.333333,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0.333333
+          },
+          "WQ": {
+            "left": 3.333333,
+            "right": 3.5,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              0,
+              2
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -0.5,
+              "hound": -0.5
+            },
+            "first": -0.333333,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.571429,
+            "right": 3.190476,
+            "delta": 0.380952,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.642857,
+              "league": 0.214286,
+              "hound": 0.285714
+            },
+            "first": 0.52381,
+            "second": 0.238095
+          }
+        }
+      }
+    },
+    "length": {
+      "board": {
+        "final": {
+          "CF": 3.583333,
+          "KB": 3.583333,
+          "CA": 3.5,
+          "CR": 3.5,
+          "PC": 3.25,
+          "IS": 3.583333,
+          "WQ": 3.666667,
+          "mean": 3.52381
+        },
+        "coupled": {
+          "CF": 3.416667,
+          "KB": 3.25,
+          "CA": 3.25,
+          "CR": 3,
+          "PC": 3.25,
+          "IS": 3.083333,
+          "WQ": 3.416667,
+          "mean": 3.238095
+        },
+        "hybrid": {
+          "CF": 3.416667,
+          "KB": 3.583333,
+          "CA": 3.75,
+          "CR": 3.416667,
+          "PC": 3.5,
+          "IS": 3.75,
+          "WQ": 3.75,
+          "mean": 3.595238
+        }
+      },
+      "pairs": {
+        "hybrid-coupled": {
+          "CF": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": -0.5
+            },
+            "first": -0.333333,
+            "second": 0.666667
+          },
+          "KB": {
+            "left": 3.833333,
+            "right": 3.333333,
+            "delta": 0.5,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0.5
+            },
+            "first": 0.333333,
+            "second": 0.666667
+          },
+          "CA": {
+            "left": 4,
+            "right": 3.333333,
+            "delta": 0.666667,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 1
+            },
+            "first": 0.333333,
+            "second": 1
+          },
+          "CR": {
+            "left": 3.666667,
+            "right": 3,
+            "delta": 0.666667,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 1
+            },
+            "first": 0.333333,
+            "second": 1
+          },
+          "PC": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": -0.5
+            },
+            "first": -0.333333,
+            "second": 0.666667
+          },
+          "IS": {
+            "left": 4,
+            "right": 3,
+            "delta": 1,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 1,
+              "hound": 1
+            },
+            "first": 1,
+            "second": 1
+          },
+          "WQ": {
+            "left": 4,
+            "right": 3.5,
+            "delta": 0.5,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0.5,
+              "hound": 0.5
+            },
+            "first": 0,
+            "second": 1
+          },
+          "mean": {
+            "left": 3.785714,
+            "right": 3.261905,
+            "delta": 0.52381,
+            "wtl": [
+              3,
+              0,
+              0
+            ],
+            "by_case": {
+              "students": 0.571429,
+              "league": 0.571429,
+              "hound": 0.428571
+            },
+            "first": 0.190476,
+            "second": 0.857143
+          }
+        },
+        "hybrid-final": {
+          "CF": {
+            "left": 3.333333,
+            "right": 3.5,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": -0.333333
+          },
+          "KB": {
+            "left": 3.333333,
+            "right": 3.333333,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -0.5,
+              "hound": 0.5
+            },
+            "first": 0,
+            "second": 0
+          },
+          "CA": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "CR": {
+            "left": 3.166667,
+            "right": 3.333333,
+            "delta": -0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -1,
+              "hound": 0
+            },
+            "first": -0.333333,
+            "second": 0
+          },
+          "PC": {
+            "left": 3.5,
+            "right": 3,
+            "delta": 0.5,
+            "wtl": [
+              2,
+              1,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0,
+              "hound": 0.5
+            },
+            "first": 0.666667,
+            "second": 0.333333
+          },
+          "IS": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "WQ": {
+            "left": 3.5,
+            "right": 3.333333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.404762,
+            "right": 3.309524,
+            "delta": 0.095238,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": 0.642857,
+              "league": -0.5,
+              "hound": 0.142857
+            },
+            "first": 0.190476,
+            "second": 0.0
+          }
+        },
+        "coupled-final": {
+          "CF": {
+            "left": 3.5,
+            "right": 3.666667,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": -0.666667,
+            "second": 0.333333
+          },
+          "KB": {
+            "left": 3.166667,
+            "right": 3.833333,
+            "delta": -0.666667,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -1,
+              "league": -0.5,
+              "hound": -0.5
+            },
+            "first": -0.333333,
+            "second": -1
+          },
+          "CA": {
+            "left": 3.166667,
+            "right": 3.666667,
+            "delta": -0.5,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1,
+              "hound": -0.5
+            },
+            "first": -0.666667,
+            "second": -0.333333
+          },
+          "CR": {
+            "left": 3,
+            "right": 3.666667,
+            "delta": -0.666667,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.5,
+              "hound": -1
+            },
+            "first": -1,
+            "second": -0.333333
+          },
+          "PC": {
+            "left": 3.166667,
+            "right": 3.5,
+            "delta": -0.333333,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": -1,
+              "league": 0,
+              "hound": 0
+            },
+            "first": -0.666667,
+            "second": 0
+          },
+          "IS": {
+            "left": 3.166667,
+            "right": 3.833333,
+            "delta": -0.666667,
+            "wtl": [
+              0,
+              1,
+              2
+            ],
+            "by_case": {
+              "students": 0,
+              "league": -1,
+              "hound": -1
+            },
+            "first": -0.666667,
+            "second": -0.666667
+          },
+          "WQ": {
+            "left": 3.333333,
+            "right": 4,
+            "delta": -0.666667,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -1,
+              "hound": -0.5
+            },
+            "first": -1,
+            "second": -0.333333
+          },
+          "mean": {
+            "left": 3.214286,
+            "right": 3.738095,
+            "delta": -0.52381,
+            "wtl": [
+              0,
+              0,
+              3
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": -0.571429,
+              "hound": -0.5
+            },
+            "first": -0.714286,
+            "second": -0.333333
+          }
+        }
+      }
+    },
+    "turns": {
+      "board": {
+        "final": {
+          "VO": 3.75,
+          "RE": 3.666667,
+          "NA": 3.75,
+          "mean": 3.722222
+        },
+        "coupled": {
+          "VO": 3.833333,
+          "RE": 3.833333,
+          "NA": 3.666667,
+          "mean": 3.777778
+        },
+        "hybrid": {
+          "VO": 3.916667,
+          "RE": 4,
+          "NA": 3.833333,
+          "mean": 3.916667
+        }
+      },
+      "pairs": {
+        "hybrid-coupled": {
+          "VO": {
+            "left": 3.833333,
+            "right": 4,
+            "delta": -0.166667,
+            "wtl": [
+              0,
+              2,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": -0.333333,
+            "second": 0
+          },
+          "RE": {
+            "left": 4,
+            "right": 3.833333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0,
+              "league": 0,
+              "hound": 0.5
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "NA": {
+            "left": 3.833333,
+            "right": 3.666667,
+            "delta": 0.166667,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": -0.5,
+              "league": 0.5,
+              "hound": 0.5
+            },
+            "first": 0.333333,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.888889,
+            "right": 3.833333,
+            "delta": 0.055556,
+            "wtl": [
+              2,
+              0,
+              1
+            ],
+            "by_case": {
+              "students": -0.333333,
+              "league": 0.166667,
+              "hound": 0.333333
+            },
+            "first": 0.111111,
+            "second": 0
+          }
+        },
+        "hybrid-final": {
+          "VO": {
+            "left": 4,
+            "right": 3.833333,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.333333
+          },
+          "RE": {
+            "left": 4,
+            "right": 3.666667,
+            "delta": 0.333333,
+            "wtl": [
+              1,
+              2,
+              0
+            ],
+            "by_case": {
+              "students": 1,
+              "league": 0,
+              "hound": 0
+            },
+            "first": 0.333333,
+            "second": 0.333333
+          },
+          "NA": {
+            "left": 3.833333,
+            "right": 3.833333,
+            "delta": 0.0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.5,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.944444,
+            "right": 3.777778,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 0.666667,
+              "league": -0.166667,
+              "hound": 0
+            },
+            "first": 0.111111,
+            "second": 0.222222
+          }
+        },
+        "coupled-final": {
+          "VO": {
+            "left": 3.666667,
+            "right": 3.666667,
+            "delta": 0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "RE": {
+            "left": 3.833333,
+            "right": 3.666667,
+            "delta": 0.166667,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.5,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.333333
+          },
+          "NA": {
+            "left": 3.666667,
+            "right": 3.666667,
+            "delta": 0,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -1,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0
+          },
+          "mean": {
+            "left": 3.722222,
+            "right": 3.666667,
+            "delta": 0.055556,
+            "wtl": [
+              1,
+              1,
+              1
+            ],
+            "by_case": {
+              "students": 1,
+              "league": -0.833333,
+              "hound": 0
+            },
+            "first": 0,
+            "second": 0.111111
+          }
+        }
+      }
+    }
+  },
+  "behavior": {
+    "final": {
+      "steps": 24,
+      "records": 28,
+      "spoken": 19,
+      "npc": 11,
+      "initiatives": 3,
+      "shared": 6,
+      "uptake": 2,
+      "questions": 8,
+      "answered": 5,
+      "max_silent": 14,
+      "withheld": 1,
+      "moves": 3,
+      "nominated": 0,
+      "exposure": 0,
+      "adopted": 0,
+      "calls": 94
+    },
+    "coupled": {
+      "steps": 24,
+      "records": 31,
+      "spoken": 46,
+      "npc": 28,
+      "initiatives": 8,
+      "shared": 4,
+      "uptake": 3,
+      "questions": 16,
+      "answered": 15,
+      "max_silent": 11,
+      "withheld": 2,
+      "moves": 6,
+      "nominated": 7,
+      "exposure": 17,
+      "adopted": 10,
+      "calls": 244
+    },
+    "hybrid": {
+      "steps": 24,
+      "records": 30,
+      "spoken": 22,
+      "npc": 13,
+      "initiatives": 4,
+      "shared": 7,
+      "uptake": 4,
+      "questions": 12,
+      "answered": 10,
+      "max_silent": 13,
+      "withheld": 2,
+      "moves": 5,
+      "nominated": 4,
+      "exposure": 0,
+      "adopted": 0,
+      "calls": 121
+    }
+  },
+  "trials": [
+    {
+      "case": "students",
+      "replicate": 1,
+      "stats": {
+        "final": {
+          "steps": 8,
+          "records": 8,
+          "spoken": 11,
+          "npc": 6,
+          "initiatives": 1,
+          "shared": 3,
+          "uptake": 1,
+          "questions": 3,
+          "answered": 2,
+          "max_silent": 2,
+          "withheld": 0,
+          "moves": 0,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 38
+        },
+        "coupled": {
+          "steps": 8,
+          "records": 14,
+          "spoken": 18,
+          "npc": 10,
+          "initiatives": 2,
+          "shared": 2,
+          "uptake": 1,
+          "questions": 6,
+          "answered": 5,
+          "max_silent": 1,
+          "withheld": 1,
+          "moves": 1,
+          "nominated": 3,
+          "exposure": 5,
+          "adopted": 2,
+          "calls": 84
+        },
+        "hybrid": {
+          "steps": 8,
+          "records": 13,
+          "spoken": 11,
+          "npc": 6,
+          "initiatives": 2,
+          "shared": 4,
+          "uptake": 3,
+          "questions": 5,
+          "answered": 4,
+          "max_silent": 1,
+          "withheld": 0,
+          "moves": 1,
+          "nominated": 2,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 50
+        }
+      },
+      "measures": {
+        "steps": {
+          "lines": {
+            "final": 21,
+            "coupled": 30,
+            "hybrid": 26
+          },
+          "chars": {
+            "final": 637,
+            "coupled": 1054,
+            "hybrid": 959
+          }
+        },
+        "length": {
+          "lines": {
+            "final": 21,
+            "coupled": 19,
+            "hybrid": 18
+          },
+          "chars": {
+            "final": 637,
+            "coupled": 644,
+            "hybrid": 635
+          }
+        },
+        "turns": {
+          "lines": {
+            "final": 8,
+            "coupled": 8,
+            "hybrid": 8
+          },
+          "chars": {
+            "final": 286,
+            "coupled": 411,
+            "hybrid": 351
+          }
+        }
+      }
+    },
+    {
+      "case": "league",
+      "replicate": 1,
+      "stats": {
+        "final": {
+          "steps": 8,
+          "records": 10,
+          "spoken": 6,
+          "npc": 3,
+          "initiatives": 1,
+          "shared": 3,
+          "uptake": 1,
+          "questions": 4,
+          "answered": 2,
+          "max_silent": 4,
+          "withheld": 1,
+          "moves": 2,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 37
+        },
+        "coupled": {
+          "steps": 8,
+          "records": 11,
+          "spoken": 18,
+          "npc": 10,
+          "initiatives": 3,
+          "shared": 2,
+          "uptake": 2,
+          "questions": 8,
+          "answered": 8,
+          "max_silent": 3,
+          "withheld": 1,
+          "moves": 2,
+          "nominated": 3,
+          "exposure": 6,
+          "adopted": 4,
+          "calls": 98
+        },
+        "hybrid": {
+          "steps": 8,
+          "records": 9,
+          "spoken": 9,
+          "npc": 5,
+          "initiatives": 1,
+          "shared": 3,
+          "uptake": 1,
+          "questions": 6,
+          "answered": 5,
+          "max_silent": 4,
+          "withheld": 2,
+          "moves": 3,
+          "nominated": 2,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 52
+        }
+      },
+      "measures": {
+        "steps": {
+          "lines": {
+            "final": 21,
+            "coupled": 32,
+            "hybrid": 26
+          },
+          "chars": {
+            "final": 714,
+            "coupled": 1402,
+            "hybrid": 913
+          }
+        },
+        "length": {
+          "lines": {
+            "final": 21,
+            "coupled": 16,
+            "hybrid": 18
+          },
+          "chars": {
+            "final": 714,
+            "coupled": 759,
+            "hybrid": 717
+          }
+        },
+        "turns": {
+          "lines": {
+            "final": 6,
+            "coupled": 6,
+            "hybrid": 6
+          },
+          "chars": {
+            "final": 273,
+            "coupled": 364,
+            "hybrid": 292
+          }
+        }
+      }
+    },
+    {
+      "case": "hound",
+      "replicate": 1,
+      "stats": {
+        "final": {
+          "steps": 8,
+          "records": 10,
+          "spoken": 2,
+          "npc": 2,
+          "initiatives": 1,
+          "shared": 0,
+          "uptake": 0,
+          "questions": 1,
+          "answered": 1,
+          "max_silent": 8,
+          "withheld": 0,
+          "moves": 1,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 19
+        },
+        "coupled": {
+          "steps": 8,
+          "records": 6,
+          "spoken": 10,
+          "npc": 8,
+          "initiatives": 3,
+          "shared": 0,
+          "uptake": 0,
+          "questions": 2,
+          "answered": 2,
+          "max_silent": 7,
+          "withheld": 0,
+          "moves": 3,
+          "nominated": 1,
+          "exposure": 6,
+          "adopted": 4,
+          "calls": 62
+        },
+        "hybrid": {
+          "steps": 8,
+          "records": 8,
+          "spoken": 2,
+          "npc": 2,
+          "initiatives": 1,
+          "shared": 0,
+          "uptake": 0,
+          "questions": 1,
+          "answered": 1,
+          "max_silent": 8,
+          "withheld": 0,
+          "moves": 1,
+          "nominated": 0,
+          "exposure": 0,
+          "adopted": 0,
+          "calls": 19
+        }
+      },
+      "measures": {
+        "steps": {
+          "lines": {
+            "final": 21,
+            "coupled": 31,
+            "hybrid": 23
+          },
+          "chars": {
+            "final": 746,
+            "coupled": 1382,
+            "hybrid": 795
+          }
+        },
+        "length": {
+          "lines": {
+            "final": 21,
+            "coupled": 16,
+            "hybrid": 21
+          },
+          "chars": {
+            "final": 746,
+            "coupled": 735,
+            "hybrid": 766
+          }
+        },
+        "turns": {
+          "lines": {
+            "final": 2,
+            "coupled": 2,
+            "hybrid": 2
+          },
+          "chars": {
+            "final": 107,
+            "coupled": 149,
+            "hybrid": 100
+          }
+        }
+      }
+    }
+  ],
+  "reviews": 54,
+  "reused": 2
+}
