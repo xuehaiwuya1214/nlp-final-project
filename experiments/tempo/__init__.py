@@ -1,1 +1,1 @@
-"""Matched scene scheduling experiments. Never enabled by the default server."""
+"""Scene scheduling policies and matched experiments."""

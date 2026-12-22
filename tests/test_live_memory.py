@@ -1,4 +1,5 @@
 """Check provenance, actor isolation and the separation between questions and answers."""
+
 import json
 import unittest
 
@@ -18,9 +19,15 @@ class LiveMemoryTests(unittest.TestCase):
     def setUpClass(cls):
         cls.data = read_json(DATA / "live" / "memories.json")
         cls.refs = {
-            case: {json.loads(line)["id"] for line in (DATA / "index" / name).read_text(encoding="utf8").splitlines()}
-            for case, name in (("students", "three-students.jsonl"), ("league", "red-headed-league.jsonl"),
-                               ("hound", "hound.jsonl"))
+            case: {
+                json.loads(line)["id"]
+                for line in (DATA / "index" / name).read_text(encoding="utf8").splitlines()
+            }
+            for case, name in (
+                ("students", "three-students.jsonl"),
+                ("league", "red-headed-league.jsonl"),
+                ("hound", "hound.jsonl"),
+            )
         }
 
     def game(self, case):
@@ -69,18 +76,33 @@ class LiveMemoryTests(unittest.TestCase):
             self.assertEqual(set(prompts), set(g.followups))
             self.assertEqual(set(prompts), {"local." + k for k in self.data[case]["questions"]})
             for key, item in g.followups.items():
-                self.assertEqual(set(item), {"loc", "who", "label", "question", "aliases", "requires", "private"})
+                self.assertEqual(
+                    set(item), {"loc", "who", "label", "question", "aliases", "requires", "private"}
+                )
                 self.assertIn(item["who"], g.people)
                 self.assertIn(item["loc"], g.places)
                 self.assertTrue(set(item["requires"]) <= set(g.book.materials))
-                self.assertLessEqual(set(prompts[key]), {"id", "loc", "who", "label", "aliases", "requires", "refs"})
+                self.assertLessEqual(
+                    set(prompts[key]), {"id", "loc", "who", "label", "aliases", "requires", "refs"}
+                )
                 self.assertTrue(item["question"].endswith("？"))
 
     def test_scene_files_contain_only_opening_questions_and_observations(self):
         for case in CASES:
             scene = read_json(DATA / "live" / (case + ".scene.json"))
-            self.assertEqual(set(scene), {"intro", "opening", "openingRefs", "places", "placeRefs",
-                                          "labels", "aliases", "extras"})
+            self.assertEqual(
+                set(scene),
+                {
+                    "intro",
+                    "opening",
+                    "openingRefs",
+                    "places",
+                    "placeRefs",
+                    "labels",
+                    "aliases",
+                    "extras",
+                },
+            )
             self.assertEqual(set(scene["places"]), set(Game(case).places))
             self.assertEqual(set(scene["places"]), set(scene["placeRefs"]))
             self.assertEqual(len(scene["opening"]), 3)
@@ -104,9 +126,11 @@ class LiveMemoryTests(unittest.TestCase):
                         self.assertTrue(all(k < "H06-" for k in item["refs"]))
 
     def test_followup_buttons_route_to_the_actor_and_allow_refusal(self):
-        for case, key, who in (("students", "local.sparekey", "soames"),
-                               ("league", "local.household", "wilson"),
-                               ("hound", "local.service", "barrymore")):
+        for case, key, who in (
+            ("students", "local.sparekey", "soames"),
+            ("league", "local.household", "wilson"),
+            ("hound", "local.service", "barrymore"),
+        ):
             response = "这件事我眼下不便奉告，先生。"
             client = Cast((who, response, "拒绝"))
             g = LiveGame(case, ask=client)

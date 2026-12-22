@@ -1,4 +1,5 @@
 """The unit of analysis is a case/start, not a single side of a judgment."""
+
 from __future__ import annotations
 
 from collections import Counter
@@ -41,14 +42,24 @@ def pair(rows, left, right, track):
             slot = [r for r in chosen if r["case"] == c and r["replicate"] == rep]
             require(len(slot) == 2 and {r["order"][0] for r in slot} == {left, right}, "order imbalance")
             diffs.append(mean(points(r, left, key) - points(r, right, key) for r in slot))
-        pos = {a: avg(points(r, left, key) - points(r, right, key) for r in chosen
-                      if r["order"][0] == a) for a in (left, right)}
-        per_case = {c: avg(d for d, item in zip(diffs, starts) if item[0] == c)
-                    for c in CASES if any(k[0] == c for k in starts)}
-        result[key] = dict(left=avg(points(r, left, key) for r in chosen),
-                           right=avg(points(r, right, key) for r in chosen),
-                           delta=avg(diffs), wtl=tally(diffs), by_case=per_case,
-                           first=pos[left], second=pos[right])
+        pos = {
+            a: avg(points(r, left, key) - points(r, right, key) for r in chosen if r["order"][0] == a)
+            for a in (left, right)
+        }
+        per_case = {
+            c: avg(d for d, item in zip(diffs, starts) if item[0] == c)
+            for c in CASES
+            if any(k[0] == c for k in starts)
+        }
+        result[key] = dict(
+            left=avg(points(r, left, key) for r in chosen),
+            right=avg(points(r, right, key) for r in chosen),
+            delta=avg(diffs),
+            wtl=tally(diffs),
+            by_case=per_case,
+            first=pos[left],
+            second=pos[right],
+        )
     return result
 
 
@@ -57,9 +68,10 @@ def league(rows, arms, track):
     track_rows = [r for r in rows if r["track"] == track]
     for arm in arms:
         subset = [r for r in track_rows if arm in r["order"]]
-        require(subset and len(subset) * len(arms) == 2 * len(track_rows),
-                "unbalanced board")
-        board[arm] = {k: avg(points(r, arm, k) for r in subset) for k in (*RUBRICS[rubric(track)], "mean")}
+        require(subset and len(subset) * len(arms) == 2 * len(track_rows), "unbalanced board")
+        board[arm] = {
+            k: avg(points(r, arm, k) for r in subset) for k in (*RUBRICS[rubric(track)], "mean")
+        }
     return board
 
 
@@ -86,12 +98,19 @@ def profile(items, arms):
         for a in arms:
             doc = runs[a]
             play, turns, equal = (material[t][a] for t in ("script", "dialogue", "volume"))
-            speech = dialogue(doc["rows"][:len(play)], roles(data), a)
-            stats[a].append(dict(script_chars=sum(map(count, play)), lines=len(speech),
-                                 script_speakers=len({s.split("：",1)[0] for s in speech}),
-                                 dialogue_chars=sum(map(count, turns)), volume_chars=sum(map(count, equal)),
-                                 volume_lines=len(equal), calls=doc["usage"]["calls"],
-                                 cny=doc["usage"]["estimated_cny"]))
+            speech = dialogue(doc["rows"][: len(play)], roles(data), a)
+            stats[a].append(
+                dict(
+                    script_chars=sum(map(count, play)),
+                    lines=len(speech),
+                    script_speakers=len({s.split("：", 1)[0] for s in speech}),
+                    dialogue_chars=sum(map(count, turns)),
+                    volume_chars=sum(map(count, equal)),
+                    volume_lines=len(equal),
+                    calls=doc["usage"]["calls"],
+                    cny=doc["usage"]["estimated_cny"],
+                )
+            )
     return {a: {k: avg(i[k] for i in samples) for k in samples[0]} for a, samples in stats.items()}
 
 
@@ -99,8 +118,10 @@ def metrics(items, arms, tracks=("script", "dialogue")):
     result = dict(profile=profile(items, arms))
     reviews = [r for item in items for r in item["reviews"]]
     for track in tracks:
-        result[track] = dict(board=league(reviews, arms, track),
-                             pairs={a+"-"+b: pair(reviews, a, b, track) for a, b in combinations(arms, 2)})
+        result[track] = dict(
+            board=league(reviews, arms, track),
+            pairs={a + "-" + b: pair(reviews, a, b, track) for a, b in combinations(arms, 2)},
+        )
     native = [a for a in arms if a != "evolving"]
     for span in ("matched", "window"):
         sums = {a: Counter() for a in native}

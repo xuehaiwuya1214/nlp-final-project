@@ -3,6 +3,7 @@
 The tests never add model scores. A receipt is a specific observed effect.
 No counterfactual trajectory is extended past the altered transaction.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -14,15 +15,24 @@ from unittest.mock import patch
 from .common import CASES, OUTPUT, ROOT, REPEATS, digest, read, require, sample, save
 from .native import make_game, native_setup
 
-EFFECT = {"proofs": "proofs.relocked", "practice": "practice.shown_spikes", "borrow": "borrow.pencil_lent",
-          "compare": "compare.pencil_lent", "slabs": "slabs.entry", "owner": "owner.left_stamp",
-          "show_notice": "notice.dissolution", "directions": "directions.answer_door"}
+EFFECT = {
+    "proofs": "proofs.relocked",
+    "practice": "practice.shown_spikes",
+    "borrow": "borrow.pencil_lent",
+    "compare": "compare.pencil_lent",
+    "slabs": "slabs.entry",
+    "owner": "owner.left_stamp",
+    "show_notice": "notice.dissolution",
+    "directions": "directions.answer_door",
+}
 
 
 def infer(case, key, replace_by_speech):
     from live import LiveGame
+
     def unavailable(*args, **kw):
         raise AssertionError("ledger check must not make an external call")
+
     g = LiveGame(case, ask=unavailable)
     for n, part in enumerate(g.book.world["requires"][key]):
         item = g.book.materials[part]
@@ -45,6 +55,7 @@ def infer(case, key, replace_by_speech):
 def substitution():
     """Exhaust all single-premise channel substitutions in the data."""
     from casebook import CaseBook
+
     pairs = []
     for c in CASES:
         for key, parts in CaseBook(c).world["requires"].items():
@@ -52,9 +63,17 @@ def substitution():
                 seen = infer(c, key, None)
                 said = infer(c, key, part)
                 require(seen["text"] == said["text"], "wording changed")
-                passed = (seen["offered"] and not said["offered"] and not seen["before"]
-                          and not said["before"] and seen["after"] and not said["after"])
-                pairs.append(dict(case=c, relation=key, switched=part, seen=seen, said=said, passed=passed))
+                passed = (
+                    seen["offered"]
+                    and not said["offered"]
+                    and not seen["before"]
+                    and not said["before"]
+                    and seen["after"]
+                    and not said["after"]
+                )
+                pairs.append(
+                    dict(case=c, relation=key, switched=part, seen=seen, said=said, passed=passed)
+                )
     return pairs
 
 
@@ -79,10 +98,20 @@ def transactions(cls, batch, case):
         original(copy, topic, who, replace(intent, consent=False), event)
         require(counts == game.broker.counts, "altered branch consumed another model output")
         original(game, topic, who, intent, event)
-        trials.append(dict(case=case, batch=batch, step=event["step"], event=event["id"],
-                           actor=who, source=event["source_call"], target=part,
-                           accepted=bool(intent.consent and intent.verb == "reply"),
-                           observed=part in game.known(), withdrawn=part in copy.known()))
+        trials.append(
+            dict(
+                case=case,
+                batch=batch,
+                step=event["step"],
+                event=event["id"],
+                actor=who,
+                source=event["source_call"],
+                target=part,
+                accepted=bool(intent.consent and intent.verb == "reply"),
+                observed=part in game.known(),
+                withdrawn=part in copy.known(),
+            )
+        )
 
     with patch.object(cls, "cooperate", intervene):
         for _ in range(tape["steps"]):
@@ -94,24 +123,38 @@ def transactions(cls, batch, case):
 
 def public_line(trace, item):
     """A single step can include a refusal and a later agreement by the same character."""
-    matches = [v for v in trace["proof"]["voices"] if v["event"] == item["event"]
-               and v["call"] == item["source"] and v["actor"] == item["actor"]
-               and v["step"] == item["step"]]
+    matches = [
+        v
+        for v in trace["proof"]["voices"]
+        if v["event"] == item["event"]
+        and v["call"] == item["source"]
+        and v["actor"] == item["actor"]
+        and v["step"] == item["step"]
+    ]
     require(len(matches) == 1, "reply not found")
-    lines = [r["text"] for r in trace["rows"] if r["step"] == item["step"] and r["kind"] == "dialogue"
-             and digest(r["text"].partition("“")[2].rpartition("”")[0]) == matches[0]["digest"]]
+    lines = [
+        r["text"]
+        for r in trace["rows"]
+        if r["step"] == item["step"]
+        and r["kind"] == "dialogue"
+        and digest(r["text"].partition("“")[2].rpartition("”")[0]) == matches[0]["digest"]
+    ]
     require(len(lines) == 1, "reply text could not be matched to one displayed line")
     return lines[0]
 
 
 def summarize(pairs, trials):
-    return dict(relations=len({(p["case"], p["relation"]) for p in pairs}), pairs=len(pairs),
-                matched=sum(p["passed"] for p in pairs),
-                requests=len(trials), accepted=sum(t["accepted"] for t in trials),
-                committed=sum(t["observed"] for t in trials),
-                without_permission=sum(t["observed"] and not t["accepted"] for t in trials),
-                withdrawn=sum(t["withdrawn"] for t in trials if t["observed"]),
-                by_effect=dict(Counter(t["target"] for t in trials if t["observed"])))
+    return dict(
+        relations=len({(p["case"], p["relation"]) for p in pairs}),
+        pairs=len(pairs),
+        matched=sum(p["passed"] for p in pairs),
+        requests=len(trials),
+        accepted=sum(t["accepted"] for t in trials),
+        committed=sum(t["observed"] for t in trials),
+        without_permission=sum(t["observed"] and not t["accepted"] for t in trials),
+        withdrawn=sum(t["withdrawn"] for t in trials if t["observed"]),
+        by_effect=dict(Counter(t["target"] for t in trials if t["observed"])),
+    )
 
 
 def main():

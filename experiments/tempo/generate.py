@@ -1,4 +1,5 @@
 """Independent cold starts. The checkpoint and replay format is the original one."""
+
 from __future__ import annotations
 
 import argparse
@@ -22,16 +23,28 @@ def kernel(arm):
     if arm == "evolving":
         return load_arm(arm), EW
     from .policy import policies
+
     if arm == "coupled":
         from .coupled import CoupledGame
-        return CoupledGame, digest([FINGERPRINT, arm] + [Path(__file__).with_name(f).read_text(encoding="utf8")
-                                                         for f in ("policy.py", "scene.py", "coupled.py")])
+
+        return CoupledGame, digest(
+            [FINGERPRINT, arm]
+            + [
+                Path(__file__).with_name(f).read_text(encoding="utf8")
+                for f in ("policy.py", "scene.py", "coupled.py")
+            ]
+        )
     if arm == "scene":
         from .scene import FocusGame
-        return FocusGame, digest([FINGERPRINT, arm] + [Path(__file__).with_name(f).read_text(encoding="utf8")
-                                                       for f in ("policy.py", "scene.py")])
+
+        return FocusGame, digest(
+            [FINGERPRINT, arm]
+            + [Path(__file__).with_name(f).read_text(encoding="utf8") for f in ("policy.py", "scene.py")]
+        )
     cls = policies[arm]
-    return cls, digest([FINGERPRINT, arm, Path(__file__).with_name("policy.py").read_text(encoding="utf8")])
+    return cls, digest(
+        [FINGERPRINT, arm, Path(__file__).with_name("policy.py").read_text(encoding="utf8")]
+    )
 
 
 def run(arm, cls, version, case, rep, caller, steps, extend):
@@ -39,8 +52,16 @@ def run(arm, cls, version, case, rep, caller, steps, extend):
     seed = 8019 + rep
     tag = f"{arm}/{case}{rep}"
     home = ROOT / tag
-    base = dict(case=case, replicate=rep, arm=arm, input=digest(data),
-                model=ACTOR, thinking=True, kernel=version, seed=seed if arm == "evolving" else None)
+    base = dict(
+        case=case,
+        replicate=rep,
+        arm=arm,
+        input=digest(data),
+        model=ACTOR,
+        thinking=True,
+        kernel=version,
+        seed=seed if arm == "evolving" else None,
+    )
     info = home / "protocol.json"
     trace = home / "trace.json"
     window = home / "window.json"

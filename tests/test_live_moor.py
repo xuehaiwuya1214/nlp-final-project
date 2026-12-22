@@ -1,4 +1,5 @@
 """Local contract tests. The injected model below makes no paid requests."""
+
 import json
 import unittest
 
@@ -9,6 +10,7 @@ from live import LiveGame
 
 class WitnessClient:
     """Select specific personal memories or decline to speak. No game access."""
+
     def __init__(self):
         self.tokens = []
         self.audit = True
@@ -52,8 +54,10 @@ class LiveMoorTests(unittest.TestCase):
 
     def test_source_and_private_context(self):
         g = self.game
-        sources = {json.loads(line)["id"] for line in (DATA / "index" / "hound.jsonl")
-                   .read_text(encoding="utf-8").splitlines()}
+        sources = {
+            json.loads(line)["id"]
+            for line in (DATA / "index" / "hound.jsonl").read_text(encoding="utf-8").splitlines()
+        }
         for who in ("beryl", "laura", "barrymore", "mortimer"):
             self.assertIs(type(g.people[who]), Character)
             self.assertEqual(g.people[who].card, g.book.actor_view(who))
@@ -90,13 +94,16 @@ class LiveMoorTests(unittest.TestCase):
 
     def test_autonomous_holmes_and_player_have_the_same_witness(self):
         from dataclasses import replace
+
         self.game.player_turn = False
         question = replace(self.actions("moor")["warning_outside"], text="小姐，听说爵士常过荒原？")
         self.client.tokens = ["m1"]
         self.game.converse(question)
         self.assertEqual(self.game.known(), {"warning_outside.walk"})
-        self.assertEqual([call for call in self.client.calls if call[0] == "beryl"],
-                         [("beryl", "exchange"), ("beryl", "speak"), ("beryl", "audit")])
+        self.assertEqual(
+            [call for call in self.client.calls if call[0] == "beryl"],
+            [("beryl", "exchange"), ("beryl", "speak"), ("beryl", "audit")],
+        )
 
     def test_no_guaranteed_answer_and_audited_evidence_only(self):
         self.question("moor", "warning_outside")
@@ -108,7 +115,7 @@ class LiveMoorTests(unittest.TestCase):
         self.question("coombe", "correspondence", "correspondence.thanks")
         self.assertNotIn("correspondence.thanks", self.game.known())
         for who in ("beryl", "laura"):
-            line, = (e for e in self.game.events if e["kind"] == "speech" and e["who"] == who)
+            (line,) = (e for e in self.game.events if e["kind"] == "speech" and e["who"] == who)
             key = line["source_call"]
             self.assertIn(f".{who}.speak.", key)
             self.assertEqual(self.game.broker.output[key]["原话"], line["text"])
@@ -149,8 +156,9 @@ class LiveMoorTests(unittest.TestCase):
             options = self.actions("moor")
             self.assertEqual(g.parse("去" + form, list(options.values())).key, "coombe")
         for loc, who, names in [
-                ("moor", "beryl", ("贝丽尔", "斯台普顿小姐")),
-                ("coombe", "laura", ("劳拉", "莱昂斯太太"))]:
+            ("moor", "beryl", ("贝丽尔", "斯台普顿小姐")),
+            ("coombe", "laura", ("劳拉", "莱昂斯太太")),
+        ]:
             options = self.actions(loc)
             for name in names:
                 item = g.parse(f"私下问{name}：认识查尔斯爵士吗？", list(options.values()))

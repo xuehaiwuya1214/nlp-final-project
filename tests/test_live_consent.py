@@ -1,4 +1,5 @@
 """A spoken promise and an authorized action are separate parts of a live exchange."""
+
 import unittest
 
 from direction import Action
@@ -41,8 +42,14 @@ class ExplicitConsentTests(unittest.TestCase):
                 self.assertFalse(any(".holmes." in k for k, _ in client.calls))
 
     def test_past_hypothetical_or_another_actor_does_not_dispatch_watson(self):
-        for line in ("您刚才去窗外试过吗？", "您去窗外能看见桌面吗？", "请不要到窗外试看。", "您能请苏姆斯去窗外试试看吗？",
-                     "如果去窗外看看，您觉得会怎样？", "请您去石院看看鞋。"):
+        for line in (
+            "您刚才去窗外试过吗？",
+            "您去窗外能看见桌面吗？",
+            "请不要到窗外试看。",
+            "您能请苏姆斯去窗外试试看吗？",
+            "如果去窗外看看，您觉得会怎样？",
+            "请您去石院看看鞋。",
+        ):
             with self.subTest(line=line):
                 g, client = scene()
                 g.converse(Action("say", "say", "", "watson", line, True))
@@ -69,7 +76,14 @@ class ExplicitConsentTests(unittest.TestCase):
 
     def test_short_acceptance_retains_words_and_asks_the_actual_owner(self):
         for case, who, request, offer, reply, evidence in [
-            ("students", "soames", "校样", "您要亲自看看那份校样吗？", "我这就给您取校样。", "proofs.relocked"),
+            (
+                "students",
+                "soames",
+                "校样",
+                "您要亲自看看那份校样吗？",
+                "我这就给您取校样。",
+                "proofs.relocked",
+            ),
             ("league", "wilson", "告示", "您想看看告示么？", "请您过目。", "notice.dissolution"),
             ("hound", "henry", "靴", "您要看看那只旧靴子吗？", "您尽管拿去。", "owner.left_stamp"),
         ]:
@@ -90,8 +104,11 @@ class ExplicitConsentTests(unittest.TestCase):
                     self.assertEqual(spoken, [offer, "好的，请吧。", reply])
 
     def test_acceptance_never_forces_cooperation(self):
-        for consent, answer in [(False, "请您过目。"), (True, "我现在没法拿给您看。"),
-                                (True, "除非您能说出缘由。")]:
+        for consent, answer in [
+            (False, "请您过目。"),
+            (True, "我现在没法拿给您看。"),
+            (True, "除非您能说出缘由。"),
+        ]:
             g, _ = scene(consent=consent, line=answer)
             speech(g, "soames", "您要看看校样吗？")
             g.step("", "好的，请吧。")
@@ -107,7 +124,9 @@ class ExplicitConsentTests(unittest.TestCase):
                 if condition == "stale":
                     g.turns += 1
                 g.broker.tick = g.turns + 1
-                line = {"declined": "好的，不用拿了。", "about_the_past": "谁看过校样？"}.get(condition, "好。")
+                line = {"declined": "好的，不用拿了。", "about_the_past": "谁看过校样？"}.get(
+                    condition, "好。"
+                )
                 target = "watson" if condition == "another" else "soames"
                 g.converse(Action("say", "say", "", target, line))
                 packet = next(p for k, p in client.calls if ".exchange." in k)

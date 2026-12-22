@@ -1,4 +1,5 @@
 """Exercise the live scheduling contracts with controlled provider responses."""
+
 from collections import defaultdict, deque
 import unittest
 
@@ -53,11 +54,14 @@ class LiveScheduleTests(unittest.TestCase):
     def test_measurement_is_private_until_watson_reports(self):
         quote = "我踮起脚来，才看得见那张桌面。"
         for action in ("report", "wait"):
-            g, model = setup("students", {
-                "watson.dispatch": [{"选": action}],
-                "watson.speak": [{"原话": quote}],
-                "watson.audit": [{"越界": False, "证词": []}],
-            })
+            g, model = setup(
+                "students",
+                {
+                    "watson.dispatch": [{"选": action}],
+                    "watson.speak": [{"原话": quote}],
+                    "watson.audit": [{"越界": False, "证词": []}],
+                },
+            )
             g.people["watson"].loc = "court"
             g.complete("measure", "watson", {})
             g.advance(1)
@@ -72,8 +76,9 @@ class LiveScheduleTests(unittest.TestCase):
 
     def test_distant_report_travels_by_mail(self):
         text = "我试过了，须踮脚才能望见桌面。"
-        g, _ = setup("students", {"watson.dispatch": [{"选": "report"}],
-                                  "watson.letter": [{"正文": text}]})
+        g, _ = setup(
+            "students", {"watson.dispatch": [{"选": "report"}], "watson.letter": [{"正文": text}]}
+        )
         g.h.loc = "bedroom"
         g.people["watson"].loc = "court"
         g.complete("measure", "watson", {})
@@ -88,7 +93,9 @@ class LiveScheduleTests(unittest.TestCase):
 
     def test_invalid_letter_never_replaced_by_a_script(self):
         for second in ("我担心猎犬。", "我打算放弃这次考试。"):
-            g, model = setup("students", {"gilchrist.letter": [{"正文": "我看到了猎犬。"}, {"正文": second}]})
+            g, model = setup(
+                "students", {"gilchrist.letter": [{"正文": "我看到了猎犬。"}, {"正文": second}]}
+            )
             g.dispatch("gilchrist", Decision("withdraw"))
             self.assertEqual(len(model.requests["gilchrist.letter"]), 2)
             if "猎犬" in second:
@@ -99,15 +106,21 @@ class LiveScheduleTests(unittest.TestCase):
                 self.assertEqual(g.letters["L1"].body, second)
 
     def test_visitor_can_report_or_decline_without_receiving_the_case(self):
-        for remote, approve, answer in ((True, True, "我只瞧见华生走了。"),
-                                        (False, True, "我只瞧见华生走了。"),
-                                        (True, False, "还有一位太太从门边过去。"),
-                                        (False, False, "")):
+        for remote, approve, answer in (
+            (True, True, "我只瞧见华生走了。"),
+            (False, True, "我只瞧见华生走了。"),
+            (True, False, "还有一位太太从门边过去。"),
+            (False, False, ""),
+        ):
             kind, field = ("letter", "正文") if remote else ("speak", "原话")
             key = "visitor.V1." + kind
-            g, model = setup("students", {key: [{field: answer}], "visitor.V1.audit": [{"通过": approve}]})
+            g, model = setup(
+                "students", {key: [{field: answer}], "visitor.V1.audit": [{"通过": approve}]}
+            )
             g.h.loc = "study" if remote else "court"
-            g.opportunities["V1"] = Opportunity("V1", "court", "留意", "校工", "", 1, True, [(0, "华生离开了。")])
+            g.opportunities["V1"] = Opportunity(
+                "V1", "court", "留意", "校工", "", 1, True, [(0, "华生离开了。")]
+            )
             g.expire("V1")
             self.assertEqual(model.requests[key][0]["留意期间亲眼所见的来往"], ["华生离开了。"])
             self.assertNotIn("校样", str(model.requests[key]))
@@ -140,11 +153,14 @@ class LiveScheduleTests(unittest.TestCase):
 
     def test_henry_and_watson_decide_independently_after_opening_the_invitation(self):
         for henry, watson in (("stay", "escort"), ("out", "escort"), ("out", "wait")):
-            g, model = setup("hound", {
-                "stapleton.letter": [{"正文": "若有闲暇，明日傍晚请到梅里琵来坐一坐。"}],
-                "henry.dispatch": [{"选": "read"}, {"选": henry}],
-                "watson.dispatch": [{"选": watson}],
-            })
+            g, model = setup(
+                "hound",
+                {
+                    "stapleton.letter": [{"正文": "若有闲暇，明日傍晚请到梅里琵来坐一坐。"}],
+                    "henry.dispatch": [{"选": "read"}, {"选": henry}],
+                    "watson.dispatch": [{"选": watson}],
+                },
+            )
             g.tick = 7
             g.dispatch("stapleton", Decision("invite"))
             self.assertIsNone(g.visit_due())
@@ -163,12 +179,15 @@ class LiveScheduleTests(unittest.TestCase):
             self.assertEqual(g.people["watson"].loc, "hall")
 
     def test_two_agents_can_talk_in_front_of_the_player_without_bidding_for_holmes(self):
-        g, model = setup("hound", {
-            "stapleton.initiative": [{"选": "ask"}],
-            "stapleton.speak": [{"原话": "爵士，路上走得辛苦吗？"}],
-            "stapleton.audit": [{"越界": False, "证词": []}],
-            "henry.exchange": [{"选": "quiet"}],
-        })
+        g, model = setup(
+            "hound",
+            {
+                "stapleton.initiative": [{"选": "ask"}],
+                "stapleton.speak": [{"原话": "爵士，路上走得辛苦吗？"}],
+                "stapleton.audit": [{"越界": False, "证词": []}],
+                "henry.exchange": [{"选": "quiet"}],
+            },
+        )
         g.h.loc = g.people["henry"].loc = "merripit"
         g.player_turn = True
         g.complete("receive_guest", "stapleton", {})

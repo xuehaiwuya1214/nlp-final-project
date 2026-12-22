@@ -4,6 +4,7 @@ Adapters supply the same three-beat opening, role data and observable world.
 Only reader-visible words/actions are exported. A response cache under runs/
 supports retries of a failed call without regenerating earlier valid output.
 """
+
 from __future__ import annotations
 
 import importlib
@@ -28,8 +29,11 @@ def validate_checkout(path, expected):
 def role_data(data, who):
     card = data["actors"][who]["card"]
     voice = card["voice"] + "".join(row["style"] for row in card["style_cues"])
-    private = (card["background"] + [row["text"] for row in card["memory"]] +
-               ["可用的掩饰说法：" + row["text"] for row in card["cover"]])
+    private = (
+        card["background"]
+        + [row["text"] for row in card["memory"]]
+        + ["可用的掩饰说法：" + row["text"] for row in card["cover"]]
+    )
     return voice, private, "".join(card["policy"].values())
 
 
@@ -39,21 +43,36 @@ def locations(data):
     info = {}
     for k, obj in places.items():
         adjacent = [codes[x] for x in obj["links"]]
-        adjacent.extend(codes[x] for x, zone in data["ingredients"]["world"]["zones"].items()
-                        if zone["parent"] == k and codes[x] not in adjacent)
-        info[k] = {"name": codes[k], "scene": obj["arrival"], "links": adjacent,
-                   "checks": observations[k]}
+        adjacent.extend(
+            codes[x]
+            for x, zone in data["ingredients"]["world"]["zones"].items()
+            if zone["parent"] == k and codes[x] not in adjacent
+        )
+        info[k] = {
+            "name": codes[k],
+            "scene": obj["arrival"],
+            "links": adjacent,
+            "checks": observations[k],
+        }
     return info
 
 
 def setting(data):
-    return ("维多利亚时代的英国。" + data["title"] + "。开场交接完毕，时间" + data["start"] +
-            "。委托：" + data["brief"] + " 依照人物个人经历和实际发生的事情延续故事。"
-            "地点资料中的查验结果仅在满足条件时才能被现场的人观察到。")
+    return (
+        "维多利亚时代的英国。"
+        + data["title"]
+        + "。开场交接完毕，时间"
+        + data["start"]
+        + "。委托："
+        + data["brief"]
+        + " 依照人物个人经历和实际发生的事情延续故事。"
+        "地点资料中的查验结果仅在满足条件时才能被现场的人观察到。"
+    )
 
 
 def bw_setup(source, online):
     from experiments import bookworld as bw
+
     return bw.import_upstream(validate_checkout(source, BW), bw.Encoder() if online else object())
 
 
@@ -62,24 +81,35 @@ def bw_preset(data, folder):
     from experiments import bookworld as bw
     from casebook import CaseBook
     from model import encode
+
     book = CaseBook(data["case"])
     book.__dict__.update(json.loads(json.dumps(data["ingredients"])))
-    book.scenario["places"] = {k: row for k, row in data["places"].items() if k not in book.world["zones"]}
+    book.scenario["places"] = {
+        k: row for k, row in data["places"].items() if k not in book.world["zones"]
+    }
     cfg = bw.preset(book, folder)
     places, details = {}, []
     for k, site in locations(data).items():
-        places[k] = dict(location_code=k, location_name=site["name"], description=site["scene"],
-                         detail=site["scene"] + " 满足查验条件时可见：" + "".join(site["checks"]))
+        places[k] = dict(
+            location_code=k,
+            location_name=site["name"],
+            description=site["scene"],
+            detail=site["scene"] + " 满足查验条件时可见：" + "".join(site["checks"]),
+        )
         details.extend(dict(term=site["name"], detail=line) for line in site["checks"])
     save(folder / "places.json", places)
     (folder / "world_details" / "facts.jsonl").write_text(
-        "".join(encode(d) + "\n" for d in details), encoding="utf8")
-    save(folder / "world.json", dict(world_name=data["title"], source="Baker", description=setting(data)))
+        "".join(encode(d) + "\n" for d in details), encoding="utf8"
+    )
+    save(
+        folder / "world.json", dict(world_name=data["title"], source="Baker", description=setting(data))
+    )
     return book, cfg
 
 
 def make_bw(upstream, data, client, folder, tag):
     from experiments import bookworld as bw
+
     # Reuse the historical transport, standardization of code suffixes and
     # vector-store implementation. Only the preset changes for this study.
     book, cfg = bw_preset(data, folder / "preset")
@@ -91,8 +121,11 @@ def make_bw(upstream, data, client, folder, tag):
         bw.preset = native
     for who, person in data["actors"].items():
         r = world.role_agents[who]
-        require(r.role_name == person["card"]["name"] and sorted(r.role_data) == sorted(role_data(data, who)[1]),
-                f"role data mismatch: {who}")
+        require(
+            r.role_name == person["card"]["name"]
+            and sorted(r.role_data) == sorted(role_data(data, who)[1]),
+            f"role data mismatch: {who}",
+        )
         if person["transit"]:
             _, dest, due = person["transit"]
             r.set_location(None, None)
@@ -103,11 +136,14 @@ def make_bw(upstream, data, client, folder, tag):
 
 def bw_open(world, data):
     for i, (text, audience) in enumerate(zip(data["opening"], data["audiences"])):
-        world.record("None", text, "world", "prologue", group=audience, actor="world", record_id=f"intro{i}")
+        world.record(
+            "None", text, "world", "prologue", group=audience, actor="world", record_id=f"intro{i}"
+        )
 
 
 def bookworld_run(upstream, data, client, folder, tag, seed, record):
     from experiments import bookworld as bw
+
     random.seed(seed)
     server = make_bw(upstream, data, client, folder, tag)
     if client is None:
@@ -153,18 +189,36 @@ def ew_snapshot(data):
     cast, descriptions, states = {}, {}, {}
     for who, name in roles(data).items():
         voice, facts, goals = role_data(data, who)
-        cast[name] = dict(short_description=name + "，" + start(data, who) + "。" + voice,
-                          profile="口吻：" + voice + "\n个人经历：" + "\n".join(facts) +
-                                  "\n开场亲闻：" + "\n".join(data["actors"][who]["heard"]),
-                          motivation=goals, hidden_tracker="")
+        cast[name] = dict(
+            short_description=name + "，" + start(data, who) + "。" + voice,
+            profile="口吻："
+            + voice
+            + "\n个人经历："
+            + "\n".join(facts)
+            + "\n开场亲闻："
+            + "\n".join(data["actors"][who]["heard"]),
+            motivation=goals,
+            hidden_tracker="",
+        )
     for item in locations(data).values():
         descriptions[item["name"]] = item["scene"] + " 可通往：" + "、".join(item["links"])
-        states[item["name"]] = {"眼前": item["scene"], "相邻地点": item["links"],
-                                "在相应条件满足前不可用的查验结果": item["checks"]}
-    return dict(book_name=data["title"], scene_index=0, character_states=cast,
-                world_state=dict(global_state=setting(data), location_descriptions=descriptions, location_states=states),
-                previous_scene=dict(scenario=data["brief"], interactions=[
-                    dict(characters=["Environment"], content=row) for row in data["opening"]]))
+        states[item["name"]] = {
+            "眼前": item["scene"],
+            "相邻地点": item["links"],
+            "在相应条件满足前不可用的查验结果": item["checks"],
+        }
+    return dict(
+        book_name=data["title"],
+        scene_index=0,
+        character_states=cast,
+        world_state=dict(
+            global_state=setting(data), location_descriptions=descriptions, location_states=states
+        ),
+        previous_scene=dict(
+            scenario=data["brief"],
+            interactions=[dict(characters=["Environment"], content=row) for row in data["opening"]],
+        ),
+    )
 
 
 class EWChat:
@@ -179,17 +233,23 @@ class EWChat:
             raise ModelError("per_case_limit")
         msgs = [dict(row) for row in messages]
         require(msgs[0]["role"] == "system", "unexpected conversation format")
-        msgs[0]["content"] += ("\nLanguage: Write dialogue, actions and descriptive text in Simplified Chinese. "
-                               "Use the supplied Chinese names verbatim. Keep all JSON keys, special tokens, "
-                               "Environment, square brackets for thoughts and parentheses for actions as specified.")
+        msgs[0]["content"] += (
+            "\nLanguage: Write dialogue, actions and descriptive text in Simplified Chinese. "
+            "Use the supplied Chinese names verbatim. Keep all JSON keys, special tokens, "
+            "Environment, square brackets for thoughts and parentheses for actions as specified."
+        )
         key = digest([msgs, temperature, max_tokens])
         cache = self.folder / "cache" / f"{self.n:04}_{key}.json"
         if cache.exists():
             return read(cache)["answer"]
         for attempt in range(2):
             try:
-                answer = self.client.complete(msgs, f"{self.tag}/{self.n}/{attempt}",
-                                              temp=temperature, limit=min(max_tokens + 512 * attempt, 4096))
+                answer = self.client.complete(
+                    msgs,
+                    f"{self.tag}/{self.n}/{attempt}",
+                    temp=temperature,
+                    limit=min(max_tokens + 512 * attempt, 4096),
+                )
                 break
             except ModelError as exc:
                 if attempt or str(exc).startswith(("budget", "size_limit", "http_4")):
@@ -228,8 +288,15 @@ def ew_rows(result):
                         speech.append(part)
                         display.append("“" + part + "”")
             if display:
-                rows.append(dict(kind="interaction", actor=speaker, round=scene["scene_index"] + 1,
-                                 text=speaker + "：" + "".join(display), speech=" ".join(speech)))
+                rows.append(
+                    dict(
+                        kind="interaction",
+                        actor=speaker,
+                        round=scene["scene_index"] + 1,
+                        text=speaker + "：" + "".join(display),
+                        speech=" ".join(speech),
+                    )
+                )
     return rows
 
 
@@ -244,8 +311,9 @@ def evolving_run(upstream, data, client, folder, tag, seed, record):
     if client is None:
         return
     chat = EWChat(client, tag, folder)
-    sim = upstream.StorySimulator(chat, chat, upstream.SimulationConfig(
-        max_scenes=5, max_turns_per_scene=12, max_tokens=3072))
+    sim = upstream.StorySimulator(
+        chat, chat, upstream.SimulationConfig(max_scenes=5, max_turns_per_scene=12, max_tokens=3072)
+    )
 
     def capture(result, _):
         rows = ew_rows(result)
@@ -256,5 +324,8 @@ def evolving_run(upstream, data, client, folder, tag, seed, record):
         result, _ = sim.run_snapshot(snap, on_progress=capture)
     except EnoughMaterial:
         return
-    require(result["stop_reason"] != "error", "upstream simulation: " + result.get("error", "unknown error")[:95])
+    require(
+        result["stop_reason"] != "error",
+        "upstream simulation: " + result.get("error", "unknown error")[:95],
+    )
     require(ew_rows(result), "no visible interactions")

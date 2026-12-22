@@ -1,4 +1,5 @@
 """Balanced comparisons from unchanged source transcripts. No judging without --online."""
+
 from __future__ import annotations
 
 import argparse
@@ -8,8 +9,19 @@ import random
 import time
 
 from experiments.judge import JUDGE_SYSTEM, check_response
-from experiments.study.common import (CASES, REPEATS, SCRIPT, UTTERANCES, count, digest,
-                                      judge_info, read, require, roles, save)
+from experiments.study.common import (
+    CASES,
+    REPEATS,
+    SCRIPT,
+    UTTERANCES,
+    count,
+    digest,
+    judge_info,
+    read,
+    require,
+    roles,
+    save,
+)
 from experiments.study.review import inputs, rubric, verify
 from experiments.study.windows import reading, prefix, dialogue
 from experiments.tempo.protocol import PUBLIC as ARCHIVE, opening
@@ -29,8 +41,14 @@ def window(case, rep, horizon, prop, original):
     data = opening(case)
     require(prop["kernel"] == identity(), "new kernel differs from the one tested")
     for arm, row in runs.items():
-        require(row["input"] == digest(data) and row["arm"] == arm and row["thinking"] is True
-                and row["case"] == case and row["replicate"] == rep, "unmatched generation")
+        require(
+            row["input"] == digest(data)
+            and row["arm"] == arm
+            and row["thinking"] is True
+            and row["case"] == case
+            and row["replicate"] == rep,
+            "unmatched generation",
+        )
     rows = {a: run["rows"] + run.get("tail", []) for a, run in runs.items()}
     if horizon:
         for a, rr in rows.items():
@@ -44,9 +62,12 @@ def window(case, rep, horizon, prop, original):
     characters = min(SCRIPT, *(sum(map(count, r)) for r in scripts.values()))
     turns = min(UTTERANCES, *map(len, quotes.values()))
     volume = min(450, *(sum(map(count, r)) for r in quotes.values()))
-    return {"steps": scripts, "length": {a: prefix(r, characters) for a, r in scripts.items()},
-            "turns": {a: r[:turns] for a, r in quotes.items()},
-            "volume": {a: prefix(r, volume) for a, r in quotes.items()}}
+    return {
+        "steps": scripts,
+        "length": {a: prefix(r, characters) for a, r in scripts.items()},
+        "turns": {a: r[:turns] for a, r in quotes.items()},
+        "volume": {a: prefix(r, volume) for a, r in quotes.items()},
+    }
 
 
 def tasks(case, rep, horizon, views, prop, original):
@@ -56,7 +77,9 @@ def tasks(case, rep, horizon, views, prop, original):
     for view in views:
         samples = materials[view]
         require(view != "steps" or horizon, "steps requires an action horizon")
-        track = "script" if view in ("steps", "length") else ("dialogue" if view == "turns" else "volume")
+        track = (
+            "script" if view in ("steps", "length") else ("dialogue" if view == "turns" else "volume")
+        )
         require(min(map(len, samples.values())) >= 2, "insufficient material for " + view)
         for order in permutations(ARMS, 2):
             _, pkg, meta = inputs(case, rep, context, samples, track, order)
@@ -82,8 +105,15 @@ def score(caller, job):
     previous = totals(LEDGER, tag)["calls"]
     for i in range(4):
         try:
-            output = caller(JUDGE_SYSTEM, pkg, tag + str(previous+i), model=JUDGE, temp=.1, thinking=False,
-                            limit=2600 + 800*min(3, previous+i))
+            output = caller(
+                JUDGE_SYSTEM,
+                pkg,
+                tag + str(previous + i),
+                model=JUDGE,
+                temp=0.1,
+                thinking=False,
+                limit=2600 + 800 * min(3, previous + i),
+            )
             check_response(output, pkg, rubric(meta["track"]))
             break
         except BudgetError:
@@ -91,7 +121,7 @@ def score(caller, job):
         except (ModelError, ValueError) as e:
             if i == 3 or str(e).startswith(("http_4", "size_limit")):
                 raise
-            time.sleep(.8)
+            time.sleep(0.8)
     row = verify(dict(meta, usage=totals(LEDGER, tag), scores=output, reused=False), pkg, meta)
     save(dest, row)
     return row
@@ -111,7 +141,9 @@ def main():
     for rep in dict.fromkeys(args.rep):
         for case in dict.fromkeys(args.cases):
             doc = read(ROOT / f"{case}{rep}" / ("trace.json" if args.horizon else "window.json"))
-            jobs.extend(tasks(case, rep, args.horizon, dict.fromkeys(args.views), doc, baseline(case, rep)))
+            jobs.extend(
+                tasks(case, rep, args.horizon, dict.fromkeys(args.views), doc, baseline(case, rep))
+            )
     random.Random(61704).shuffle(jobs)
     caller = connect(args.cap) if args.online else None
     pending, done = [], 0

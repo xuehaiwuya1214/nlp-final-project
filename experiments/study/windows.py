@@ -1,4 +1,5 @@
 """Predefined text windows, independent of method scores and endings."""
+
 from __future__ import annotations
 
 import re
@@ -52,12 +53,13 @@ def prefix(lines, n=SCRIPT):
     if not lengths:
         return []
     end = min(range(len(lines)), key=lambda i: abs(n - lengths[i]))
-    return lines[:end + 1]
+    return lines[: end + 1]
 
 
 def enough(rows, data, arm):
-    return (sum(map(count, reading(rows))) >= TARGET and
-            len(dialogue(rows, roles(data), arm)) >= UTTERANCES)
+    return (
+        sum(map(count, reading(rows))) >= TARGET and len(dialogue(rows, roles(data), arm)) >= UTTERANCES
+    )
 
 
 def block(data, traces):

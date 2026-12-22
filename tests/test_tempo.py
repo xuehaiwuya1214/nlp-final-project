@@ -1,4 +1,5 @@
 """No network. Check visibility, grants, auditability and the review controls."""
+
 from __future__ import annotations
 
 import unittest
@@ -134,8 +135,15 @@ class SceneTests(unittest.TestCase):
             other = "soames" if target == "holmes" else "holmes"
             x = Exchange(g.h.loc, Floor(), False, False)
             for n in range(4):
-                e = g.log("speech", other if n == 3 else target, "如何？", g.present(g.h.loc),
-                          target=target if n == 3 else other, private=False, purpose="ask")
+                e = g.log(
+                    "speech",
+                    other if n == 3 else target,
+                    "如何？",
+                    g.present(g.h.loc),
+                    target=target if n == 3 else other,
+                    private=False,
+                    purpose="ask",
+                )
                 x.add(e, n == 3)
             with patch.object(g, "respond", return_value=(Decision("quiet"), None)) as reply:
                 g.revisit_commitment(x)
@@ -144,8 +152,14 @@ class SceneTests(unittest.TestCase):
     def test_audit_rejects_unseen_cue(self):
         g = fixture()
         private = g.emit("inspect", "holmes", "未曾公开。", {"holmes"})
-        g.log("nominate", "导演", "watson", cue=private["id"], viewed=[private["id"]],
-              audience=["holmes", "watson"])
+        g.log(
+            "nominate",
+            "导演",
+            "watson",
+            cue=private["id"],
+            viewed=[private["id"]],
+            audience=["holmes", "watson"],
+        )
         with self.assertRaisesRegex(ValueError, "hidden prompt"):
             links(g.events)
 
@@ -180,12 +194,21 @@ class SceneTests(unittest.TestCase):
 
 class ProtocolTests(unittest.TestCase):
     def test_narrator_changes_only_adjacent_unquoted_prose(self):
-        rows = [{"text": t, "step": 1, "place": loc, "time": "12:00", "kind": typ}
-                for loc, typ, t in (("书房", "action", "甲拿起信。"), ("书房", "scene", "信封是白色的。"),
-                                    ("书房", "dialogue", "乙：“让我们仔细研究一下信封上的这枚邮戳。”"),
-                                    ("站台", "action", "丙：“这封信确实是我亲自写的，昨天寄出去的。”"),
-                                    ("站台", "scene", "一行小字写着“银色列车”。"),
-                                    ("站台", "dialogue", "丙：“那时还没有人知道这封信会到谁的手上。我把它交到了车站的邮局，随后便动身去了巴黎。”"))]
+        rows = [
+            {"text": t, "step": 1, "place": loc, "time": "12:00", "kind": typ}
+            for loc, typ, t in (
+                ("书房", "action", "甲拿起信。"),
+                ("书房", "scene", "信封是白色的。"),
+                ("书房", "dialogue", "乙：“让我们仔细研究一下信封上的这枚邮戳。”"),
+                ("站台", "action", "丙：“这封信确实是我亲自写的，昨天寄出去的。”"),
+                ("站台", "scene", "一行小字写着“银色列车”。"),
+                (
+                    "站台",
+                    "dialogue",
+                    "丙：“那时还没有人知道这封信会到谁的手上。我把它交到了车站的邮局，随后便动身去了巴黎。”",
+                ),
+            )
+        ]
         doc = {"rows": rows}
         fixed, _, candidates = slots(doc)
         self.assertEqual({"0": fixed[:2]}, candidates)
@@ -203,10 +226,18 @@ class ProtocolTests(unittest.TestCase):
         self.assertFalse(eligible(src, "纸上写着英文字母“NN”，划痕长三英寸。"))
 
     def test_no_accepting_arrival_as_departure_in_paired_view(self):
-        doc = {"rows": [{"text": s, "step": 2, "kind": "action", "place": "客厅", "time": "14:30"}
-                        for s in ("甲动身前往车站。", "乙：“请把这几封信交给收发室值班的先生。”")]}
+        doc = {
+            "rows": [
+                {"text": s, "step": 2, "kind": "action", "place": "客厅", "time": "14:30"}
+                for s in ("甲动身前往车站。", "乙：“请把这几封信交给收发室值班的先生。”")
+            ]
+        }
         src, _, slots_to_edit = slots(doc)
-        data = dict(source=digest([WRITER, CHECK, src, slots_to_edit]), eligible=1, edits={"0":"甲动身来到车站。"})
+        data = dict(
+            source=digest([WRITER, CHECK, src, slots_to_edit]),
+            eligible=1,
+            edits={"0": "甲动身来到车站。"},
+        )
         text, stats = guarded(doc, data)
         self.assertEqual(src, text)
         self.assertEqual(stats["rejected"], ["0"])
@@ -222,16 +253,25 @@ class ProtocolTests(unittest.TestCase):
                 self.assertLess(len(material["grouped"]), len(material["final"]))
 
     def test_regroup_cannot_cross_location_or_turn(self):
-        rows = [{"text": k, "step": i, "place": site} for k, i, site in
-                (("甲", 1, "A"), ("乙", 1, "A"), ("丙", 1, "B"), ("丁", 2, "B"))]
+        rows = [
+            {"text": k, "step": i, "place": site}
+            for k, i, site in (("甲", 1, "A"), ("乙", 1, "A"), ("丙", 1, "B"), ("丁", 2, "B"))
+        ]
         self.assertEqual(["甲乙", "丙", "丁"], reblock(rows, list("甲乙丙丁")))
 
     def test_order_bias_cancels(self):
         rows = []
         for x, y in (("one", "two"), ("two", "one")):
             side = lambda v: {k: [v, 1, "证据"] for k in ("VO", "RE", "NA")}
-            rows.append(dict(case="hound", replicate=1, track="dialogue", order=[x, y],
-                             scores={"A": side(5), "B": side(2)}))
+            rows.append(
+                dict(
+                    case="hound",
+                    replicate=1,
+                    track="dialogue",
+                    order=[x, y],
+                    scores={"A": side(5), "B": side(2)},
+                )
+            )
         result = pair(rows, "one", "two", "dialogue")["mean"]
         self.assertEqual([0, 1, 0], result["wtl"])
         self.assertEqual(0, result["delta"])

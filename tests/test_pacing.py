@@ -1,4 +1,5 @@
 """A fact-finding conversation can yield without leaking a different character's memory."""
+
 import unittest
 
 from direction import Action, SceneProgress
@@ -33,8 +34,12 @@ class Pacing(unittest.TestCase):
         self.assertEqual(options, alternatives(g, options, state, pending))
 
     def test_question_presupposing_an_observation_has_to_be_checked(self):
-        self.assertTrue(needs_verification(Action("ask", "hours", "问工时", "wilson", "您刚才说工钱有三份？")))
-        self.assertTrue(needs_verification(Action("say", "say", "请教", "watson", "这两家原来共用一面墙。")))
+        self.assertTrue(
+            needs_verification(Action("ask", "hours", "问工时", "wilson", "您刚才说工钱有三份？"))
+        )
+        self.assertTrue(
+            needs_verification(Action("say", "say", "请教", "watson", "这两家原来共用一面墙。"))
+        )
         self.assertFalse(needs_verification(Action("ask", "hours", "问工时", "wilson", "几点上工？")))
 
     def test_revisit_advances_time_and_preserves_observations_without_repeating_arrival(self):

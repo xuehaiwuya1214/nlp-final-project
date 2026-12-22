@@ -1,4 +1,5 @@
 """Shared snapshots, cost control and release information for all arms."""
+
 from __future__ import annotations
 from dataclasses import asdict
 from hashlib import sha256
@@ -41,9 +42,17 @@ def save(path, data):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".partial")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2,
-                              default=lambda v: sorted(v) if isinstance(v, set) else str(v)) + "\n",
-                   encoding="utf-8", newline="\n")
+    tmp.write_text(
+        json.dumps(
+            data,
+            ensure_ascii=False,
+            indent=2,
+            default=lambda v: sorted(v) if isinstance(v, set) else str(v),
+        )
+        + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
     tmp.replace(path)
 
 
@@ -73,13 +82,15 @@ def git(path, *args):
 
 
 def extract(revision):
-    """Never switch the user's working tree. Load a fixed historical runtime."""
+    """Load the selected revision into an isolated directory."""
     import io
     import zipfile
+
     require(revision in (PRIOR, LIVE), "unexpected runtime")
     folder = ROOT / "code" / revision
-    blob = subprocess.check_output(["git", "-C", str(BASE), "archive", "--format=zip",
-                                    revision, "--", "*.py", "data"])
+    blob = subprocess.check_output(
+        ["git", "-C", str(BASE), "archive", "--format=zip", revision, "--", "*.py", "data"]
+    )
     with zipfile.ZipFile(io.BytesIO(blob)) as archive:
         for info in archive.infolist():
             if info.is_dir() or "/" in info.filename and not info.filename.startswith("data/"):
@@ -121,13 +132,28 @@ def snapshot(game):
     opening = [entry["text"].removeprefix("华生手记\n") for entry in game.story[:3]]
     actors = {}
     for who, person in game.people.items():
-        actors[who] = dict(card=person.card, location=person.loc, heard=person.opening,
-                           route=person.route, transit=game.transit.get(who))
-    raw = dict(case=game.case, title=game.data["title"], brief=game.data["brief"],
-               opening=opening, audiences=[beat["heard"] for beat in book.opening],
-               actors=actors, places=game.places, start=game.clock(),
-               ingredients=vars(book), tasks=[asdict(t) for t in game.tasks], serial=game.serial,
-               extras=game.extras, start_story=game.story)
+        actors[who] = dict(
+            card=person.card,
+            location=person.loc,
+            heard=person.opening,
+            route=person.route,
+            transit=game.transit.get(who),
+        )
+    raw = dict(
+        case=game.case,
+        title=game.data["title"],
+        brief=game.data["brief"],
+        opening=opening,
+        audiences=[beat["heard"] for beat in book.opening],
+        actors=actors,
+        places=game.places,
+        start=game.clock(),
+        ingredients=vars(book),
+        tasks=[asdict(t) for t in game.tasks],
+        serial=game.serial,
+        extras=game.extras,
+        start_story=game.story,
+    )
     # No action taken yet. Never pass the solution labels to the other engines.
     require(not game.h.ledger.entries and not game.broker.output and not game.turns, "not a cold start")
     return json.loads(encode(raw))
@@ -141,7 +167,13 @@ def start(data, who):
     person = data["actors"][who]
     if person["transit"]:
         origin, dest, _ = person["transit"]
-        return "正在从" + data["places"][origin]["name"] + "前往" + data["places"][dest]["name"] + "的火车上"
+        return (
+            "正在从"
+            + data["places"][origin]["name"]
+            + "前往"
+            + data["places"][dest]["name"]
+            + "的火车上"
+        )
     return data["places"][person["location"]]["name"]
 
 
@@ -149,8 +181,14 @@ def sites(data):
     """Conditional observations, never future speech, character choices or inferences."""
     facts = {k: [] for k in data["places"]}
     book = data["ingredients"]
-    tests = {"track.spike_test", "office_door.lock", "paving.solid_sound", "slabs.hollow_sound",
-             "howl.rising_cry", "howl.uncertain_direction"}
+    tests = {
+        "track.spike_test",
+        "office_door.lock",
+        "paving.solid_sound",
+        "slabs.hollow_sound",
+        "howl.rising_cry",
+        "howl.uncertain_direction",
+    }
     for key, row in book["materials"].items():
         if row["mode"] != "observe" and key not in tests:
             continue
@@ -165,11 +203,22 @@ def sites(data):
 
 
 def judge_info(data):
-    actors = {row["card"]["name"]: dict(经历=row["card"]["background"], 语气=row["card"]["voice"],
-                                         动机=row["card"]["policy"]["drive"], 起点=start(data, who))
-              for who, row in data["actors"].items()}
-    return {"案名": data["title"], "开场": data["opening"], "委托": data["brief"],
-            "人物（仅评审可见）": actors, "既定前史": [r["fact"] for r in data["ingredients"]["world"]["past"]]}
+    actors = {
+        row["card"]["name"]: dict(
+            经历=row["card"]["background"],
+            语气=row["card"]["voice"],
+            动机=row["card"]["policy"]["drive"],
+            起点=start(data, who),
+        )
+        for who, row in data["actors"].items()
+    }
+    return {
+        "案名": data["title"],
+        "开场": data["opening"],
+        "委托": data["brief"],
+        "人物（仅评审可见）": actors,
+        "既定前史": [r["fact"] for r in data["ingredients"]["world"]["past"]],
+    }
 
 
 def sample(case):

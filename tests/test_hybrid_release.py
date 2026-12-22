@@ -1,4 +1,5 @@
 """Offline checks for public results, including all three input windows."""
+
 import copy
 import unittest
 
@@ -19,7 +20,7 @@ class Release(unittest.TestCase):
 
     def test_public_table_and_charge_ledger(self):
         self.assertEqual(self.summary, read(PUBLIC / "summary.json"))
-        self.assertEqual(self.summary["reviews"], len(self.blocks)*len(self.info["views"])*6)
+        self.assertEqual(self.summary["reviews"], len(self.blocks) * len(self.info["views"]) * 6)
         self.assertIn("steps", self.info["views"])
         # This release has no unrelated generation calls in its experiment ledger.
         made = [r["usage"] for b in self.blocks for r in b["reviews"].values() if not r["reused"]]
@@ -68,11 +69,11 @@ class Release(unittest.TestCase):
         data = package()
         for c in data["cases"]:
             for a in ARMS:
-                run = c["timeline"][a][:data["horizon"]]
+                run = c["timeline"][a][: data["horizon"]]
                 gap = longest = 0
                 for r in run:
                     self.assertTrue(0 <= r["incoming"] <= r["heard"])
-                    gap = gap+1 if r["heard"] == 0 else 0
+                    gap = gap + 1 if r["heard"] == 0 else 0
                     longest = max(longest, gap)
                 self.assertEqual(longest, c["stats"][a]["max_silent"])
                 self.assertEqual(sum(r["incoming"] + r["other"] for r in run), c["stats"][a]["npc"])
@@ -82,7 +83,7 @@ class Release(unittest.TestCase):
         data = package()
         report = (PUBLIC / "README.md").read_text(encoding="utf8")
         for a, label in zip(ARMS, ("原版", "场景调度版", "混合版")):
-            groups = [c["timeline"][a][:data["horizon"]] for c in data["cases"]]
+            groups = [c["timeline"][a][: data["horizon"]] for c in data["cases"]]
             steps = [sum(r["incoming"] > 0 for r in g) for g in groups]
             n = sum(len(g) for g in groups)
             spoken = sum(r["incoming"] for g in groups for r in g)

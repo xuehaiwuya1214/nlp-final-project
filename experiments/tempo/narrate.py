@@ -1,4 +1,5 @@
 """A reader-only treatment. It cannot write to a game, agent, or the main results."""
+
 from __future__ import annotations
 
 import argparse
@@ -21,18 +22,20 @@ WRITER = (
     "每段字数尽量贴近原文。将重复主语改为顺承句，尽量把机械的出发通知换成有动作的叙述。"
     "例如输入一项是 12 对应 [路易把纸翻到背面。,纸背有两行小字。]，可写成"
     ' {"段落":{"12":"路易翻过这张纸，背面有两行小字。"}}。'
-    "按此 JSON 格式作答，段落中依次列出输入的所有编号，值为改写完成的单段文字。")
+    "按此 JSON 格式作答，段落中依次列出输入的所有编号，值为改写完成的单段文字。"
+)
 CHECK = (
     "逐项把改写与原来的全部记录作严格双向核对，只根据本项。"
     "改写须完整保留动作、结果和次序，不能增添未经记载的细节、空间联系、动机或确定性。"
     "若有省略、与原文相反、站位变动、暗示答案或把出发写成抵达，均拒绝。"
-    '输出 {"通过":["所有无问题的编号"]}，没有就给空数组。')
+    '输出 {"通过":["所有无问题的编号"]}，没有就给空数组。'
+)
 
 
 def slots(run):
     rows = run["rows"]
     texts = prefix(reading(rows))
-    require(texts == reading(rows[:len(texts)]), "non-visible row inside prefix")
+    require(texts == reading(rows[: len(texts)]), "non-visible row inside prefix")
     groups = []
     for i, (row, text) in enumerate(zip(rows, texts)):
         # Named lines, quotations in documents, letters and remote exchanges
@@ -43,8 +46,11 @@ def slots(run):
             groups[-1][1].append(text)
         else:
             groups.append((key, [text]))
-    editable = {str(i): src for i, (key, src) in enumerate(groups)
-                if key and (len(src) > 1 or "动身前往" in src[0])}
+    editable = {
+        str(i): src
+        for i, (key, src) in enumerate(groups)
+        if key and (len(src) > 1 or "动身前往" in src[0])
+    }
     return texts, groups, editable
 
 
@@ -52,7 +58,7 @@ def eligible(src, out):
     if not isinstance(out, str) or not out or re.search(r'[“”"「」\[\]【】\n：:]', out):
         return False
     text = "".join(src)
-    if not .72 * count(text) <= count(out) <= 1.25 * count(text) + 3:
+    if not 0.72 * count(text) <= count(out) <= 1.25 * count(text) + 3:
         return False
     # Numbers, watch readings and printed initials are protected.
     p = r"[0-9A-Za-z]+|[零〇一二三四五六七八九十百千万两]+(?:英寸|英尺|码|时|点|年|月|日|分|镑|次|张|条|个)"
@@ -68,12 +74,16 @@ def render(doc, edits, *, mark_cuts=False):
         i = str(n)
         row = doc["rows"][cursor]
         if mark_cuts and cursor:
-            prev = doc["rows"][cursor-1]
+            prev = doc["rows"][cursor - 1]
             place = row["place"]
             # Only label a discontinuity unmarked by the prose. A timestamp
             # describes the respective thread, not the arrival of a person.
-            if (place and prev["place"] != place and place not in source[0][:24]
-                    and not ("动身前往" + place) in prev["text"]):
+            if (
+                place
+                and prev["place"] != place
+                and place not in source[0][:24]
+                and not ("动身前往" + place) in prev["text"]
+            ):
                 result.append(f'{place}，{row["time"]}。')
         cursor += len(source)
         if i in edits:
@@ -83,7 +93,7 @@ def render(doc, edits, *, mark_cuts=False):
             result.extend(source)
     require([t for t in texts if "“" in t] == [t for t in result if "“" in t], "changed a quotation")
     ratio = sum(map(count, result)) / sum(map(count, texts))
-    require(.9 <= ratio <= 1.1, "excessive change in total length")
+    require(0.9 <= ratio <= 1.1, "excessive change in total length")
     return result
 
 
@@ -105,16 +115,19 @@ def rewrite(caller, case, rep, arm="coupled"):
     accepted = {}
     if edit:
         try:
-            reply = caller(WRITER, edit, tag + "/writer", temp=.4, limit=2900)
+            reply = caller(WRITER, edit, tag + "/writer", temp=0.4, limit=2900)
             save(out.with_name("proposal.json"), reply)
             draft = reply.get("段落", reply)
             if not isinstance(draft, dict):
                 draft = {}
-            proposed = {k: clean(s) for k, s in draft.items() if k in edit and eligible(edit[k], s)
-                        and s != "".join(edit[k])}
+            proposed = {
+                k: clean(s)
+                for k, s in draft.items()
+                if k in edit and eligible(edit[k], s) and s != "".join(edit[k])
+            }
             if proposed:
                 data = {k: {"原记录": edit[k], "改写": v} for k, v in proposed.items()}
-                checked = caller(CHECK, data, tag + "/compare", temp=.05, limit=1450)
+                checked = caller(CHECK, data, tag + "/compare", temp=0.05, limit=1450)
                 save(out.with_name("check.json"), checked)
                 if isinstance(checked.get("通过"), list):
                     accepted = {k: v for k, v in proposed.items() if k in set(map(str, checked["通过"]))}
@@ -166,19 +179,26 @@ def main():
     p.add_argument("--ready", action="store_true", help="process every available full window")
     args = p.parse_args()
     caller = client(args.online)
-    cases = [(c, i) for c, i in BLOCKS if not args.ready or
-             (ROOT / "coupled" / f"{c}{i}" / "window.json").exists()]
+    cases = [
+        (c, i)
+        for c, i in BLOCKS
+        if not args.ready or (ROOT / "coupled" / f"{c}{i}" / "window.json").exists()
+    ]
     with ThreadPoolExecutor(max_workers=3) as pool:
-        jobs = {(c, i):pool.submit(rewrite, caller, c, i) for c, i in cases}
+        jobs = {(c, i): pool.submit(rewrite, caller, c, i) for c, i in cases}
         judgments = []
         for (c, i), task in jobs.items():
             result = task.result()
             if result:
                 print(c, i, len(result["edits"]), "/", result["eligible"], flush=True)
                 if args.judge:
-                    runs = {a:read(ROOT / a / f"{c}{i}" / "window.json")
-                            for a in ("final", "evolving", "coupled")}
-                    judgments.extend(pool.submit(perform, caller, obj) for obj in tasks(c, i, result, runs))
+                    runs = {
+                        a: read(ROOT / a / f"{c}{i}" / "window.json")
+                        for a in ("final", "evolving", "coupled")
+                    }
+                    judgments.extend(
+                        pool.submit(perform, caller, obj) for obj in tasks(c, i, result, runs)
+                    )
         print(sum(j.result() is not None for j in judgments), "reviews")
 
 

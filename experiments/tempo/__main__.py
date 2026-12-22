@@ -1,4 +1,5 @@
 """Export once from private tapes, then verify and rescore without API access."""
+
 from __future__ import annotations
 
 import argparse
@@ -40,10 +41,17 @@ def casefile(case, rep, meta, history, volume, reader, symmetric):
     runs = {a: evidence.export(a, case, rep) for a in sorted(arms)}
     reviews = {k: read(ROOT / "reviews" / (k + ".json")) for k in plan(case, rep, runs, volume)}
     item = narrate.export(case, rep, runs) if reader else None
-    return dict(case=case, replicate=rep, runs=runs, reviews=reviews,
-                reader=item, symmetric=presentation.export(case, rep, runs, item["sample"]) if symmetric else None,
-                historical=history[case + str(rep)], upstream=meta[case + str(rep)],
-                intervention=replay.effects(case, rep, runs["coupled"]))
+    return dict(
+        case=case,
+        replicate=rep,
+        runs=runs,
+        reviews=reviews,
+        reader=item,
+        symmetric=presentation.export(case, rep, runs, item["sample"]) if symmetric else None,
+        historical=history[case + str(rep)],
+        upstream=meta[case + str(rep)],
+        intervention=replay.effects(case, rep, runs["coupled"]),
+    )
 
 
 def export(volume, reader, symmetric):
@@ -65,9 +73,12 @@ def select(blocks, arms, tracks, pilot=False):
     for rec in blocks:
         if pilot and rec["replicate"] != 1:
             continue
-        rows = [r for k, r in rec["reviews"].items() if k.startswith("fresh/")
-                and set(r["order"]) <= set(arms) and r["track"] in tracks]
-        require(len(rows) == len(arms) * (len(arms)-1) * len(tracks), "missing pair")
+        rows = [
+            r
+            for k, r in rec["reviews"].items()
+            if k.startswith("fresh/") and set(r["order"]) <= set(arms) and r["track"] in tracks
+        ]
+        require(len(rows) == len(arms) * (len(arms) - 1) * len(tracks), "missing pair")
         result.append({**rec, "reviews": rows})
     return result
 
@@ -77,8 +88,12 @@ def summarize(blocks, info):
     require(0 < info["usage"]["estimated_cny"] + info["usage"]["reserved_cny"] <= CAP, "bad ledger")
     require([s["case"] for s in info["manual"]] == list(CASES), "manual coverage")
     for trial in info["manual"]:
-        require(trial["input"] == player.INPUTS[trial["case"]] == [s["text"] for s in trial["steps"]]
-                and trial["requests"] and not any(".holmes." in k for k in trial["requests"]), "automated human")
+        require(
+            trial["input"] == player.INPUTS[trial["case"]] == [s["text"] for s in trial["steps"]]
+            and trial["requests"]
+            and not any(".holmes." in k for k in trial["requests"]),
+            "automated human",
+        )
     historical, revised, edits, continuation, horizon = [], [], [], [], []
     paired, paired_edits = [], []
     for rec in blocks:
@@ -92,19 +107,32 @@ def summarize(blocks, info):
         upstream.verify(rec["upstream"], runs["evolving"])
         replay.verify(rec["intervention"], runs["coupled"])
         if rep == 1:
-            continuation.append(dict(case=case, **{
-                a: dict(evidence.counts(runs[a], 18), **runs[a]["audit"]["progress"][17])
-                for a in ("final", "coupled")}))
+            continuation.append(
+                dict(
+                    case=case,
+                    **{
+                        a: dict(evidence.counts(runs[a], 18), **runs[a]["audit"]["progress"][17])
+                        for a in ("final", "coupled")
+                    },
+                )
+            )
         if info["reader"]:
             item = rec["reader"]
             revised.extend(narrate.verify_reader(case, rep, item, runs))
             raw, sample = runs["coupled"], item["sample"]
             original = narrate.slots(raw)[0]
             final = narrate.render(raw, sample["edits"], mark_cuts=True)
-            edits.append(dict(case=case, replicate=rep, eligible=sample["eligible"],
-                              changed=len(sample["edits"]), old=sum(map(count, original)),
-                              new=sum(map(count, final)),
-                              cuts=len(final) - len(narrate.render(raw, sample["edits"]))))
+            edits.append(
+                dict(
+                    case=case,
+                    replicate=rep,
+                    eligible=sample["eligible"],
+                    changed=len(sample["edits"]),
+                    old=sum(map(count, original)),
+                    new=sum(map(count, final)),
+                    cuts=len(final) - len(narrate.render(raw, sample["edits"])),
+                )
+            )
         else:
             require(rec["reader"] is None, "undeclared secondary comparison")
         if info.get("symmetric"):
@@ -124,21 +152,30 @@ def summarize(blocks, info):
     include = (*TRACKS, "volume") if info["volume"] else TRACKS
     main_block = select(blocks, MAIN, include)
     held_out = [r for r in main_block if r["replicate"] != 1]
-    result = dict(pilot=metrics(select(blocks, PILOT, TRACKS, True), PILOT),
-                  main=metrics(main_block, MAIN, include),
-                  held_out=metrics(held_out, MAIN, include),
-                  archive=grouped_effect(historical),
-                  continuation=continuation,
-                  horizon=pair(horizon, "coupled", "final", "script"),
-                  replays={k: upstream.display_stats([b[k] for b in blocks]) for k in ("historical", "upstream")},
-                  reviews=sum(len(b["reviews"]) for b in blocks)+len(revised)+len(paired), blocks_sha256=digest(blocks))
+    result = dict(
+        pilot=metrics(select(blocks, PILOT, TRACKS, True), PILOT),
+        main=metrics(main_block, MAIN, include),
+        held_out=metrics(held_out, MAIN, include),
+        archive=grouped_effect(historical),
+        continuation=continuation,
+        horizon=pair(horizon, "coupled", "final", "script"),
+        replays={k: upstream.display_stats([b[k] for b in blocks]) for k in ("historical", "upstream")},
+        reviews=sum(len(b["reviews"]) for b in blocks) + len(revised) + len(paired),
+        blocks_sha256=digest(blocks),
+    )
     if revised:
-        result["reader"] = dict(edits=edits, comparisons=len(revised),
-                                pairs={a: pair(revised, "narrated", a, "script") for a in MAIN})
+        result["reader"] = dict(
+            edits=edits,
+            comparisons=len(revised),
+            pairs={a: pair(revised, "narrated", a, "script") for a in MAIN},
+        )
     if paired:
-        result["symmetric"] = dict(edits=paired_edits, comparisons=len(paired),
-                                   contrast=pair(paired, "joint", "plain", "script"),
-                                   control=pair(paired, "plain", "final", "script"))
+        result["symmetric"] = dict(
+            edits=paired_edits,
+            comparisons=len(paired),
+            contrast=pair(paired, "joint", "plain", "script"),
+            control=pair(paired, "plain", "final", "script"),
+        )
     return result
 
 
@@ -152,10 +189,16 @@ def load():
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--export", action="store_true", help="needs private caches and the upstream repository")
-    p.add_argument("--volume", action="store_true", help="export a secondary matched-volume dialogue check")
+    p.add_argument(
+        "--export", action="store_true", help="needs private caches and the upstream repository"
+    )
+    p.add_argument(
+        "--volume", action="store_true", help="export a secondary matched-volume dialogue check"
+    )
     p.add_argument("--reader", action="store_true", help="export the reader-only narration control")
-    p.add_argument("--symmetric", action="store_true", help="render both native arms with the same policy")
+    p.add_argument(
+        "--symmetric", action="store_true", help="render both native arms with the same policy"
+    )
     args = p.parse_args()
     if args.export:
         export(args.volume, args.reader, args.symmetric)
@@ -166,7 +209,9 @@ def main():
         section = result[part]
         for arm, scores in section["script"]["board"].items():
             dialog = section["dialogue"]["board"][arm]["mean"]
-            print(f'  {arm:10} PC {scores["PC"]:.3f}  script {scores["mean"]:.3f}  dialogue {dialog:.3f}')
+            print(
+                f'  {arm:10} PC {scores["PC"]:.3f}  script {scores["mean"]:.3f}  dialogue {dialog:.3f}'
+            )
     print("Estimated CNY", info["usage"]["estimated_cny"])
 
 

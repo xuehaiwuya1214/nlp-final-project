@@ -1,4 +1,5 @@
-"""Observed failures from second-batch play and counterfactual permission probes."""
+"""Evidence and permission checks during replay and handoff."""
+
 import unittest
 
 from agents import Decision, supports_attribution
@@ -20,11 +21,14 @@ class Verification(unittest.TestCase):
         self.assertIn("practice.shown_spikes", g.known())
         self.assertTrue(g.supported({"requires": ["practice"]}))
         self.assertNotIn("practice", [a.key for a in g.available()])
+
     def test_invalid_detective_choice_repeats_only_the_current_options(self):
         calls = []
+
         def ask(prompt, packet, tag, **kw):
             calls.append((packet, kw["temp"]))
             return {"选": "9" if len(calls) == 1 else "0"}
+
         g = Game("students", ask=ask, strict=True)
         d = g.h.decide(g.scene(), "走哪条路？", {"0": "回到院子"}, Decision("0"), kind="detective")
         self.assertEqual(d.verb, "0")
@@ -35,13 +39,17 @@ class Verification(unittest.TestCase):
         self.assertEqual(g.turns, 0)
 
     def test_named_third_listener_cannot_consent_for_original_witness(self):
-        cast = Cast(("soames", "我先问一件事——华生医生，您能作保吗？", "反问"),
-                    ("watson", "我可以担保。", "收束"),
-                    decisions={"watson": {"同意": True}})
+        cast = Cast(
+            ("soames", "我先问一件事——华生医生，您能作保吗？", "反问"),
+            ("watson", "我可以担保。", "收束"),
+            decisions={"watson": {"同意": True}},
+        )
         g = Game("students", ask=cast, strict=True)
         g.converse(Action("ask", "proofs", "查校样", "soames", "请取出校样让我看看。"))
-        self.assertEqual([(e["who"], e["target"]) for e in speeches(g)],
-                         [("holmes", "soames"), ("soames", "watson"), ("watson", "soames")])
+        self.assertEqual(
+            [(e["who"], e["target"]) for e in speeches(g)],
+            [("holmes", "soames"), ("soames", "watson"), ("watson", "soames")],
+        )
         self.assertFalse(any(e["kind"] == "display" for e in g.events))
         self.assertNotIn("proofs.relocked", g.known())
 
@@ -89,7 +97,9 @@ class Verification(unittest.TestCase):
 
     def test_model_cannot_overrule_recipient(self):
         for op in ("say", "0", "close"):
-            g = Game("students", ask=lambda *a, **k: {"操作": op, "对象": "soames", "原话": "关门了吗？"})
+            g = Game(
+                "students", ask=lambda *a, **k: {"操作": op, "对象": "soames", "原话": "关门了吗？"}
+            )
             self.assertIsNone(g.parse("我小声问华生，苏姆斯关门了吗？", g.available()))
 
     def test_quoted_door_action_goes_to_witness_not_world(self):
@@ -102,6 +112,7 @@ class Verification(unittest.TestCase):
     def test_refusal_is_not_admission_even_when_judge_accepts(self):
         def approve(*args, **kwargs):
             return {"越界": False, "证词": [], "转述依据": "r1", "原句": "我下午的事"}
+
         g = Game("students", ask=approve)
         g.h.see("14:00", "麦克拉伦", "原话", "我下午的事，不跟门外人交代。")
         issue, spans = g.h.check_speech(g.scene(), "", "他承认下午在屋里。", "", [])
@@ -110,8 +121,12 @@ class Verification(unittest.TestCase):
         row = dict(id="r1", source="麦克拉伦", channel="原话", text="我下午一直在屋里。")
         claim = {"转述依据": "r1", "原句": "我下午一直在屋里"}
         self.assertTrue(supports_attribution([row], claim, "福尔摩斯"))
-        for changed in ({"id": "r2"}, {"channel": "收到信封"}, {"source": "福尔摩斯"},
-                        {"text": "我下午一直在屋里？"}):
+        for changed in (
+            {"id": "r2"},
+            {"channel": "收到信封"},
+            {"source": "福尔摩斯"},
+            {"text": "我下午一直在屋里？"},
+        ):
             self.assertFalse(supports_attribution([{**row, **changed}], claim, "福尔摩斯"))
 
     def test_audit_retrieves_relevant_opened_letter_by_proposed_claim(self):
@@ -134,8 +149,11 @@ class Verification(unittest.TestCase):
         self.assertTrue(any(e["kind"] == "withheld" for e in g.events))
 
     def test_watson_can_consult_after_opening_once(self):
-        cast = Cast(("watson", "您当时在场吗？", "追问"), ("henry", "我不在。", "收束"),
-                    initiative={"watson": "henry"})
+        cast = Cast(
+            ("watson", "您当时在场吗？", "追问"),
+            ("henry", "我不在。", "收束"),
+            initiative={"watson": "henry"},
+        )
         g = Game("hound", ask=cast, strict=True)
         g.tasks.clear()
         uid = g.send("holmes", "watson", "请核实一件事。", 1)
@@ -143,7 +161,7 @@ class Verification(unittest.TestCase):
         g.deliver(uid)
         self.assertFalse(any(t.data.get("consult") for t in g.tasks))
         g.dispatch("watson", Decision("read"))
-        task, = [t for t in g.tasks if t.data.get("consult")]
+        (task,) = [t for t in g.tasks if t.data.get("consult")]
         g.complete(task.kind, task.who, task.data)
         self.assertEqual([e["who"] for e in speeches(g)], ["watson", "henry"])
         self.assertNotIn("我不在", str(g.h.obs))

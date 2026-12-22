@@ -1,4 +1,5 @@
 """A separate, human-controlled Holmes smoke test, excluded from the autonomous study."""
+
 from __future__ import annotations
 
 import argparse
@@ -14,10 +15,11 @@ from .protocol import ROOT, LEDGER, client, cost
 
 # Manually supplied messages by the tester, never used as candidate outputs.
 INPUTS = {
-    "students": ["苏姆斯先生，劳您取出校样，请照您回来时看到的位置摆一摆。",
-                 "您回来时，门上插着的是谁的钥匙？"],
-    "league": ["威尔逊先生，您每天去抄书时，铺子交给谁照看？",
-               "翻过那张硬纸板，看看上面写了什么。"],
+    "students": [
+        "苏姆斯先生，劳您取出校样，请照您回来时看到的位置摆一摆。",
+        "您回来时，门上插着的是谁的钥匙？",
+    ],
+    "league": ["威尔逊先生，您每天去抄书时，铺子交给谁照看？", "翻过那张硬纸板，看看上面写了什么。"],
     "hound": ["取出亨利收到的剪字信，查看信封和正文。", "乘火车去巴斯克维尔庄园。"],
 }
 
@@ -42,8 +44,14 @@ def play(case, caller):
         added = game.events[before:]
         acts = [e for e in added if e["kind"] == "act"]
         require(len(acts) == 1 and acts[0]["controller"] == "player", "no player action")
-        steps.append(dict(text=text, action=acts[0]["action"], visible=game.story[old:],
-                          remote=sum(e["kind"] == "speech" and "holmes" not in e["to"] for e in added)))
+        steps.append(
+            dict(
+                text=text,
+                action=acts[0]["action"],
+                visible=game.story[old:],
+                remote=sum(e["kind"] == "speech" and "holmes" not in e["to"] for e in added),
+            )
+        )
         for e in added:
             if e["kind"] == "speech" and "holmes" not in e["to"]:
                 require(all(e["text"] not in r["text"] for r in game.story), "offstage leakage")
@@ -52,8 +60,16 @@ def play(case, caller):
     with closing(db(LEDGER)) as conn:
         verify_usage(dict(tag=tag, calls=calls), conn)
     voices = list(utterances(dict(events=game.events, calls=calls)))
-    doc = dict(case=case, input=INPUTS[case], kernel=kernel("coupled")[1], calls=calls,
-               steps=steps, voices=len(voices), usage=cost(tag + "/"), replay=digest(game.story))
+    doc = dict(
+        case=case,
+        input=INPUTS[case],
+        kernel=kernel("coupled")[1],
+        calls=calls,
+        steps=steps,
+        voices=len(voices),
+        usage=cost(tag + "/"),
+        replay=digest(game.story),
+    )
     if not trace.is_file():
         save(trace, doc)
     else:

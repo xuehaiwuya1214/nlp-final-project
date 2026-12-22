@@ -4,6 +4,7 @@ Keep the archived state, chosen question and first hop fixed. Change only
 the list of exits seen by the execution module. Do not simulate a later
 future from the alternative first hop or count it as a solved task.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -58,6 +59,7 @@ def replay(cls, batch, case):
         require(route, "unreachable goal in original")
         expected = next((a.key for a in full if a.kind == "move" and a.label == "去" + route[0]), "")
         require(expected, "first hop illegal, count separately")
+
         # There is no model, answer key, global map or actor to query here.
         def replay_hop(options, *, original):
             agent = SimpleNamespace(inquiry=copy.copy(detective.inquiry))
@@ -71,25 +73,42 @@ def replay(cls, batch, case):
                 new.started = step
                 pick = new.attempt(agent, scene, tuple(options), brief, remaining, step)
             return pick.key if pick else ""
+
         old_short = replay_hop(pruned, original=True)
         old_full = replay_hop(full, original=True)
         new_short = replay_hop(pruned, original=False)
         new_full = replay_hop(full, original=False)
-        require((old_short,old_full) == (new_short,new_full), "change beyond exit filtering")
-        rows.append(dict(step=step, start=start, destination=q.place, intention=q.key,
-                         route=list(route), first=expected,
-                         offered=any(a.key == expected and a.kind == "move" for a in pruned),
-                         old_short=old_short, old_full=old_full, new_short=new_short, fixed=new_full))
+        require((old_short, old_full) == (new_short, new_full), "change beyond exit filtering")
+        rows.append(
+            dict(
+                step=step,
+                start=start,
+                destination=q.place,
+                intention=q.key,
+                route=list(route),
+                first=expected,
+                offered=any(a.key == expected and a.kind == "move" for a in pruned),
+                old_short=old_short,
+                old_full=old_full,
+                new_short=new_short,
+                fixed=new_full,
+            )
+        )
 
-    with (patch.object(cls, "detect", observe_full), patch.object(FieldPlan, "select", observe_goal),
-          patch.object(FieldPlan, "attempt", observe_shortlist)):
+    with (
+        patch.object(cls, "detect", observe_full),
+        patch.object(FieldPlan, "select", observe_goal),
+        patch.object(FieldPlan, "attempt", observe_shortlist),
+    ):
         for _ in range(n):
             g.step()
     require(len(calls) == sum(g.broker.counts.values()), "call divergence")
     if source:
         require(g.stage == source["rows"], "stage divergence")
+
     def actions(events):
         return {e["step"]: e["action"] for e in events if e["kind"] == "act"}
+
     factual = actions(events)
     require(actions(g.events) == factual and len(factual) == n, "replay divergence")
     for row in rows:
@@ -103,10 +122,13 @@ def summarize(rows):
         scenarios = [r for r in rows if (r["batch"] == "pilot") == pilot]
         items = [item for r in scenarios for item in r["choices"]]
         result["development" if pilot else "evaluation"] = {
-            "runs": len(scenarios), "steps": sum(r["steps"] for r in scenarios),
-            "choices": len(items), "blocked": sum(not v["offered"] for v in items),
+            "runs": len(scenarios),
+            "steps": sum(r["steps"] for r in scenarios),
+            "choices": len(items),
+            "blocked": sum(not v["offered"] for v in items),
             "before": sum(v["actual"] == v["first"] for v in items),
-            "after": sum(v["fixed"] == v["first"] for v in items)}
+            "after": sum(v["fixed"] == v["first"] for v in items),
+        }
     return result
 
 
@@ -116,7 +138,7 @@ def main():
     args = p.parse_args()
     cls = native_setup("live")
     rows = []
-    available = [ (BASE / "runs" / "fieldtest" / "d34bd17e" / (c + ".json")).exists() for c in CASES ]
+    available = [(BASE / "runs" / "fieldtest" / "d34bd17e" / (c + ".json")).exists() for c in CASES]
     require(not any(available) or all(available), "incomplete optional pilot")
     pilot = ["pilot"] if all(available) else []
     for batch in pilot + [f"series{i}" for i in ((1,) if args.trial else REPEATS)]:

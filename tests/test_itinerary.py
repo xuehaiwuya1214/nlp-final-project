@@ -1,4 +1,5 @@
 """Receipt, hearing and travel tests. No network requests."""
+
 import unittest
 
 from commitment import Promise
@@ -73,13 +74,20 @@ class PlanTest(unittest.TestCase):
     def test_revisit_recalls_only_the_answer_heard_from_that_person(self):
         g, plan = self.game, self.plan
         opt = next(a for a in record(g, "first") if a.key == "practice")
-        records = [Observation("r1", "19", "吉尔克里斯特", "低语", "明天再来吧。"),
-                   Observation("r2", "19", "华生", "原话", "他有顾虑。"),
-                   Observation("r3", "19", "吉尔克里斯特", "推测", "是双旧鞋。")]
+        records = [
+            Observation("r1", "19", "吉尔克里斯特", "低语", "明天再来吧。"),
+            Observation("r2", "19", "华生", "原话", "他有顾虑。"),
+            Observation("r3", "19", "吉尔克里斯特", "推测", "是双旧鞋。"),
+        ]
         plan.remember_exchange(opt, g.place(), "吉尔克里斯特", records, 12)
+
         def candidates(step):
-            return [q.text for q in plan.catalogue(g.detective.inquiry, g.place(), [], step)
-                    if q.key == "practice"]
+            return [
+                q.text
+                for q in plan.catalogue(g.detective.inquiry, g.place(), [], step)
+                if q.key == "practice"
+            ]
+
         self.assertEqual(candidates(13), [])
         self.assertIn("明天再来", candidates(16)[0])
         self.assertNotRegex(candidates(16)[0], "顾虑|旧鞋")
@@ -105,10 +113,18 @@ class PlanTest(unittest.TestCase):
         self.assertFalse(any(goal["label"] in str(pool) for goal in g.outcomes))
 
     def test_choice_without_enactment_cannot_backfill_audit(self):
-        events = [{"step": 14, "kind": "commitment", "choice": "practice"},
-                  {"step": 14, "kind": "attention", "offered": "practice", "method": "first",
-                   "followed": True, "route": ["楼上第一间"]},
-                  {"step": 14, "kind": "act", "tool": "move", "controller": "agent", "action": "third"}]
+        events = [
+            {"step": 14, "kind": "commitment", "choice": "practice"},
+            {
+                "step": 14,
+                "kind": "attention",
+                "offered": "practice",
+                "method": "first",
+                "followed": True,
+                "route": ["楼上第一间"],
+            },
+            {"step": 14, "kind": "act", "tool": "move", "controller": "agent", "action": "third"},
+        ]
         calls = {"14.holmes.intention.1": {"选": "0"}}
         self.assertFalse(plan_sources(events, calls))
         events[-1]["action"] = "first"
@@ -120,12 +136,18 @@ class PlanTest(unittest.TestCase):
 class PerceptionTest(unittest.TestCase):
     def test_latest_complete_request_not_a_negated_past_mention(self):
         g = LiveGame("league", ask=silent)
-        for text in ("您以前让谁看过地库？", "能否带我下地库？且慢，先不用了。",
-                     "不要领我去地库，麻烦您说说营业时间。", "能否说一下地库的作息？"):
+        for text in (
+            "您以前让谁看过地库？",
+            "能否带我下地库？且慢，先不用了。",
+            "不要领我去地库，麻烦您说说营业时间。",
+            "能否说一下地库的作息？",
+        ):
             self.assertFalse(g.request_matches("slabs", live_request_text(text)))
         line = "您不必告诉我方位——只请赏脸引我下去走一趟，让我亲眼瞧瞧地库的石板。"
         self.assertTrue(g.request_matches("slabs", live_request_text(line)))
-        self.assertTrue(g.request_matches("proofs", live_request_text("谁看过校样？现在能拿校样给我看吗？")))
+        self.assertTrue(
+            g.request_matches("proofs", live_request_text("谁看过校样？现在能拿校样给我看吗？"))
+        )
 
     def test_echoing_a_whole_reply_is_different_from_confirming_a_word(self):
         quote = "泥浆下沉或水位上涨都会发出闷响，更有那罕见的麻鳽。"
@@ -135,9 +157,11 @@ class PerceptionTest(unittest.TestCase):
 
     def test_consent_leaves_physical_details_to_the_operation(self):
         requests = []
+
         def ask(prompt, packet, tag, **kwargs):
             requests.append((prompt, packet))
             return {"原话": "那就劳您看一眼吧。"}
+
         g = LiveGame("students", ask=ask)
         p = g.people["gilchrist"]
         before = g.objects["spiked_shoes"].copy()
@@ -195,9 +219,15 @@ class PerceptionTest(unittest.TestCase):
     def test_compartment_conversation_not_a_telegram(self):
         def speak(instruction, packet, tag, **kw):
             task = tag.split("/")[-2].split(".")[-2]
-            return {"initiative": {"选": "henry"}, "exchange": {"选": "reply", "回应": "作答"},
-                    "speak": {"原话": "爵士，您当真愿意让我一道走吗？" if ".watson." in tag else "这倒随您。"},
-                    "audit": {"越界": False, "证词": []}}[task]
+            return {
+                "initiative": {"选": "henry"},
+                "exchange": {"选": "reply", "回应": "作答"},
+                "speak": {
+                    "原话": "爵士，您当真愿意让我一道走吗？" if ".watson." in tag else "这倒随您。"
+                },
+                "audit": {"越界": False, "证词": []},
+            }[task]
+
         for human in (True, False):
             g = LiveGame("hound", ask=speak)
             g.broker.tick, g.player_turn, g.broker.human = 1, human, human
@@ -221,6 +251,7 @@ class PerceptionTest(unittest.TestCase):
     def test_compartment_does_not_change_transit_on_failure(self):
         def fail(*args, **kw):
             raise RuntimeError("connection closed")
+
         g = LiveGame("hound", ask=fail)
         g.broker.tick = 1
         with self.assertRaisesRegex(RuntimeError, "connection"):

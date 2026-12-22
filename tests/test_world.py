@@ -32,7 +32,9 @@ class Boundaries(unittest.TestCase):
                 view = b.actor_view(person)
                 self.assertNotIn("refs", str(view))
                 self.assertNotIn("outcomes", str(view))
-                self.assertTrue(all(b.materials[token]["holder"] == person for token in b.local[person].values()))
+                self.assertTrue(
+                    all(b.materials[token]["holder"] == person for token in b.local[person].values())
+                )
                 self.assertEqual(len(b.cold_start(person)), sum(person in x["heard"] for x in b.opening))
                 view["background"].clear()
                 self.assertTrue(b.actor_view(person)["background"])
@@ -81,8 +83,10 @@ class Boundaries(unittest.TestCase):
         for g in (a, b):
             choose(g, "study")
             choose(g, "court")
+
         def local(g):
             return g.people["bannister"].view(g.scene("bannister"))
+
         self.assertEqual(local(a), local(b))
         a.speak("holmes", "我在卧室找到了泥。", target="bannister")
         self.assertNotEqual(local(a), local(b))
@@ -145,8 +149,12 @@ class Dynamics(unittest.TestCase):
         self.assertNotIn("V1", {a.key for a in g.available()})
 
     def test_open_warning_private_denial_paraphrase(self):
-        for msg, alert in (("我说，今晚守正门。", True), ("低声说，华生，今晚守正门。", False),
-                           ("我说，今晚正门没人守。", False), ("我说，警员会在门外把守。", True)):
+        for msg, alert in (
+            ("我说，今晚守正门。", True),
+            ("低声说，华生，今晚守正门。", False),
+            ("我说，今晚正门没人守。", False),
+            ("我说，警员会在门外把守。", True),
+        ):
             with self.subTest(msg):
                 g = shop()
                 g.step("", msg)

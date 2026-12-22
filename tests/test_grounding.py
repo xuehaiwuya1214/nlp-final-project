@@ -1,4 +1,5 @@
 """Regression cases for keeping a response without granting its discarded request."""
+
 from dataclasses import replace
 import unittest
 
@@ -25,8 +26,9 @@ class Repair(unittest.TestCase):
         self.assertEqual(events, len(g.events))
 
     def test_keep_negation_and_never_join_across_gap(self):
-        self.assertEqual(grounded_clauses("我并未见过他。金库我也没去。可有人见过他？", ""),
-                         "我并未见过他。")
+        self.assertEqual(
+            grounded_clauses("我并未见过他。金库我也没去。可有人见过他？", ""), "我并未见过他。"
+        )
         self.assertEqual(grounded_clauses("我叫福尔摩斯，金库在哪儿？", ""), "我叫福尔摩斯。")
         self.assertEqual(grounded_clauses("如果您同意，请带我们看金库。", ""), "")
         self.assertEqual(grounded_clauses("金库有问题。所以要封锁。", ""), "")
@@ -45,14 +47,22 @@ class Repair(unittest.TestCase):
         self.assertEqual(set(speech["to"]), {"holmes", "wilson"})
         self.assertNotIn("vault", g.h.route)
         self.assertFalse(any(e["kind"] == "mutate" for e in g.events))
-        for other in (replace(a, kind="assign"), replace(a, kind="solve"),
-                      replace(a, target=""), replace(a, target="merryweather")):
+        for other in (
+            replace(a, kind="assign"),
+            replace(a, kind="solve"),
+            replace(a, target=""),
+            replace(a, target="merryweather"),
+        ):
             self.assertIsNone(repair_action(g, other))
 
     def test_fresh_line_is_rechecked_before_use(self):
         a = Action("say", "say", "金库在哪里？", "wilson", "金库在哪里？")
-        for draft, invalid, expected in [("金库的门呢？", False, False), ("", False, False),
-                                         ("我亲眼看到了。", True, False), ("我叫福尔摩斯。", False, True)]:
+        for draft, invalid, expected in [
+            ("金库的门呢？", False, False),
+            ("", False, False),
+            ("我亲眼看到了。", True, False),
+            ("我叫福尔摩斯。", False, True),
+        ]:
             calls = []
 
             def client(prompt, packet, tag, **kw):

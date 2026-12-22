@@ -1,4 +1,5 @@
 """Run autonomous Holmes through the live game or reproduce an archived experiment."""
+
 from __future__ import annotations
 
 import argparse
@@ -19,9 +20,16 @@ def save(path, value):
     path = Path(path)
     path.parent.mkdir(exist_ok=True, parents=True)
     tmp = path.with_suffix(".partial")
-    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2,
-                              default=lambda item: sorted(item) if isinstance(item, set) else str(item)) + "\n",
-                   encoding="utf-8")
+    tmp.write_text(
+        json.dumps(
+            value,
+            ensure_ascii=False,
+            indent=2,
+            default=lambda item: sorted(item) if isinstance(item, set) else str(item),
+        )
+        + "\n",
+        encoding="utf-8",
+    )
     tmp.replace(path)
 
 
@@ -54,8 +62,9 @@ def play(case, client, run, steps, strategy="react", chars=0, kernel=None):
     directory = ROOT / "runs" / tag
     tape = directory / "tape.json"
     previous = json.loads(tape.read_text(encoding="utf-8")) if tape.exists() else None
-    kernel = select_kernel(kernel, client is not None,
-                           [saved_kernel(previous)] if previous is not None else [])
+    kernel = select_kernel(
+        kernel, client is not None, [saved_kernel(previous)] if previous is not None else []
+    )
     if kernel == LIVE:
         g = LiveGame(case, ask=client, tag=tag, strategy=strategy, strict=True)
     else:
@@ -83,19 +92,45 @@ def play(case, client, run, steps, strategy="react", chars=0, kernel=None):
         start = len(g.story)
         g.step()
         n = sum(len(re.sub(r"\s", "", x["text"])) for x in g.stage)
-        trace = dict(case=case, steps=g.rev, strategy=strategy, schema=g.broker.schema,
-                     calls=g.broker.output, failures=g.broker.failures)
+        trace = dict(
+            case=case,
+            steps=g.rev,
+            strategy=strategy,
+            schema=g.broker.schema,
+            calls=g.broker.output,
+            failures=g.broker.failures,
+        )
         if kernel == LIVE:
             trace["kernel"] = LIVE
         if g.transition:
             trace["transition"] = g.transition
         save(tape, trace)
         # Count the run prefix, including every session id if generation resumed.
-        save(directory / "trace.json", dict(story=g.story, script=g.stage, events=g.events, notes=g.notes, flags=g.flags,
-             completed_steps=g.rev, outcome=g.outcome, issues=g.problems, failures=g.broker.failures, chars=n,
-             elapsed=round(time.monotonic()-begin, 2), usage=totals(client.path, tag + "/") if client else {},
-             **({"kernel": LIVE} if kernel == LIVE else {})))
-        print(case, f"{g.rev}/{steps}", g.clock(), " ".join(s["text"] for s in g.story[start:])[:360], flush=True)
+        save(
+            directory / "trace.json",
+            dict(
+                story=g.story,
+                script=g.stage,
+                events=g.events,
+                notes=g.notes,
+                flags=g.flags,
+                completed_steps=g.rev,
+                outcome=g.outcome,
+                issues=g.problems,
+                failures=g.broker.failures,
+                chars=n,
+                elapsed=round(time.monotonic() - begin, 2),
+                usage=totals(client.path, tag + "/") if client else {},
+                **({"kernel": LIVE} if kernel == LIVE else {}),
+            ),
+        )
+        print(
+            case,
+            f"{g.rev}/{steps}",
+            g.clock(),
+            " ".join(s["text"] for s in g.story[start:])[:360],
+            flush=True,
+        )
     return g.rev
 
 
@@ -104,10 +139,18 @@ def main(argv=None):
     parser.add_argument("--cases", choices=CASES, nargs="+", default=list(CASES))
     parser.add_argument("--run", default="pilot")
     parser.add_argument("--steps", type=int, default=12)
-    parser.add_argument("--chars", type=int, default=0, help="stop after a complete turn reaching this many visible characters")
+    parser.add_argument(
+        "--chars",
+        type=int,
+        default=0,
+        help="stop after a complete turn reaching this many visible characters",
+    )
     parser.add_argument("--strategy", choices=["react", "plan"], default="react")
-    parser.add_argument("--kernel", choices=(LIVE, *KERNELS),
-                        help="在线新局默认 live，与网页共用 LiveGame。current、verified 等用于历史 Game 实验。续跑默认沿用存档。")
+    parser.add_argument(
+        "--kernel",
+        choices=(LIVE, *KERNELS),
+        help="在线新局默认 live，与网页共用 LiveGame。current、verified 等用于历史 Game 实验。续跑默认沿用存档。",
+    )
     parser.add_argument("--online", action="store_true", help="调用模型。省略时只进行旧版规则演练。")
     parser.add_argument("--cap", type=float, default=MAX_CAP, help="本项目本地账本的累计人民币预算")
     args = parser.parse_args(argv)
@@ -116,8 +159,10 @@ def main(argv=None):
     name = args.run if args.online else "offline_" + args.run
     # A previously interrupted multi-case experiment may have saved only one
     # case. Use its kernel for the whole batch, including unstarted cases.
-    saved = (saved_kernel(json.loads(path.read_text(encoding="utf-8")))
-             for path in (ROOT / "runs" / name / "baker").glob("*/tape.json"))
+    saved = (
+        saved_kernel(json.loads(path.read_text(encoding="utf-8")))
+        for path in (ROOT / "runs" / name / "baker").glob("*/tape.json")
+    )
     try:
         kernel = select_kernel(args.kernel, args.online, saved)
     except ValueError as error:
@@ -129,8 +174,12 @@ def main(argv=None):
         print(f"历史规则演练 · Game {kernel} · 不调用模型")
         caller = None
     with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(lambda c: play(c, caller, name, args.steps, args.strategy, args.chars, kernel),
-                      dict.fromkeys(args.cases)))
+        list(
+            pool.map(
+                lambda c: play(c, caller, name, args.steps, args.strategy, args.chars, kernel),
+                dict.fromkeys(args.cases),
+            )
+        )
     if caller:
         print(totals(caller.path, name + "/baker/"))
 

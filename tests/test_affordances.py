@@ -1,4 +1,5 @@
 """Scenery can be examined; a check never mints a fact or opens a door."""
+
 import json
 import unittest
 from dataclasses import replace
@@ -50,7 +51,7 @@ class AffordanceTests(unittest.TestCase):
         g.examine(["article.editorial"])
         self.assertFalse(affordances.choices(g))
         g.examine(["article.joined_words"])
-        followup, = affordances.choices(g)
+        (followup,) = affordances.choices(g)
         self.assertNotEqual(scan.key, followup.key)
         evidence = g.known()
         affordances.execute(g, followup)
@@ -63,7 +64,7 @@ class AffordanceTests(unittest.TestCase):
 
     def test_stale_check_requires_physical_access_at_commit(self):
         g = Game("hound")
-        scan, = affordances.choices(g)
+        (scan,) = affordances.choices(g)
         g.change("warning", at="watson")
         size = len(g.events)
         with self.assertRaises(ValueError):
@@ -94,7 +95,7 @@ class AffordanceTests(unittest.TestCase):
 
     def test_sightline_reconsidered_only_after_hearing_the_testimony(self):
         g = Game("students")
-        first, = affordances.choices(g)
+        (first,) = affordances.choices(g)
         self.assertNotIn("侧门", first.label)
         token = next(t for t, key in g.book.local["soames"].items() if key == "return.side_entrance")
         line = g.book.materials["return.side_entrance"]["text"]
@@ -103,7 +104,7 @@ class AffordanceTests(unittest.TestCase):
         affordances.execute(g, first)
         self.assertNotIn("侧门", g.notes[-1]["text"])
         g.speak("soames", line, target="holmes", private=True, spans=[(token, line)])
-        second, = affordances.choices(g)
+        (second,) = affordances.choices(g)
         affordances.execute(g, second)
         self.assertIn("侧门", g.notes[-1]["text"])
         self.assertEqual(g.known(), {"return.side_entrance"})
@@ -115,7 +116,7 @@ class AffordanceTests(unittest.TestCase):
         for loc in ("square", "street", "bank"):
             g.move("holmes", loc, 1)
             g.advance(1)
-        gate, = affordances.choices(g)
+        (gate,) = affordances.choices(g)
         self.assertIsNone(affordances.match("撬开铁门查看", [gate]))
         affordances.execute(g, gate)
         self.assertEqual(g.h.loc, "bank")

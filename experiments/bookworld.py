@@ -1,8 +1,9 @@
 """Adapter for alienet1109/BookWorld, running the upstream Free-mode generator.
 
-No upstream file is changed. Only the transport, vector store, parser, initial
-placement and case preset are supplied here. See docs/experiment.md.
+The adapter sets up model access, retrieval, parsing and initial placement.
+The external encoder uses numpy, torch, transformers and tqdm.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -49,6 +50,7 @@ def import_upstream(path, encoder):
         raise ValueError(f"Expected an unmodified BookWorld checkout at {PIN}")
     sys.path.insert(0, str(root))
     import bw_utils
+
     if Path(bw_utils.__file__).resolve().parent != root:
         raise ValueError("Another BookWorld is already imported")
     # Replace both Python-expression parsers before any model is invoked.
@@ -91,22 +93,36 @@ def preset(book, folder):
             writer.writerow([k, *[dist[k][other] for other in where]])
     places, details = {}, []
     for k, title in where.items():
-        setting = (book.scenario["places"][k]["arrival"] if k in book.scenario["places"]
-                   else book.world["zones"][k]["access"])
+        setting = (
+            book.scenario["places"][k]["arrival"]
+            if k in book.scenario["places"]
+            else book.world["zones"][k]["access"]
+        )
         facts = []
         for key, clue in book.tools.items():
             place = "vault" if key == "slabs" else clue["loc"]
             if place == k:
                 facts.extend(book.materials[t]["text"] for t in book.parts(key, "observe"))
-        places[k] = dict(location_code=k, location_name=title, description=setting,
-                         detail=setting + " 仔细检查相应物件时可见：" + "".join(facts))
+        places[k] = dict(
+            location_code=k,
+            location_name=title,
+            description=setting,
+            detail=setting + " 仔细检查相应物件时可见：" + "".join(facts),
+        )
         details.extend(dict(term=title, detail=text) for text in facts)
     save(folder / "places.json", places)
     (folder / "world_details").mkdir(exist_ok=True)
     (folder / "world_details" / "facts.jsonl").write_text(
-        "".join(encode(d) + "\n" for d in details), encoding="utf-8")
-    save(folder / "world.json", dict(world_name=book.scenario["title"], source="Baker",
-         description="维多利亚时代的英国。人物按自己的见闻行动，线索需要调查，未来没有预定结局。"))
+        "".join(encode(d) + "\n" for d in details), encoding="utf-8"
+    )
+    save(
+        folder / "world.json",
+        dict(
+            world_name=book.scenario["title"],
+            source="Baker",
+            description="维多利亚时代的英国。人物按自己的见闻行动，线索需要调查，未来没有预定结局。",
+        ),
+    )
     for k in book.cast:
         view = book.actor_view(k)
         profile = view["voice"] + " " + " ".join(r["style"] for r in view["style_cues"])
@@ -115,20 +131,40 @@ def preset(book, folder):
         personal = view["background"] + [r["text"] for r in view["memory"]]
         personal.extend("可用的掩饰说法：" + r["text"] for r in view["cover"])
         role = folder / "cast" / "Baker" / k
-        save(role / "role_info.json", dict(role_name=view["name"], nickname=view["name"],
-             profile=profile, relation={}, motivation=interests))
-        (role / "memory.jsonl").write_text("".join(encode({"text": x}) + "\n" for x in personal),
-                                          encoding="utf-8")
+        save(
+            role / "role_info.json",
+            dict(
+                role_name=view["name"],
+                nickname=view["name"],
+                profile=profile,
+                relation={},
+                motivation=interests,
+            ),
+        )
+        (role / "memory.jsonl").write_text(
+            "".join(encode({"text": x}) + "\n" for x in personal), encoding="utf-8"
+        )
     cfg = folder / "preset.json"
-    save(cfg, dict(experiment_subname=book.case, role_agent_codes=list(book.cast),
-                   world_file_path=str(folder / "world.json"), map_file_path=str(folder / "map.csv"),
-                   loc_file_path=str(folder / "places.json"), role_file_dir=str(folder / "cast"),
-                   intervention=book.scenario["brief"], source="Baker", language="zh"))
+    save(
+        cfg,
+        dict(
+            experiment_subname=book.case,
+            role_agent_codes=list(book.cast),
+            world_file_path=str(folder / "world.json"),
+            map_file_path=str(folder / "map.csv"),
+            loc_file_path=str(folder / "places.json"),
+            role_file_dir=str(folder / "cast"),
+            intervention=book.scenario["brief"],
+            source="Baker",
+            language="zh",
+        ),
+    )
     return cfg
 
 
 class Chat:
     """Same model, temperature, thinking budget and cost ledger as the treatment."""
+
     def __init__(self, client, folder, tag):
         self.client, self.folder, self.tag = client, folder, tag
         self.step = 0
@@ -156,8 +192,12 @@ class Chat:
             return json.loads(path.read_text(encoding="utf-8"))["answer"]
         for i in range(2):
             try:
-                answer = self.client.complete([dict(role="user", content=text)],
-                         f"{self.tag}/{self.step}/{i}", temp=0.6, limit=1600 + i * 512)
+                answer = self.client.complete(
+                    [dict(role="user", content=text)],
+                    f"{self.tag}/{self.step}/{i}",
+                    temp=0.6,
+                    limit=1600 + i * 512,
+                )
                 break
             except ModelError as e:
                 if str(e) in ("budget", "size_limit") or i:
@@ -204,8 +244,15 @@ def cold_start(server, book):
     # Put the three beats just before the first scene decision. Startup goals
     # should not push the prologue out of the director's recent history.
     for index, (beat, text) in enumerate(zip(book.opening, book.cold_start())):
-        server.record("None", text, "world", "prologue", group=beat["heard"], actor="world",
-                      record_id=f"intro{index}")
+        server.record(
+            "None",
+            text,
+            "world",
+            "prologue",
+            group=beat["heard"],
+            actor="world",
+            record_id=f"intro{index}",
+        )
 
 
 def read_scene(server):
@@ -218,7 +265,9 @@ def read_scene(server):
         text = re.sub(r"【.*?】|\[.*?\]", "", r["detail"], flags=re.S).strip()
         if not text or re.fullmatch(r".{1,12}:\s*", text):
             continue
-        rows.append(dict(round=r["cur_round"], actor=r["role_code"], kind=kind, text=text, to=r["group"]))
+        rows.append(
+            dict(round=r["cur_round"], actor=r["role_code"], kind=kind, text=text, to=r["group"])
+        )
     return rows
 
 
@@ -240,8 +289,15 @@ def run_case(upstream, client, case, run, scenes, target_chars):
     server = setup(upstream, client, folder, book, tag)
     if not client:
         cold_start(server, book)
-        print(case, len(server.role_agents), "agents", len(server.world_agent.locations),
-              "locations", len(server.history_manager), "cold turns")
+        print(
+            case,
+            len(server.role_agents),
+            "agents",
+            len(server.world_agent.locations),
+            "locations",
+            len(server.history_manager),
+            "cold turns",
+        )
         return
     last = 0
     for flag, _, detail, _ in simulation(server, scenes):
@@ -253,8 +309,19 @@ def run_case(upstream, client, case, run, scenes, target_chars):
             continue
         last = len(rows)
         n = sum(len(re.sub(r"\s", "", x["text"])) for x in rows)
-        save(folder / "trace.json", dict(case=case, revision=PIN, bge=REV, mode="free", records=rows,
-             opening=book.cold_start(), chars=n, usage=totals(client.path, tag + "/")))
+        save(
+            folder / "trace.json",
+            dict(
+                case=case,
+                revision=PIN,
+                bge=REV,
+                mode="free",
+                records=rows,
+                opening=book.cold_start(),
+                chars=n,
+                usage=totals(client.path, tag + "/"),
+            ),
+        )
         print(case, "scene", server.cur_round + 1, "visible", last, "chars", n, flush=True)
         if n >= target_chars:
             break
@@ -278,7 +345,11 @@ if __name__ == "__main__":
     random.seed(19)
     upstream = import_upstream(args.source, Encoder() if client else object())
     with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(lambda c: run_case(upstream, client, c, args.run, args.rounds, args.chars),
-                      dict.fromkeys(args.cases)))
+        list(
+            pool.map(
+                lambda c: run_case(upstream, client, c, args.run, args.rounds, args.chars),
+                dict.fromkeys(args.cases),
+            )
+        )
     if client:
         print(totals(client.path, args.run + "/bookworld/"))

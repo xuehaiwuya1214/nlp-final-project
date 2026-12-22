@@ -1,4 +1,5 @@
 """Exercise the autonomous command with a local provider and isolated tapes."""
+
 import contextlib
 import io
 import json
@@ -54,12 +55,27 @@ class LiveCommand(unittest.TestCase):
 
         def client(prompt, packet, tag, **options):
             return self.answer(prompt, packet, tag, **options)
+
         client.path = self.path
-        with patch.object(baker, "ROOT", self.root), patch.object(baker, "totals", usage), \
-                patch.object(baker, "Client", return_value=client) as init, \
-                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
-            baker.main(["--run", "sample", "--cases", "league", "--steps", str(steps),
-                        *(["--online"] if online else []), *args])
+        with (
+            patch.object(baker, "ROOT", self.root),
+            patch.object(baker, "totals", usage),
+            patch.object(baker, "Client", return_value=client) as init,
+            contextlib.redirect_stdout(io.StringIO()),
+            contextlib.redirect_stderr(io.StringIO()),
+        ):
+            baker.main(
+                [
+                    "--run",
+                    "sample",
+                    "--cases",
+                    "league",
+                    "--steps",
+                    str(steps),
+                    *(["--online"] if online else []),
+                    *args,
+                ]
+            )
             return init
 
     def read(self, path):

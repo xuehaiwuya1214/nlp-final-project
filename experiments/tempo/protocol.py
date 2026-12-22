@@ -1,10 +1,20 @@
-"""An independent budget, fixed inputs and no writes to the submission study."""
+"""Fixed scene inputs and usage tracking."""
+
 from __future__ import annotations
 
 import os
 
-from experiments.study.common import (BASE, CASES, FINGERPRINT, OUTPUT, REPEATS, digest, read,
-                                      require, snapshot)
+from experiments.study.common import (
+    BASE,
+    CASES,
+    FINGERPRINT,
+    OUTPUT,
+    REPEATS,
+    digest,
+    read,
+    require,
+    snapshot,
+)
 from experiments.study.generate import code_identity
 from live import LiveGame
 from model import Client, totals

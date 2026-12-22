@@ -1,1 +1,1 @@
-"""Evidence-led investigation with optional, character-owned scene reactions."""
+"""混合调度：侦探规划、场景回应与角色交互。"""

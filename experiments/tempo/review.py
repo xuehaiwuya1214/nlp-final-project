@@ -1,4 +1,5 @@
-"""Same rubric and anonymous swap as the submission, including a segmentation control."""
+"""Position-balanced comparisons with a segmentation control."""
+
 from __future__ import annotations
 
 import argparse
@@ -9,8 +10,19 @@ import re
 import time
 
 from experiments.judge import JUDGE_SYSTEM, check_response
-from experiments.study.common import (CASES, REPEATS, SCRIPT, UTTERANCES, count, digest, judge_info,
-                                      read, require, roles, save)
+from experiments.study.common import (
+    CASES,
+    REPEATS,
+    SCRIPT,
+    UTTERANCES,
+    count,
+    digest,
+    judge_info,
+    read,
+    require,
+    roles,
+    save,
+)
 from experiments.study.review import inputs, rubric, verify
 from experiments.study.windows import dialogue, prefix, reading
 from model import BudgetError, JUDGE, ModelError
@@ -19,7 +31,7 @@ from .protocol import ROOT, client, cost, old, opening
 
 def reblock(rows, lines):
     """Reassign record numbers only. All original text including punctuation is preserved."""
-    require(reading(rows[:len(lines)]) == lines, "changed script")
+    require(reading(rows[: len(lines)]) == lines, "changed script")
     blocks, last = [], None
     for row, text in zip(rows, lines):
         # A public action and its perceptual result share the same paragraph.
@@ -38,7 +50,7 @@ def archive(case, rep):
     scripts, rows = {}, {}
     for a in ("final", "evolving"):
         trace = historical["arms"][a]
-        rows[a] = trace["rows"][:trace["window"]["n"]]
+        rows[a] = trace["rows"][: trace["window"]["n"]]
         scripts[a] = prefix(reading(rows[a]))
     # Both anchored comparisons are re-judged in the same shuffled batch.
     scripts["grouped"] = reblock(rows["final"], scripts["final"])
@@ -58,9 +70,11 @@ def tracks(data, runs):
     lines = min(UTTERANCES, *map(len, words.values()))
     vol = min(450, *(sum(map(count, ss)) for ss in words.values()))
     require(size >= 600 and lines >= 2, "short sample")
-    return dict(script={a: prefix(s, size) for a, s in scripts.items()},
-                dialogue={a: s[:lines] for a, s in words.items()},
-                volume={a: prefix(s, vol) for a, s in words.items()})
+    return dict(
+        script={a: prefix(s, size) for a, s in scripts.items()},
+        dialogue={a: s[:lines] for a, s in words.items()},
+        volume={a: prefix(s, vol) for a, s in words.items()},
+    )
 
 
 def tasks(case, rep, mode, arms, include, *, runs=None, anchor=None):
@@ -94,8 +108,11 @@ def tasks(case, rep, mode, arms, include, *, runs=None, anchor=None):
                     job = inputs(case, rep, common, samples, track, order)
                     name, pkg, meta = job
                     if mode == "archive" and "grouped" not in order:
-                        previous = next(r for r in old(case, rep)["reviews"] if
-                                        r["track"] == track and r["order"] == list(order))
+                        previous = next(
+                            r
+                            for r in old(case, rep)["reviews"]
+                            if r["track"] == track and r["order"] == list(order)
+                        )
                         require(meta["input_sha256"] == previous["input_sha256"], "changed old window")
                     yield (mode + "/" + name, pkg, meta)
 
@@ -111,13 +128,20 @@ def perform(caller, task):
     attempts = cost(tag)["calls"]
     for i in range(4):
         try:
-            limit = 2600 + 800 * min(3, attempts+i)
+            limit = 2600 + 800 * min(3, attempts + i)
             if attempts >= 2 and rubric(meta["track"]) == "dialogue":
                 # Very long malformed replies have been observed in this
                 # 6-scalar task. Bound spending on repeated invalid JSON.
                 limit = 1550
-            result = caller(JUDGE_SYSTEM, pkg, tag + str(attempts + i), model=JUDGE, temp=0.1,
-                            thinking=False, limit=limit)
+            result = caller(
+                JUDGE_SYSTEM,
+                pkg,
+                tag + str(attempts + i),
+                model=JUDGE,
+                temp=0.1,
+                thinking=False,
+                limit=limit,
+            )
             check_response(result, pkg, rubric(meta["track"]))
             break
         except BudgetError:
@@ -125,7 +149,7 @@ def perform(caller, task):
         except (ModelError, ValueError) as exc:
             if i == 3 or str(exc).startswith(("http_4", "size_limit")):
                 raise
-            time.sleep(.8)
+            time.sleep(0.8)
     row = verify(dict(meta, usage=cost(tag), scores=result), pkg, meta)
     save(path, row)
     return row
@@ -136,17 +160,25 @@ def main():
     p.add_argument("mode", choices=("archive", "fresh", "horizon"))
     p.add_argument("--arms", nargs="+", default=["final", "evolving"])
     p.add_argument("--anchor")
-    p.add_argument("--tracks", choices=["script", "dialogue", "volume"], nargs="+",
-                   default=["script", "dialogue", "volume"])
+    p.add_argument(
+        "--tracks",
+        choices=["script", "dialogue", "volume"],
+        nargs="+",
+        default=["script", "dialogue", "volume"],
+    )
     p.add_argument("--cases", choices=CASES, nargs="+", default=CASES)
     p.add_argument("--rep", choices=REPEATS, type=int, nargs="+", default=REPEATS)
     p.add_argument("--online", action="store_true")
-    p.add_argument("--jobs", type=int, choices=range(1,5), default=4)
+    p.add_argument("--jobs", type=int, choices=range(1, 5), default=4)
     args = p.parse_args()
     require(all(re.fullmatch("[a-z][a-z0-9]*", a) for a in args.arms), "invalid arm")
     require(len(set(args.arms)) == len(args.arms) >= 2, "duplicate arms")
-    jobs = [task for rep in dict.fromkeys(args.rep) for case in dict.fromkeys(args.cases)
-            for task in tasks(case, rep, args.mode, args.arms, args.tracks, anchor=args.anchor)]
+    jobs = [
+        task
+        for rep in dict.fromkeys(args.rep)
+        for case in dict.fromkeys(args.cases)
+        for task in tasks(case, rep, args.mode, args.arms, args.tracks, anchor=args.anchor)
+    ]
     require(jobs and len({j[0] for j in jobs}) == len(jobs), "invalid review plan")
     random.Random(5810).shuffle(jobs)
     caller = client(args.online)

@@ -1,4 +1,5 @@
-"""Generate fresh Qwen runs. The archived two arms never need an API key."""
+"""Generate and resume autonomous Hybrid runs for matched comparisons."""
+
 from __future__ import annotations
 
 import argparse
@@ -43,15 +44,26 @@ def generate(case, rep, client, steps, extend=False):
     data = opening(case)
     folder = ROOT / f"{case}{rep}"
     tag = f"hybrid/{case}{rep}"
-    info = dict(case=case, replicate=rep, arm="hybrid", input=digest(data), kernel=identity(),
-                model=ACTOR, thinking=True, seed=None)
+    info = dict(
+        case=case,
+        replicate=rep,
+        arm="hybrid",
+        input=digest(data),
+        kernel=identity(),
+        model=ACTOR,
+        thinking=True,
+        seed=None,
+    )
     path, window = folder / "trace.json", folder / "window.json"
     if (folder / "protocol.json").is_file():
         require(read(folder / "protocol.json") == info, "kernel or data changed, use a fresh directory")
     else:
         save(folder / "protocol.json", info)
-    if path.is_file() and read(path).get("complete") and (
-            read(path)["units"] >= steps or window.exists() and not extend):
+    if (
+        path.is_file()
+        and read(path).get("complete")
+        and (read(path)["units"] >= steps or window.exists() and not extend)
+    ):
         return
 
     def store(rows, **stats):
@@ -88,8 +100,10 @@ def main():
     client = connect(args.cap)
     blocks = [(case, rep) for rep in dict.fromkeys(args.rep) for case in dict.fromkeys(args.cases)]
     with ThreadPoolExecutor(max_workers=args.jobs) as ex:
-        futures = {ex.submit(generate, case, rep, client, args.steps, args.extend): (case, rep)
-                   for case, rep in blocks}
+        futures = {
+            ex.submit(generate, case, rep, client, args.steps, args.extend): (case, rep)
+            for case, rep in blocks
+        }
         bad = []
         for task in as_completed(futures):
             try:

@@ -3,6 +3,7 @@
 Run on the generation machine only, with PYTHONHASHSEED=0. This is a regression
 check of delivery and control. It does not contact a provider or collect ratings.
 """
+
 from __future__ import annotations
 
 from collections import Counter
@@ -38,8 +39,12 @@ class RecordedCalls:
 def post(server, path, data):
     req = HTTPConnection("127.0.0.1", server.server_port, timeout=20)
     try:
-        req.request("POST", "/api/" + path, body=json.dumps(data, ensure_ascii=False).encode(),
-                    headers={"Content-Type": "application/json"})
+        req.request(
+            "POST",
+            "/api/" + path,
+            body=json.dumps(data, ensure_ascii=False).encode(),
+            headers={"Content-Type": "application/json"},
+        )
         res = req.getresponse()
         packet = json.loads(res.read())
         require(res.status == 200, f"{path} failed with HTTP {res.status}")
@@ -59,15 +64,23 @@ def one(server, tape, case, rep):
         old = len(state["story"])
         state = post(server, "step", dict(id=state["id"], rev=state["rev"], **act))
         require(state["delegatedTurns"] == (n + 1 if rep else 0), "controller changed")
-        require(not state["replay"] and not {"events", "stage", "broker", "people"}.intersection(state),
-                "unexpected private state")
+        require(
+            not state["replay"] and not {"events", "stage", "broker", "people"}.intersection(state),
+            "unexpected private state",
+        )
         if not rep:
             require(state["story"][old:] == trial["steps"][n]["visible"], "player view changed")
         for e in game.events:
             if e["kind"] == "speech" and "holmes" not in e["to"]:
-                require(not any(k["text"] == e["text"] and k["turn"] == e["step"] and
-                                k["speaker"] == game.name(e["who"]) for k in state["heardLines"]),
-                        "offstage speech in foreground")
+                require(
+                    not any(
+                        k["text"] == e["text"]
+                        and k["turn"] == e["step"]
+                        and k["speaker"] == game.name(e["who"])
+                        for k in state["heardLines"]
+                    ),
+                    "offstage speech in foreground",
+                )
     if rep:
         require(game.stage == trial["rows"], "autonomous transcript changed")
     else:
@@ -88,8 +101,14 @@ def main():
         finally:
             server.shutdown()
             thread.join(4)
-    print(len(stats), "sessions,", sum(v[0] for v in stats), "actions,",
-          sum(v[1] for v in stats), "recorded model outputs. No live inference.")
+    print(
+        len(stats),
+        "sessions,",
+        sum(v[0] for v in stats),
+        "actions,",
+        sum(v[1] for v in stats),
+        "recorded model outputs. No live inference.",
+    )
 
 
 if __name__ == "__main__":

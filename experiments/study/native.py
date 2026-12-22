@@ -1,4 +1,5 @@
 """Load each historical runtime as code. Only the input adapter is shared."""
+
 from __future__ import annotations
 import copy
 import sys
@@ -15,10 +16,12 @@ def native_setup(arm):
     else:
         folder = BASE
     import engine
+
     require(engine.ROOT == folder, "wrong engine module, run each arm in a fresh interpreter")
     if arm == "prior":
         return engine.Game
     from live import LiveGame
+
     return LiveGame
 
 
@@ -30,6 +33,7 @@ def prior_start(game, data):
     """
     from agents import Character
     from world import Task
+
     game.book.__dict__.update(copy.deepcopy(data["ingredients"]))
     game.data = game.book.scenario
     game.places = copy.deepcopy(data["places"])
@@ -53,6 +57,7 @@ def prior_start(game, data):
 def make_game(cls, arm, data, client, tag, strategy="react"):
     def offline(*args, **kw):
         raise RuntimeError("This command is offline")
+
     game = cls(data["case"], ask=client or offline, strategy=strategy, tag=tag, strict=True)
     if arm == "prior":
         prior_start(game, data)
@@ -63,8 +68,14 @@ def make_game(cls, arm, data, client, tag, strategy="react"):
 
 def marker(g):
     ok = [i for i, goal in enumerate(g.outcomes) if goal["correct"] and g.supported(goal)]
-    return {"step": g.turns, "verified": len(g.known()), "can_solve": bool(ok),
-            "concluded": g.done, "correct": g.solved is True, "outcome": g.outcome}
+    return {
+        "step": g.turns,
+        "verified": len(g.known()),
+        "can_solve": bool(ok),
+        "concluded": g.done,
+        "correct": g.solved is True,
+        "outcome": g.outcome,
+    }
 
 
 def native_run(cls, arm, data, client, folder, tag, record, max_steps, long_run, strategy="react"):
@@ -89,7 +100,15 @@ def native_run(cls, arm, data, client, folder, tag, record, max_steps, long_run,
         game.step()
         steps.append(marker(game))
         save(tape, dict(steps=game.turns, failures=game.broker.failures, calls=game.broker.output))
-        save(folder / "private.json", dict(events=game.events, notes=game.notes, issues=game.problems,
-                                            known=sorted(game.known()), flags=game.flags))
+        save(
+            folder / "private.json",
+            dict(
+                events=game.events,
+                notes=game.notes,
+                issues=game.problems,
+                known=sorted(game.known()),
+                flags=game.flags,
+            ),
+        )
         if record(game.stage, units=game.turns, progress=steps) and not long_run:
             return

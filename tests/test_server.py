@@ -1,4 +1,5 @@
-"""The launcher must never silently replace an online run with a script."""
+"""Server modes and model error handling."""
+
 from types import SimpleNamespace
 import time
 import unittest

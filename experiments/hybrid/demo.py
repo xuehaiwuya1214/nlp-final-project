@@ -1,4 +1,5 @@
-"""Real-time hybrid runtime using the existing browser interface."""
+"""Hybrid 交互服务。玩家和自主调查共用同一套世界状态与角色记忆。"""
+
 from experiments.tempo.demo import SceneServer, main
 from .game import HybridGame
 

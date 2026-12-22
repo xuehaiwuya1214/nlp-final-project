@@ -1,4 +1,5 @@
-"""Run the candidate with the existing browser and the original, read-only archive."""
+"""启动小说世界的本地服务。支持模型交互与只读回放。"""
+
 from __future__ import annotations
 
 import argparse
@@ -22,8 +23,11 @@ class SceneServer(Server):
             raise ValueError("没有这份委托。")
         game = self.live_type(k, ask=ModelProgress(self.ask), tag=self.tag, strict=True)
         # Match Server.create's archive metadata. The live game has no tape.
-        game.playback = ({"league": "stage04", "hound": "stage06", "students": "return1"}[k]
-                         if self.playback == "showcase" else self.playback)
+        game.playback = (
+            {"league": "stage04", "hound": "stage06", "students": "return1"}[k]
+            if self.playback == "showcase"
+            else self.playback
+        )
         with self.guard:
             if len(self.sessions) >= 40:
                 self.sessions.pop(next(iter(self.sessions)))
@@ -38,7 +42,7 @@ def main(server=SceneServer, title="场景调度实验"):
     mode = p.add_mutually_exclusive_group()
     mode.add_argument("--online", action="store_true")
     mode.add_argument("--offline", action="store_true")
-    p.add_argument("--cap", type=float, default=45, help="原实时演示账本的累计上限（人民币）")
+    p.add_argument("--cap", type=float, default=45, help="本地账本的累计上限（元）")
     args = p.parse_args()
     try:
         caller = choose_client(args)
@@ -46,7 +50,9 @@ def main(server=SceneServer, title="场景调度实验"):
         p.error(str(e))
     with server(args.port, caller) as srv:
         address = f"http://127.0.0.1:{srv.server_port}/"
-        print("BakerWorld", address, title + " · Qwen 实时调查" if caller else "只读原版历史回放", flush=True)
+        print(
+            "BakerWorld", address, title + " · Qwen 实时调查" if caller else "只读历史回放", flush=True
+        )
         if args.open:
             webbrowser.open(address)
         try:

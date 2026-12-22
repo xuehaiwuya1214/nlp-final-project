@@ -1,4 +1,5 @@
 """Paired, position-swapped DeepSeek review of scripts and matched dialogue turns."""
+
 from __future__ import annotations
 
 import argparse
@@ -23,12 +24,12 @@ RUBRICS = {
         "CR": "自主与新意。角色能否出于各自目的主动推进，带来合理的新问题、新后果或新办法？",
         "PC": "互动节奏。问答与行动能否相互推动，适时换人、转场、留下下一步选择，避免空转？",
         "IS": "场景沉浸感。环境、动作和时代细节能否让人相信自己身在现场？",
-        "WQ": "剧本表达。文字准确、简洁、自然且富有表现力，避免重复意象、标签化和空洞堆砌。"
+        "WQ": "剧本表达。文字准确、简洁、自然且富有表现力，避免重复意象、标签化和空洞堆砌。",
     },
     "dialogue": {
         "VO": "声口辨识。用词、语气和避讳能否区分角色，符合身份、意图和当时的关系？",
         "RE": "回应质量。有没有接住上一句话或恰当使用沉默、回避、反问？每轮有没有产生新的信息或态度变化？",
-        "NA": "对白自然度。听起来像人在谈话吗？避免机械报数、资料宣读、重复套话和用力过度。"
+        "NA": "对白自然度。听起来像人在谈话吗？避免机械报数、资料宣读、重复套话和用力过度。",
     },
 }
 LABELS = {k: v.split("。")[0] for rubric in RUBRICS.values() for k, v in rubric.items()}
@@ -64,7 +65,7 @@ def select_script(rows):
     """Find the complete-record prefix closest to budget. Never cherry-pick scenes."""
     all_lines = [clean(r["text"]) for r in rows if clean(r["text"])]
     lengths = [count(s) for s in all_lines]
-    n = min(range(1, len(all_lines)+1), key=lambda i: abs(SCRIPT_BUDGET - sum(lengths[:i])))
+    n = min(range(1, len(all_lines) + 1), key=lambda i: abs(SCRIPT_BUDGET - sum(lengths[:i])))
     return all_lines[:n]
 
 
@@ -98,8 +99,10 @@ def select_dialogue(rows, book, method):
 def material(root, case):
     book = CaseBook(case)
     own, base = [read_json(root / m / case / "trace.json") for m in METHODS]
-    if book.cold_start() != base["opening"] or [x["text"].removeprefix("华生手记\n")
-                 for x in own["story"][:3]] != base["opening"]:
+    if (
+        book.cold_start() != base["opening"]
+        or [x["text"].removeprefix("华生手记\n") for x in own["story"][:3]] != base["opening"]
+    ):
         raise ValueError("Cold starts do not match")
     if min(own["chars"], base["chars"]) < SCRIPT_BUDGET:
         raise ValueError("Insufficient autonomous material")
@@ -109,19 +112,36 @@ def material(root, case):
     turns = min(DIALOGUE_BUDGET, *map(len, dialogue.values()))
     if turns < 2:
         raise ValueError("Too few spoken turns")
-    background = {card["name"]: {"经历": card["memory"], "语气": card["voice"],
-                    "动机": book.roles[k]["drive"], "起点": book.zones[book.at_start[k]]}
-                  for k, card in book.cast.items()}
-    common = {"案名": book.scenario["title"], "开场": book.cold_start(), "委托": book.scenario["brief"],
-              "人物（仅评审可见）": background, "既定前史": [r["fact"] for r in book.world["past"]]}
+    background = {
+        card["name"]: {
+            "经历": card["memory"],
+            "语气": card["voice"],
+            "动机": book.roles[k]["drive"],
+            "起点": book.zones[book.at_start[k]],
+        }
+        for k, card in book.cast.items()
+    }
+    common = {
+        "案名": book.scenario["title"],
+        "开场": book.cold_start(),
+        "委托": book.scenario["brief"],
+        "人物（仅评审可见）": background,
+        "既定前史": [r["fact"] for r in book.world["past"]],
+    }
     return common, dict(script=scripts, dialogue={k: v[:turns] for k, v in dialogue.items()})
 
 
 def packet(common, samples, track, order):
     def numbered(items):
         return {str(i): value for i, value in enumerate(items, 1)}
-    return {**common, "评阅材料": "仅台词" if track == "dialogue" else "完整可见剧本片段，允许在不同地点切换",
-            "评分维度": RUBRICS[track], "A": numbered(samples[order[0]]), "B": numbered(samples[order[1]])}
+
+    return {
+        **common,
+        "评阅材料": "仅台词" if track == "dialogue" else "完整可见剧本片段，允许在不同地点切换",
+        "评分维度": RUBRICS[track],
+        "A": numbered(samples[order[0]]),
+        "B": numbered(samples[order[1]]),
+    }
 
 
 def check_response(answer, package, track):
@@ -156,19 +176,39 @@ def review(root, client, case, track, reverse):
         return row
     for n in range(3):
         try:
-            result = client(JUDGE_SYSTEM, pkg, f"{tag}/{n}", temp=0.1, model=JUDGE,
-                            thinking=False, limit=2600 + n*800)
+            result = client(
+                JUDGE_SYSTEM,
+                pkg,
+                f"{tag}/{n}",
+                temp=0.1,
+                model=JUDGE,
+                thinking=False,
+                limit=2600 + n * 800,
+            )
             check_response(result, pkg, track)
             break
         except (ValueError, ModelError) as err:
             if n == 2 or str(err) in ("budget", "size_limit"):
                 raise
             print("retry", tag, str(err), flush=True)
-    row = dict(case=case, track=track, order=order, input_sha256=digest, thinking=False,
-               scores=result, usage=totals(client.path, tag + "/"))
+    row = dict(
+        case=case,
+        track=track,
+        order=order,
+        input_sha256=digest,
+        thinking=False,
+        scores=result,
+        usage=totals(client.path, tag + "/"),
+    )
     save(out, row)
-    print("judged", case, track, int(reverse),
-          [[x[0] for x in result[side].values()] for side in ("A", "B")], flush=True)
+    print(
+        "judged",
+        case,
+        track,
+        int(reverse),
+        [[x[0] for x in result[side].values()] for side in ("A", "B")],
+        flush=True,
+    )
     return row
 
 

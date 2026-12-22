@@ -1,4 +1,5 @@
-"""Offline contracts for the live kernel. These are not model-quality tests."""
+"""Session state, permissions and recovery after a failed call."""
+
 from __future__ import annotations
 
 import unittest
@@ -149,17 +150,19 @@ class SharedInvestigation(unittest.TestCase):
         g = LiveGame("students", ask=invalid_twice)
         decision = g.h.decide(g.scene(), "下一个行动", {"2": "去卧室"}, None, kind="detective")
         self.assertEqual(decision.verb, "2")
-        self.assertEqual([p["可选"] for p in packets], [{"2": "去卧室"}]*3)
+        self.assertEqual([p["可选"] for p in packets], [{"2": "去卧室"}] * 3)
         self.assertNotIn("计划", packets[-1])
         self.assertEqual(len(g.broker.output), 1)
 
     def test_adjacent_admission_does_not_reverse_unprompted(self):
         from grounding import live_issue
+
         self.assertTrue(live_issue("students", "gilchrist", "我绝无踏入卧室半步。", "我躲进卧室。"))
         self.assertFalse(live_issue("students", "gilchrist", "先生，我不愿谈那间卧室。", "我躲进卧室。"))
 
     def test_claims_about_physical_results_require_personal_observation(self):
         from grounding import trace_issue
+
         g = LiveGame("league", ask=self.client)
         w = g.people["watson"]
         w.see("13:21", "福尔摩斯", "原话", "现在换这一侧试试。")
@@ -180,6 +183,7 @@ class SharedInvestigation(unittest.TestCase):
 
     def test_proposed_alternatives_are_not_witness_recollections(self):
         from grounding import leading_question_issue
+
         actor = LiveGame("hound", ask=self.client).people["mortimer"]
         q = "那扭曲是嘴角向耳根咧开，还是颈部青筋暴起？"
         actor.see("20:30", "福尔摩斯", "原话", q)
@@ -196,8 +200,12 @@ class SharedInvestigation(unittest.TestCase):
 
     def test_question_does_not_become_admission(self):
         self.assertEqual(asserted_spans("您断定是我拼凑的警告？", [("m1", "是我拼凑的警告")]), [])
-        self.assertEqual(asserted_spans("我只写过信。难道是我派人去的？",
-                        [("m1", "我只写过信"), ("m2", "我派人去的")]), [("m1", "我只写过信")])
+        self.assertEqual(
+            asserted_spans(
+                "我只写过信。难道是我派人去的？", [("m1", "我只写过信"), ("m2", "我派人去的")]
+            ),
+            [("m1", "我只写过信")],
+        )
         self.assertEqual(asserted_spans("正是那只。", [("m1", "正是那只。")]), [])
 
     def test_live_boot_search_does_not_depend_on_prior_ownership(self):
@@ -214,15 +222,17 @@ class SharedInvestigation(unittest.TestCase):
         self.assertTrue(unconditional_permission("这靴子您尽管拿去比对。是谁拴的链子？"))
         self.assertFalse(unconditional_permission("我能给您看吗？"))
         self.assertFalse(unconditional_permission("除非您说清楚，否则我不能拿给您看。"))
-        for line, consent, expected in [("这靴子您尽管拿去比对。还有什么要问的？", True, True),
-                                        ("您怎么突然想起靴子来了？", True, False),
-                                        ("您尽管拿去。", False, False)]:
+        for line, consent, expected in [
+            ("这靴子您尽管拿去比对。还有什么要问的？", True, True),
+            ("您怎么突然想起靴子来了？", True, False),
+            ("您尽管拿去。", False, False),
+        ]:
             g = LiveGame("hound", ask=self.client)
             g.transit.clear()
             g.h.loc = g.people["henry"].loc = "hall"
             self.client.permission, self.client.line = consent, line
             g.player_turn = True
-            g.converse(Action("ask","owner","看靴子","henry","请把靴子拿给我看看。",True))
+            g.converse(Action("ask", "owner", "看靴子", "henry", "请把靴子拿给我看看。", True))
             self.assertEqual("owner.left_stamp" in g.known(), expected)
 
     def test_short_reply_is_not_replaced_by_a_menu_question(self):

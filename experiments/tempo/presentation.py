@@ -1,4 +1,5 @@
 """A symmetric rendering control. No engine, deliberation, or hidden state access."""
+
 from __future__ import annotations
 
 import argparse
@@ -20,19 +21,29 @@ def guarded(doc, sample):
     require(sample["eligible"] == len(available), "different edit opportunities")
     edits = sample["edits"]
     render(doc, edits)
-    bad = {k for k, out in edits.items() if "动身前往" in "".join(available[k]) and
-           re.search(r"抵达|来到|到了|已至|走到|进入|踏进|赶到|回到|迈进|步入|到达|跨进|抵了", out)}
+    bad = {
+        k
+        for k, out in edits.items()
+        if "动身前往" in "".join(available[k])
+        and re.search(r"抵达|来到|到了|已至|走到|进入|踏进|赶到|回到|迈进|步入|到达|跨进|抵了", out)
+    }
     approved = {k: v for k, v in edits.items() if k not in bad}
     text = render(doc, approved, mark_cuts=True)
-    return text, dict(accepted=len(approved), rejected=sorted(bad),
-                      cuts=len(text)-len(render(doc, approved)), sha256=digest(text))
+    return text, dict(
+        accepted=len(approved),
+        rejected=sorted(bad),
+        cuts=len(text) - len(render(doc, approved)),
+        sha256=digest(text),
+    )
 
 
 def tasks(case, rep, runs, previous, newer):
     # 'plain' and 'joint' are labels used by the evaluator only.
-    texts = {"plain": guarded(runs["final"], previous)[0],
-             "joint": guarded(runs["coupled"], newer)[0],
-             "final": slots(runs["final"])[0]}
+    texts = {
+        "plain": guarded(runs["final"], previous)[0],
+        "joint": guarded(runs["coupled"], newer)[0],
+        "final": slots(runs["final"])[0],
+    }
     context = judge_info(opening(case))
     for other in ("joint", "final"):
         for order in (("plain", other), (other, "plain")):
@@ -42,7 +53,9 @@ def tasks(case, rep, runs, previous, newer):
 
 def export(case, rep, runs, newer):
     previous = read(ROOT / "binding_control" / f"{case}{rep}" / "reader.json")
-    reviews = {k: read(ROOT / "reviews" / (k + ".json")) for k, *_ in tasks(case, rep, runs, previous, newer)}
+    reviews = {
+        k: read(ROOT / "reviews" / (k + ".json")) for k, *_ in tasks(case, rep, runs, previous, newer)
+    }
     return dict(sample=previous, reviews=reviews)
 
 
@@ -50,8 +63,12 @@ def audit(case, rep, runs, obj, newer):
     previous = obj["sample"]
     jobs = list(tasks(case, rep, runs, previous, newer))
     require(set(obj["reviews"]) == {k for k, *_ in jobs}, "incomplete render control")
-    stats = dict(case=case, replicate=rep, final=guarded(runs["final"], previous)[1],
-                 coupled=guarded(runs["coupled"], newer)[1])
+    stats = dict(
+        case=case,
+        replicate=rep,
+        final=guarded(runs["final"], previous)[1],
+        coupled=guarded(runs["coupled"], newer)[1],
+    )
     return stats, [verify(obj["reviews"][k], pkg, meta) for k, pkg, meta in jobs]
 
 
@@ -63,15 +80,21 @@ def main():
     caller = client(args.online)
     jobs = []
     with ThreadPoolExecutor(max_workers=3) as pool:
-        initial = {(c, i):pool.submit(rewrite, caller, c, i, "final") for c,i in BLOCKS}
+        initial = {(c, i): pool.submit(rewrite, caller, c, i, "final") for c, i in BLOCKS}
         for (case, rep), task in initial.items():
             older = task.result()
             if older is None:
                 continue
             runs = {a: read(ROOT / a / f"{case}{rep}" / "window.json") for a in ("coupled", "final")}
             newer = rewrite(None, case, rep)
-            print(case, rep, "accepted", guarded(runs["final"], older)[1]["accepted"],
-                  guarded(runs["coupled"], newer)[1]["accepted"], flush=True)
+            print(
+                case,
+                rep,
+                "accepted",
+                guarded(runs["final"], older)[1]["accepted"],
+                guarded(runs["coupled"], newer)[1]["accepted"],
+                flush=True,
+            )
             jobs.extend(tasks(case, rep, runs, older, newer))
         if args.judge:
             require(len(jobs) == 4 * len(BLOCKS), "missing outputs")

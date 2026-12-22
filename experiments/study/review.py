@@ -1,4 +1,5 @@
 """Blind all-pairs, reversed-order review. Default mode has no model calls."""
+
 from __future__ import annotations
 
 import argparse
@@ -9,8 +10,23 @@ import time
 
 from experiments.judge import JUDGE_SYSTEM, packet, check_response
 from model import BudgetError, JUDGE, ModelError
-from .common import (ARMS, CAP, CASES, REPEATS, ROOT, client, cost, digest, judge_info,
-                     read, require, roles, sample, save, count)
+from .common import (
+    ARMS,
+    CAP,
+    CASES,
+    REPEATS,
+    ROOT,
+    client,
+    cost,
+    digest,
+    judge_info,
+    read,
+    require,
+    roles,
+    sample,
+    save,
+    count,
+)
 from .windows import block, dialogue, prefix
 
 CONTROL = "final"
@@ -22,12 +38,17 @@ def windows_for(case, replicate):
     for a in ARMS:
         folder = ROOT / f"series{replicate}" / a / case
         window = read(folder / "window.json")
-        require(window["input"] == digest(case_data) and window["thinking"] is True
-                and window["case"] == case and window["arm"] == a
-                and window["batch"] == f"series{replicate}", "input mismatch")
+        require(
+            window["input"] == digest(case_data)
+            and window["thinking"] is True
+            and window["case"] == case
+            and window["arm"] == a
+            and window["batch"] == f"series{replicate}",
+            "input mismatch",
+        )
         require(window["ready"] or window.get("complete"), "unfinished early stop")
         trace = read(folder / "trace.json")
-        require(window["rows"] == trace["rows"][:len(window["rows"])], "invalid prefix")
+        require(window["rows"] == trace["rows"][: len(window["rows"])], "invalid prefix")
         require(trace["kernel"] == window["kernel"], "mixed kernels")
         all_traces[a] = window
     return case_data, all_traces
@@ -62,8 +83,14 @@ def inputs(case, replicate, context, texts, track, order):
     name = f"{case}{replicate}/{track}_{order[0]}_{order[1]}"
     pkg = packet(context, texts, rubric(track), order)
     require(not any(a in pkg for a in ARMS), "arm leaked")
-    meta = dict(case=case, replicate=replicate, track=track, order=list(order),
-                input_sha256=digest([JUDGE_SYSTEM, pkg]), model=JUDGE)
+    meta = dict(
+        case=case,
+        replicate=replicate,
+        track=track,
+        order=list(order),
+        input_sha256=digest([JUDGE_SYSTEM, pkg]),
+        model=JUDGE,
+    )
     return name, pkg, meta
 
 
@@ -89,8 +116,15 @@ def perform(caller, task):
     failures = ["no valid record before resume"] * previous
     for trial in range(4):
         try:
-            response = caller(JUDGE_SYSTEM, pkg, tag + str(previous + trial), temp=0.1, model=JUDGE,
-                              thinking=False, limit=2600 + 800 * min(3, previous + trial))
+            response = caller(
+                JUDGE_SYSTEM,
+                pkg,
+                tag + str(previous + trial),
+                temp=0.1,
+                model=JUDGE,
+                thinking=False,
+                limit=2600 + 800 * min(3, previous + trial),
+            )
             check_response(response, pkg, rubric(meta["track"]))
             break
         except BudgetError:
@@ -99,7 +133,7 @@ def perform(caller, task):
             failures.append(str(exc)[:64])
             if trial >= 3 or str(exc).startswith(("size_limit", "http_4")):
                 raise
-            time.sleep(.8)
+            time.sleep(0.8)
     row = dict(meta, scores=response, usage=cost(tag), retried=failures)
     verify(row, pkg, meta)
     save(file, row)
@@ -113,8 +147,13 @@ def jobs(case, replicate, include):
     for track, texts in materials(data, traces).items():
         if track not in include:
             continue
-        print(case, replicate, track, " ".join(a + "=" + str(len(s)) + "/" +
-                                              str(sum(map(count, s))) for a, s in texts.items()), flush=True)
+        print(
+            case,
+            replicate,
+            track,
+            " ".join(a + "=" + str(len(s)) + "/" + str(sum(map(count, s))) for a, s in texts.items()),
+            flush=True,
+        )
         tasks.extend(inputs(case, replicate, common, texts, track, order) for order in orders(track))
     return tasks
 
@@ -123,8 +162,9 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--cases", choices=CASES, nargs="+", default=CASES)
     p.add_argument("--replicates", type=int, choices=REPEATS, nargs="+", default=REPEATS)
-    p.add_argument("--tracks", choices=("script", "dialogue", "volume"), nargs="+",
-                   default=["script", "dialogue"])
+    p.add_argument(
+        "--tracks", choices=("script", "dialogue", "volume"), nargs="+", default=["script", "dialogue"]
+    )
     p.add_argument("--online", action="store_true")
     p.add_argument("--workers", type=int, default=5)
     p.add_argument("--cap", type=float, default=CAP)
